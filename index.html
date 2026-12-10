@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ZeeBeav ~ Race for Seeds 4, 5 &amp; 6</title>
+<title>ZeeBeav ~ Playoff Odds Race</title>
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="googlebot" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
@@ -186,7 +186,7 @@ button:focus-visible,.row:focus-visible,.mline:focus-visible{outline:3px solid v
 <div class="wrap">
 <header>
 <div class="kicker" id="kicker">2026 Return of the RB · 12-team league · 6 make the playoffs</div>
-<h1>Race for Seeds 4, 5 &amp; 6</h1>
+<h1>Playoff Odds Race</h1>
 <div class="sub" id="gsub"></div>
 </header>
 <div id="pick" class="pick" hidden><label for="team-pick">Pick your team</label><select id="team-pick"></select></div>
@@ -298,7 +298,7 @@ function sortRows(rows){
 }
 
 /* ---------- odds bar chart (mockup) ---------- */
-var LOGOS={Achane:'assets/logos/Achane.png',Bijan:'assets/logos/Bijan.png',Cajun:'assets/logos/Cajun.png',Calmer:'assets/logos/Calmer.png',Camp:'assets/logos/Camp.png',Coolers:'assets/logos/Coolers.gif',Kayvon:'assets/logos/Kayvon.png'};
+var LOGOS={Achane:'assets/logos/Achane.png',Bijan:'assets/logos/Bijan.png',Cajun:'assets/logos/Cajun.png',Calmer:'assets/logos/Calmer.png',Camp:'assets/logos/Camp.png',Coolers:'assets/logos/Coolers.gif',EBris:'assets/logos/EBris.png',Easy:'assets/logos/Easy.png',Franco:'assets/logos/Franco.png',Kayvon:'assets/logos/Kayvon.png',Twitchy:'assets/logos/Twitchy.png',Whole:'assets/logos/Whole.png'};
 function barCls(p){if(!num(p)||p<0.05)return 'none';if(p>=0.75)return 'good';if(p>=0.35)return 'mid';return 'low';}
 function logoHtml(k){
   var name=nm(k);
@@ -425,7 +425,7 @@ function sortBtn(c,cls){
   return '<button type="button" data-sort="'+c[0]+'"'+(on?' aria-sort="'+(S.sort.dir===1?'ascending':'descending')+'"':'')+'>'+esc(c[1])+(on?(S.sort.dir===1?' ▲':' ▼'):'')+'</button>';
 }
 function race(rows){
-  var view=sortRows(rows),h='<section><h2>Seeds 4-6 race</h2>';
+  var view=sortRows(rows),h='<section><h2>Playoff odds race</h2>';
   h+='<div class="sortbar" role="group" aria-label="Sort race table"><span class="seglbl">Sort</span>';
   var chips=[['seed','Standing'],['team','Team'],['rec','Rec'],['ap','All-play'],['wk','Wk 14'],['proj','Proj'],['p4','Seed 4'],['p56','Seeds 5-6'],['pin','Playoffs']];
   chips.forEach(function(c){var on=S.sort.key===c[0];h+='<button type="button" class="chip" data-sort="'+c[0]+'" aria-pressed="'+on+'">'+c[1]+(on?(S.sort.dir===1?' ▲':' ▼'):'')+'</button>';});
