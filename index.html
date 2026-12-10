@@ -153,6 +153,33 @@ button:focus-visible,.row:focus-visible,.mline:focus-visible{outline:3px solid v
 .wrap{padding:14px 10px 24px}
 .mline{grid-template-columns:minmax(0,1fr) 54px 54px}
 }
+/* odds bar chart (mockup) */
+.ochart{margin-top:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 12px 10px}
+.ochart h2{font-size:16px;margin:0 0 8px}
+.oc-list{list-style:none;margin:0;padding:0}
+.oc-row{display:grid;grid-template-columns:22px 40px minmax(0,1fr) 58px;gap:8px;align-items:center;padding:4px 6px;border:2px solid transparent;border-radius:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.oc-row:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.oc-row.hero{background:var(--hero);border-color:var(--blue)}
+.oc-pl{font-size:13px;font-weight:800;color:var(--mute);text-align:center;font-variant-numeric:tabular-nums}
+.oc-logo{width:40px;height:40px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#0b1730;border:2px solid var(--line);font-weight:900;font-size:16px;color:var(--text)}
+.oc-row.hero .oc-logo{border-color:var(--blue)}
+.oc-logo img{width:100%;height:100%;object-fit:cover;display:block}
+.oc-mid{min-width:0}
+.oc-name{display:block;font-size:12px;font-weight:700;color:var(--mute);line-height:1.2;margin:0 0 3px 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.oc-row.hero .oc-name{color:var(--blue)}
+.oc-track{display:block;height:16px;border-radius:999px;background:#182a47;overflow:hidden}
+.oc-fill{display:block;height:100%;border-radius:999px;min-width:0}
+.oc-fill.good{background:var(--green)}.oc-fill.mid{background:var(--gold)}.oc-fill.low{background:var(--red)}.oc-fill.none{background:#5b6b85}
+.oc-pct{font-size:18px;font-weight:900;text-align:right;font-variant-numeric:tabular-nums;line-height:1}
+.oc-cut{display:flex;align-items:center;gap:8px;margin:4px 6px;color:var(--red);font-weight:800;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+.oc-cut::before,.oc-cut::after{content:"";flex:1;height:0;border-top:3px dashed var(--red)}
+@media (min-width:760px){
+.oc-row{grid-template-columns:28px 48px minmax(0,1fr) 76px;gap:12px;padding:5px 8px}
+.oc-logo{width:48px;height:48px;font-size:19px}
+.oc-track{height:22px}
+.oc-pct{font-size:24px}
+.oc-name{font-size:13px}
+}
 </style>
 </head>
 <body>
@@ -163,6 +190,7 @@ button:focus-visible,.row:focus-visible,.mline:focus-visible{outline:3px solid v
 <div class="sub" id="gsub"></div>
 </header>
 <div id="pick" class="pick" hidden><label for="team-pick">Pick your team</label><select id="team-pick"></select></div>
+<div id="chart"></div>
 <div id="bar"></div>
 <div id="app"></div>
 </div>
@@ -241,11 +269,26 @@ function odds(){return S.mode==='B'&&S.data.odds_B?S.data.odds_B:S.data.odds_A;}
 function sfx(){return S.mode==='B'?'_B':'';}
 function wins(rec){var m=/^(\d+)/.exec(rec||'');return m?+m[1]:0;}
 function gp(rec){var n=(String(rec||'').match(/\d+/g)||[]).reduce(function(a,b){return a+ +b;},0);return n;}
+/* Current playoff odds for a team in the active tiebreak reading: odds_A/odds_B probIn, falling back to the race row's pin / pin_B. */
+function curOdds(k){
+  var v=ofld(odds(),'probIn',k);
+  if(v===null){var r=S.data.race.rows.filter(function(x){return x.team===k;})[0];if(r&&num(r['pin'+sfx()]))v=r['pin'+sfx()];}
+  return v;
+}
+/* Place of every team in current-playoff-odds order (1 = highest). Ties share a place (competition ranking). */
+function oddsPlaces(){
+  var ks=Object.keys(S.data.teams),vals={};
+  ks.forEach(function(k){var v=curOdds(k);vals[k]=num(v)?v:0;});
+  var out={};
+  ks.forEach(function(k){var higher=0;ks.forEach(function(j){if(vals[j]>vals[k]+1e-9)higher++;});out[k]=higher+1;});
+  return out;
+}
+function ordinal(n){var v=n%100,sfx2=(v>=11&&v<=13)?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th');return n+sfx2;}
 function rowsView(){
-  var d=S.data,s=sfx(),rows=d.race.rows.map(function(r){var o=Object.assign({},r);o.seed=r['seed_now'+s]||0;o.p4v=r['p4'+s];o.p56v=r['p56'+s];o.pinv=r['pin'+s];return o;});
-  rows.sort(function(a,b){return (a.seed||99)-(b.seed||99)||a.rank-b.rank;});
-  var base=rows.length?Math.min.apply(null,d.race.rows.map(function(r){return r.rank;})):4;
-  rows.forEach(function(r,i){r.pos=base+i;});
+  var d=S.data,s=sfx(),places=oddsPlaces();
+  var rows=d.race.rows.map(function(r){var o=Object.assign({},r);o.seed=r['seed_now'+s]||0;o.p4v=r['p4'+s];o.p56v=r['p56'+s];o.pinv=r['pin'+s];o.cur=curOdds(r.team);o.place=places[r.team];return o;});
+  rows.sort(function(a,b){return (num(b.cur)?b.cur:0)-(num(a.cur)?a.cur:0)||a.rank-b.rank;});
+  rows.forEach(function(r){r.pos=r.place;});
   return rows;
 }
 function sortRows(rows){
@@ -254,6 +297,33 @@ function sortRows(rows){
   return rows.slice().sort(function(a,b){var x=g(a),y=g(b);var c=x<y?-1:x>y?1:0;return c*dir||a.pos-b.pos;});
 }
 
+/* ---------- odds bar chart (mockup) ---------- */
+var LOGOS={Achane:'assets/logos/Achane.png',Bijan:'assets/logos/Bijan.png',Cajun:'assets/logos/Cajun.png',Calmer:'assets/logos/Calmer.png',Camp:'assets/logos/Camp.png',Coolers:'assets/logos/Coolers.gif',Kayvon:'assets/logos/Kayvon.png'};
+function barCls(p){if(!num(p)||p<0.05)return 'none';if(p>=0.75)return 'good';if(p>=0.35)return 'mid';return 'low';}
+function logoHtml(k){
+  var name=nm(k);
+  if(LOGOS[k])return '<img src="'+LOGOS[k]+'" alt="'+esc(name)+' logo" title="'+esc(name)+'">';
+  var ini=String(name).replace(/[^A-Za-z]/g,'').charAt(0).toUpperCase()||'?';
+  return '<span role="img" aria-label="'+esc(name)+'" title="'+esc(name)+'">'+esc(ini)+'</span>';
+}
+function renderChart(){
+  var box=document.getElementById('chart');
+  if(!S.data){box.innerHTML='';return;}
+  var places=oddsPlaces();
+  var ks=Object.keys(S.data.teams).map(function(k){var v=curOdds(k);return {k:k,v:num(v)?v:null,p:places[k]};});
+  ks.sort(function(a,b){return (b.v||0)-(a.v||0)||String(nm(a.k)).localeCompare(String(nm(b.k)));});
+  var h='<section class="ochart" aria-label="Playoff odds"><h2>Playoff odds</h2><ol class="oc-list">';
+  var cutDone=false;
+  ks.forEach(function(x){
+    if(x.p>6&&!cutDone){cutDone=true;h+='<li class="oc-cut" aria-hidden="true">Playoff cut line</li>';}
+    var hero=x.k===HERO,w=x.v===null?0:Math.max(0,Math.min(100,x.v*100));
+    h+='<li class="oc-row'+(hero?' hero':'')+'" role="button" tabindex="0" data-pick="'+esc(x.k)+'" aria-label="'+esc(nm(x.k))+', '+pct(x.v)+' playoff odds, '+ordinal(x.p)+' in playoff odds'+(hero?', your team':'. Pick this team')+'">';
+    h+='<span class="oc-pl">'+x.p+'</span><span class="oc-logo">'+logoHtml(x.k)+'</span>';
+    h+='<span class="oc-mid"><span class="oc-name">'+esc(nm(x.k))+'</span><span class="oc-track"><span class="oc-fill '+barCls(x.v)+'" style="width:'+w.toFixed(2)+'%"></span></span></span>';
+    h+='<span class="oc-pct '+pcls(x.v)+'">'+pct(x.v)+'</span></li>';
+  });
+  box.innerHTML=h+'</ol></section>';
+}
 /* ---------- render ---------- */
 function starters(k){
   var t=S.data.teams[k];if(!t||!Array.isArray(t.players))return '';
@@ -324,16 +394,21 @@ function renderBar(){
   }
   document.getElementById('bar').innerHTML=h;
 }
+function joinAnd(a){a=a.map(esc);if(a.length<=1)return a.join('');return a.slice(0,-1).join(', ')+' and '+a[a.length-1];}
 function headline(rows){
-  var d=S.data,hd=S.mode==='B'&&d.race.holders_B?d.race.holders_B:d.race.holders;
-  function names(a){return (a||[]).map(nm).join(' and ');}
+  var d=S.data,places=oddsPlaces(),ks=Object.keys(d.teams);
+  function at(ps){return ks.filter(function(k){return ps.indexOf(places[k])>=0;}).sort(function(a,b){return places[a]-places[b]||((curOdds(b)||0)-(curOdds(a)||0))||String(nm(a)).localeCompare(String(nm(b)));});}
+  var fourth=at([4]),rest=at([4,5,6]).filter(function(k){return fourth.indexOf(k)<0;});
   var started=d.race.started_any;
-  var t=(started?'Live standings: ':'Pregame projection: ')+names(hd['4'])+' holds seed 4; '+names((hd['5']||[]).concat(hd['6']||[]))+' hold seeds 5-6.';
-  var six=(hd['6']||[])[0],sixRow=six&&rows.filter(function(r){return r.team===six;})[0];
-  if(sixRow){
-    var ch=rows.filter(function(r){return !r.seed&&sixRow.ap_total-r.ap_total<=5&&sixRow.ap_total-r.ap_total>=0;}).sort(function(a,b){return b.ap_total-a.ap_total;}).map(function(r){var g=sixRow.ap_total-r.ap_total;return esc(r.name)+' '+fmtAP(g)+' all-play win'+(g===1?'':'s')+' back ('+r.left+' left)';});
-    if(ch.length)t=esc(t)+' Chasing '+esc(sixRow.name)+' for 6th: '+ch.join('; ')+'.';else t=esc(t);
-  }else t=esc(t);
+  var t=(started?'Live standings: ':'Pregame projection: ');
+  if(fourth.length)t+=joinAnd(fourth.map(nm))+(fourth.length>1?' are ':' is ')+ordinal(places[fourth[0]])+' in playoff odds';
+  if(fourth.length&&rest.length)t+='; ';
+  if(rest.length){
+    var lo=places[rest[0]],hi=places[rest[rest.length-1]];
+    var lab=lo===hi?ordinal(lo):ordinal(lo)+'\u2011'+ordinal(hi);
+    t+=joinAnd(rest.map(nm))+(rest.length>1?' are ':' is ')+lab;
+  }
+  t+='.';
   return '<section><div class="call" id="headline">'+t+'</div></section>';
 }
 function s4(o,k){var s=o.seeds&&o.seeds[k];return s?(s[4]||0):0;}
@@ -361,11 +436,11 @@ function race(rows){
   var defaultOrder=S.sort.key==='seed'&&S.sort.dir===1;
   var cutDone=false;
   view.forEach(function(r){
-    if(defaultOrder&&!r.seed&&!cutDone){cutDone=true;h+='<div class="cut">Playoff cut line</div>';}
+    if(defaultOrder&&r.place>6&&!cutDone){cutDone=true;h+='<div class="cut">Playoff cut line</div>';}
     var id='r:'+r.team,open=isOpen(id),hero=r.team===HERO;
     var gpl=gp(r.rec),aplos=gpl*(Object.keys(S.data.teams).length-1)-r.ap_season;
-    h+='<div class="rowwrap"><div class="row'+(hero?' hero':'')+(r.seed?'':' out')+(open?' open':'')+'" role="button" tabindex="0" aria-expanded="'+open+'" data-toggle="'+esc(id)+'" data-team="'+esc(r.team)+'">';
-    h+='<div class="c-no">'+r.pos+'</div><div class="c-team"><b>'+esc(r.name)+'</b><small>'+(r.seed?'seed '+r.seed+' now':'outside the cut')+' · '+esc(r.left)+(r.left===1?' player left to play':' players left to play')+'</small></div>';
+    h+='<div class="rowwrap"><div class="row'+(hero?' hero':'')+(r.place>6?' out':'')+(open?' open':'')+'" role="button" tabindex="0" aria-expanded="'+open+'" data-toggle="'+esc(id)+'" data-team="'+esc(r.team)+'">';
+    h+='<div class="c-no">'+r.pos+'</div><div class="c-team"><b>'+esc(r.name)+'</b><small>'+esc(ordinal(r.place)+' in playoff odds')+' · '+esc(r.left)+(r.left===1?' player left to play':' players left to play')+'</small></div>';
     h+='<div class="stats">';
     h+='<div class="cell r" data-l="Rec">'+esc(r.rec)+'</div>';
     h+='<div class="cell r" data-l="All-play">'+fmtAP(r.ap_season)+'-'+fmtAP(aplos)+'</div>';
@@ -448,12 +523,12 @@ function render(){
   var fkind=act&&act.getAttribute&&(act.hasAttribute('data-toggle')?'data-toggle':act.hasAttribute('data-sort')?'data-sort':act.hasAttribute('data-mode')?'data-mode':'');
   var app=document.getElementById('app');
   if(!S.data){
-    document.getElementById('bar').innerHTML='';renderPick();
+    document.getElementById('bar').innerHTML='';renderPick();renderChart();
     document.getElementById('gsub').textContent='';
     app.innerHTML='<div class="empty" role="status"><h2>Waiting for live data</h2><p>The board appears when the first update arrives. Checking again every '+(REFRESH_MS/1000)+' seconds.</p></div>'+'<div class="notes"><p class="disc">Live scores computed from public NFL stats with league scoring; DST and bonus points may not match CBS exactly. Lineup changes after the last snapshot aren\'t reflected.</p></div>';
     return;
   }
-  resolveTeam();renderPick();
+  resolveTeam();renderPick();renderChart();
   var d=S.data,gm=d.games||{};
   document.getElementById('gsub').textContent='Week '+d.week+' · '+(gm.started||0)+'/'+(gm.total||0)+' NFL games started · '+(gm.final||0)+' final';
   var rows=rowsView();
@@ -469,14 +544,15 @@ function tickAgo(){
 }
 /* ---------- events ---------- */
 document.addEventListener('click',function(e){
-  var t=e.target.closest&&e.target.closest('[data-toggle],[data-sort],[data-mode],[data-refresh]');if(!t)return;
-  if(t.hasAttribute('data-toggle')){var id=t.getAttribute('data-toggle');S.open[id]=!S.open[id];render();}
+  var t=e.target.closest&&e.target.closest('[data-toggle],[data-sort],[data-mode],[data-refresh],[data-pick]');if(!t)return;
+  if(t.hasAttribute('data-pick')){setTeam(t.getAttribute('data-pick'));}
+  else if(t.hasAttribute('data-toggle')){var id=t.getAttribute('data-toggle');S.open[id]=!S.open[id];render();}
   else if(t.hasAttribute('data-sort')){var k=t.getAttribute('data-sort');if(S.sort.key===k)S.sort.dir*=-1;else S.sort={key:k,dir:(k==='seed'||k==='team')?1:-1};render();}
   else if(t.hasAttribute('data-mode')){S.mode=t.getAttribute('data-mode');render();}
   else if(t.hasAttribute('data-refresh')){load();}
 });
 document.addEventListener('keydown',function(e){
-  if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('.row,.mline')){e.preventDefault();e.target.click();}
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('.row,.mline,.oc-row')){e.preventDefault();e.target.click();}
 });
 document.getElementById('team-pick').addEventListener('change',function(e){setTeam(e.target.value);});
 document.addEventListener('visibilitychange',function(){if(!document.hidden)load();});
