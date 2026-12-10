@@ -1,7 +1,7 @@
 {
  "week": 14,
- "updated": "Thu Dec 10, 12:27 PM ET",
- "updated_iso": "2026-12-10T12:27:21-05:00",
+ "updated": "Thu Dec 10, 2:36 PM ET",
+ "updated_iso": "2026-12-10T14:36:04-05:00",
  "snapshot": "2026-12-10 10:15 AM ET (read from CBS by Grok Bot)",
  "games": {
   "total": 15,
@@ -53,13 +53,13 @@
      "matched": "Sam Darnold",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 16.18,
+     "proj_raw": 16.14,
      "frac": 0.0,
      "bye": false,
      "game": "NYG @ SEA 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 16.84,
-     "remaining": 16.84
+     "proj": 16.8,
+     "remaining": 16.8
     },
     {
      "slot": "RB",
@@ -75,8 +75,8 @@
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 28.03,
-     "remaining": 28.03
+     "proj": 28.02,
+     "remaining": 28.02
     },
     {
      "slot": "RB",
@@ -121,13 +121,13 @@
      "matched": "Travis Kelce",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 18.8,
+     "proj_raw": 18.86,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 19.57,
-     "remaining": 19.57
+     "proj": 19.63,
+     "remaining": 19.63
     },
     {
      "slot": "WR-TE",
@@ -177,8 +177,8 @@
      "bye": false,
      "game": "NYG @ SEA 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 14.61,
-     "remaining": 14.61
+     "proj": 14.6,
+     "remaining": 14.6
     },
     {
      "slot": "DST",
@@ -202,7 +202,7 @@
   "Easy": {
    "name": "Easy Drake Oven",
    "cbs_proj": 172.29,
-   "k": 1.003,
+   "k": 1.026,
    "live": 0.0,
    "proj_final": 172.3,
    "r": 1.0,
@@ -217,13 +217,13 @@
      "matched": "Shedeur Sanders",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 17.9,
+     "proj_raw": 17.96,
      "frac": 0.0,
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 17.96,
-     "remaining": 17.96
+     "proj": 18.43,
+     "remaining": 18.43
     },
     {
      "slot": "RB",
@@ -239,8 +239,8 @@
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 19.03,
-     "remaining": 19.03
+     "proj": 19.46,
+     "remaining": 19.46
     },
     {
      "slot": "RB",
@@ -256,8 +256,8 @@
      "bye": false,
      "game": "MIN @ NE 12/10 - 8:15 PM EST",
      "note": "not started",
-     "proj": 17.9,
-     "remaining": 17.9
+     "proj": 18.31,
+     "remaining": 18.31
     },
     {
      "slot": "WR-TE",
@@ -268,13 +268,13 @@
      "matched": "Keenan Allen",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 11.24,
+     "proj_raw": 7.28,
      "frac": 0.0,
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 11.28,
-     "remaining": 11.28
+     "proj": 7.47,
+     "remaining": 7.47
     },
     {
      "slot": "WR-TE",
@@ -285,13 +285,13 @@
      "matched": "Drake London",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 24.6,
+     "proj_raw": 24.66,
      "frac": 0.0,
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 24.68,
-     "remaining": 24.68
+     "proj": 25.31,
+     "remaining": 25.31
     },
     {
      "slot": "WR-TE",
@@ -307,8 +307,8 @@
      "bye": false,
      "game": "BUF @ GB 12/13 - 8:20 PM EST",
      "note": "not started",
-     "proj": 20.21,
-     "remaining": 20.21
+     "proj": 20.67,
+     "remaining": 20.67
     },
     {
      "slot": "FLEX",
@@ -324,8 +324,8 @@
      "bye": false,
      "game": "TEN @ DET 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 36.22,
-     "remaining": 36.22
+     "proj": 37.05,
+     "remaining": 37.05
     },
     {
      "slot": "K",
@@ -341,8 +341,8 @@
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 12.9,
-     "remaining": 12.9
+     "proj": 13.2,
+     "remaining": 13.2
     },
     {
      "slot": "DST",
@@ -358,15 +358,15 @@
      "bye": false,
      "game": "MIN @ NE 12/10 - 8:15 PM EST",
      "note": "not started",
-     "proj": 12.1,
-     "remaining": 12.1
+     "proj": 12.38,
+     "remaining": 12.38
     }
    ]
   },
   "Whole": {
    "name": "Whole lotta Love",
    "cbs_proj": 198.12,
-   "k": 1.094,
+   "k": 1.113,
    "live": 0.0,
    "proj_final": 198.1,
    "r": 1.0,
@@ -386,8 +386,8 @@
      "bye": false,
      "game": "PIT @ JAX 12/14 - 8:15 PM EST",
      "note": "not started",
-     "proj": 24.82,
-     "remaining": 24.82
+     "proj": 25.25,
+     "remaining": 25.25
     },
     {
      "slot": "RB",
@@ -398,13 +398,13 @@
      "matched": "Zach Charbonnet",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 23.06,
+     "proj_raw": 23.02,
      "frac": 0.0,
      "bye": false,
      "game": "NYG @ SEA 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 25.24,
-     "remaining": 25.24
+     "proj": 25.63,
+     "remaining": 25.63
     },
     {
      "slot": "RB",
@@ -420,8 +420,8 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 19.09,
-     "remaining": 19.09
+     "proj": 19.42,
+     "remaining": 19.42
     },
     {
      "slot": "WR-TE",
@@ -432,13 +432,13 @@
      "matched": "Luther Burden III",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 19.66,
+     "proj_raw": 19.7,
      "frac": 0.0,
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 21.52,
-     "remaining": 21.52
+     "proj": 21.93,
+     "remaining": 21.93
     },
     {
      "slot": "WR-TE",
@@ -454,8 +454,8 @@
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 23.05,
-     "remaining": 23.05
+     "proj": 23.45,
+     "remaining": 23.45
     },
     {
      "slot": "WR-TE",
@@ -471,8 +471,8 @@
      "bye": false,
      "game": "BUF @ GB 12/13 - 8:20 PM EST",
      "note": "not started",
-     "proj": 27.65,
-     "remaining": 27.65
+     "proj": 28.12,
+     "remaining": 28.12
     },
     {
      "slot": "FLEX",
@@ -483,13 +483,13 @@
      "matched": "Jaxon Smith-Njigba",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 33.72,
+     "proj_raw": 30.64,
      "frac": 0.0,
      "bye": false,
      "game": "NYG @ SEA 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 36.91,
-     "remaining": 36.91
+     "proj": 34.11,
+     "remaining": 34.11
     },
     {
      "slot": "K",
@@ -522,15 +522,15 @@
      "bye": false,
      "game": "MIN @ NE 12/10 - 8:15 PM EST",
      "note": "not started",
-     "proj": 19.85,
-     "remaining": 19.85
+     "proj": 20.2,
+     "remaining": 20.2
     }
    ]
   },
   "EBris": {
    "name": "EBrisingUP",
    "cbs_proj": 183.62,
-   "k": 0.985,
+   "k": 0.984,
    "live": 0.0,
    "proj_final": 183.6,
    "r": 1.0,
@@ -550,8 +550,8 @@
      "bye": false,
      "game": "TEN @ DET 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 27.69,
-     "remaining": 27.69
+     "proj": 27.67,
+     "remaining": 27.67
     },
     {
      "slot": "RB",
@@ -562,13 +562,13 @@
      "matched": "D'Andre Swift",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 14.88,
+     "proj_raw": 14.84,
      "frac": 0.0,
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 14.65,
-     "remaining": 14.65
+     "proj": 14.6,
+     "remaining": 14.6
     },
     {
      "slot": "RB",
@@ -584,8 +584,8 @@
      "bye": false,
      "game": "IND @ PHI 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 21.07,
-     "remaining": 21.07
+     "proj": 21.06,
+     "remaining": 21.06
     },
     {
      "slot": "WR-TE",
@@ -601,8 +601,8 @@
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 20.66,
-     "remaining": 20.66
+     "proj": 20.65,
+     "remaining": 20.65
     },
     {
      "slot": "WR-TE",
@@ -613,13 +613,13 @@
      "matched": "Tetairoa McMillan",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 25.1,
+     "proj_raw": 25.2,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 24.72,
-     "remaining": 24.72
+     "proj": 24.8,
+     "remaining": 24.8
     },
     {
      "slot": "WR-TE",
@@ -635,8 +635,8 @@
      "bye": false,
      "game": "BUF @ GB 12/13 - 8:20 PM EST",
      "note": "not started",
-     "proj": 24.83,
-     "remaining": 24.83
+     "proj": 24.82,
+     "remaining": 24.82
     },
     {
      "slot": "FLEX",
@@ -647,13 +647,13 @@
      "matched": "Josh Downs",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 14.02,
+     "proj_raw": 14.06,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 13.8,
-     "remaining": 13.8
+     "proj": 13.84,
+     "remaining": 13.84
     },
     {
      "slot": "K",
@@ -669,8 +669,8 @@
      "bye": false,
      "game": "PIT @ JAX 12/14 - 8:15 PM EST",
      "note": "not started",
-     "proj": 15.32,
-     "remaining": 15.32
+     "proj": 15.31,
+     "remaining": 15.31
     },
     {
      "slot": "DST",
@@ -686,15 +686,15 @@
      "bye": false,
      "game": "NYG @ SEA 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 20.87,
-     "remaining": 20.87
+     "proj": 20.86,
+     "remaining": 20.86
     }
    ]
   },
   "Achane": {
    "name": "Achane Reaction",
    "cbs_proj": 160.32,
-   "k": 1.078,
+   "k": 1.077,
    "live": 0.0,
    "proj_final": 160.3,
    "r": 1.0,
@@ -709,13 +709,13 @@
      "matched": "Joe Burrow",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 28.12,
+     "proj_raw": 28.18,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 30.32,
-     "remaining": 30.32
+     "proj": 30.35,
+     "remaining": 30.35
     },
     {
      "slot": "RB",
@@ -748,8 +748,8 @@
      "bye": false,
      "game": "LAC @ LV 12/13 - 4:05 PM EST",
      "note": "not started",
-     "proj": 19.06,
-     "remaining": 19.06
+     "proj": 19.04,
+     "remaining": 19.04
     },
     {
      "slot": "WR-TE",
@@ -777,13 +777,13 @@
      "matched": "Rashee Rice",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 18.94,
+     "proj_raw": 19.0,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 20.42,
-     "remaining": 20.42
+     "proj": 20.46,
+     "remaining": 20.46
     },
     {
      "slot": "WR-TE",
@@ -799,8 +799,8 @@
      "bye": false,
      "game": "TEN @ DET 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 31.5,
-     "remaining": 31.5
+     "proj": 31.47,
+     "remaining": 31.47
     },
     {
      "slot": "FLEX",
@@ -811,13 +811,13 @@
      "matched": "Harold Fannin Jr.",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 13.5,
+     "proj_raw": 13.56,
      "frac": 0.0,
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 14.55,
-     "remaining": 14.55
+     "proj": 14.6,
+     "remaining": 14.6
     },
     {
      "slot": "K",
@@ -833,8 +833,8 @@
      "bye": false,
      "game": "IND @ PHI 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 15.96,
-     "remaining": 15.96
+     "proj": 15.94,
+     "remaining": 15.94
     },
     {
      "slot": "DST",
@@ -850,15 +850,15 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 19.45,
-     "remaining": 19.45
+     "proj": 19.43,
+     "remaining": 19.43
     }
    ]
   },
   "Franco": {
    "name": "Franco's Italian Army",
    "cbs_proj": 165.92,
-   "k": 1.04,
+   "k": 1.039,
    "live": 0.0,
    "proj_final": 165.9,
    "r": 1.0,
@@ -873,13 +873,13 @@
      "matched": "Bryce Young",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 21.84,
+     "proj_raw": 21.9,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 22.71,
-     "remaining": 22.71
+     "proj": 22.76,
+     "remaining": 22.76
     },
     {
      "slot": "RB",
@@ -912,8 +912,8 @@
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 21.25,
-     "remaining": 21.25
+     "proj": 21.24,
+     "remaining": 21.24
     },
     {
      "slot": "WR-TE",
@@ -929,8 +929,8 @@
      "bye": false,
      "game": "MIN @ NE 12/10 - 8:15 PM EST",
      "note": "not started",
-     "proj": 16.2,
-     "remaining": 16.2
+     "proj": 16.19,
+     "remaining": 16.19
     },
     {
      "slot": "WR-TE",
@@ -946,8 +946,8 @@
      "bye": false,
      "game": "IND @ PHI 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 25.8,
-     "remaining": 25.8
+     "proj": 25.79,
+     "remaining": 25.79
     },
     {
      "slot": "WR-TE",
@@ -963,8 +963,8 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 15.7,
-     "remaining": 15.7
+     "proj": 15.69,
+     "remaining": 15.69
     },
     {
      "slot": "FLEX",
@@ -980,8 +980,8 @@
      "bye": false,
      "game": "IND @ PHI 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 14.87,
-     "remaining": 14.87
+     "proj": 14.86,
+     "remaining": 14.86
     },
     {
      "slot": "K",
@@ -1014,8 +1014,8 @@
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 17.78,
-     "remaining": 17.78
+     "proj": 17.77,
+     "remaining": 17.77
     }
    ]
   },
@@ -1042,8 +1042,8 @@
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 28.77,
-     "remaining": 28.77
+     "proj": 28.75,
+     "remaining": 28.75
     },
     {
      "slot": "RB",
@@ -1054,13 +1054,13 @@
      "matched": "Chase Brown",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 12.72,
+     "proj_raw": 12.76,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 13.43,
-     "remaining": 13.43
+     "proj": 13.46,
+     "remaining": 13.46
     },
     {
      "slot": "RB",
@@ -1076,8 +1076,8 @@
      "bye": false,
      "game": "PIT @ JAX 12/14 - 8:15 PM EST",
      "note": "not started",
-     "proj": 14.86,
-     "remaining": 14.86
+     "proj": 14.85,
+     "remaining": 14.85
     },
     {
      "slot": "WR-TE",
@@ -1093,8 +1093,8 @@
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 19.8,
-     "remaining": 19.8
+     "proj": 19.78,
+     "remaining": 19.78
     },
     {
      "slot": "WR-TE",
@@ -1105,13 +1105,13 @@
      "matched": "Hunter Henry",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 10.72,
+     "proj_raw": 10.74,
      "frac": 0.0,
      "bye": false,
      "game": "MIN @ NE 12/10 - 8:15 PM EST",
      "note": "not started",
-     "proj": 11.31,
-     "remaining": 11.31
+     "proj": 11.33,
+     "remaining": 11.33
     },
     {
      "slot": "WR-TE",
@@ -1122,13 +1122,13 @@
      "matched": "Rome Odunze",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 20.34,
+     "proj_raw": 20.4,
      "frac": 0.0,
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 21.47,
-     "remaining": 21.47
+     "proj": 21.51,
+     "remaining": 21.51
     },
     {
      "slot": "FLEX",
@@ -1144,8 +1144,8 @@
      "bye": false,
      "game": "PIT @ JAX 12/14 - 8:15 PM EST",
      "note": "not started",
-     "proj": 6.04,
-     "remaining": 6.04
+     "proj": 6.03,
+     "remaining": 6.03
     },
     {
      "slot": "K",
@@ -1161,8 +1161,8 @@
      "bye": false,
      "game": "LAC @ LV 12/13 - 4:05 PM EST",
      "note": "not started",
-     "proj": 13.93,
-     "remaining": 13.93
+     "proj": 13.92,
+     "remaining": 13.92
     },
     {
      "slot": "DST",
@@ -1178,8 +1178,8 @@
      "bye": false,
      "game": "IND @ PHI 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 15.9,
-     "remaining": 15.9
+     "proj": 15.88,
+     "remaining": 15.88
     }
    ]
   },
@@ -1235,13 +1235,13 @@
      "matched": "Kenneth Walker III",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 35.66,
+     "proj_raw": 35.64,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 33.63,
-     "remaining": 33.63
+     "proj": 33.61,
+     "remaining": 33.61
     },
     {
      "slot": "WR-TE",
@@ -1303,13 +1303,13 @@
      "matched": "Travis Etienne Jr.",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 12.84,
+     "proj_raw": 12.86,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 12.11,
-     "remaining": 12.11
+     "proj": 12.13,
+     "remaining": 12.13
     },
     {
      "slot": "K",
@@ -1350,7 +1350,7 @@
   "Cajun": {
    "name": "Cajun Coons",
    "cbs_proj": 160.01,
-   "k": 1.085,
+   "k": 1.084,
    "live": 0.0,
    "proj_final": 160.0,
    "r": 1.0,
@@ -1365,13 +1365,13 @@
      "matched": "Caleb Williams",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 28.38,
+     "proj_raw": 28.44,
      "frac": 0.0,
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 30.81,
-     "remaining": 30.81
+     "proj": 30.84,
+     "remaining": 30.84
     },
     {
      "slot": "RB",
@@ -1387,8 +1387,8 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 12.87,
-     "remaining": 12.87
+     "proj": 12.86,
+     "remaining": 12.86
     },
     {
      "slot": "RB",
@@ -1399,13 +1399,13 @@
      "matched": "Josh Jacobs",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 14.68,
+     "proj_raw": 14.66,
      "frac": 0.0,
      "bye": false,
      "game": "BUF @ GB 12/13 - 8:20 PM EST",
      "note": "not started",
-     "proj": 15.93,
-     "remaining": 15.93
+     "proj": 15.9,
+     "remaining": 15.9
     },
     {
      "slot": "WR-TE",
@@ -1421,8 +1421,8 @@
      "bye": false,
      "game": "TB @ BAL 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 16.87,
-     "remaining": 16.87
+     "proj": 16.85,
+     "remaining": 16.85
     },
     {
      "slot": "WR-TE",
@@ -1438,8 +1438,8 @@
      "bye": false,
      "game": "TEN @ DET 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 22.62,
-     "remaining": 22.62
+     "proj": 22.6,
+     "remaining": 22.6
     },
     {
      "slot": "WR-TE",
@@ -1450,13 +1450,13 @@
      "matched": "Jordyn Tyson",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 8.14,
+     "proj_raw": 8.24,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 8.84,
-     "remaining": 8.84
+     "proj": 8.94,
+     "remaining": 8.94
     },
     {
      "slot": "FLEX",
@@ -1472,8 +1472,8 @@
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 14.94,
-     "remaining": 14.94
+     "proj": 14.92,
+     "remaining": 14.92
     },
     {
      "slot": "K",
@@ -1489,8 +1489,8 @@
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 16.84,
-     "remaining": 16.84
+     "proj": 16.82,
+     "remaining": 16.82
     },
     {
      "slot": "DST",
@@ -1506,8 +1506,8 @@
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 20.3,
-     "remaining": 20.3
+     "proj": 20.28,
+     "remaining": 20.28
     }
    ]
   },
@@ -1534,8 +1534,8 @@
      "bye": false,
      "game": "BUF @ GB 12/13 - 8:20 PM EST",
      "note": "not started",
-     "proj": 29.47,
-     "remaining": 29.47
+     "proj": 29.45,
+     "remaining": 29.45
     },
     {
      "slot": "RB",
@@ -1546,13 +1546,13 @@
      "matched": "Quinshon Judkins",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 13.42,
+     "proj_raw": 13.46,
      "frac": 0.0,
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 14.34,
-     "remaining": 14.34
+     "proj": 14.37,
+     "remaining": 14.37
     },
     {
      "slot": "RB",
@@ -1563,13 +1563,13 @@
      "matched": "Bijan Robinson",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 28.8,
+     "proj_raw": 28.78,
      "frac": 0.0,
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 30.77,
-     "remaining": 30.77
+     "proj": 30.73,
+     "remaining": 30.73
     },
     {
      "slot": "WR-TE",
@@ -1580,13 +1580,13 @@
      "matched": "KC Concepcion Jr.",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 15.46,
+     "proj_raw": 15.52,
      "frac": 0.0,
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 16.52,
-     "remaining": 16.52
+     "proj": 16.57,
+     "remaining": 16.57
     },
     {
      "slot": "WR-TE",
@@ -1636,8 +1636,8 @@
      "bye": false,
      "game": "PIT @ JAX 12/14 - 8:15 PM EST",
      "note": "not started",
-     "proj": 9.32,
-     "remaining": 9.32
+     "proj": 9.31,
+     "remaining": 9.31
     },
     {
      "slot": "K",
@@ -1653,8 +1653,8 @@
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 13.72,
-     "remaining": 13.72
+     "proj": 13.71,
+     "remaining": 13.71
     },
     {
      "slot": "DST",
@@ -1670,8 +1670,8 @@
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 28.53,
-     "remaining": 28.53
+     "proj": 28.51,
+     "remaining": 28.51
     }
    ]
   },
@@ -1710,13 +1710,13 @@
      "matched": "Emmett Johnson",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 7.1,
+     "proj_raw": 7.12,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 6.77,
-     "remaining": 6.77
+     "proj": 6.79,
+     "remaining": 6.79
     },
     {
      "slot": "RB",
@@ -1727,13 +1727,13 @@
      "matched": "Alvin Kamara",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 4.22,
+     "proj_raw": 4.24,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 4.03,
-     "remaining": 4.03
+     "proj": 4.04,
+     "remaining": 4.04
     },
     {
      "slot": "WR-TE",
@@ -1761,13 +1761,13 @@
      "matched": "Isaiah Likely",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 16.28,
+     "proj_raw": 16.24,
      "frac": 0.0,
      "bye": false,
      "game": "NYG @ SEA 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 15.53,
-     "remaining": 15.53
+     "proj": 15.49,
+     "remaining": 15.49
     },
     {
      "slot": "WR-TE",
@@ -1842,7 +1842,7 @@
   "Calmer": {
    "name": "Calmer Than You Are",
    "cbs_proj": 157.71,
-   "k": 0.942,
+   "k": 0.941,
    "live": 0.0,
    "proj_final": 157.7,
    "r": 1.0,
@@ -1857,13 +1857,13 @@
      "matched": "C.J. Stroud",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 30.02,
+     "proj_raw": 30.08,
      "frac": 0.0,
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 28.28,
-     "remaining": 28.28
+     "proj": 28.3,
+     "remaining": 28.3
     },
     {
      "slot": "RB",
@@ -1879,8 +1879,8 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 10.68,
-     "remaining": 10.68
+     "proj": 10.67,
+     "remaining": 10.67
     },
     {
      "slot": "RB",
@@ -1896,8 +1896,8 @@
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 13.79,
-     "remaining": 13.79
+     "proj": 13.77,
+     "remaining": 13.77
     },
     {
      "slot": "WR-TE",
@@ -1908,13 +1908,13 @@
      "matched": "Ja'Marr Chase",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 25.78,
+     "proj_raw": 25.84,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 24.28,
-     "remaining": 24.28
+     "proj": 24.31,
+     "remaining": 24.31
     },
     {
      "slot": "WR-TE",
@@ -1930,8 +1930,8 @@
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 18.97,
-     "remaining": 18.97
+     "proj": 18.95,
+     "remaining": 18.95
     },
     {
      "slot": "WR-TE",
@@ -1942,13 +1942,13 @@
      "matched": "Chris Olave",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 19.26,
+     "proj_raw": 19.36,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 18.14,
-     "remaining": 18.14
+     "proj": 18.21,
+     "remaining": 18.21
     },
     {
      "slot": "FLEX",
@@ -1964,8 +1964,8 @@
      "bye": false,
      "game": "PIT @ JAX 12/14 - 8:15 PM EST",
      "note": "not started",
-     "proj": 12.83,
-     "remaining": 12.83
+     "proj": 12.81,
+     "remaining": 12.81
     },
     {
      "slot": "K",
@@ -1981,8 +1981,8 @@
      "bye": false,
      "game": "MIN @ NE 12/10 - 8:15 PM EST",
      "note": "not started",
-     "proj": 14.33,
-     "remaining": 14.33
+     "proj": 14.31,
+     "remaining": 14.31
     },
     {
      "slot": "DST",
@@ -1998,8 +1998,8 @@
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 16.41,
-     "remaining": 16.41
+     "proj": 16.39,
+     "remaining": 16.39
     }
    ]
   }
@@ -3937,7 +3937,7 @@
   "Calmer": 166.0
  },
  "unmatched": [],
- "runtime_s": 1.7,
+ "runtime_s": 2.3,
  "race": {
   "rows": [
    {
