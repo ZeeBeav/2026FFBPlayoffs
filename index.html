@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZeeBeav ~ Race for Seeds 4, 5 &amp; 6</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#08111f">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#08111f;--panel:#0f1d33;--panel2:#132642;--line:#223a5c;--text:#f2f6fc;--mute:#9bb0cc;--blue:#7cc4ff;--gold:#ffb81c;--green:#3ddc84;--amber:#ffc83d;--red:#ff6b6f;--hero:#12315a}
+*{box-sizing:border-box}
+html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;border-top:6px solid #e5303b;border-bottom:6px solid #e5303b;min-height:100vh}
+.wrap{max-width:1100px;margin:0 auto;padding:16px 14px 28px}
+h1,h2,h3,p{margin:0}
+b,strong{font-weight:700}
+button{font:inherit;color:inherit;cursor:pointer}
+.kicker{color:var(--blue);font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:13px;line-height:1.35}
+h1{text-wrap:balance;font-size:clamp(28px,8vw,52px);line-height:1.05;font-weight:900;text-transform:uppercase;letter-spacing:.01em;margin:8px 0 10px;overflow-wrap:anywhere}
+.sub{color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.04em;font-size:13px;line-height:1.4}
+h2{font-size:20px;line-height:1.2;font-weight:900;text-transform:uppercase;color:var(--gold);letter-spacing:.02em;margin:0 0 12px}
+section{margin-top:22px}
+.bar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:space-between;margin:14px 0 0;padding:10px 12px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.upd{font-size:14px;color:var(--mute);min-width:0;overflow-wrap:anywhere}
+.upd b{color:var(--text)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px}
+.seglbl{color:var(--mute);font-size:13px;font-weight:600}
+.seg button,.btn,.chip{min-height:40px;padding:6px 12px;border-radius:10px;border:1px solid var(--line);background:#0b1730;font-weight:600;font-size:14px}
+.seg button[aria-pressed=true],.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#06101e}
+button:focus-visible,.row:focus-visible,.mline:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;margin-left:6px;vertical-align:1px}
+.badge.stale{background:var(--amber);color:#2a1d00}
+.wait{margin-top:10px;padding:10px 12px;border-radius:12px;background:#3a2a05;border:1px solid var(--amber);color:#ffe9b0;font-weight:600}
+.empty{margin-top:22px;padding:28px 16px;text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.empty h2{margin-bottom:8px;color:var(--amber)}
+.empty p{color:var(--mute)}
+.call{background:var(--panel);border:2px solid var(--gold);border-radius:14px;padding:14px;font-size:16px;font-weight:600;overflow-wrap:anywhere}
+.strip{display:grid;grid-template-columns:1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+.strip h3{font-size:15px;font-weight:900;text-transform:uppercase;color:var(--gold);margin-bottom:6px;line-height:1.25}
+.strip p{font-weight:600;overflow-wrap:anywhere}
+.strip .sep{height:1px;background:var(--line)}
+.sortbar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:10px}
+.sortbar .seglbl{margin-right:2px}
+.chip{min-height:36px;padding:4px 10px;font-size:13px}
+.thead{display:none}
+.rowwrap{margin-bottom:8px}
+.row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;grid-template-areas:"no team pin" "st st st";gap:8px 10px;align-items:center;padding:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.row.out{background:#0c172a}
+.row.hero{background:var(--hero);border:2px solid var(--blue)}
+.row.open{border-bottom-left-radius:0;border-bottom-right-radius:0}
+.c-no{grid-area:no;font-size:24px;font-weight:900;color:var(--gold);text-align:center;line-height:1}
+.row.out .c-no{color:var(--mute)}
+.c-team{grid-area:team;min-width:0}
+.c-team b{display:block;font-size:16px;line-height:1.2;overflow-wrap:anywhere}
+.row.hero .c-team b{color:var(--blue)}
+.c-team small{display:block;color:var(--mute);font-size:12.5px;margin-top:2px}
+.c-pin{grid-area:pin;text-align:right;font-size:24px;font-weight:900;line-height:1.2}
+.c-pin small{display:block;font-size:11px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;margin-top:3px}
+.stats{grid-area:st;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 6px;padding-top:8px;border-top:1px solid var(--line)}
+.cell{min-width:0;font-weight:700;font-size:14px}
+.cell::before{content:attr(data-l);display:block;font-size:10.5px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.03em;margin-bottom:1px}
+.cell small{color:var(--mute);font-weight:600;margin-left:4px}
+.good{color:var(--green)}.mid{color:var(--amber)}.low{color:var(--red)}.none{color:var(--mute)}
+.cut{display:flex;align-items:center;gap:8px;margin:2px 0 10px;color:var(--red);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.cut::before{content:"";flex:1;height:3px;background:var(--red);border-radius:2px}
+.detail{background:#0b1730;border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;padding:10px 12px 12px}
+.row.hero+.detail{border-color:var(--blue);border-width:0 2px 2px}
+.d-head{color:var(--mute);font-size:13px;font-weight:600;margin-bottom:8px;overflow-wrap:anywhere}
+.p{display:grid;grid-template-columns:46px minmax(0,1fr) 54px 54px;gap:2px 8px;padding:7px 0;border-top:1px solid var(--line);align-items:baseline}
+.p.ph{border-top:0;padding:0 0 4px;color:var(--mute);font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.p .sl{color:var(--gold);font-weight:800;font-size:13px}
+.p .nm{min-width:0;font-weight:700;overflow-wrap:anywhere}
+.p .nm small{display:block;color:var(--mute);font-size:12px;font-weight:500}
+.p .n{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.p .n.dim{color:var(--mute);font-weight:500}
+.hero-box{background:var(--hero);border:2px solid var(--blue);border-radius:14px;padding:14px}
+.hero-box h2{color:var(--blue);margin-bottom:8px;overflow-wrap:anywhere}
+.hb-main{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:flex-end}
+.hb-big{font-size:46px;line-height:1.25;font-weight:900}
+.hb-big small{display:block;font-size:12px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-top:4px;line-height:1.3}
+.hb-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;flex:1 1 280px}
+.hb-stats div{min-width:0}
+.hb-stats span{display:block;font-size:11px;color:var(--mute);font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px;overflow-wrap:anywhere}
+.hb-stats b{font-size:22px;line-height:1.1}
+.hb-foot{margin-top:12px;padding-top:10px;border-top:1px solid var(--line);color:var(--text);font-weight:600;font-size:14px;overflow-wrap:anywhere}
+.hb-foot .btn{margin-top:10px}
+.hero-box .detail{margin-top:12px;border:1px solid var(--line);border-radius:12px}
+.sw{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sw li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.sw .t{font-weight:700;overflow-wrap:anywhere}
+.sw .t small{display:block;color:var(--mute);font-weight:500;font-size:13px;margin-top:2px}
+.sw .v{font-size:20px;font-weight:900;color:var(--gold);text-align:right;line-height:1.25}
+.sw .v small{display:block;font-size:10.5px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.mu-grid{display:grid;grid-template-columns:1fr;gap:12px}
+.mu{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:6px 12px 10px}
+.mu.hero{border:2px solid var(--blue);background:var(--hero)}
+.mline{display:grid;grid-template-columns:minmax(0,1fr) 62px 62px;gap:4px 8px;align-items:center;padding:9px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.mline+.detail{margin-bottom:4px;border-top:1px solid var(--line);border-radius:12px}
+.mline+.mline,.mline+.detail+.mline{border-top:1px solid var(--line)}
+.mline .nm{min-width:0;overflow-wrap:anywhere;font-weight:700;line-height:1.25}
+.mline .nm small{display:block;color:var(--mute);font-weight:500;font-size:12.5px}
+.mline .nm.lead{color:var(--green)}
+.mline .n{text-align:right;font-variant-numeric:tabular-nums}
+.mline .n b{display:block;font-size:19px;line-height:1.2}
+.mline .n small{display:block;font-size:10.5px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.03em;margin-top:1px}
+.mline.hd{cursor:default;padding:4px 0 0;color:var(--mute);font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+.mline.hd span:nth-child(n+2){text-align:right}
+.notes{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);color:var(--mute);font-size:12.5px;line-height:1.5}
+.notes p+p{margin-top:6px}
+.notes .disc{color:var(--text);font-size:13.5px;font-weight:500}
+@media (min-width:560px){
+.stats{grid-template-columns:repeat(6,minmax(0,1fr))}
+.strip{grid-template-columns:1fr 1px 1fr;gap:18px}
+.strip .sep{height:auto}
+}
+@media (min-width:760px){
+.wrap{padding:22px 22px 36px}
+.mu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hb-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.sw{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:1000px){
+.sortbar{display:none}
+.thead,.row{display:grid;grid-template-columns:40px minmax(0,1.7fr) 56px 104px 84px 84px 66px 72px 84px;gap:8px;align-items:center}
+.thead{padding:0 12px 8px;color:var(--mute);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.thead button{background:none;border:0;padding:6px 0;text-align:left;color:inherit;font:inherit;text-transform:inherit;letter-spacing:inherit;min-height:32px;line-height:1.15}
+.thead button[aria-sort] {color:var(--gold)}
+.thead .r,.thead .r button{text-align:right}
+.row{grid-template-areas:none;padding:10px 12px}
+.row>*{grid-area:auto}
+.stats{display:contents}
+.cell{border:0}
+.cell::before{display:none}
+.stats .cell{padding:0}
+.c-pin{order:10;font-size:20px}
+.c-pin small{display:none}
+.c-no{font-size:22px}
+.cell.r{text-align:right}
+.mu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sw{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:374px){
+.hb-big{font-size:40px}
+.wrap{padding:14px 10px 24px}
+.mline{grid-template-columns:minmax(0,1fr) 54px 54px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="kicker" id="kicker">2026 Return of the RB · 12-team league · 6 make the playoffs</div>
+<h1>Race for Seeds 4, 5 &amp; 6</h1>
+<div class="sub" id="gsub"></div>
+</header>
+<div id="bar"></div>
+<div id="app"></div>
+</div>
+<script id="demo-data" type="application/json">{"week":14,"updated":"Thu Dec 10, 10:39 AM ET","snapshot":"2026-12-10 10:15 AM ET (read from CBS by Grok Bot)","games":{"total":15,"started":0,"final":0},"matchups":[["Easy","Coolers"],["Whole","EBris"],["Achane","Franco"],["Twitchy","Camp"],["Cajun","Bijan"],["Kayvon","Calmer"]],"teams":{"Coolers":{"name":"Coleman Coolers","cbs_proj":189.11,"k":1.041,"live":0.0,"proj_final":189.1,"r":1.0,"started":0,"players":[{"slot":"QB","name":"Sam Darnold","pos":"QB","team":"SEA","pid":"4943","matched":"Sam Darnold","live":0.0,"parts":{},"proj_raw":16.18,"frac":0.0,"bye":false,"game":"NYG @ SEA 12/13 - 4:25 PM EST","note":"not started","proj":16.84,"remaining":16.84},{"slot":"RB","name":"Chuba Hubbard","pos":"RB","team":"CAR","pid":"7594","matched":"Chuba Hubbard","live":0.0,"parts":{},"proj_raw":26.92,"frac":0.0,"bye":false,"game":"NO @ CAR 12/13 - 1:00 PM EST","note":"not started","proj":28.03,"remaining":28.03},{"slot":"RB","name":"Bucky Irving","pos":"RB","team":"TB","pid":"11584","matched":"Bucky Irving","live":0.0,"parts":{},"proj_raw":25.8,"frac":0.0,"bye":false,"game":"TB @ BAL 12/13 - 1:00 PM EST","note":"not started","proj":26.86,"remaining":26.86},{"slot":"WR-TE","name":"Justin Jefferson","pos":"WR","team":"MIN","pid":"6794","matched":"Justin Jefferson","live":0.0,"parts":{},"proj_raw":26.82,"frac":0.0,"bye":false,"game":"MIN @ NE 12/10 - 8:15 PM EST","note":"not started","proj":27.92,"remaining":27.92},{"slot":"WR-TE","name":"Travis Kelce","pos":"TE","team":"KC","pid":"1466","matched":"Travis Kelce","live":0.0,"parts":{},"proj_raw":18.8,"frac":0.0,"bye":false,"game":"KC @ CIN 12/13 - 1:00 PM EST","note":"not started","proj":19.57,"remaining":19.57},{"slot":"WR-TE","name":"Sam LaPorta","pos":"TE","team":"DET","pid":"10859","matched":"Sam LaPorta","live":0.0,"parts":{},"proj_raw":19.2,"frac":0.0,"bye":false,"game":"TEN @ DET 12/13 - 1:00 PM EST","note":"not started","proj":19.99,"remaining":19.99},{"slot":"FLEX","name":"Saquon Barkley","pos":"RB","team":"PHI","pid":"4866","matched":"Saquon Barkley","live":0.0,"parts":{},"proj_raw":16.3,"frac":0.0,"bye":false,"game":"IND @ PHI 12/13 - 1:00 PM EST","note":"not started","proj":16.97,"remaining":16.97},{"slot":"K","name":"Jason Myers","pos":"K","team":"SEA","pid":"2747","matched":"Jason Myers","live":0.0,"parts":{},"proj_raw":14.03,"frac":0.0,"bye":false,"game":"NYG @ SEA 12/13 - 4:25 PM EST","note":"not started","proj":14.61,"remaining":14.61},{"slot":"DST","name":"Falcons","pos":"DST","team":"ATL","pid":"ATL","matched":"Falcons","live":0.0,"parts":{},"proj_raw":17.6,"frac":0.0,"bye":false,"game":"ATL @ CLE 12/13 - 1:00 PM EST","note":"not started","proj":18.32,"remaining":18.32}]},"Easy":{"name":"Easy Drake Oven","cbs_proj":172.29,"k":1.003,"live":0.0,"proj_final":172.3,"r":1.0,"started":0,"players":[{"slot":"QB","name":"Shedeur Sanders","pos":"QB","team":"CLE","pid":"12524","matched":"Shedeur Sanders","live":0.0,"parts":{},"proj_raw":17.9,"frac":0.0,"bye":false,"game":"ATL @ CLE 12/13 - 1:00 PM EST","note":"not started","proj":17.96,"remaining":17.96},{"slot":"RB","name":"Blake Corum","pos":"RB","team":"LAR","pid":"11586","matched":"Blake Corum","live":0.0,"parts":{},"proj_raw":18.96,"frac":0.0,"bye":false,"game":"LAR @ SF 12/13 - 4:25 PM EST","note":"not started","proj":19.03,"remaining":19.03},{"slot":"RB","name":"Rhamondre Stevenson","pos":"RB","team":"NE","pid":"7611","matched":"Rhamondre Stevenson","live":0.0,"parts":{},"proj_raw":17.84,"frac":0.0,"bye":false,"game":"MIN @ NE 12/10 - 8:15 PM EST","note":"not started","proj":17.9,"remaining":17.9},{"slot":"WR-TE","name":"K. Allen","pos":"WR","team":"SF","pid":"1479","matched":"Keenan Allen","live":0.0,"parts":{},"proj_raw":11.24,"frac":0.0,"bye":false,"game":"LAR @ SF 12/13 - 4:25 PM EST","note":"not started","proj":11.28,"remaining":11.28},{"slot":"WR-TE","name":"Drake London","pos":"WR","team":"ATL","pid":"8112","matched":"Drake London","live":0.0,"parts":{},"proj_raw":24.6,"frac":0.0,"bye":false,"game":"ATL @ CLE 12/13 - 1:00 PM EST","note":"not started","proj":24.68,"remaining":24.68},{"slot":"WR-TE","name":"Moore","pos":"WR","team":"BUF","pid":"4983","matched":"DJ Moore","live":0.0,"parts":{},"proj_raw":20.14,"frac":0.0,"bye":false,"game":"BUF @ GB 12/13 - 8:20 PM EST","note":"not started","proj":20.21,"remaining":20.21},{"slot":"FLEX","name":"Jahmyr Gibbs","pos":"RB","team":"DET","pid":"9221","matched":"Jahmyr Gibbs","live":0.0,"parts":{},"proj_raw":36.1,"frac":0.0,"bye":false,"game":"TEN @ DET 12/13 - 1:00 PM EST","note":"not started","proj":36.22,"remaining":36.22},{"slot":"K","name":"Evan McPherson","pos":"K","team":"CIN","pid":"7839","matched":"Evan McPherson","live":0.0,"parts":{},"proj_raw":12.86,"frac":0.0,"bye":false,"game":"KC @ CIN 12/13 - 1:00 PM EST","note":"not started","proj":12.9,"remaining":12.9},{"slot":"DST","name":"Patriots","pos":"DST","team":"NE","pid":"NE","matched":"Patriots","live":0.0,"parts":{},"proj_raw":12.06,"frac":0.0,"bye":false,"game":"MIN @ NE 12/10 - 8:15 PM EST","note":"not started","proj":12.1,"remaining":12.1}]},"Whole":{"name":"Whole lotta Love","cbs_proj":198.12,"k":1.094,"live":0.0,"proj_final":198.1,"r":1.0,"started":1,"players":[{"slot":"QB","name":"Trevor Lawrence","pos":"QB","team":"JAC","pid":"7523","matched":"Trevor Lawrence","live":0.0,"parts":{},"proj_raw":22.68,"frac":0.0,"bye":false,"game":"PIT @ JAX 12/14 - 8:15 PM EST","note":"not started","proj":24.82,"remaining":24.82},{"slot":"RB","name":"Zach Charbonnet","pos":"RB","team":"SEA","pid":"9753","matched":"Zach Charbonnet","live":0.0,"parts":{},"proj_raw":23.06,"frac":0.0,"bye":false,"game":"NYG @ SEA 12/13 - 4:25 PM EST","note":"not started","proj":25.24,"remaining":25.24},{"slot":"RB","name":"J. Coleman","pos":"RB","team":"DEN","pid":"13345","matched":"Jonah Coleman","live":0.0,"parts":{},"proj_raw":17.44,"frac":0.0,"bye":false,"game":"DEN @ NYJ 12/13 - 1:00 PM EST","note":"not started","proj":19.09,"remaining":19.09},{"slot":"WR-TE","name":"Luther Burden","pos":"WR","team":"CHI","pid":"12519","matched":"Luther Burden III","live":0.0,"parts":{},"proj_raw":19.66,"frac":0.0,"bye":false,"game":"CHI @ MIA 12/13 - 1:00 PM EST","note":"not started","proj":21.52,"remaining":21.52},{"slot":"WR-TE","name":"Mike Evans","pos":"WR","team":"SF","pid":"2216","matched":"Mike Evans","live":0.0,"parts":{},"proj_raw":21.06,"frac":0.0,"bye":false,"game":"LAR @ SF 12/13 - 4:25 PM EST","note":"not started","proj":23.05,"remaining":23.05},{"slot":"WR-TE","name":"Matthew Golden","pos":"WR","team":"GB","pid":"12501","matched":"Matthew Golden","live":0.0,"parts":{},"proj_raw":25.26,"frac":0.0,"bye":false,"game":"BUF @ GB 12/13 - 8:20 PM EST","note":"not started","proj":27.65,"remaining":27.65},{"slot":"FLEX","name":"Jaxon Smith-Njigba","pos":"WR","team":"SEA","pid":"9488","matched":"Jaxon Smith-Njigba","live":0.0,"parts":{},"proj_raw":33.72,"frac":0.0,"bye":false,"game":"NYG @ SEA 12/13 - 4:25 PM EST","note":"not started","proj":36.91,"remaining":36.91},{"slot":"K","name":"Brandon Aubrey","pos":"K","team":"DAL","pid":"11533","matched":"Brandon Aubrey","live":0.0,"parts":{},"proj_raw":0.0,"frac":1.0,"bye":true,"game":"BYE","note":"bye/no game","proj":0.0,"remaining":0},{"slot":"DST","name":"Vikings","pos":"DST","team":"MIN","pid":"MIN","matched":"Vikings","live":0.0,"parts":{},"proj_raw":18.14,"frac":0.0,"bye":false,"game":"MIN @ NE 12/10 - 8:15 PM EST","note":"not started","proj":19.85,"remaining":19.85}]},"EBris":{"name":"EBrisingUP","cbs_proj":183.62,"k":0.985,"live":0.0,"proj_final":183.6,"r":1.0,"started":0,"players":[{"slot":"QB","name":"Jared Goff","pos":"QB","team":"DET","pid":"3163","matched":"Jared Goff","live":0.0,"parts":{},"proj_raw":28.12,"frac":0.0,"bye":false,"game":"TEN @ DET 12/13 - 1:00 PM EST","note":"not started","proj":27.69,"remaining":27.69},{"slot":"RB","name":"D'Andre Swift","pos":"RB","team":"CHI","pid":"6790","matched":"D'Andre Swift","live":0.0,"parts":{},"proj_raw":14.88,"frac":0.0,"bye":false,"game":"CHI @ MIA 12/13 - 1:00 PM EST","note":"not started","proj":14.65,"remaining":14.65},{"slot":"RB","name":"Jonathan Taylor","pos":"RB","team":"IND","pid":"6813","matched":"Jonathan Taylor","live":0.0,"parts":{},"proj_raw":21.4,"frac":0.0,"bye":false,"game":"IND @ PHI 12/13 - 1:00 PM EST","note":"not started","proj":21.07,"remaining":21.07},{"slot":"WR-TE","name":"Nico Collins","pos":"WR","team":"HOU","pid":"7569","matched":"Nico Collins","live":0.0,"parts":{},"proj_raw":20.98,"frac":0.0,"bye":false,"game":"HOU @ WSH 12/13 - 1:00 PM EST","note":"not started","proj":20.66,"remaining":20.66},{"slot":"WR-TE","name":"Tetairoa McMillan","pos":"WR","team":"CAR","pid":"12526","matched":"Tetairoa McMillan","live":0.0,"parts":{},"proj_raw":25.1,"frac":0.0,"bye":false,"game":"NO @ CAR 12/13 - 1:00 PM EST","note":"not started","proj":24.72,"remaining":24.72},{"slot":"WR-TE","name":"Christian Watson","pos":"WR","team":"GB","pid":"8167","matched":"Christian Watson","live":0.0,"parts":{},"proj_raw":25.22,"frac":0.0,"bye":false,"game":"BUF @ GB 12/13 - 8:20 PM EST","note":"not started","proj":24.83,"remaining":24.83},{"slot":"FLEX","name":"Downs","pos":"WR","team":"KC","pid":"9500","matched":"Josh Downs","live":0.0,"parts":{},"proj_raw":14.02,"frac":0.0,"bye":false,"game":"KC @ CIN 12/13 - 1:00 PM EST","note":"not started","proj":13.8,"remaining":13.8},{"slot":"K","name":"Cam Little","pos":"K","team":"JAC","pid":"11786","matched":"Cam Little","live":0.0,"parts":{},"proj_raw":15.56,"frac":0.0,"bye":false,"game":"PIT @ JAX 12/14 - 8:15 PM EST","note":"not started","proj":15.32,"remaining":15.32},{"slot":"DST","name":"Seahawks","pos":"DST","team":"SEA","pid":"SEA","matched":"Seahawks","live":0.0,"parts":{},"proj_raw":21.2,"frac":0.0,"bye":false,"game":"NYG @ SEA 12/13 - 4:25 PM EST","note":"not started","proj":20.87,"remaining":20.87}]},"Achane":{"name":"Achane Reaction","cbs_proj":160.32,"k":1.078,"live":0.0,"proj_final":160.3,"r":1.0,"started":0,"players":[{"slot":"QB","name":"Joe Burrow","pos":"QB","team":"CIN","pid":"6770","matched":"Joe Burrow","live":0.0,"parts":{},"proj_raw":28.12,"frac":0.0,"bye":false,"game":"KC @ CIN 12/13 - 1:00 PM EST","note":"not started","proj":30.32,"remaining":30.32},{"slot":"RB","name":"Abdullah","pos":"RB","team":"JAC","pid":"2359","matched":"Ameer Abdullah","live":0.0,"parts":{},"proj_raw":3.48,"frac":0.0,"bye":false,"game":"PIT @ JAX 12/14 - 8:15 PM EST","note":"not started","proj":3.75,"remaining":3.75},{"slot":"RB","name":"Ashton Jeanty","pos":"RB","team":"LV","pid":"12527","matched":"Ashton Jeanty","live":0.0,"parts":{},"proj_raw":17.68,"frac":0.0,"bye":false,"game":"LAC @ LV 12/13 - 4:05 PM EST","note":"not started","proj":19.06,"remaining":19.06},{"slot":"WR-TE","name":"Cameron","pos":"WR","team":"JAC","pid":"13394","matched":"Josh Cameron","live":0.0,"parts":{},"proj_raw":4.92,"frac":0.0,"bye":false,"game":"PIT @ JAX 12/14 - 8:15 PM EST","note":"not started","proj":5.3,"remaining":5.3},{"slot":"WR-TE","name":"Rashee Rice","pos":"WR","team":"KC","pid":"10229","matched":"Rashee Rice","live":0.0,"parts":{},"proj_raw":18.94,"frac":0.0,"bye":false,"game":"KC @ CIN 12/13 - 1:00 PM EST","note":"not started","proj":20.42,"remaining":20.42},{"slot":"WR-TE","name":"Amon-Ra St. Brown","pos":"WR","team":"DET","pid":"7547","matched":"Amon-Ra St. Brown","live":0.0,"parts":{},"proj_raw":29.22,"frac":0.0,"bye":false,"game":"TEN @ DET 12/13 - 1:00 PM EST","note":"not started","proj":31.5,"remaining":31.5},{"slot":"FLEX","name":"Harold Fannin","pos":"TE","team":"CLE","pid":"12506","matched":"Harold Fannin Jr.","live":0.0,"parts":{},"proj_raw":13.5,"frac":0.0,"bye":false,"game":"ATL @ CLE 12/13 - 1:00 PM EST","note":"not started","proj":14.55,"remaining":14.55},{"slot":"K","name":"Shrader","pos":"K","team":"IND","pid":"12185","matched":"Spencer Shrader","live":0.0,"parts":{},"proj_raw":14.8,"frac":0.0,"bye":false,"game":"IND @ PHI 12/13 - 1:00 PM EST","note":"not started","proj":15.96,"remaining":15.96},{"slot":"DST","name":"Broncos","pos":"DST","team":"DEN","pid":"DEN","matched":"Broncos","live":0.0,"parts":{},"proj_raw":18.04,"frac":0.0,"bye":false,"game":"DEN @ NYJ 12/13 - 1:00 PM EST","note":"not started","proj":19.45,"remaining":19.45}]},"Franco":{"name":"Franco's Italian Army","cbs_proj":165.92,"k":1.04,"live":0.0,"proj_final":165.9,"r":1.0,"started":0,"players":[{"slot":"QB","name":"Bryce Young","pos":"QB","team":"CAR","pid":"9228","matched":"Bryce Young","live":0.0,"parts":{},"proj_raw":21.84,"frac":0.0,"bye":false,"game":"NO @ CAR 12/13 - 1:00 PM EST","note":"not started","proj":22.71,"remaining":22.71},{"slot":"RB","name":"Omarion Hampton","pos":"RB","team":"LAC","pid":"12507","matched":"Omarion Hampton","live":0.0,"parts":{},"proj_raw":17.22,"frac":0.0,"bye":false,"game":"LAC @ LV 12/13 - 4:05 PM EST","note":"not started","proj":17.9,"remaining":17.9},{"slot":"RB","name":"Christian McCaffrey","pos":"RB","team":"SF","pid":"4034","matched":"Christian McCaffrey","live":0.0,"parts":{},"proj_raw":20.44,"frac":0.0,"bye":false,"game":"LAR @ SF 12/13 - 4:25 PM EST","note":"not started","proj":21.25,"remaining":21.25},{"slot":"WR-TE","name":"Jordan Addison","pos":"WR","team":"MIN","pid":"9756","matched":"Jordan Addison","live":0.0,"parts":{},"proj_raw":15.58,"frac":0.0,"bye":false,"game":"MIN @ NE 12/10 - 8:15 PM EST","note":"not started","proj":16.2,"remaining":16.2},{"slot":"WR-TE","name":"DeVonta Smith","pos":"WR","team":"PHI","pid":"7525","matched":"DeVonta Smith","live":0.0,"parts":{},"proj_raw":24.82,"frac":0.0,"bye":false,"game":"IND @ PHI 12/13 - 1:00 PM EST","note":"not started","proj":25.8,"remaining":25.8},{"slot":"WR-TE","name":"Jaylen Waddle","pos":"WR","team":"DEN","pid":"7526","matched":"Jaylen Waddle","live":0.0,"parts":{},"proj_raw":15.1,"frac":0.0,"bye":false,"game":"DEN @ NYJ 12/13 - 1:00 PM EST","note":"not started","proj":15.7,"remaining":15.7},{"slot":"FLEX","name":"Tyler Warren","pos":"TE","team":"IND","pid":"12518","matched":"Tyler Warren","live":0.0,"parts":{},"proj_raw":14.3,"frac":0.0,"bye":false,"game":"IND @ PHI 12/13 - 1:00 PM EST","note":"not started","proj":14.87,"remaining":14.87},{"slot":"K","name":"Tyler Bass","pos":"K","team":"BUF","pid":"7042","matched":"Tyler Bass","live":0.0,"parts":{},"proj_raw":13.19,"frac":0.0,"bye":false,"game":"BUF @ GB 12/13 - 8:20 PM EST","note":"not started","proj":13.71,"remaining":13.71},{"slot":"DST","name":"Texans","pos":"DST","team":"HOU","pid":"HOU","matched":"Texans","live":0.0,"parts":{},"proj_raw":17.1,"frac":0.0,"bye":false,"game":"HOU @ WSH 12/13 - 1:00 PM EST","note":"not started","proj":17.78,"remaining":17.78}]},"Twitchy":{"name":"Twitchy","cbs_proj":145.51,"k":1.055,"live":0.0,"proj_final":145.5,"r":1.0,"started":0,"players":[{"slot":"QB","name":"Patrick Mahomes","pos":"QB","team":"KC","pid":"4046","matched":"Patrick Mahomes","live":0.0,"parts":{},"proj_raw":27.26,"frac":0.0,"bye":false,"game":"KC @ CIN 12/13 - 1:00 PM EST","note":"not started","proj":28.77,"remaining":28.77},{"slot":"RB","name":"Chase Brown","pos":"RB","team":"CIN","pid":"9224","matched":"Chase Brown","live":0.0,"parts":{},"proj_raw":12.72,"frac":0.0,"bye":false,"game":"KC @ CIN 12/13 - 1:00 PM EST","note":"not started","proj":13.43,"remaining":13.43},{"slot":"RB","name":"Jaylen Warren","pos":"RB","team":"PIT","pid":"8228","matched":"Jaylen Warren","live":0.0,"parts":{},"proj_raw":14.08,"frac":0.0,"bye":false,"game":"PIT @ JAX 12/14 - 8:15 PM EST","note":"not started","proj":14.86,"remaining":14.86},{"slot":"WR-TE","name":"Stefon Diggs","pos":"WR","team":"WAS","pid":"2449","matched":"Stefon Diggs","live":0.0,"parts":{},"proj_raw":18.76,"frac":0.0,"bye":false,"game":"HOU @ WSH 12/13 - 1:00 PM EST","note":"not started","proj":19.8,"remaining":19.8},{"slot":"WR-TE","name":"Hunter Henry","pos":"TE","team":"NE","pid":"3214","matched":"Hunter Henry","live":0.0,"parts":{},"proj_raw":10.72,"frac":0.0,"bye":false,"game":"MIN @ NE 12/10 - 8:15 PM EST","note":"not started","proj":11.31,"remaining":11.31},{"slot":"WR-TE","name":"Rome Odunze","pos":"WR","team":"CHI","pid":"11620","matched":"Rome Odunze","live":0.0,"parts":{},"proj_raw":20.34,"frac":0.0,"bye":false,"game":"CHI @ MIA 12/13 - 1:00 PM EST","note":"not started","proj":21.47,"remaining":21.47},{"slot":"FLEX","name":"C. Rodriguez Jr.","pos":"FLEX","team":"JAC","pid":"10219","matched":"Chris Rodriguez Jr.","live":0.0,"parts":{},"proj_raw":5.72,"frac":0.0,"bye":false,"game":"PIT @ JAX 12/14 - 8:15 PM EST","note":"not started","proj":6.04,"remaining":6.04},{"slot":"K","name":"Cameron Dicker","pos":"K","team":"LAC","pid":"8259","matched":"Cameron Dicker","live":0.0,"parts":{},"proj_raw":13.2,"frac":0.0,"bye":false,"game":"LAC @ LV 12/13 - 4:05 PM EST","note":"not started","proj":13.93,"remaining":13.93},{"slot":"DST","name":"Colts","pos":"DST","team":"IND","pid":"IND","matched":"Colts","live":0.0,"parts":{},"proj_raw":15.06,"frac":0.0,"bye":false,"game":"IND @ PHI 12/13 - 1:00 PM EST","note":"not started","proj":15.9,"remaining":15.9}]},"Camp":{"name":"Camp Bad Decisions","cbs_proj":172.8,"k":0.943,"live":0.0,"proj_final":172.8,"r":1.0,"started":0,"players":[{"slot":"QB","name":"Cam Ward","pos":"QB","team":"TEN","pid":"12522","matched":"Cam Ward","live":0.0,"parts":{},"proj_raw":24.28,"frac":0.0,"bye":false,"game":"TEN @ DET 12/13 - 1:00 PM EST","note":"not started","proj":22.9,"remaining":22.9},{"slot":"RB","name":"James Cook","pos":"RB","team":"BUF","pid":"8138","matched":"James Cook III","live":0.0,"parts":{},"proj_raw":21.8,"frac":0.0,"bye":false,"game":"BUF @ GB 12/13 - 8:20 PM EST","note":"not started","proj":20.56,"remaining":20.56},{"slot":"RB","name":"Kenneth Walker","pos":"RB","team":"KC","pid":"8151","matched":"Kenneth Walker III","live":0.0,"parts":{},"proj_raw":35.66,"frac":0.0,"bye":false,"game":"KC @ CIN 12/13 - 1:00 PM EST","note":"not started","proj":33.63,"remaining":33.63},{"slot":"WR-TE","name":"Brock Bowers","pos":"TE","team":"LV","pid":"11604","matched":"Brock Bowers","live":0.0,"parts":{},"proj_raw":26.56,"frac":0.0,"bye":false,"game":"LAC @ LV 12/13 - 4:05 PM EST","note":"not started","proj":25.05,"remaining":25.05},{"slot":"WR-TE","name":"Tre Harris","pos":"WR","team":"LAC","pid":"12509","matched":"Tre' Harris","live":0.0,"parts":{},"proj_raw":8.52,"frac":0.0,"bye":false,"game":"LAC @ LV 12/13 - 4:05 PM EST","note":"not started","proj":8.03,"remaining":8.03},{"slot":"WR-TE","name":"Jameson Williams","pos":"WR","team":"DET","pid":"8148","matched":"Jameson Williams","live":0.0,"parts":{},"proj_raw":20.18,"frac":0.0,"bye":false,"game":"TEN @ DET 12/13 - 1:00 PM EST","note":"not started","proj":19.03,"remaining":19.03},{"slot":"FLEX","name":"Travis Etienne","pos":"RB","team":"NO","pid":"7543","matched":"Travis Etienne Jr.","live":0.0,"parts":{},"proj_raw":12.84,"frac":0.0,"bye":false,"game":"NO @ CAR 12/13 - 1:00 PM EST","note":"not started","proj":12.11,"remaining":12.11},{"slot":"K","name":"Jake Bates","pos":"K","team":"DET","pid":"11539","matched":"Jake Bates","live":0.0,"parts":{},"proj_raw":14.93,"frac":0.0,"bye":false,"game":"TEN @ DET 12/13 - 1:00 PM EST","note":"not started","proj":14.08,"remaining":14.08},{"slot":"DST","name":"Buccaneers","pos":"DST","team":"TB","pid":"TB","matched":"Buccaneers","live":0.0,"parts":{},"proj_raw":18.48,"frac":0.0,"bye":false,"game":"TB @ BAL 12/13 - 1:00 PM EST","note":"not started","proj":17.43,"remaining":17.43}]},"Cajun":{"name":"Cajun Coons","cbs_proj":160.01,"k":1.085,"live":0.0,"proj_final":160.0,"r":1.0,"started":0,"players":[{"slot":"QB","name":"Caleb Williams","pos":"QB","team":"CHI","pid":"11560","matched":"Caleb Williams","live":0.0,"parts":{},"proj_raw":28.38,"frac":0.0,"bye":false,"game":"CHI @ MIA 12/13 - 1:00 PM EST","note":"not started","proj":30.81,"remaining":30.81},{"slot":"RB","name":"Braelon Allen","pos":"RB","team":"NYJ","pid":"11576","matched":"Braelon Allen","live":0.0,"parts":{},"proj_raw":11.86,"frac":0.0,"bye":false,"game":"DEN @ NYJ 12/13 - 1:00 PM EST","note":"not started","proj":12.87,"remaining":12.87},{"slot":"RB","name":"Josh Jacobs","pos":"RB","team":"GB","pid":"5850","matched":"Josh Jacobs","live":0.0,"parts":{},"proj_raw":14.68,"frac":0.0,"bye":false,"game":"BUF @ GB 12/13 - 8:20 PM EST","note":"not started","proj":15.93,"remaining":15.93},{"slot":"WR-TE","name":"Emeka Egbuka","pos":"WR","team":"TB","pid":"12514","matched":"Emeka Egbuka","live":0.0,"parts":{},"proj_raw":15.54,"frac":0.0,"bye":false,"game":"TB @ BAL 12/13 - 1:00 PM EST","note":"not started","proj":16.87,"remaining":16.87},{"slot":"WR-TE","name":"Tate","pos":"WR","team":"TEN","pid":"13279","matched":"Carnell Tate","live":0.0,"parts":{},"proj_raw":20.84,"frac":0.0,"bye":false,"game":"TEN @ DET 12/13 - 1:00 PM EST","note":"not started","proj":22.62,"remaining":22.62},{"slot":"WR-TE","name":"Tyson","pos":"WR","team":"NO","pid":"13281","matched":"Jordyn Tyson","live":0.0,"parts":{},"proj_raw":8.14,"frac":0.0,"bye":false,"game":"NO @ CAR 12/13 - 1:00 PM EST","note":"not started","proj":8.84,"remaining":8.84},{"slot":"FLEX","name":"Mumpfield","pos":"FLEX","team":"LAR","pid":"12718","matched":"Konata Mumpfield","live":0.0,"parts":{},"proj_raw":13.76,"frac":0.0,"bye":false,"game":"LAR @ SF 12/13 - 4:25 PM EST","note":"not started","proj":14.94,"remaining":14.94},{"slot":"K","name":"Ka'imi Fairbairn","pos":"K","team":"HOU","pid":"3451","matched":"Ka'imi Fairbairn","live":0.0,"parts":{},"proj_raw":15.51,"frac":0.0,"bye":false,"game":"HOU @ WSH 12/13 - 1:00 PM EST","note":"not started","proj":16.84,"remaining":16.84},{"slot":"DST","name":"Browns","pos":"DST","team":"CLE","pid":"CLE","matched":"Browns","live":0.0,"parts":{},"proj_raw":18.7,"frac":0.0,"bye":false,"game":"ATL @ CLE 12/13 - 1:00 PM EST","note":"not started","proj":20.3,"remaining":20.3}]},"Bijan":{"name":"To Infinity and Bijan","cbs_proj":148.58,"k":1.068,"live":0.0,"proj_final":148.6,"r":1.0,"started":1,"players":[{"slot":"QB","name":"Josh Allen","pos":"QB","team":"BUF","pid":"4984","matched":"Josh Allen","live":0.0,"parts":{},"proj_raw":27.58,"frac":0.0,"bye":false,"game":"BUF @ GB 12/13 - 8:20 PM EST","note":"not started","proj":29.47,"remaining":29.47},{"slot":"RB","name":"Quinshon Judkins","pos":"RB","team":"CLE","pid":"12512","matched":"Quinshon Judkins","live":0.0,"parts":{},"proj_raw":13.42,"frac":0.0,"bye":false,"game":"ATL @ CLE 12/13 - 1:00 PM EST","note":"not started","proj":14.34,"remaining":14.34},{"slot":"RB","name":"Bijan Robinson","pos":"RB","team":"ATL","pid":"9509","matched":"Bijan Robinson","live":0.0,"parts":{},"proj_raw":28.8,"frac":0.0,"bye":false,"game":"ATL @ CLE 12/13 - 1:00 PM EST","note":"not started","proj":30.77,"remaining":30.77},{"slot":"WR-TE","name":"Concepcion","pos":"WR","team":"CLE","pid":"13298","matched":"KC Concepcion Jr.","live":0.0,"parts":{},"proj_raw":15.46,"frac":0.0,"bye":false,"game":"ATL @ CLE 12/13 - 1:00 PM EST","note":"not started","proj":16.52,"remaining":16.52},{"slot":"WR-TE","name":"Trey McBride","pos":"TE","team":"ARI","pid":"8130","matched":"Trey McBride","live":0.0,"parts":{},"proj_raw":0.0,"frac":1.0,"bye":true,"game":"BYE","note":"bye/no game","proj":0.0,"remaining":0},{"slot":"WR-TE","name":"Courtland Sutton","pos":"WR","team":"DEN","pid":"5045","matched":"Courtland Sutton","live":0.0,"parts":{},"proj_raw":5.54,"frac":0.0,"bye":false,"game":"DEN @ NYJ 12/13 - 1:00 PM EST","note":"not started","proj":5.92,"remaining":5.92},{"slot":"FLEX","name":"Meyers","pos":"FLEX","team":"JAC","pid":"5947","matched":"Jakobi Meyers","live":0.0,"parts":{},"proj_raw":8.72,"frac":0.0,"bye":false,"game":"PIT @ JAX 12/14 - 8:15 PM EST","note":"not started","proj":9.32,"remaining":9.32},{"slot":"K","name":"Fitzgerald","pos":"K","team":"CAR","pid":"12961","matched":"Ryan Fitzgerald","live":0.0,"parts":{},"proj_raw":12.84,"frac":0.0,"bye":false,"game":"NO @ CAR 12/13 - 1:00 PM EST","note":"not started","proj":13.72,"remaining":13.72},{"slot":"DST","name":"Bears","pos":"DST","team":"CHI","pid":"CHI","matched":"Bears","live":0.0,"parts":{},"proj_raw":26.7,"frac":0.0,"bye":false,"game":"CHI @ MIA 12/13 - 1:00 PM EST","note":"not started","proj":28.53,"remaining":28.53}]},"Kayvon":{"name":"Kayvon the Barbarian","cbs_proj":115,"k":0.954,"live":0.0,"proj_final":115.0,"r":1.0,"started":1,"players":[{"slot":"QB","name":"Brock Purdy","pos":"QB","team":"SF","pid":"8183","matched":"Brock Purdy","live":0.0,"parts":{},"proj_raw":27.92,"frac":0.0,"bye":false,"game":"LAR @ SF 12/13 - 4:25 PM EST","note":"not started","proj":26.63,"remaining":26.63},{"slot":"RB","name":"E. Johnson","pos":"RB","team":"KC","pid":"13337","matched":"Emmett Johnson","live":0.0,"parts":{},"proj_raw":7.1,"frac":0.0,"bye":false,"game":"KC @ CIN 12/13 - 1:00 PM EST","note":"not started","proj":6.77,"remaining":6.77},{"slot":"RB","name":"Alvin Kamara","pos":"RB","team":"NO","pid":"4035","matched":"Alvin Kamara","live":0.0,"parts":{},"proj_raw":4.22,"frac":0.0,"bye":false,"game":"NO @ CAR 12/13 - 1:00 PM EST","note":"not started","proj":4.03,"remaining":4.03},{"slot":"WR-TE","name":"CeeDee Lamb","pos":"WR","team":"DAL","pid":"6786","matched":"CeeDee Lamb","live":0.0,"parts":{},"proj_raw":0.0,"frac":1.0,"bye":true,"game":"BYE","note":"bye/no game","proj":0.0,"remaining":0},{"slot":"WR-TE","name":"Isaiah Likely","pos":"TE","team":"NYG","pid":"8131","matched":"Isaiah Likely","live":0.0,"parts":{},"proj_raw":16.28,"frac":0.0,"bye":false,"game":"NYG @ SEA 12/13 - 4:25 PM EST","note":"not started","proj":15.53,"remaining":15.53},{"slot":"WR-TE","name":"Ladd McConkey","pos":"WR","team":"LAC","pid":"11635","matched":"Ladd McConkey","live":0.0,"parts":{},"proj_raw":20.9,"frac":0.0,"bye":false,"game":"LAC @ LV 12/13 - 4:05 PM EST","note":"not started","proj":19.94,"remaining":19.94},{"slot":"FLEX","name":"Chig Okonkwo","pos":"TE","team":"WAS","pid":"8210","matched":"Chig Okonkwo","live":0.0,"parts":{},"proj_raw":12.82,"frac":0.0,"bye":false,"game":"HOU @ WSH 12/13 - 1:00 PM EST","note":"not started","proj":12.23,"remaining":12.23},{"slot":"K","name":"McLaughlin","pos":"K","team":"TB","pid":"6650","matched":"Chase McLaughlin","live":0.0,"parts":{},"proj_raw":13.71,"frac":0.0,"bye":false,"game":"TB @ BAL 12/13 - 1:00 PM EST","note":"not started","proj":13.08,"remaining":13.08},{"slot":"DST","name":"49ers","pos":"DST","team":"SF","pid":"SF","matched":"49ers","live":0.0,"parts":{},"proj_raw":17.6,"frac":0.0,"bye":false,"game":"LAR @ SF 12/13 - 4:25 PM EST","note":"not started","proj":16.79,"remaining":16.79}]},"Calmer":{"name":"Calmer Than You Are","cbs_proj":157.71,"k":0.942,"live":0.0,"proj_final":157.7,"r":1.0,"started":0,"players":[{"slot":"QB","name":"C.J. Stroud","pos":"QB","team":"HOU","pid":"9758","matched":"C.J. Stroud","live":0.0,"parts":{},"proj_raw":30.02,"frac":0.0,"bye":false,"game":"HOU @ WSH 12/13 - 1:00 PM EST","note":"not started","proj":28.28,"remaining":28.28},{"slot":"RB","name":"RJ Harvey","pos":"RB","team":"DEN","pid":"12489","matched":"RJ Harvey","live":0.0,"parts":{},"proj_raw":11.34,"frac":0.0,"bye":false,"game":"DEN @ NYJ 12/13 - 1:00 PM EST","note":"not started","proj":10.68,"remaining":10.68},{"slot":"RB","name":"Woody Marks","pos":"RB","team":"HOU","pid":"12474","matched":"Woody Marks","live":0.0,"parts":{},"proj_raw":14.64,"frac":0.0,"bye":false,"game":"HOU @ WSH 12/13 - 1:00 PM EST","note":"not started","proj":13.79,"remaining":13.79},{"slot":"WR-TE","name":"Ja'Marr Chase","pos":"WR","team":"CIN","pid":"7564","matched":"Ja'Marr Chase","live":0.0,"parts":{},"proj_raw":25.78,"frac":0.0,"bye":false,"game":"KC @ CIN 12/13 - 1:00 PM EST","note":"not started","proj":24.28,"remaining":24.28},{"slot":"WR-TE","name":"George Kittle","pos":"TE","team":"SF","pid":"4217","matched":"George Kittle","live":0.0,"parts":{},"proj_raw":20.14,"frac":0.0,"bye":false,"game":"LAR @ SF 12/13 - 4:25 PM EST","note":"not started","proj":18.97,"remaining":18.97},{"slot":"WR-TE","name":"Chris Olave","pos":"WR","team":"NO","pid":"8144","matched":"Chris Olave","live":0.0,"parts":{},"proj_raw":19.26,"frac":0.0,"bye":false,"game":"NO @ CAR 12/13 - 1:00 PM EST","note":"not started","proj":18.14,"remaining":18.14},{"slot":"FLEX","name":"DK Metcalf","pos":"WR","team":"PIT","pid":"5846","matched":"DK Metcalf","live":0.0,"parts":{},"proj_raw":13.62,"frac":0.0,"bye":false,"game":"PIT @ JAX 12/14 - 8:15 PM EST","note":"not started","proj":12.83,"remaining":12.83},{"slot":"K","name":"Will Reichard","pos":"K","team":"MIN","pid":"11792","matched":"Will Reichard","live":0.0,"parts":{},"proj_raw":15.21,"frac":0.0,"bye":false,"game":"MIN @ NE 12/10 - 8:15 PM EST","note":"not started","proj":14.33,"remaining":14.33},{"slot":"DST","name":"Panthers","pos":"DST","team":"CAR","pid":"CAR","matched":"Panthers","live":0.0,"parts":{},"proj_raw":17.42,"frac":0.0,"bye":false,"game":"NO @ CAR 12/13 - 1:00 PM EST","note":"not started","proj":16.41,"remaining":16.41}]}},"odds_A":{"N":20000,"mode":"A","probIn":{"Whole":1.0,"Easy":1.0,"EBris":1.0,"Calmer":0.86415,"Coolers":0.6571,"Achane":0.1714,"Bijan":0.0113,"Kayvon":0.84375,"Camp":0.19525,"Twitchy":0.0,"Franco":0.0,"Cajun":0.25705},"probRec":{"Whole":1.0,"Easy":1.0,"EBris":1.0,"Calmer":0.83995,"Coolers":0.1597,"Achane":0.00035,"Bijan":0.0,"Kayvon":0.0,"Camp":0.0,"Twitchy":0.0,"Franco":0.0,"Cajun":0.0},"probAP":{"Whole":0.0,"Easy":0.0,"EBris":0.0,"Calmer":0.0242,"Coolers":0.4974,"Achane":0.17105,"Bijan":0.0113,"Kayvon":0.84375,"Camp":0.19525,"Twitchy":0.0,"Franco":0.0,"Cajun":0.25705},"seeds":{"Whole":[0.0,0.99965,0.00035,0.0,0.0,0.0,0.0],"Easy":[0.0,0.0002,0.5626,0.4182,0.019,0.0,0.0],"EBris":[0.0,0.00015,0.4305,0.51985,0.0495,0.0,0.0],"Calmer":[0.0,0.0,0.00655,0.06195,0.77145,0.0,0.0242],"Coolers":[0.0,0.0,0.0,0.0,0.1597,0.3565,0.1409],"Achane":[0.0,0.0,0.0,0.0,0.00035,0.0413,0.12975],"Bijan":[0.0,0.0,0.0,0.0,0.0,0.0,0.0113],"Kayvon":[0.0,0.0,0.0,0.0,0.0,0.50055,0.3432],"Camp":[0.0,0.0,0.0,0.0,0.0,0.03045,0.1648],"Twitchy":[0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Franco":[0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Cajun":[0.0,0.0,0.0,0.0,0.0,0.0712,0.18585]},"win":{"Whole":0.60855,"Easy":0.43475,"EBris":0.39145,"Calmer":0.71145,"Coolers":0.56525,"Achane":0.5178,"Bijan":0.39745,"Kayvon":0.28855,"Camp":0.73615,"Twitchy":0.26385,"Franco":0.4822,"Cajun":0.60255},"coolers_in_if_win":0.914904909332154,"coolers_in_if_lose":0.32190914318573893,"cond_matchup":{"Easy vs Coolers":{"Whole":{"if_Easy":[8695,0.0],"if_Coolers":[11305,0.0]},"Easy":{"if_Easy":[8695,0.0],"if_Coolers":[11305,0.03361344537815126]},"EBris":{"if_Easy":[8695,0.05462909718228867],"if_Coolers":[11305,0.04555506413091552]},"Calmer":{"if_Easy":[8695,0.9446808510638298],"if_Coolers":[11305,0.6810260946483857]},"Coolers":{"if_Easy":[8695,0.32190914318573893],"if_Coolers":[11305,0.914904909332154]},"Achane":{"if_Easy":[8695,0.21380103507763082],"if_Coolers":[11305,0.13878814683768245]},"Bijan":{"if_Easy":[8695,0.016446233467510063],"if_Coolers":[11305,0.00734188412206988]},"Kayvon":{"if_Easy":[8695,0.9054629097182288],"if_Coolers":[11305,0.7962848297213623]},"Camp":{"if_Easy":[8695,0.24381828637147787],"if_Coolers":[11305,0.15789473684210525]},"Twitchy":{"if_Easy":[8695,0.0],"if_Coolers":[11305,0.0]},"Franco":{"if_Easy":[8695,0.0],"if_Coolers":[11305,0.0]},"Cajun":{"if_Easy":[8695,0.299252443933295],"if_Coolers":[11305,0.2245908889871738]}},"Whole vs EBris":{"Whole":{"if_Whole":[12171,0.0],"if_EBris":[7829,0.0]},"Easy":{"if_Whole":[12171,0.01725412866650234],"if_EBris":[7829,0.021714139736875717]},"EBris":{"if_Whole":[12171,0.08134089228493961],"if_EBris":[7829,0.0]},"Calmer":{"if_Whole":[12171,0.7649330375482705],"if_EBris":[7829,0.8434027334270022]},"Coolers":{"if_Whole":[12171,0.6606688028921206],"if_EBris":[7829,0.6515519223400179]},"Achane":{"if_Whole":[12171,0.17188398652534714],"if_EBris":[7829,0.17064759228509388]},"Bijan":{"if_Whole":[12171,0.009941664612603731],"if_EBris":[7829,0.013411674543364414]},"Kayvon":{"if_Whole":[12171,0.8387971407443924],"if_EBris":[7829,0.8514497381530208]},"Camp":{"if_Whole":[12171,0.19538246651877414],"if_EBris":[7829,0.1950440669306425]},"Twitchy":{"if_Whole":[12171,0.0],"if_EBris":[7829,0.0]},"Franco":{"if_Whole":[12171,0.0],"if_EBris":[7829,0.0]},"Cajun":{"if_Whole":[12171,0.2597978802070495],"if_EBris":[7829,0.25277813258398263]}},"Achane vs Franco":{"Whole":{"if_Achane":[10356,0.0],"if_Franco":[9644,0.0]},"Easy":{"if_Achane":[10356,0.0194090382387022],"if_Franco":[9644,0.018560763168809623]},"EBris":{"if_Achane":[10356,0.04992275009656238],"if_Franco":[9644,0.049046038987971795]},"Calmer":{"if_Achane":[10356,0.791135573580533],"if_Franco":[9644,0.8004977187888843]},"Coolers":{"if_Achane":[10356,0.6352838933951332],"if_Franco":[9644,0.6805267523849026]},"Achane":{"if_Achane":[10356,0.2906527616840479],"if_Franco":[9644,0.04334301119867275]},"Bijan":{"if_Achane":[10356,0.008014677481653147],"if_Franco":[9644,0.014827872252177519]},"Kayvon":{"if_Achane":[10356,0.8087099266125918],"if_Franco":[9644,0.8813770219825798]},"Camp":{"if_Achane":[10356,0.16685979142526072],"if_Franco":[9644,0.22573620904189134]},"Twitchy":{"if_Achane":[10356,0.0],"if_Franco":[9644,0.0]},"Franco":{"if_Achane":[10356,0.0],"if_Franco":[9644,0.0]},"Cajun":{"if_Achane":[10356,0.23001158748551565],"if_Franco":[9644,0.28608461219411035]}},"Twitchy vs Camp":{"Whole":{"if_Twitchy":[5277,0.0],"if_Camp":[14723,0.0]},"Easy":{"if_Twitchy":[5277,0.018381656244078073],"if_Camp":[14723,0.019221626027304217]},"EBris":{"if_Twitchy":[5277,0.04737540269092287],"if_Camp":[14723,0.050261495619099365]},"Calmer":{"if_Twitchy":[5277,0.8036763312488157],"if_Camp":[14723,0.7927732119812538]},"Coolers":{"if_Twitchy":[5277,0.6859958309645632],"if_Camp":[14723,0.6467431909257624]},"Achane":{"if_Twitchy":[5277,0.2203903733181732],"if_Camp":[14723,0.15384092915845957]},"Bijan":{"if_Twitchy":[5277,0.02160318362706083],"if_Camp":[14723,0.007607145282890715]},"Kayvon":{"if_Twitchy":[5277,0.8633693386393785],"if_Camp":[14723,0.8367180601779529]},"Camp":{"if_Twitchy":[5277,0.020655675573242372],"if_Camp":[14723,0.2578278883379746]},"Twitchy":{"if_Twitchy":[5277,0.0],"if_Camp":[14723,0.0]},"Franco":{"if_Twitchy":[5277,0.0],"if_Camp":[14723,0.0]},"Cajun":{"if_Twitchy":[5277,0.3185522076937654],"if_Camp":[14723,0.23500645248930246]}},"Cajun vs Bijan":{"Whole":{"if_Cajun":[12051,0.0],"if_Bijan":[7949,0.0]},"Easy":{"if_Cajun":[12051,0.020413243714214588],"if_Bijan":[7949,0.016857466347968298]},"EBris":{"if_Cajun":[12051,0.04920753464442785],"if_Bijan":[7949,0.04994338910554787]},"Calmer":{"if_Cajun":[12051,0.7879843996348851],"if_Bijan":[7949,0.8072713548874072]},"Coolers":{"if_Cajun":[12051,0.6323126711476226],"if_Bijan":[7949,0.6946785759214995]},"Achane":{"if_Cajun":[12051,0.15168865654302546],"if_Bijan":[7949,0.20128318027424832]},"Bijan":{"if_Cajun":[12051,0.0],"if_Bijan":[7949,0.02843124921373758]},"Kayvon":{"if_Cajun":[12051,0.8036677454153183],"if_Bijan":[7949,0.9045162913574034]},"Camp":{"if_Cajun":[12051,0.16405277570326113],"if_Bijan":[7949,0.24254623223046926]},"Twitchy":{"if_Cajun":[12051,0.0],"if_Bijan":[7949,0.0]},"Franco":{"if_Cajun":[12051,0.0],"if_Bijan":[7949,0.0]},"Cajun":{"if_Cajun":[12051,0.39067297319724503],"if_Bijan":[7949,0.05447226066171845]}},"Kayvon vs Calmer":{"Whole":{"if_Kayvon":[5771,0.0],"if_Calmer":[14229,0.0]},"Easy":{"if_Kayvon":[5771,0.0],"if_Calmer":[14229,0.026706022910956497]},"EBris":{"if_Kayvon":[5771,0.0],"if_Calmer":[14229,0.06957621758380772]},"Calmer":{"if_Kayvon":[5771,0.5291977127014382],"if_Calmer":[14229,0.9037177595052358]},"Coolers":{"if_Kayvon":[5771,0.6787385201871426],"if_Calmer":[14229,0.6483238456672992]},"Achane":{"if_Kayvon":[5771,0.20429734881303066],"if_Calmer":[14229,0.1580574882282662]},"Bijan":{"if_Kayvon":[5771,0.019407381736267545],"if_Calmer":[14229,0.00801180687328695]},"Kayvon":{"if_Kayvon":[5771,0.9935886328192688],"if_Calmer":[14229,0.7829784243446483]},"Camp":{"if_Kayvon":[5771,0.26373245538035],"if_Calmer":[14229,0.1674748752547614]},"Twitchy":{"if_Kayvon":[5771,0.0],"if_Calmer":[14229,0.0]},"Franco":{"if_Kayvon":[5771,0.0],"if_Calmer":[14229,0.0]},"Cajun":{"if_Kayvon":[5771,0.31103794836250215],"if_Calmer":[14229,0.235153559631738]}}}},"odds_B":{"N":20000,"mode":"B","probIn":{"Whole":1.0,"Easy":1.0,"EBris":1.0,"Calmer":0.93595,"Coolers":0.64695,"Achane":0.1489,"Bijan":0.01035,"Kayvon":0.84095,"Camp":0.17685,"Twitchy":0.0,"Franco":0.0,"Cajun":0.24005},"probRec":{"Whole":1.0,"Easy":1.0,"EBris":1.0,"Calmer":0.9193,"Coolers":0.0807,"Achane":0.0,"Bijan":0.0,"Kayvon":0.0,"Camp":0.0,"Twitchy":0.0,"Franco":0.0,"Cajun":0.0},"probAP":{"Whole":0.0,"Easy":0.0,"EBris":0.0,"Calmer":0.01665,"Coolers":0.56625,"Achane":0.1489,"Bijan":0.01035,"Kayvon":0.84095,"Camp":0.17685,"Twitchy":0.0,"Franco":0.0,"Cajun":0.24005},"seeds":{"Whole":[0.0,0.99985,0.00015,0.0,0.0,0.0,0.0],"Easy":[0.0,0.0,0.2638,0.7362,0.0,0.0,0.0],"EBris":[0.0,0.00015,0.73605,0.24005,0.02375,0.0,0.0],"Calmer":[0.0,0.0,0.0,0.02375,0.89555,0.0,0.01665],"Coolers":[0.0,0.0,0.0,0.0,0.0807,0.3863,0.17995],"Achane":[0.0,0.0,0.0,0.0,0.0,0.04065,0.10825],"Bijan":[0.0,0.0,0.0,0.0,0.0,0.0,0.01035],"Kayvon":[0.0,0.0,0.0,0.0,0.0,0.47295,0.368],"Camp":[0.0,0.0,0.0,0.0,0.0,0.0302,0.14665],"Twitchy":[0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Franco":[0.0,0.0,0.0,0.0,0.0,0.0,0.0],"Cajun":[0.0,0.0,0.0,0.0,0.0,0.0699,0.17015]},"win":{"Whole":0.60855,"Easy":0.43475,"EBris":0.39145,"Calmer":0.71145,"Coolers":0.56525,"Achane":0.5178,"Bijan":0.39745,"Kayvon":0.28855,"Camp":0.73615,"Twitchy":0.26385,"Franco":0.4822,"Cajun":0.60255},"coolers_in_if_win":0.8969482529854047,"coolers_in_if_lose":0.32190914318573893,"cond_matchup":{"Easy vs Coolers":{"Whole":{"if_Easy":[8695,0.0],"if_Coolers":[11305,0.0]},"Easy":{"if_Easy":[8695,0.0],"if_Coolers":[11305,0.0]},"EBris":{"if_Easy":[8695,0.05462909718228867],"if_Coolers":[11305,0.0]},"Calmer":{"if_Easy":[8695,0.9453709028177113],"if_Coolers":[11305,0.886687306501548]},"Coolers":{"if_Easy":[8695,0.32190914318573893],"if_Coolers":[11305,0.8969482529854047]},"Achane":{"if_Easy":[8695,0.2136860264519839],"if_Coolers":[11305,0.09907120743034056]},"Bijan":{"if_Easy":[8695,0.016446233467510063],"if_Coolers":[11305,0.005661211853162318]},"Kayvon":{"if_Easy":[8695,0.9054629097182288],"if_Coolers":[11305,0.7913312693498452]},"Camp":{"if_Easy":[8695,0.24358826912018403],"if_Coolers":[11305,0.12551968155683327]},"Twitchy":{"if_Easy":[8695,0.0],"if_Coolers":[11305,0.0]},"Franco":{"if_Easy":[8695,0.0],"if_Coolers":[11305,0.0]},"Cajun":{"if_Easy":[8695,0.29890741805635423],"if_Coolers":[11305,0.19478107032286598]}},"Whole vs EBris":{"Whole":{"if_Whole":[12171,0.0],"if_EBris":[7829,0.0]},"Easy":{"if_Whole":[12171,0.0],"if_EBris":[7829,0.0]},"EBris":{"if_Whole":[12171,0.0390271957932791],"if_EBris":[7829,0.0]},"Calmer":{"if_Whole":[12171,0.8965573905184455],"if_EBris":[7829,0.9365180738280751]},"Coolers":{"if_Whole":[12171,0.6508914633144359],"if_EBris":[7829,0.6408225827053263]},"Achane":{"if_Whole":[12171,0.14871415660175827],"if_EBris":[7829,0.14918891301571083]},"Bijan":{"if_Whole":[12171,0.00895571440308931],"if_EBris":[7829,0.01251756290714012]},"Kayvon":{"if_Whole":[12171,0.8360857776682278],"if_EBris":[7829,0.8485119427768553]},"Camp":{"if_Whole":[12171,0.1772245501602169],"if_EBris":[7829,0.1762677225699323]},"Twitchy":{"if_Whole":[12171,0.0],"if_EBris":[7829,0.0]},"Franco":{"if_Whole":[12171,0.0],"if_EBris":[7829,0.0]},"Cajun":{"if_Whole":[12171,0.2425437515405472],"if_EBris":[7829,0.23617320219696003]}},"Achane vs Franco":{"Whole":{"if_Achane":[10356,0.0],"if_Franco":[9644,0.0]},"Easy":{"if_Achane":[10356,0.0],"if_Franco":[9644,0.0]},"EBris":{"if_Achane":[10356,0.023754345307068367],"if_Franco":[9644,0.02374533388635421]},"Calmer":{"if_Achane":[10356,0.9762456546929317],"if_Franco":[9644,0.8434259643301535]},"Coolers":{"if_Achane":[10356,0.6131711085361143],"if_Franco":[9644,0.6832227291580257]},"Achane":{"if_Achane":[10356,0.2473928157589803],"if_Franco":[9644,0.043135628369970966]},"Bijan":{"if_Achane":[10356,0.006179992275009656],"if_Franco":[9644,0.014827872252177519]},"Kayvon":{"if_Achane":[10356,0.8033024333719583],"if_Franco":[9644,0.8813770219825798]},"Camp":{"if_Achane":[10356,0.13200077249903439],"if_Franco":[9644,0.2250103691414351]},"Twitchy":{"if_Achane":[10356,0.0],"if_Franco":[9644,0.0]},"Franco":{"if_Achane":[10356,0.0],"if_Franco":[9644,0.0]},"Cajun":{"if_Achane":[10356,0.19795287755890306],"if_Franco":[9644,0.2852550808793032]}},"Twitchy vs Camp":{"Whole":{"if_Twitchy":[5277,0.0],"if_Camp":[14723,0.0]},"Easy":{"if_Twitchy":[5277,0.0],"if_Camp":[14723,0.0]},"EBris":{"if_Twitchy":[5277,0.022171688459351906],"if_Camp":[14723,0.024315696529239966]},"Calmer":{"if_Twitchy":[5277,0.9173772977070305],"if_Camp":[14723,0.9103443591659308]},"Coolers":{"if_Twitchy":[5277,0.6748152359295054],"if_Camp":[14723,0.6369625755620458]},"Achane":{"if_Twitchy":[5277,0.18988061398521888],"if_Camp":[14723,0.13421177749100047]},"Bijan":{"if_Twitchy":[5277,0.02046617396247868],"if_Camp":[14723,0.006724173062555186]},"Kayvon":{"if_Twitchy":[5277,0.8607163160886867],"if_Camp":[14723,0.8338653806968689]},"Camp":{"if_Twitchy":[5277,0.018192154633314382],"if_Camp":[14723,0.23371595462881206]},"Twitchy":{"if_Twitchy":[5277,0.0],"if_Camp":[14723,0.0]},"Franco":{"if_Twitchy":[5277,0.0],"if_Camp":[14723,0.0]},"Cajun":{"if_Twitchy":[5277,0.2963805192344135],"if_Camp":[14723,0.21986008286354683]}},"Cajun vs Bijan":{"Whole":{"if_Cajun":[12051,0.0],"if_Bijan":[7949,0.0]},"Easy":{"if_Cajun":[12051,0.0],"if_Bijan":[7949,0.0]},"EBris":{"if_Cajun":[12051,0.022985644344867644],"if_Bijan":[7949,0.02490879355893823]},"Calmer":{"if_Cajun":[12051,0.9103808812546677],"if_Bijan":[7949,0.9149578563341301]},"Coolers":{"if_Cajun":[12051,0.6204464359804166],"if_Bijan":[7949,0.6871304566612152]},"Achane":{"if_Cajun":[12051,0.13169031615633559],"if_Bijan":[7949,0.17499056485092465]},"Bijan":{"if_Cajun":[12051,0.0],"if_Bijan":[7949,0.026041011447980877]},"Kayvon":{"if_Cajun":[12051,0.8000995767986059],"if_Bijan":[7949,0.9028808655176752]},"Camp":{"if_Cajun":[12051,0.14928221724338228],"if_Bijan":[7949,0.21864385457290225]},"Twitchy":{"if_Cajun":[12051,0.0],"if_Bijan":[7949,0.0]},"Franco":{"if_Cajun":[12051,0.0],"if_Bijan":[7949,0.0]},"Cajun":{"if_Cajun":[12051,0.3651149282217243],"if_Bijan":[7949,0.050446597056233486]}},"Kayvon vs Calmer":{"Whole":{"if_Kayvon":[5771,0.0],"if_Calmer":[14229,0.0]},"Easy":{"if_Kayvon":[5771,0.0],"if_Calmer":[14229,0.0]},"EBris":{"if_Kayvon":[5771,0.0],"if_Calmer":[14229,0.03338252863869562]},"Calmer":{"if_Kayvon":[5771,0.7780280713914399],"if_Calmer":[14229,0.9666174713613044]},"Coolers":{"if_Kayvon":[5771,0.6435626407901577],"if_Calmer":[14229,0.6483238456672992]},"Achane":{"if_Kayvon":[5771,0.12632126147981285],"if_Calmer":[14229,0.1580574882282662]},"Bijan":{"if_Kayvon":[5771,0.016115058048865014],"if_Calmer":[14229,0.00801180687328695]},"Kayvon":{"if_Kayvon":[5771,0.983884941951135],"if_Calmer":[14229,0.7829784243446483]},"Camp":{"if_Kayvon":[5771,0.19996534396118523],"if_Calmer":[14229,0.1674748752547614]},"Twitchy":{"if_Kayvon":[5771,0.0],"if_Calmer":[14229,0.0]},"Franco":{"if_Kayvon":[5771,0.0],"if_Calmer":[14229,0.0]},"Cajun":{"if_Kayvon":[5771,0.25212268237740426],"if_Calmer":[14229,0.235153559631738]}}}},"record":{"Whole":[10,3],"Easy":[9,4],"EBris":[9,4],"Calmer":[8,5],"Coolers":[7,6],"Achane":[7,6],"Bijan":[7,6],"Kayvon":[6,7],"Camp":[5,8],"Twitchy":[4,9],"Franco":[4,9],"Cajun":[2,11]},"sim_mean":{"Coolers":188.2,"Easy":178.2,"Whole":199.3,"EBris":185.7,"Achane":164.2,"Franco":162.1,"Twitchy":148.1,"Camp":173.3,"Cajun":165.3,"Bijan":155.0,"Kayvon":136.0,"Calmer":166.0},"unmatched":[],"runtime_s":1.3,"race":{"rows":[{"team":"Calmer","name":"Calmer Than You Are","rank":4,"seed_now":4,"seed_now_B":4,"rec":"8-5","rec_proj":"9-4","ap_season":73.5,"ap_live":null,"ap_proj":3,"ap_total":76.5,"live":0.0,"proj_final":157.7,"left":9,"started":false,"p4":0.77145,"p56":0.0242,"pin":0.86415,"p4_B":0.89555,"p56_B":0.01665,"pin_B":0.93595},{"team":"Coolers","name":"Coleman Coolers","rank":5,"seed_now":5,"seed_now_B":5,"rec":"7-6","rec_proj":"8-5","ap_season":72.5,"ap_live":null,"ap_proj":10,"ap_total":82.5,"live":0.0,"proj_final":189.1,"left":9,"started":false,"p4":0.1597,"p56":0.49739999999999995,"pin":0.6571,"p4_B":0.0807,"p56_B":0.5662499999999999,"pin_B":0.64695},{"team":"Kayvon","name":"Kayvon the Barbarian","rank":6,"seed_now":6,"seed_now_B":6,"rec":"6-7","rec_proj":"6-7","ap_season":78.5,"ap_live":null,"ap_proj":0,"ap_total":78.5,"live":0.0,"proj_final":115.0,"left":8,"started":false,"p4":0.0,"p56":0.84375,"pin":0.84375,"p4_B":0.0,"p56_B":0.84095,"pin_B":0.84095},{"team":"Camp","name":"Camp Bad Decisions","rank":7,"seed_now":0,"seed_now_B":0,"rec":"5-8","rec_proj":"6-7","ap_season":69.5,"ap_live":null,"ap_proj":8,"ap_total":77.5,"live":0.0,"proj_final":172.8,"left":9,"started":false,"p4":0.0,"p56":0.19525,"pin":0.19525,"p4_B":0.0,"p56_B":0.17685,"pin_B":0.17685},{"team":"Cajun","name":"Cajun Coons","rank":8,"seed_now":0,"seed_now_B":0,"rec":"2-11","rec_proj":"3-10","ap_season":71.0,"ap_live":null,"ap_proj":4,"ap_total":75.0,"live":0.0,"proj_final":160.0,"left":9,"started":false,"p4":0.0,"p56":0.25705,"pin":0.25705,"p4_B":0.0,"p56_B":0.24004999999999999,"pin_B":0.24005},{"team":"Achane","name":"Achane Reaction","rank":9,"seed_now":0,"seed_now_B":0,"rec":"7-6","rec_proj":"7-6","ap_season":70.0,"ap_live":null,"ap_proj":5,"ap_total":75.0,"live":0.0,"proj_final":160.3,"left":9,"started":false,"p4":0.00035,"p56":0.17105,"pin":0.1714,"p4_B":0.0,"p56_B":0.1489,"pin_B":0.1489},{"team":"Bijan","name":"To Infinity and Bijan","rank":10,"seed_now":0,"seed_now_B":0,"rec":"7-6","rec_proj":"7-6","ap_season":67.5,"ap_live":null,"ap_proj":2,"ap_total":69.5,"live":0.0,"proj_final":148.6,"left":8,"started":false,"p4":0.0,"p56":0.0113,"pin":0.0113,"p4_B":0.0,"p56_B":0.01035,"pin_B":0.01035}],"locked":["Whole","Easy","EBris"],"alive4":["Calmer","Coolers","EBris","Easy"],"holders":{"4":["Calmer"],"5":["Coolers"],"6":["Kayvon"]},"holders_B":{"4":["Calmer"],"5":["Coolers"],"6":["Kayvon"]},"started_any":false,"swings":[{"matchup":"Easy vs Coolers","team":"Coolers","better":"Coolers","worse":"Easy","hi":0.914904909332154,"lo":0.32190914318573893,"swing":0.592995766146415},{"matchup":"Kayvon vs Calmer","team":"Calmer","better":"Calmer","worse":"Kayvon","hi":0.9037177595052358,"lo":0.5291977127014382,"swing":0.3745200468037976},{"matchup":"Cajun vs Bijan","team":"Cajun","better":"Cajun","worse":"Bijan","hi":0.39067297319724503,"lo":0.05447226066171845,"swing":0.3362007125355266},{"matchup":"Easy vs Coolers","team":"Calmer","better":"Easy","worse":"Coolers","hi":0.9446808510638298,"lo":0.6810260946483857,"swing":0.2636547564154441},{"matchup":"Achane vs Franco","team":"Achane","better":"Achane","worse":"Franco","hi":0.2906527616840479,"lo":0.04334301119867275,"swing":0.24730975048537515},{"matchup":"Twitchy vs Camp","team":"Camp","better":"Camp","worse":"Twitchy","hi":0.2578278883379746,"lo":0.020655675573242372,"swing":0.23717221276473222},{"matchup":"Kayvon vs Calmer","team":"Kayvon","better":"Kayvon","worse":"Calmer","hi":0.9935886328192688,"lo":0.7829784243446483,"swing":0.21061020847462053},{"matchup":"Easy vs Coolers","team":"Kayvon","better":"Easy","worse":"Coolers","hi":0.9054629097182288,"lo":0.7962848297213623,"swing":0.10917807999686657},{"matchup":"Cajun vs Bijan","team":"Kayvon","better":"Bijan","worse":"Cajun","hi":0.9045162913574034,"lo":0.8036677454153183,"swing":0.10084854594208514},{"matchup":"Kayvon vs Calmer","team":"Camp","better":"Kayvon","worse":"Calmer","hi":0.26373245538035,"lo":0.1674748752547614,"swing":0.0962575801255886}]}}</script>
+<script>
+const FEED_URL = "./data/state.json";
+const REFRESH_MS = 90000;
+const STALE_MIN = 25;
+</script>
+<script>
+(function(){
+'use strict';
+var HERO = 'Coolers';
+var Q = new URLSearchParams(location.search);
+var DEMO = Q.get('demo') === '1';
+var FEED = Q.get('feed') || FEED_URL;
+var S = {data:null,mode:'A',sort:{key:'seed',dir:1},open:{},err:null,fetchedAt:0,updatedAt:0,loading:false};
+var MON = {jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,dec:12};
+var ETF = new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',weekday:'short'});
+var MONN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function num(x){return typeof x==='number'&&isFinite(x);}
+function fmt1(n){return num(n)?(Math.round(n*10)/10).toFixed(1):'–';}
+function fmtAP(n){return num(n)?String(+n.toFixed(1)):'–';}
+function pct(p){if(!num(p))return '–';if(p===0)return '0.0%';if(p<0.0005)return '<0.1%';return (p*100).toFixed(1)+'%';}
+function pcls(p){if(!num(p)||p<0.0005)return 'none';if(p>=0.75)return 'good';if(p>=0.4)return 'mid';return 'low';}
+
+function etParts(t){var o={};ETF.formatToParts(new Date(t)).forEach(function(p){o[p.type]=p.value;});return {y:+o.year,mo:+o.month,d:+o.day,h:(+o.hour)%24,mi:+o.minute,wd:o.weekday};}
+function etToEpoch(y,mo,d,h,mi){for(var off=5;off>=4;off--){var t=Date.UTC(y,mo-1,d,h+off,mi);var p=etParts(t);if(p.d===d&&p.h===h&&p.mi===mi)return t;}return Date.UTC(y,mo-1,d,h+5,mi);}
+function fmtET(t){var p=etParts(t);var h=p.h%12||12;return p.wd+' '+MONN[p.mo-1]+' '+p.d+', '+h+':'+(p.mi<10?'0':'')+p.mi+' '+(p.h>=12?'PM':'AM')+' ET';}
+function parseUpdated(d){
+  if(d&&typeof d.updated_iso==='string'){var t=Date.parse(d.updated_iso);if(isFinite(t))return t;}
+  if(d&&num(d.updated_ts)){return d.updated_ts>1e12?d.updated_ts:d.updated_ts*1000;}
+  var str=d&&d.updated;if(typeof str!=='string')return 0;
+  var m=/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+(\d{1,2}),?\s+(\d{1,2}):(\d{2})\s*([AP]M)/i.exec(str);
+  if(!m)return 0;
+  var sm=/(\d{4})-\d{2}-\d{2}/.exec(d.snapshot||'');
+  var y=sm?+sm[1]:etParts(Date.now()).y;
+  var h=(+m[3])%12+(/p/i.test(m[5])?12:0);
+  return etToEpoch(y,MON[m[1].toLowerCase()],+m[2],h,+m[4]);
+}
+function windows(){return [[etToEpoch(2026,12,10,20,0),etToEpoch(2026,12,11,0,30)],[etToEpoch(2026,12,13,13,0),etToEpoch(2026,12,14,0,30)],[etToEpoch(2026,12,14,20,0),etToEpoch(2026,12,15,0,30)]];}
+function inWindow(t){return windows().some(function(w){return t>=w[0]&&t<=w[1];});}
+function ago(ms){var m=Math.max(0,Math.floor(ms/60000));if(m<1)return 'just now';if(m<60)return m+' min ago';var h=Math.floor(m/60);if(h<48)return h+' h '+(m%60)+' min ago';return Math.floor(h/24)+' d ago';}
+
+/* ---------- data ---------- */
+function valid(j){return j&&typeof j==='object'&&j.teams&&j.race&&Array.isArray(j.race.rows)&&j.odds_A&&Array.isArray(j.matchups);}
+function ingest(j,at){S.data=j;S.err=null;S.fetchedAt=at||Date.now();S.updatedAt=parseUpdated(j)||S.fetchedAt;render();}
+function fail(e){S.err=String(e&&e.message||e);render();}
+async function load(){
+  if(S.loading)return;
+  if(DEMO){try{ingest(JSON.parse(document.getElementById('demo-data').textContent),Date.now());}catch(e){fail(e);}return;}
+  if(!FEED){fail('no feed');return;}
+  S.loading=true;
+  try{
+    var u=new URL(FEED,location.href);u.searchParams.set('t',Date.now());
+    var res=await fetch(u.toString(),{cache:'no-store'});
+    if(!res.ok)throw new Error('HTTP '+res.status);
+    var j=await res.json();
+    if(!valid(j))throw new Error('feed incomplete');
+    ingest(j,Date.now());
+  }catch(e){fail(e);}
+  S.loading=false;
+}
+
+/* ---------- helpers on data ---------- */
+function nm(k){var t=S.data.teams[k];if(t&&t.name)return t.name;var r=S.data.race.rows.filter(function(x){return x.team===k;})[0];return r&&r.name?r.name:k;}
+function odds(){return S.mode==='B'&&S.data.odds_B?S.data.odds_B:S.data.odds_A;}
+function sfx(){return S.mode==='B'?'_B':'';}
+function wins(rec){var m=/^(\d+)/.exec(rec||'');return m?+m[1]:0;}
+function gp(rec){var n=(String(rec||'').match(/\d+/g)||[]).reduce(function(a,b){return a+ +b;},0);return n;}
+function rowsView(){
+  var d=S.data,s=sfx(),rows=d.race.rows.map(function(r){var o=Object.assign({},r);o.seed=r['seed_now'+s]||0;o.p4v=r['p4'+s];o.p56v=r['p56'+s];o.pinv=r['pin'+s];return o;});
+  rows.sort(function(a,b){return (a.seed||99)-(b.seed||99)||a.rank-b.rank;});
+  var base=rows.length?Math.min.apply(null,d.race.rows.map(function(r){return r.rank;})):4;
+  rows.forEach(function(r,i){r.pos=base+i;});
+  return rows;
+}
+function sortRows(rows){
+  var k=S.sort.key,dir=S.sort.dir;
+  var g={seed:function(r){return r.pos;},team:function(r){return r.name.toLowerCase();},rec:function(r){return wins(r.rec);},ap:function(r){return r.ap_season;},wk:function(r){return r.ap_proj;},proj:function(r){return r.proj_final;},p4:function(r){return r.p4v;},p56:function(r){return r.p56v;},pin:function(r){return r.pinv;}}[k];
+  return rows.slice().sort(function(a,b){var x=g(a),y=g(b);var c=x<y?-1:x>y?1:0;return c*dir||a.pos-b.pos;});
+}
+
+/* ---------- render ---------- */
+function starters(k){
+  var t=S.data.teams[k];if(!t||!Array.isArray(t.players))return '';
+  var h='<div class="detail"><div class="d-head">Starters · live '+fmt1(t.live)+' · projected final '+fmt1(t.proj_final)+'</div>';
+  h+='<div class="p ph"><span>Slot</span><span>Player</span><span class="n">Live</span><span class="n">Proj</span></div>';
+  t.players.forEach(function(p){
+    var sub=[p.pos,p.team].filter(Boolean).join(' · ');
+    var extra=[p.bye?'bye':'',p.game&&!p.bye?p.game:'',p.note||''].filter(Boolean).join(' · ');
+    var parts=p.parts&&typeof p.parts==='object'?Object.keys(p.parts).map(function(x){return x+' '+p.parts[x];}).join(', '):'';
+    var pf=num(p.remaining)?(p.live||0)+p.remaining:p.proj;
+    h+='<div class="p"><span class="sl">'+esc(p.slot)+'</span><span class="nm">'+esc(playerName(p.name))+'<small>'+esc(sub)+(extra?' · '+esc(extra):'')+(parts?' · '+esc(parts):'')+'</small></span><span class="n">'+fmt1(p.live)+'</span><span class="n dim">'+fmt1(pf)+'</span></div>';
+  });
+  return h+'</div>';
+}
+function playerName(n){
+  var s=String(n==null?'':n).trim();
+  var w=s.split(/\s+/).filter(function(x){return !/^(jr\.?|sr\.?|ii|iii|iv|v)$/i.test(x);});
+  if(w.length>1&&/^coleman\.?$/i.test(w[w.length-1])){var f=w[0].replace(/[^A-Za-z]/g,'');if(f)return f.charAt(0).toUpperCase()+'. C.';}
+  return s;
+}
+function isOpen(id){return !!S.open[id];}
+function renderBar(){
+  var h='';
+  var d=S.data;
+  if(d){
+    var now=Date.now(),age=now-S.updatedAt;
+    var stale=!DEMO&&inWindow(now)&&age>STALE_MIN*60000;
+    h+='<div class="bar"><div class="upd">Last updated <b>'+esc(fmtET(S.updatedAt))+'</b>'+(DEMO?'':' <span id="ago">· '+esc(ago(age))+'</span>')+(stale?' <span class="badge stale" id="stale">Stale · '+Math.floor(age/60000)+' min old</span>':'')+'</div>';
+    h+='<div class="ctl"><div class="seg" role="group" aria-label="Tiebreak reading"><span class="seglbl">Tiebreak</span><button type="button" data-mode="A" aria-pressed="'+(S.mode==='A')+'">Most points</button><button type="button" data-mode="B" aria-pressed="'+(S.mode==='B')+'">Head-to-head first</button></div>'+(DEMO?'':'<button type="button" class="btn" data-refresh>Refresh</button>')+'</div></div>';
+    if(S.err&&!DEMO)h+='<div class="wait" role="status">Waiting for live data. Showing the last update.</div>';
+  }
+  document.getElementById('bar').innerHTML=h;
+}
+function headline(rows){
+  var d=S.data,hd=S.mode==='B'&&d.race.holders_B?d.race.holders_B:d.race.holders;
+  function names(a){return (a||[]).map(nm).join(' and ');}
+  var started=d.race.started_any;
+  var t=(started?'Live standings: ':'Pregame projection: ')+names(hd['4'])+' holds seed 4; '+names((hd['5']||[]).concat(hd['6']||[]))+' hold seeds 5-6.';
+  var six=(hd['6']||[])[0],sixRow=six&&rows.filter(function(r){return r.team===six;})[0];
+  if(sixRow){
+    var ch=rows.filter(function(r){return !r.seed&&sixRow.ap_total-r.ap_total<=5&&sixRow.ap_total-r.ap_total>=0;}).sort(function(a,b){return b.ap_total-a.ap_total;}).map(function(r){var g=sixRow.ap_total-r.ap_total;return esc(r.name)+' '+fmtAP(g)+' all-play win'+(g===1?'':'s')+' back ('+r.left+' left)';});
+    if(ch.length)t=esc(t)+' Chasing '+esc(sixRow.name)+' for 6th: '+ch.join('; ')+'.';else t=esc(t);
+  }else t=esc(t);
+  return '<section><div class="call" id="headline">'+t+'</div></section>';
+}
+function s4(o,k){var s=o.seeds&&o.seeds[k];return s?(s[4]||0):0;}
+function s56(o,k){var s=o.seeds&&o.seeds[k];return s?(s[5]||0)+(s[6]||0):0;}
+function locked(rows){
+  var d=S.data,o=odds();
+  var lk=(d.race.locked||[]).map(nm).join(', ')||'None yet';
+  var al=(d.race.alive4||[]).slice().sort(function(a,b){return s4(o,b)-s4(o,a);}).map(function(k){return esc(nm(k))+' '+pct(s4(o,k));}).join(', ');
+  return '<section><div class="strip"><div><h3>Locked in (100% playoffs)</h3><p>'+esc(lk)+'</p></div><div class="sep"></div><div><h3>Still alive for seed 4 (by record)</h3><p>'+(al||'None')+'</p></div></div></section>';
+}
+var COLS=[['seed','#',''],['team','Team',''],['rec','Rec','r'],['ap','All-play season','r'],['wk','Wk 14 all-play so far / proj','r'],['proj','Live / proj','r'],['p4','Seed 4','r'],['p56','Seeds 5-6','r'],['pin','Playoff odds','r']];
+function sortBtn(c,cls){
+  var on=S.sort.key===c[0];
+  return '<button type="button" data-sort="'+c[0]+'"'+(on?' aria-sort="'+(S.sort.dir===1?'ascending':'descending')+'"':'')+'>'+esc(c[1])+(on?(S.sort.dir===1?' ▲':' ▼'):'')+'</button>';
+}
+function race(rows){
+  var view=sortRows(rows),h='<section><h2>Seeds 4-6 race</h2>';
+  h+='<div class="sortbar" role="group" aria-label="Sort race table"><span class="seglbl">Sort</span>';
+  var chips=[['seed','Standing'],['team','Team'],['rec','Rec'],['ap','All-play'],['wk','Wk 14'],['proj','Proj'],['p4','Seed 4'],['p56','Seeds 5-6'],['pin','Playoffs']];
+  chips.forEach(function(c){var on=S.sort.key===c[0];h+='<button type="button" class="chip" data-sort="'+c[0]+'" aria-pressed="'+on+'">'+c[1]+(on?(S.sort.dir===1?' ▲':' ▼'):'')+'</button>';});
+  h+='</div><div class="thead" role="row">';
+  var heads=['seed','team','rec','ap','wk','proj','p4','p56','pin'];
+  COLS.forEach(function(c){h+='<div class="'+c[2]+'">'+sortBtn(c)+'</div>';});
+  h+='</div>';
+  var defaultOrder=S.sort.key==='seed'&&S.sort.dir===1;
+  var cutDone=false;
+  view.forEach(function(r){
+    if(defaultOrder&&!r.seed&&!cutDone){cutDone=true;h+='<div class="cut">Playoff cut line</div>';}
+    var id='r:'+r.team,open=isOpen(id),hero=r.team===HERO;
+    var gpl=gp(r.rec),aplos=gpl*(Object.keys(S.data.teams).length-1)-r.ap_season;
+    h+='<div class="rowwrap"><div class="row'+(hero?' hero':'')+(r.seed?'':' out')+(open?' open':'')+'" role="button" tabindex="0" aria-expanded="'+open+'" data-toggle="'+esc(id)+'" data-team="'+esc(r.team)+'">';
+    h+='<div class="c-no">'+r.pos+'</div><div class="c-team"><b>'+esc(r.name)+'</b><small>'+(r.seed?'seed '+r.seed+' now':'outside the cut')+' · '+esc(r.left)+' left</small></div>';
+    h+='<div class="stats">';
+    h+='<div class="cell r" data-l="Rec">'+esc(r.rec)+'</div>';
+    h+='<div class="cell r" data-l="All-play">'+fmtAP(r.ap_season)+'-'+fmtAP(aplos)+'</div>';
+    h+='<div class="cell r" data-l="Wk 14 AP">'+(num(r.ap_live)?fmtAP(r.ap_live):'-')+' / '+fmtAP(r.ap_proj)+'</div>';
+    h+='<div class="cell r" data-l="Live / proj">'+fmt1(r.live)+'<small>/ '+fmt1(r.proj_final)+'</small></div>';
+    h+='<div class="cell r '+pcls(r.p4v)+'" data-l="Seed 4">'+pct(r.p4v)+'</div>';
+    h+='<div class="cell r '+pcls(r.p56v)+'" data-l="Seeds 5-6">'+pct(r.p56v)+'</div>';
+    h+='</div><div class="c-pin '+pcls(r.pinv)+'">'+pct(r.pinv)+'<small>playoffs</small></div></div>';
+    if(open)h+=starters(r.team);
+    h+='</div>';
+  });
+  return h+'</section>';
+}
+function oppOf(k){var m=S.data.matchups.filter(function(x){return x.indexOf(k)>=0;})[0];return m?(m[0]===k?m[1]:m[0]):null;}
+function hero(){
+  var d=S.data,o=odds(),k=HERO,t=d.teams[k];if(!t)return '';
+  var opp=oppOf(k),ot=opp&&d.teams[opp];
+  var other=S.mode==='A'?d.odds_B:d.odds_A,otherLbl=S.mode==='A'?'Head-to-head first':'Most points';
+  var pin=o.probIn[k],id='h:'+k,open=isOpen(id);
+  var h='<section><div class="hero-box"><h2>'+esc(t.name)+'</h2><div class="hb-main"><div class="hb-big '+pcls(pin)+'">'+pct(pin)+'<small>playoff odds</small></div><div class="hb-stats">';
+  h+='<div><span>If win</span><b class="good">'+pct(o.coolers_in_if_win)+'</b></div><div><span>If lose</span><b class="mid">'+pct(o.coolers_in_if_lose)+'</b></div>';
+  if(ot){h+='<div><span>Live vs '+esc(ot.name)+'</span><b>'+fmt1(t.live)+' - '+fmt1(ot.live)+'</b></div><div><span>Projected</span><b>'+fmt1(t.proj_final)+' - '+fmt1(ot.proj_final)+'</b></div>';}
+  h+='</div></div><div class="hb-foot">Seed 4: '+pct(o.probRec[k])+' · Seeds 5-6: '+pct(o.probAP[k])+(other?' · '+esc(otherLbl)+' tiebreak: '+pct(other.probIn[k]):'')+'<br><button type="button" class="btn" data-toggle="'+esc(id)+'" aria-expanded="'+open+'">'+(open?'Hide starters':'Show starters')+'</button></div>';
+  if(open)h+=starters(k);
+  return h+'</div></section>';
+}
+function swingList(){
+  var d=S.data,o=odds(),cm=o.cond_matchup||{},out=[];
+  Object.keys(cm).forEach(function(mk){
+    var ab=mk.split(' vs ');if(ab.length!==2)return;
+    d.race.rows.forEach(function(r){
+      var c=cm[mk][r.team];if(!c)return;
+      var a=c['if_'+ab[0]],b=c['if_'+ab[1]];if(!a||!b)return;
+      var hiK=a[1]>=b[1]?ab[0]:ab[1],loK=hiK===ab[0]?ab[1]:ab[0];
+      var hi=Math.max(a[1],b[1]),lo=Math.min(a[1],b[1]);
+      out.push({matchup:mk,team:r.team,better:hiK,worse:loK,hi:hi,lo:lo,swing:hi-lo});
+    });
+  });
+  out.sort(function(x,y){return y.swing-x.swing;});
+  return out.slice(0,5);
+}
+function swings(){
+  var l=swingList();if(!l.length)return '';
+  var h='<section><h2>Biggest swings for the bubble</h2><ul class="sw">';
+  l.forEach(function(s){
+    var own=s.team===s.better||s.team===s.worse;
+    var line;
+    if(own){var opp=s.team===s.better?s.worse:s.better;line='<b>'+esc(nm(s.team))+'</b> vs '+esc(nm(opp))+'<small>'+pct(s.hi)+' playoffs if '+esc(nm(s.team))+' win, '+pct(s.lo)+' if they lose</small>';}
+    else line='<b>'+esc(nm(s.team))+'</b><small>'+pct(s.hi)+' playoffs if '+esc(nm(s.better))+' beat '+esc(nm(s.worse))+', '+pct(s.lo)+' if '+esc(nm(s.worse))+' beat '+esc(nm(s.better))+'</small>';
+    h+='<li><div class="t">'+line+'</div><div class="v">'+(s.swing*100).toFixed(1)+'<small>pt swing</small></div></li>';
+  });
+  return h+'</ul></section>';
+}
+function matchups(){
+  var d=S.data,w=d.odds_A.win||{};
+  var h='<section><h2>Week '+esc(d.week)+' matchups</h2><div class="mu-grid">';
+  d.matchups.forEach(function(m){
+    var a=d.teams[m[0]],b=d.teams[m[1]];if(!a||!b)return;
+    var anyLive=(a.live||0)+(b.live||0)>0;
+    var lead=anyLive?(a.live>b.live?m[0]:b.live>a.live?m[1]:null):(a.proj_final>b.proj_final?m[0]:b.proj_final>a.proj_final?m[1]:null);
+    var isH=m.indexOf(HERO)>=0;
+    h+='<div class="mu'+(isH?' hero':'')+'"><div class="mline hd"><span>Team</span><span>Live</span><span>Proj</span></div>';
+    m.forEach(function(k){
+      var t=d.teams[k],id='m:'+k,open=isOpen(id);
+      h+='<div class="mline" role="button" tabindex="0" aria-expanded="'+open+'" data-toggle="'+esc(id)+'" data-team="'+esc(k)+'"><span class="nm'+(lead===k?' lead':'')+'">'+esc(t.name)+'<small>Win '+pct(w[k])+'</small></span><span class="n"><b>'+fmt1(t.live)+'</b></span><span class="n"><b>'+fmt1(t.proj_final)+'</b></span></div>';
+      if(open)h+=starters(k);
+    });
+    h+='</div>';
+  });
+  return h+'</div></section>';
+}
+function notes(){
+  var d=S.data,o=odds();
+  var snap=String(d.snapshot||'').replace(/\s*\([^)]*\)\s*$/,'');
+  var tb=S.mode==='B'?"head-to-head first":"'most points breaks ties'";
+  return '<div class="notes"><p>Odds: '+esc((o.N||0).toLocaleString('en-US'))+' sims per update. Tiebreak: '+tb+'. Seeds 1-4 by record; seeds 5-6 by all-play among the rest.</p><p>All-play: a team gets 1 win per other team it outscores that week (ties 0). \'So far\' counts only teams whose games have started.'+(snap?' Lineups: CBS snapshot '+esc(snap)+'.':'')+'</p><p class="disc">Live scores computed from public NFL stats with league scoring; DST and bonus points may not match CBS exactly. Lineup changes after the last snapshot aren\'t reflected.</p></div>';
+}
+function render(){
+  var act=document.activeElement,fid=act&&act.getAttribute&&(act.getAttribute('data-toggle')||act.getAttribute('data-sort')||act.getAttribute('data-mode'));
+  var fkind=act&&act.getAttribute&&(act.hasAttribute('data-toggle')?'data-toggle':act.hasAttribute('data-sort')?'data-sort':act.hasAttribute('data-mode')?'data-mode':'');
+  var app=document.getElementById('app');
+  if(!S.data){
+    document.getElementById('bar').innerHTML='';
+    document.getElementById('gsub').textContent='';
+    app.innerHTML='<div class="empty" role="status"><h2>Waiting for live data</h2><p>The board appears when the first update arrives. Checking again every '+(REFRESH_MS/1000)+' seconds.</p></div>'+'<div class="notes"><p class="disc">Live scores computed from public NFL stats with league scoring; DST and bonus points may not match CBS exactly. Lineup changes after the last snapshot aren\'t reflected.</p></div>';
+    return;
+  }
+  var d=S.data,g=d.games||{};
+  document.getElementById('gsub').textContent='Week '+d.week+' · '+(g.started||0)+'/'+(g.total||0)+' NFL games started · '+(g.final||0)+' final';
+  var rows=rowsView();
+  renderBar();
+  app.innerHTML=headline(rows)+locked(rows)+race(rows)+hero()+swings()+matchups()+notes();
+  if(fid){var sel=document.querySelector('['+fkind+'="'+(window.CSS&&CSS.escape?CSS.escape(fid):fid)+'"]');if(sel)sel.focus({preventScroll:true});}
+}
+function tickAgo(){
+  if(!S.data||DEMO)return;
+  var a=document.getElementById('ago');if(a)a.textContent='· '+ago(Date.now()-S.updatedAt);
+  var now=Date.now(),stale=inWindow(now)&&now-S.updatedAt>STALE_MIN*60000;
+  if(stale!==!!document.getElementById('stale'))renderBar();
+}
+/* ---------- events ---------- */
+document.addEventListener('click',function(e){
+  var t=e.target.closest&&e.target.closest('[data-toggle],[data-sort],[data-mode],[data-refresh]');if(!t)return;
+  if(t.hasAttribute('data-toggle')){var id=t.getAttribute('data-toggle');S.open[id]=!S.open[id];render();}
+  else if(t.hasAttribute('data-sort')){var k=t.getAttribute('data-sort');if(S.sort.key===k)S.sort.dir*=-1;else S.sort={key:k,dir:(k==='seed'||k==='team')?1:-1};render();}
+  else if(t.hasAttribute('data-mode')){S.mode=t.getAttribute('data-mode');render();}
+  else if(t.hasAttribute('data-refresh')){load();}
+});
+document.addEventListener('keydown',function(e){
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('.row,.mline')){e.preventDefault();e.target.click();}
+});
+document.addEventListener('visibilitychange',function(){if(!document.hidden)load();});
+render();
+load();
+if(!DEMO)setInterval(load,REFRESH_MS);
+setInterval(tickAgo,30000);
+})();
+</script>
+</body>
+</html>
