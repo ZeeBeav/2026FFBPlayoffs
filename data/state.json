@@ -1,7 +1,7 @@
 {
  "week": 14,
- "updated": "Thu Dec 10, 9:17 PM ET",
- "updated_iso": "2026-12-10T21:17:04-05:00",
+ "updated": "Thu Dec 10, 9:24 PM ET",
+ "updated_iso": "2026-12-10T21:24:04-05:00",
  "snapshot": "2026-12-10 7:22 PM ET (read from CBS by TheRig)",
  "games": {
   "total": 15,
@@ -38,10 +38,10 @@
   "Coolers": {
    "name": "Coleman Coolers",
    "cbs_proj": 189.11,
-   "k": 1.041,
+   "k": 1.042,
    "live": 12.0,
-   "proj_final": 188.1,
-   "r": 0.9311548223350253,
+   "proj_final": 187.5,
+   "r": 0.9281332628239026,
    "started": 1,
    "players": [
     {
@@ -53,13 +53,13 @@
      "matched": "Sam Darnold",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 16.14,
+     "proj_raw": 16.1,
      "frac": 0.0,
      "bye": false,
      "game": "NYG @ SEA 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 16.81,
-     "remaining": 16.81
+     "proj": 16.77,
+     "remaining": 16.77
     },
     {
      "slot": "RB",
@@ -75,8 +75,8 @@
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 28.03,
-     "remaining": 28.03
+     "proj": 28.04,
+     "remaining": 28.04
     },
     {
      "slot": "RB",
@@ -109,12 +109,12 @@
       "rec_avg": 4
      },
      "proj_raw": 26.78,
-     "frac": 0.4666666666666667,
+     "frac": 0.4872222222222222,
      "bye": false,
-     "game": "MIN @ NE 2:00 - 2nd",
+     "game": "MIN @ NE 0:46 - 2nd",
      "note": "",
-     "proj": 27.89,
-     "remaining": 14.87
+     "proj": 27.9,
+     "remaining": 14.31
     },
     {
      "slot": "WR-TE",
@@ -125,13 +125,13 @@
      "matched": "Travis Kelce",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 18.84,
+     "proj_raw": 18.82,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 19.62,
-     "remaining": 19.62
+     "proj": 19.6,
+     "remaining": 19.6
     },
     {
      "slot": "WR-TE",
@@ -147,8 +147,8 @@
      "bye": false,
      "game": "TEN @ DET 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 19.99,
-     "remaining": 19.99
+     "proj": 20.0,
+     "remaining": 20.0
     },
     {
      "slot": "FLEX",
@@ -164,8 +164,8 @@
      "bye": false,
      "game": "IND @ PHI 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 16.97,
-     "remaining": 16.97
+     "proj": 16.98,
+     "remaining": 16.98
     },
     {
      "slot": "K",
@@ -207,9 +207,9 @@
    "name": "Easy Drake Oven",
    "cbs_proj": 172.29,
    "k": 1.029,
-   "live": 32.0,
-   "proj_final": 190.0,
-   "r": 0.9169423646177955,
+   "live": 34.0,
+   "proj_final": 191.3,
+   "r": 0.9129374891171861,
    "started": 2,
    "players": [
     {
@@ -221,13 +221,13 @@
      "matched": "Shedeur Sanders",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 17.96,
+     "proj_raw": 17.9,
      "frac": 0.0,
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 18.49,
-     "remaining": 18.49
+     "proj": 18.43,
+     "remaining": 18.43
     },
     {
      "slot": "RB",
@@ -258,13 +258,13 @@
       "rush_yd_tier": 1,
       "rush_att_tier": 1
      },
-     "proj_raw": 17.72,
-     "frac": 0.4666666666666667,
+     "proj_raw": 17.84,
+     "frac": 0.4872222222222222,
      "bye": false,
-     "game": "MIN @ NE 2:00 - 2nd",
+     "game": "MIN @ NE 0:46 - 2nd",
      "note": "",
-     "proj": 18.24,
-     "remaining": 9.73
+     "proj": 18.36,
+     "remaining": 9.41
     },
     {
      "slot": "WR-TE",
@@ -292,13 +292,13 @@
      "matched": "Drake London",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 24.66,
+     "proj_raw": 24.62,
      "frac": 0.0,
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 25.39,
-     "remaining": 25.39
+     "proj": 25.34,
+     "remaining": 25.34
     },
     {
      "slot": "WR-TE",
@@ -358,9 +358,9 @@
      "team": "NE",
      "pid": "NE",
      "matched": "Patriots",
-     "live": 30.0,
+     "live": 32.0,
      "parts": {
-      "sack": 0.0,
+      "sack": 2.0,
       "int": 4.0,
       "ff": 0.0,
       "def_td": 0.0,
@@ -369,22 +369,22 @@
       "ya": 13
      },
      "proj_raw": 12.06,
-     "frac": 0.4666666666666667,
+     "frac": 0.4872222222222222,
      "bye": false,
-     "game": "MIN @ NE 2:00 - 2nd",
+     "game": "MIN @ NE 0:46 - 2nd",
      "note": "",
-     "proj": 12.42,
-     "remaining": 6.62
+     "proj": 12.41,
+     "remaining": 6.36
     }
    ]
   },
   "Whole": {
    "name": "Whole lotta Love",
    "cbs_proj": 196.92,
-   "k": 1.111,
+   "k": 1.122,
    "live": 33.0,
-   "proj_final": 220.5,
-   "r": 0.9522165236378407,
+   "proj_final": 220.0,
+   "r": 0.9496267709338343,
    "started": 2,
    "players": [
     {
@@ -401,8 +401,8 @@
      "bye": false,
      "game": "BUF @ GB 12/13 - 8:20 PM EST",
      "note": "not started",
-     "proj": 24.31,
-     "remaining": 24.31
+     "proj": 24.56,
+     "remaining": 24.56
     },
     {
      "slot": "RB",
@@ -413,13 +413,13 @@
      "matched": "Zach Charbonnet",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 23.02,
+     "proj_raw": 22.98,
      "frac": 0.0,
      "bye": false,
      "game": "NYG @ SEA 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 25.58,
-     "remaining": 25.58
+     "proj": 25.79,
+     "remaining": 25.79
     },
     {
      "slot": "RB",
@@ -435,8 +435,8 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 19.45,
-     "remaining": 19.45
+     "proj": 19.64,
+     "remaining": 19.64
     },
     {
      "slot": "WR-TE",
@@ -447,13 +447,13 @@
      "matched": "Luther Burden III",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 19.72,
+     "proj_raw": 18.14,
      "frac": 0.0,
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 21.91,
-     "remaining": 21.91
+     "proj": 20.36,
+     "remaining": 20.36
     },
     {
      "slot": "WR-TE",
@@ -469,8 +469,8 @@
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 23.4,
-     "remaining": 23.4
+     "proj": 23.64,
+     "remaining": 23.64
     },
     {
      "slot": "WR-TE",
@@ -486,8 +486,8 @@
      "bye": false,
      "game": "BUF @ GB 12/13 - 8:20 PM EST",
      "note": "not started",
-     "proj": 28.07,
-     "remaining": 28.07
+     "proj": 28.35,
+     "remaining": 28.35
     },
     {
      "slot": "FLEX",
@@ -498,13 +498,13 @@
      "matched": "Jaxon Smith-Njigba",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 30.64,
+     "proj_raw": 30.5,
      "frac": 0.0,
      "bye": false,
      "game": "NYG @ SEA 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 34.05,
-     "remaining": 34.05
+     "proj": 34.23,
+     "remaining": 34.23
     },
     {
      "slot": "K",
@@ -541,19 +541,19 @@
       "ya": 25
      },
      "proj_raw": 18.14,
-     "frac": 0.4666666666666667,
+     "frac": 0.4872222222222222,
      "bye": false,
-     "game": "MIN @ NE 2:00 - 2nd",
+     "game": "MIN @ NE 0:46 - 2nd",
      "note": "",
-     "proj": 20.16,
-     "remaining": 10.75
+     "proj": 20.36,
+     "remaining": 10.44
     }
    ]
   },
   "EBris": {
    "name": "EBrisingUP",
    "cbs_proj": 183.61,
-   "k": 0.983,
+   "k": 0.974,
    "live": 0.0,
    "proj_final": 183.6,
    "r": 1.0,
@@ -573,8 +573,8 @@
      "bye": false,
      "game": "TEN @ DET 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 27.81,
-     "remaining": 27.81
+     "proj": 27.57,
+     "remaining": 27.57
     },
     {
      "slot": "RB",
@@ -585,13 +585,13 @@
      "matched": "D'Andre Swift",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 14.86,
+     "proj_raw": 16.62,
      "frac": 0.0,
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 14.6,
-     "remaining": 14.6
+     "proj": 16.19,
+     "remaining": 16.19
     },
     {
      "slot": "RB",
@@ -607,8 +607,8 @@
      "bye": false,
      "game": "IND @ PHI 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 21.03,
-     "remaining": 21.03
+     "proj": 20.84,
+     "remaining": 20.84
     },
     {
      "slot": "WR-TE",
@@ -624,8 +624,8 @@
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 20.62,
-     "remaining": 20.62
+     "proj": 20.44,
+     "remaining": 20.44
     },
     {
      "slot": "WR-TE",
@@ -636,13 +636,13 @@
      "matched": "Tetairoa McMillan",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 25.3,
+     "proj_raw": 25.18,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 24.86,
-     "remaining": 24.86
+     "proj": 24.53,
+     "remaining": 24.53
     },
     {
      "slot": "WR-TE",
@@ -658,8 +658,8 @@
      "bye": false,
      "game": "BUF @ GB 12/13 - 8:20 PM EST",
      "note": "not started",
-     "proj": 24.78,
-     "remaining": 24.78
+     "proj": 24.57,
+     "remaining": 24.57
     },
     {
      "slot": "FLEX",
@@ -675,8 +675,8 @@
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 13.8,
-     "remaining": 13.8
+     "proj": 13.68,
+     "remaining": 13.68
     },
     {
      "slot": "K",
@@ -692,8 +692,8 @@
      "bye": false,
      "game": "PIT @ JAX 12/14 - 8:15 PM EST",
      "note": "not started",
-     "proj": 15.29,
-     "remaining": 15.29
+     "proj": 15.16,
+     "remaining": 15.16
     },
     {
      "slot": "DST",
@@ -709,15 +709,15 @@
      "bye": false,
      "game": "NYG @ SEA 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 20.83,
-     "remaining": 20.83
+     "proj": 20.65,
+     "remaining": 20.65
     }
    ]
   },
   "Achane": {
    "name": "Achane Reaction",
    "cbs_proj": 160.31,
-   "k": 1.076,
+   "k": 1.077,
    "live": 0.0,
    "proj_final": 160.3,
    "r": 1.0,
@@ -732,13 +732,13 @@
      "matched": "Joe Burrow",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 28.18,
+     "proj_raw": 28.12,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 30.34,
-     "remaining": 30.34
+     "proj": 30.3,
+     "remaining": 30.3
     },
     {
      "slot": "RB",
@@ -771,8 +771,8 @@
      "bye": false,
      "game": "LAC @ LV 12/13 - 4:05 PM EST",
      "note": "not started",
-     "proj": 19.03,
-     "remaining": 19.03
+     "proj": 19.05,
+     "remaining": 19.05
     },
     {
      "slot": "WR-TE",
@@ -800,7 +800,7 @@
      "matched": "Rashee Rice",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 18.98,
+     "proj_raw": 18.96,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
@@ -822,8 +822,8 @@
      "bye": false,
      "game": "TEN @ DET 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 31.52,
-     "remaining": 31.52
+     "proj": 31.54,
+     "remaining": 31.54
     },
     {
      "slot": "FLEX",
@@ -834,13 +834,13 @@
      "matched": "Harold Fannin Jr.",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 13.56,
+     "proj_raw": 13.52,
      "frac": 0.0,
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 14.6,
-     "remaining": 14.6
+     "proj": 14.57,
+     "remaining": 14.57
     },
     {
      "slot": "K",
@@ -856,8 +856,8 @@
      "bye": false,
      "game": "IND @ PHI 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 15.93,
-     "remaining": 15.93
+     "proj": 15.94,
+     "remaining": 15.94
     },
     {
      "slot": "DST",
@@ -873,18 +873,18 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 19.42,
-     "remaining": 19.42
+     "proj": 19.44,
+     "remaining": 19.44
     }
    ]
   },
   "Franco": {
    "name": "Franco's Italian Army",
    "cbs_proj": 165.92,
-   "k": 1.006,
+   "k": 1.024,
    "live": 6.0,
-   "proj_final": 163.6,
-   "r": 0.9496745419479268,
+   "proj_final": 163.0,
+   "r": 0.9462994214079072,
    "started": 1,
    "players": [
     {
@@ -896,13 +896,13 @@
      "matched": "Bryce Young",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 24.92,
+     "proj_raw": 21.9,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 25.07,
-     "remaining": 25.07
+     "proj": 22.43,
+     "remaining": 22.43
     },
     {
      "slot": "RB",
@@ -918,8 +918,8 @@
      "bye": false,
      "game": "LAC @ LV 12/13 - 4:05 PM EST",
      "note": "not started",
-     "proj": 17.32,
-     "remaining": 17.32
+     "proj": 17.64,
+     "remaining": 17.64
     },
     {
      "slot": "RB",
@@ -935,8 +935,8 @@
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 20.56,
-     "remaining": 20.56
+     "proj": 20.94,
+     "remaining": 20.94
     },
     {
      "slot": "WR-TE",
@@ -950,13 +950,13 @@
       "rec": 4.0,
       "rec_yd_tier": 2
      },
-     "proj_raw": 17.8,
-     "frac": 0.4666666666666667,
+     "proj_raw": 17.86,
+     "frac": 0.4872222222222222,
      "bye": false,
-     "game": "MIN @ NE 2:00 - 2nd",
+     "game": "MIN @ NE 0:46 - 2nd",
      "note": "",
-     "proj": 17.9,
-     "remaining": 9.55
+     "proj": 18.29,
+     "remaining": 9.38
     },
     {
      "slot": "WR-TE",
@@ -972,8 +972,8 @@
      "bye": false,
      "game": "IND @ PHI 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 24.97,
-     "remaining": 24.97
+     "proj": 25.42,
+     "remaining": 25.42
     },
     {
      "slot": "WR-TE",
@@ -989,8 +989,8 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 15.25,
-     "remaining": 15.25
+     "proj": 15.53,
+     "remaining": 15.53
     },
     {
      "slot": "FLEX",
@@ -1006,8 +1006,8 @@
      "bye": false,
      "game": "IND @ PHI 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 14.38,
-     "remaining": 14.38
+     "proj": 14.65,
+     "remaining": 14.65
     },
     {
      "slot": "K",
@@ -1023,8 +1023,8 @@
      "bye": false,
      "game": "BUF @ GB 12/13 - 8:20 PM EST",
      "note": "not started",
-     "proj": 13.27,
-     "remaining": 13.27
+     "proj": 13.51,
+     "remaining": 13.51
     },
     {
      "slot": "DST",
@@ -1040,15 +1040,15 @@
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 17.2,
-     "remaining": 17.2
+     "proj": 17.51,
+     "remaining": 17.51
     }
    ]
   },
   "Twitchy": {
    "name": "Twitchy",
    "cbs_proj": 163.1,
-   "k": 1.064,
+   "k": 1.074,
    "live": 0.0,
    "proj_final": 163.1,
    "r": 1.0,
@@ -1068,8 +1068,8 @@
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 29.01,
-     "remaining": 29.01
+     "proj": 29.28,
+     "remaining": 29.28
     },
     {
      "slot": "RB",
@@ -1080,13 +1080,13 @@
      "matched": "Chase Brown",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 12.76,
+     "proj_raw": 12.74,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 13.58,
-     "remaining": 13.58
+     "proj": 13.68,
+     "remaining": 13.68
     },
     {
      "slot": "RB",
@@ -1102,8 +1102,8 @@
      "bye": false,
      "game": "PIT @ JAX 12/14 - 8:15 PM EST",
      "note": "not started",
-     "proj": 14.98,
-     "remaining": 14.98
+     "proj": 15.12,
+     "remaining": 15.12
     },
     {
      "slot": "WR-TE",
@@ -1119,8 +1119,8 @@
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 19.96,
-     "remaining": 19.96
+     "proj": 20.15,
+     "remaining": 20.15
     },
     {
      "slot": "WR-TE",
@@ -1131,13 +1131,13 @@
      "matched": "Rome Odunze",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 20.4,
+     "proj_raw": 19.0,
      "frac": 0.0,
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 21.71,
-     "remaining": 21.71
+     "proj": 20.41,
+     "remaining": 20.41
     },
     {
      "slot": "WR-TE",
@@ -1153,8 +1153,8 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 21.2,
-     "remaining": 21.2
+     "proj": 21.4,
+     "remaining": 21.4
     },
     {
      "slot": "FLEX",
@@ -1170,8 +1170,8 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 12.58,
-     "remaining": 12.58
+     "proj": 12.7,
+     "remaining": 12.7
     },
     {
      "slot": "K",
@@ -1187,8 +1187,8 @@
      "bye": false,
      "game": "LAC @ LV 12/13 - 4:05 PM EST",
      "note": "not started",
-     "proj": 14.05,
-     "remaining": 14.05
+     "proj": 14.18,
+     "remaining": 14.18
     },
     {
      "slot": "DST",
@@ -1204,8 +1204,8 @@
      "bye": false,
      "game": "IND @ PHI 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 16.03,
-     "remaining": 16.03
+     "proj": 16.18,
+     "remaining": 16.18
     }
    ]
   },
@@ -1261,13 +1261,13 @@
      "matched": "Kenneth Walker III",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 35.62,
+     "proj_raw": 35.68,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 33.61,
-     "remaining": 33.61
+     "proj": 33.67,
+     "remaining": 33.67
     },
     {
      "slot": "WR-TE",
@@ -1329,13 +1329,13 @@
      "matched": "Travis Etienne Jr.",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 12.9,
+     "proj_raw": 12.86,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 12.17,
-     "remaining": 12.17
+     "proj": 12.13,
+     "remaining": 12.13
     },
     {
      "slot": "K",
@@ -1376,7 +1376,7 @@
   "Cajun": {
    "name": "Cajun Coons",
    "cbs_proj": 160.42,
-   "k": 1.086,
+   "k": 1.072,
    "live": 0.0,
    "proj_final": 160.4,
    "r": 1.0,
@@ -1391,13 +1391,13 @@
      "matched": "Caleb Williams",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 28.44,
+     "proj_raw": 30.6,
      "frac": 0.0,
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 30.9,
-     "remaining": 30.9
+     "proj": 32.8,
+     "remaining": 32.8
     },
     {
      "slot": "RB",
@@ -1413,8 +1413,8 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 12.89,
-     "remaining": 12.89
+     "proj": 12.71,
+     "remaining": 12.71
     },
     {
      "slot": "RB",
@@ -1430,8 +1430,8 @@
      "bye": false,
      "game": "BUF @ GB 12/13 - 8:20 PM EST",
      "note": "not started",
-     "proj": 15.95,
-     "remaining": 15.95
+     "proj": 15.73,
+     "remaining": 15.73
     },
     {
      "slot": "WR-TE",
@@ -1447,8 +1447,8 @@
      "bye": false,
      "game": "TB @ BAL 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 16.88,
-     "remaining": 16.88
+     "proj": 16.66,
+     "remaining": 16.66
     },
     {
      "slot": "WR-TE",
@@ -1464,8 +1464,8 @@
      "bye": false,
      "game": "TEN @ DET 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 22.64,
-     "remaining": 22.64
+     "proj": 22.34,
+     "remaining": 22.34
     },
     {
      "slot": "WR-TE",
@@ -1476,13 +1476,13 @@
      "matched": "Jordyn Tyson",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 8.32,
+     "proj_raw": 8.18,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 9.04,
-     "remaining": 9.04
+     "proj": 8.77,
+     "remaining": 8.77
     },
     {
      "slot": "FLEX",
@@ -1498,8 +1498,8 @@
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 14.95,
-     "remaining": 14.95
+     "proj": 14.75,
+     "remaining": 14.75
     },
     {
      "slot": "K",
@@ -1515,8 +1515,8 @@
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 16.85,
-     "remaining": 16.85
+     "proj": 16.62,
+     "remaining": 16.62
     },
     {
      "slot": "DST",
@@ -1532,18 +1532,18 @@
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 20.32,
-     "remaining": 20.32
+     "proj": 20.04,
+     "remaining": 20.04
     }
    ]
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
    "cbs_proj": 157.39,
-   "k": 1.06,
+   "k": 1.046,
    "live": 0.0,
-   "proj_final": 153.0,
-   "r": 0.9723616494059344,
+   "proj_final": 152.9,
+   "r": 0.9714739517153748,
    "started": 1,
    "players": [
     {
@@ -1560,8 +1560,8 @@
      "bye": false,
      "game": "BUF @ GB 12/13 - 8:20 PM EST",
      "note": "not started",
-     "proj": 29.24,
-     "remaining": 29.24
+     "proj": 28.86,
+     "remaining": 28.86
     },
     {
      "slot": "RB",
@@ -1572,13 +1572,13 @@
      "matched": "Kyle Monangai",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 13.96,
+     "proj_raw": 15.92,
      "frac": 0.0,
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 14.8,
-     "remaining": 14.8
+     "proj": 16.66,
+     "remaining": 16.66
     },
     {
      "slot": "RB",
@@ -1589,13 +1589,13 @@
      "matched": "Bijan Robinson",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 28.78,
+     "proj_raw": 28.82,
      "frac": 0.0,
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 30.52,
-     "remaining": 30.52
+     "proj": 30.16,
+     "remaining": 30.16
     },
     {
      "slot": "WR-TE",
@@ -1606,13 +1606,13 @@
      "matched": "KC Concepcion Jr.",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 15.52,
+     "proj_raw": 15.48,
      "frac": 0.0,
      "bye": false,
      "game": "ATL @ CLE 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 16.46,
-     "remaining": 16.46
+     "proj": 16.2,
+     "remaining": 16.2
     },
     {
      "slot": "WR-TE",
@@ -1624,12 +1624,12 @@
      "live": 0,
      "parts": {},
      "proj_raw": 8.8,
-     "frac": 0.4666666666666667,
+     "frac": 0.4872222222222222,
      "bye": false,
-     "game": "MIN @ NE 2:00 - 2nd",
+     "game": "MIN @ NE 0:46 - 2nd",
      "note": "",
-     "proj": 9.33,
-     "remaining": 4.98
+     "proj": 9.21,
+     "remaining": 4.72
     },
     {
      "slot": "WR-TE",
@@ -1645,8 +1645,8 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 5.87,
-     "remaining": 5.87
+     "proj": 5.8,
+     "remaining": 5.8
     },
     {
      "slot": "FLEX",
@@ -1662,8 +1662,8 @@
      "bye": false,
      "game": "PIT @ JAX 12/14 - 8:15 PM EST",
      "note": "not started",
-     "proj": 9.25,
-     "remaining": 9.25
+     "proj": 9.13,
+     "remaining": 9.13
     },
     {
      "slot": "K",
@@ -1679,8 +1679,8 @@
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 13.61,
-     "remaining": 13.61
+     "proj": 13.44,
+     "remaining": 13.44
     },
     {
      "slot": "DST",
@@ -1696,15 +1696,15 @@
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 28.31,
-     "remaining": 28.31
+     "proj": 27.94,
+     "remaining": 27.94
     }
    ]
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
    "cbs_proj": 149.62,
-   "k": 0.977,
+   "k": 0.984,
    "live": 0.0,
    "proj_final": 149.6,
    "r": 1.0,
@@ -1724,8 +1724,8 @@
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 27.28,
-     "remaining": 27.28
+     "proj": 27.46,
+     "remaining": 27.46
     },
     {
      "slot": "RB",
@@ -1736,13 +1736,13 @@
      "matched": "Audric Estime",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 10.98,
+     "proj_raw": 11.0,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 10.73,
-     "remaining": 10.73
+     "proj": 10.82,
+     "remaining": 10.82
     },
     {
      "slot": "RB",
@@ -1758,8 +1758,8 @@
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 6.96,
-     "remaining": 6.96
+     "proj": 7.0,
+     "remaining": 7.0
     },
     {
      "slot": "WR-TE",
@@ -1775,8 +1775,8 @@
      "bye": false,
      "game": "TB @ BAL 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 24.29,
-     "remaining": 24.29
+     "proj": 24.45,
+     "remaining": 24.45
     },
     {
      "slot": "WR-TE",
@@ -1787,13 +1787,13 @@
      "matched": "Isaiah Likely",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 16.24,
+     "proj_raw": 16.08,
      "frac": 0.0,
      "bye": false,
      "game": "NYG @ SEA 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 15.87,
-     "remaining": 15.87
+     "proj": 15.82,
+     "remaining": 15.82
     },
     {
      "slot": "WR-TE",
@@ -1809,8 +1809,8 @@
      "bye": false,
      "game": "LAC @ LV 12/13 - 4:05 PM EST",
      "note": "not started",
-     "proj": 20.42,
-     "remaining": 20.42
+     "proj": 20.56,
+     "remaining": 20.56
     },
     {
      "slot": "FLEX",
@@ -1821,13 +1821,13 @@
      "matched": "Caleb Douglas",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 13.8,
+     "proj_raw": 12.92,
      "frac": 0.0,
      "bye": false,
      "game": "CHI @ MIA 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 13.48,
-     "remaining": 13.48
+     "proj": 12.71,
+     "remaining": 12.71
     },
     {
      "slot": "K",
@@ -1843,8 +1843,8 @@
      "bye": false,
      "game": "TB @ BAL 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 13.4,
-     "remaining": 13.4
+     "proj": 13.49,
+     "remaining": 13.49
     },
     {
      "slot": "DST",
@@ -1860,8 +1860,8 @@
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 17.2,
-     "remaining": 17.2
+     "proj": 17.31,
+     "remaining": 17.31
     }
    ]
   },
@@ -1870,8 +1870,8 @@
    "cbs_proj": 161.11,
    "k": 0.961,
    "live": 0.0,
-   "proj_final": 154.3,
-   "r": 0.9576660459342023,
+   "proj_final": 154.0,
+   "r": 0.9558038485412786,
    "started": 1,
    "players": [
     {
@@ -1888,8 +1888,8 @@
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 28.89,
-     "remaining": 28.89
+     "proj": 28.92,
+     "remaining": 28.92
     },
     {
      "slot": "RB",
@@ -1905,8 +1905,8 @@
      "bye": false,
      "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 10.89,
-     "remaining": 10.89
+     "proj": 10.9,
+     "remaining": 10.9
     },
     {
      "slot": "RB",
@@ -1922,8 +1922,8 @@
      "bye": false,
      "game": "HOU @ WSH 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 14.06,
-     "remaining": 14.06
+     "proj": 14.07,
+     "remaining": 14.07
     },
     {
      "slot": "WR-TE",
@@ -1934,7 +1934,7 @@
      "matched": "Ja'Marr Chase",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 25.82,
+     "proj_raw": 25.8,
      "frac": 0.0,
      "bye": false,
      "game": "KC @ CIN 12/13 - 1:00 PM EST",
@@ -1956,8 +1956,8 @@
      "bye": false,
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
-     "proj": 19.35,
-     "remaining": 19.35
+     "proj": 19.36,
+     "remaining": 19.36
     },
     {
      "slot": "WR-TE",
@@ -1968,13 +1968,13 @@
      "matched": "Chris Olave",
      "live": 0.0,
      "parts": {},
-     "proj_raw": 19.46,
+     "proj_raw": 19.34,
      "frac": 0.0,
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 18.69,
-     "remaining": 18.69
+     "proj": 18.59,
+     "remaining": 18.59
     },
     {
      "slot": "FLEX",
@@ -1990,8 +1990,8 @@
      "bye": false,
      "game": "PIT @ JAX 12/14 - 8:15 PM EST",
      "note": "not started",
-     "proj": 13.08,
-     "remaining": 13.08
+     "proj": 13.09,
+     "remaining": 13.09
     },
     {
      "slot": "K",
@@ -2003,12 +2003,12 @@
      "live": 0,
      "parts": {},
      "proj_raw": 15.21,
-     "frac": 0.4666666666666667,
+     "frac": 0.4872222222222222,
      "bye": false,
-     "game": "MIN @ NE 2:00 - 2nd",
+     "game": "MIN @ NE 0:46 - 2nd",
      "note": "",
-     "proj": 14.61,
-     "remaining": 7.79
+     "proj": 14.62,
+     "remaining": 7.5
     },
     {
      "slot": "DST",
@@ -2024,8 +2024,8 @@
      "bye": false,
      "game": "NO @ CAR 12/13 - 1:00 PM EST",
      "note": "not started",
-     "proj": 16.73,
-     "remaining": 16.73
+     "proj": 16.75,
+     "remaining": 16.75
     }
    ]
   }
@@ -2037,22 +2037,22 @@
    "Whole": 1.0,
    "Easy": 1.0,
    "EBris": 1.0,
-   "Calmer": 0.83215,
-   "Coolers": 0.62935,
-   "Achane": 0.15745,
-   "Bijan": 0.0125,
-   "Kayvon": 0.9389,
-   "Camp": 0.18745,
+   "Calmer": 0.8356,
+   "Coolers": 0.62585,
+   "Achane": 0.15705,
+   "Bijan": 0.01265,
+   "Kayvon": 0.93925,
+   "Camp": 0.18725,
    "Twitchy": 0.0,
    "Franco": 0.0,
-   "Cajun": 0.2422
+   "Cajun": 0.24235
   },
   "probRec": {
    "Whole": 1.0,
    "Easy": 1.0,
    "EBris": 1.0,
-   "Calmer": 0.7863,
-   "Coolers": 0.21305,
+   "Calmer": 0.79095,
+   "Coolers": 0.2084,
    "Achane": 0.00065,
    "Bijan": 0.0,
    "Kayvon": 0.0,
@@ -2065,15 +2065,15 @@
    "Whole": 0.0,
    "Easy": 0.0,
    "EBris": 0.0,
-   "Calmer": 0.04585,
-   "Coolers": 0.4163,
-   "Achane": 0.1568,
-   "Bijan": 0.0125,
-   "Kayvon": 0.9389,
-   "Camp": 0.18745,
+   "Calmer": 0.04465,
+   "Coolers": 0.41745,
+   "Achane": 0.1564,
+   "Bijan": 0.01265,
+   "Kayvon": 0.93925,
+   "Camp": 0.18725,
    "Twitchy": 0.0,
    "Franco": 0.0,
-   "Cajun": 0.2422
+   "Cajun": 0.24235
   },
   "seeds": {
    "Whole": [
@@ -2088,38 +2088,38 @@
    "Easy": [
     0.0,
     0.0001,
-    0.72885,
-    0.26605,
-    0.005,
+    0.736,
+    0.2594,
+    0.0045,
     0.0,
     0.0
    ],
    "EBris": [
     0.0,
     0.0,
-    0.2693,
-    0.69255,
-    0.03815,
+    0.2623,
+    0.70015,
+    0.03755,
     0.0,
     0.0
    ],
    "Calmer": [
     0.0,
     0.0,
-    0.00175,
-    0.0414,
-    0.74315,
+    0.0016,
+    0.04045,
+    0.7489,
     0.0,
-    0.04585
+    0.04465
    ],
    "Coolers": [
     0.0,
     0.0,
     0.0,
     0.0,
-    0.21305,
-    0.22195,
-    0.19435
+    0.2084,
+    0.22045,
+    0.197
    ],
    "Achane": [
     0.0,
@@ -2128,7 +2128,7 @@
     0.0,
     0.00065,
     0.022,
-    0.1348
+    0.1344
    ],
    "Bijan": [
     0.0,
@@ -2137,7 +2137,7 @@
     0.0,
     0.0,
     0.0,
-    0.0125
+    0.01265
    ],
    "Kayvon": [
     0.0,
@@ -2145,8 +2145,8 @@
     0.0,
     0.0,
     0.0,
-    0.70395,
-    0.23495
+    0.7049,
+    0.23435
    ],
    "Camp": [
     0.0,
@@ -2154,8 +2154,8 @@
     0.0,
     0.0,
     0.0,
-    0.0139,
-    0.17355
+    0.0141,
+    0.17315
    ],
    "Twitchy": [
     0.0,
@@ -2181,390 +2181,390 @@
     0.0,
     0.0,
     0.0,
-    0.0382,
-    0.204
+    0.03855,
+    0.2038
    ]
   },
   "win": {
-   "Whole": 0.773,
-   "Easy": 0.55985,
-   "EBris": 0.227,
-   "Calmer": 0.50685,
-   "Coolers": 0.44015,
-   "Achane": 0.53635,
-   "Bijan": 0.41105,
-   "Kayvon": 0.49315,
+   "Whole": 0.7694,
+   "Easy": 0.57235,
+   "EBris": 0.2306,
+   "Calmer": 0.50455,
+   "Coolers": 0.42765,
+   "Achane": 0.5409,
+   "Bijan": 0.4095,
+   "Kayvon": 0.49545,
    "Camp": 0.62775,
    "Twitchy": 0.37225,
-   "Franco": 0.46365,
-   "Cajun": 0.58895
+   "Franco": 0.4591,
+   "Cajun": 0.5905
   },
-  "coolers_in_if_win": 0.9471770987163467,
-  "coolers_in_if_lose": 0.37947664553005267,
+  "coolers_in_if_win": 0.9494914065240266,
+  "coolers_in_if_lose": 0.3840307504149559,
   "cond_matchup": {
    "Easy vs Coolers": {
     "Whole": {
      "if_Easy": [
-      11197,
+      11447,
       0.0
      ],
      "if_Coolers": [
-      8803,
+      8553,
       0.0
      ]
     },
     "Easy": {
      "if_Easy": [
-      11197,
+      11447,
       0.0
      ],
      "if_Coolers": [
-      8803,
-      0.011359763716914687
+      8553,
+      0.01052262364082778
      ]
     },
     "EBris": {
      "if_Easy": [
-      11197,
-      0.040278646065910514
+      11447,
+      0.03939896916222591
      ],
      "if_Coolers": [
-      8803,
-      0.03544246279677383
+      8553,
+      0.035075412136092596
      ]
     },
     "Calmer": {
      "if_Easy": [
-      11197,
-      0.9586496382959722
+      11447,
+      0.9595527212370053
      ],
      "if_Coolers": [
-      8803,
-      0.5732136771555152
+      8553,
+      0.5713784636969484
      ]
     },
     "Coolers": {
      "if_Easy": [
-      11197,
-      0.37947664553005267
+      11447,
+      0.3840307504149559
      ],
      "if_Coolers": [
-      8803,
-      0.9471770987163467
+      8553,
+      0.9494914065240266
      ]
     },
     "Achane": {
      "if_Easy": [
-      11197,
-      0.17754755738144146
+      11447,
+      0.17620337206254913
      ],
      "if_Coolers": [
-      8803,
-      0.13188685675337952
+      8553,
+      0.1314158774698936
      ]
     },
     "Bijan": {
      "if_Easy": [
-      11197,
-      0.014110922568545146
+      11447,
+      0.013977461343583472
      ],
      "if_Coolers": [
-      8803,
-      0.010450982619561512
+      8553,
+      0.010873377762188706
      ]
     },
     "Kayvon": {
      "if_Easy": [
-      11197,
-      0.9598999732071091
+      11447,
+      0.9599895169039923
      ],
      "if_Coolers": [
-      8803,
-      0.9121890264682495
+      8553,
+      0.911493043376593
      ]
     },
     "Camp": {
      "if_Easy": [
-      11197,
-      0.2077342145217469
+      11447,
+      0.2064296322180484
      ],
      "if_Coolers": [
-      8803,
-      0.161649437691696
+      8553,
+      0.16158073190693323
      ]
     },
     "Twitchy": {
      "if_Easy": [
-      11197,
+      11447,
       0.0
      ],
      "if_Coolers": [
-      8803,
+      8553,
       0.0
      ]
     },
     "Franco": {
      "if_Easy": [
-      11197,
+      11447,
       0.0
      ],
      "if_Coolers": [
-      8803,
+      8553,
       0.0
      ]
     },
     "Cajun": {
      "if_Easy": [
-      11197,
-      0.2623024024292221
+      11447,
+      0.26041757665763954
      ],
      "if_Coolers": [
-      8803,
-      0.2166306940815631
+      8553,
+      0.21816906348649598
      ]
     }
    },
    "Whole vs EBris": {
     "Whole": {
      "if_Whole": [
-      15460,
+      15388,
       0.0
      ],
      "if_EBris": [
-      4540,
+      4612,
       0.0
      ]
     },
     "Easy": {
      "if_Whole": [
-      15460,
-      0.004592496765847348
+      15388,
+      0.004094099298154406
      ],
      "if_EBris": [
-      4540,
-      0.006387665198237885
+      4612,
+      0.005854293148308759
      ]
     },
     "EBris": {
      "if_Whole": [
-      15460,
-      0.049353169469598966
+      15388,
+      0.04880426306212633
      ],
      "if_EBris": [
-      4540,
+      4612,
       0.0
      ]
     },
     "Calmer": {
      "if_Whole": [
-      15460,
-      0.7798188874514878
+      15388,
+      0.7844424226670133
      ],
      "if_EBris": [
-      4540,
-      0.8202643171806168
+      4612,
+      0.823937554206418
      ]
     },
     "Coolers": {
      "if_Whole": [
-      15460,
-      0.6274256144890039
+      15388,
+      0.6238627501949571
      ],
      "if_EBris": [
-      4540,
-      0.6359030837004406
+      4612,
+      0.6324804856895057
      ]
     },
     "Achane": {
      "if_Whole": [
-      15460,
-      0.15834411384217334
+      15388,
+      0.15720041590850012
      ],
      "if_EBris": [
-      4540,
-      0.15440528634361234
+      4612,
+      0.15654813529921943
      ]
     },
     "Bijan": {
      "if_Whole": [
-      15460,
-      0.01241914618369987
+      15388,
+      0.012672212113335066
      ],
      "if_EBris": [
-      4540,
-      0.01277533039647577
+      4612,
+      0.012575888985255855
      ]
     },
     "Kayvon": {
      "if_Whole": [
-      15460,
-      0.9367399741267788
+      15388,
+      0.9374187678710684
      ],
      "if_EBris": [
-      4540,
-      0.9462555066079296
+      4612,
+      0.9453599306157849
      ]
     },
     "Camp": {
      "if_Whole": [
-      15460,
-      0.18829236739974126
+      15388,
+      0.18806862490252144
      ],
      "if_EBris": [
-      4540,
-      0.18458149779735683
+      4612,
+      0.18451864700780574
      ]
     },
     "Twitchy": {
      "if_Whole": [
-      15460,
+      15388,
       0.0
      ],
      "if_EBris": [
-      4540,
+      4612,
       0.0
      ]
     },
     "Franco": {
      "if_Whole": [
-      15460,
+      15388,
       0.0
      ],
      "if_EBris": [
-      4540,
+      4612,
       0.0
      ]
     },
     "Cajun": {
      "if_Whole": [
-      15460,
-      0.24301423027166882
+      15388,
+      0.2434364439823239
      ],
      "if_EBris": [
-      4540,
-      0.2394273127753304
+      4612,
+      0.23872506504770163
      ]
     }
    },
    "Achane vs Franco": {
     "Whole": {
      "if_Achane": [
-      10727,
+      10818,
       0.0
      ],
      "if_Franco": [
-      9273,
+      9182,
       0.0
      ]
     },
     "Easy": {
      "if_Achane": [
-      10727,
-      0.004661135452596252
+      10818,
+      0.004252172305416898
      ],
      "if_Franco": [
-      9273,
-      0.0053919982745605525
+      9182,
+      0.004791984317142235
      ]
     },
     "EBris": {
      "if_Achane": [
-      10727,
-      0.03812808800223735
+      10818,
+      0.03725272693658717
      ],
      "if_Franco": [
-      9273,
-      0.03817534778388871
+      9182,
+      0.03790023959921586
      ]
     },
     "Calmer": {
      "if_Achane": [
-      10727,
-      0.782324974363755
+      10818,
+      0.7866518765021261
      ],
      "if_Franco": [
-      9273,
-      0.7967216650490672
+      9182,
+      0.8016771945109998
      ]
     },
     "Coolers": {
      "if_Achane": [
-      10727,
-      0.6037102638202666
+      10818,
+      0.6007579959327047
      ],
      "if_Franco": [
-      9273,
-      0.6590100291167906
+      9182,
+      0.6554127641036811
      ]
     },
     "Achane": {
      "if_Achane": [
-      10727,
-      0.26214225785401324
+      10818,
+      0.2612312811980033
      ],
      "if_Franco": [
-      9273,
-      0.03634206837053812
+      9182,
+      0.03430625136135918
      ]
     },
     "Bijan": {
      "if_Achane": [
-      10727,
-      0.008762934650880955
+      10818,
+      0.00878166019596968
      ],
      "if_Franco": [
-      9273,
-      0.016823034616628922
+      9182,
+      0.017207580047919842
      ]
     },
     "Kayvon": {
      "if_Achane": [
-      10727,
-      0.9251421646313042
+      10818,
+      0.925402107598447
      ],
      "if_Franco": [
-      9273,
-      0.9548150544591826
+      9182,
+      0.9555652363319538
      ]
     },
     "Camp": {
      "if_Achane": [
-      10727,
-      0.15997016873310338
+      10818,
+      0.1601959696801627
      ],
      "if_Franco": [
-      9273,
-      0.21923864984363206
+      9182,
+      0.21912437377477673
      ]
     },
     "Twitchy": {
      "if_Achane": [
-      10727,
+      10818,
       0.0
      ],
      "if_Franco": [
-      9273,
+      9182,
       0.0
      ]
     },
     "Franco": {
      "if_Achane": [
-      10727,
+      10818,
       0.0
      ],
      "if_Franco": [
-      9273,
+      9182,
       0.0
      ]
     },
     "Cajun": {
      "if_Achane": [
-      10727,
-      0.21515801249184302
+      10818,
+      0.21547420965058237
      ],
      "if_Franco": [
-      9273,
-      0.2734821524857112
+      9182,
+      0.2740143759529514
      ]
     }
    },
@@ -2582,57 +2582,57 @@
     "Easy": {
      "if_Twitchy": [
       7445,
-      0.003760913364674278
+      0.0036265950302216254
      ],
      "if_Camp": [
       12555,
-      0.005734767025089606
+      0.005017921146953405
      ]
     },
     "EBris": {
      "if_Twitchy": [
       7445,
-      0.037743451981195435
+      0.03734049697783747
      ],
      "if_Camp": [
       12555,
-      0.038391079251294306
+      0.0376742333731581
      ]
     },
     "Calmer": {
      "if_Twitchy": [
       7445,
-      0.803089321692411
+      0.8077904633982539
      ],
      "if_Camp": [
       12555,
-      0.7806451612903226
+      0.7851055356431701
      ]
     },
     "Coolers": {
      "if_Twitchy": [
       7445,
-      0.6562793821356615
+      0.6515782404298187
      ],
      "if_Camp": [
       12555,
-      0.6133811230585424
+      0.6105933890880128
      ]
     },
     "Achane": {
      "if_Twitchy": [
       7445,
-      0.20268636668905304
+      0.20214909335124245
      ],
      "if_Camp": [
       12555,
-      0.1306252489048188
+      0.13030665073675826
      ]
     },
     "Bijan": {
      "if_Twitchy": [
       7445,
-      0.01987911349899261
+      0.02028206850235057
      ],
      "if_Camp": [
       12555,
@@ -2642,21 +2642,21 @@
     "Kayvon": {
      "if_Twitchy": [
       7445,
-      0.9461383478844863
+      0.9466756212222969
      ],
      "if_Camp": [
       12555,
-      0.9346077260055755
+      0.9348466746316209
      ]
     },
     "Camp": {
      "if_Twitchy": [
       7445,
-      0.03317662860980524
+      0.03290799194089993
      ],
      "if_Camp": [
       12555,
-      0.2789326961369972
+      0.27877339705296694
      ]
     },
     "Twitchy": {
@@ -2682,7 +2682,7 @@
     "Cajun": {
      "if_Twitchy": [
       7445,
-      0.29724647414372063
+      0.2976494291470786
      ],
      "if_Camp": [
       12555,
@@ -2693,244 +2693,244 @@
    "Cajun vs Bijan": {
     "Whole": {
      "if_Cajun": [
-      11779,
+      11810,
       0.0
      ],
      "if_Bijan": [
-      8221,
+      8190,
       0.0
      ]
     },
     "Easy": {
      "if_Cajun": [
-      11779,
-      0.0051787078699380255
+      11810,
+      0.004741744284504657
      ],
      "if_Bijan": [
-      8221,
-      0.004743948424765844
+      8190,
+      0.004151404151404151
      ]
     },
     "EBris": {
      "if_Cajun": [
-      11779,
-      0.03752440784446897
+      11810,
+      0.03683319220999153
      ],
      "if_Bijan": [
-      8221,
-      0.03904634472691887
+      8190,
+      0.038583638583638585
      ]
     },
     "Calmer": {
      "if_Cajun": [
-      11779,
-      0.776127005688089
+      11810,
+      0.78077900084674
      ],
      "if_Bijan": [
-      8221,
-      0.8074443498357864
+      8190,
+      0.811965811965812
      ]
     },
     "Coolers": {
      "if_Cajun": [
-      11779,
-      0.5997113507088887
+      11810,
+      0.5958509737510584
      ],
      "if_Bijan": [
-      8221,
-      0.6718160807687629
+      8190,
+      0.6691086691086691
      ]
     },
     "Achane": {
      "if_Cajun": [
-      11779,
-      0.13413702351642753
+      11810,
+      0.13386960203217613
      ],
      "if_Bijan": [
-      8221,
-      0.19085269431942586
+      8190,
+      0.19047619047619047
      ]
     },
     "Bijan": {
      "if_Cajun": [
-      11779,
+      11810,
       0.0
      ],
      "if_Bijan": [
-      8221,
-      0.030409925799781048
+      8190,
+      0.030891330891330893
      ]
     },
     "Kayvon": {
      "if_Cajun": [
-      11779,
-      0.9196875795907972
+      11810,
+      0.9200677392040644
      ],
      "if_Bijan": [
-      8221,
-      0.9664274419170418
+      8190,
+      0.9669108669108669
      ]
     },
     "Camp": {
      "if_Cajun": [
-      11779,
-      0.1551065455471602
+      11810,
+      0.1554614733276884
      ],
      "if_Bijan": [
-      8221,
-      0.2337915095487167
+      8190,
+      0.2330891330891331
      ]
     },
     "Twitchy": {
      "if_Cajun": [
-      11779,
+      11810,
       0.0
      ],
      "if_Bijan": [
-      8221,
+      8190,
       0.0
      ]
     },
     "Franco": {
      "if_Cajun": [
-      11779,
+      11810,
       0.0
      ],
      "if_Bijan": [
-      8221,
+      8190,
       0.0
      ]
     },
     "Cajun": {
      "if_Cajun": [
-      11779,
-      0.3725273792342304
+      11810,
+      0.3723962743437765
      ],
      "if_Bijan": [
-      8221,
-      0.05546770465880063
+      8190,
+      0.05482295482295482
      ]
     }
    },
    "Kayvon vs Calmer": {
     "Whole": {
      "if_Kayvon": [
-      9863,
+      9909,
       0.0
      ],
      "if_Calmer": [
-      10137,
+      10091,
       0.0
      ]
     },
     "Easy": {
      "if_Kayvon": [
-      9863,
+      9909,
       0.0
      ],
      "if_Calmer": [
-      10137,
-      0.009864851533984413
+      10091,
+      0.008918838569021901
      ]
     },
     "EBris": {
      "if_Kayvon": [
-      9863,
+      9909,
       0.0
      ],
      "if_Calmer": [
-      10137,
-      0.07526881720430108
+      10091,
+      0.07442275294817163
      ]
     },
     "Calmer": {
      "if_Kayvon": [
-      9863,
-      0.659637027273649
+      9909,
+      0.6681804420224039
      ],
      "if_Calmer": [
-      10137,
-      0.9148663312617145
+      10091,
+      0.9166584084828064
      ]
     },
     "Coolers": {
      "if_Kayvon": [
-      9863,
-      0.638142552975768
+      9909,
+      0.6331617721263498
      ],
      "if_Calmer": [
-      10137,
-      0.6207951070336392
+      10091,
+      0.6186701020711525
      ]
     },
     "Achane": {
      "if_Kayvon": [
-      9863,
-      0.17824191422488087
+      9909,
+      0.1773135533353517
      ],
      "if_Calmer": [
-      10137,
-      0.1372200848377232
+      10091,
+      0.13715191755029235
      ]
     },
     "Bijan": {
      "if_Kayvon": [
-      9863,
-      0.018047247287843456
+      9909,
+      0.01796346755474821
      ],
      "if_Calmer": [
-      10137,
-      0.007102693104468778
+      10091,
+      0.007432365474184917
      ]
     },
     "Kayvon": {
      "if_Kayvon": [
-      9863,
-      0.9969583291087905
+      9909,
+      0.9966696942173782
      ],
      "if_Calmer": [
-      10137,
-      0.8824109697149057
+      10091,
+      0.8828659201268457
      ]
     },
     "Camp": {
      "if_Kayvon": [
-      9863,
-      0.22812531684071782
+      9909,
+      0.2266626299323847
      ],
      "if_Calmer": [
-      10137,
-      0.14787412449442636
+      10091,
+      0.14854821127737589
      ]
     },
     "Twitchy": {
      "if_Kayvon": [
-      9863,
+      9909,
       0.0
      ],
      "if_Calmer": [
-      10137,
+      10091,
       0.0
      ]
     },
     "Franco": {
      "if_Kayvon": [
-      9863,
+      9909,
       0.0
      ],
      "if_Calmer": [
-      10137,
+      10091,
       0.0
      ]
     },
     "Cajun": {
      "if_Kayvon": [
-      9863,
-      0.2808476122883504
+      9909,
+      0.2800484408113836
      ],
      "if_Calmer": [
-      10137,
-      0.20459702081483674
+      10091,
+      0.20533148350014865
      ]
     }
    }
@@ -2940,28 +2940,28 @@
    "Easy": 1.0,
    "EBris": 1.0,
    "Calmer": 1.0,
-   "Coolers": 0.9471770987163467,
-   "Achane": 0.26214225785401324,
-   "Bijan": 0.030409925799781048,
-   "Kayvon": 0.9969583291087905,
-   "Camp": 0.2789326961369972,
+   "Coolers": 0.9494914065240266,
+   "Achane": 0.2612312811980033,
+   "Bijan": 0.030891330891330893,
+   "Kayvon": 0.9966696942173782,
+   "Camp": 0.27877339705296694,
    "Twitchy": 0.0,
    "Franco": 0.0,
-   "Cajun": 0.3725273792342304
+   "Cajun": 0.3723962743437765
   },
   "in_if_lose": {
    "Whole": 1.0,
    "Easy": 1.0,
    "EBris": 1.0,
-   "Calmer": 0.659637027273649,
-   "Coolers": 0.37947664553005267,
-   "Achane": 0.03634206837053812,
+   "Calmer": 0.6681804420224039,
+   "Coolers": 0.3840307504149559,
+   "Achane": 0.03430625136135918,
    "Bijan": 0.0,
-   "Kayvon": 0.8824109697149057,
-   "Camp": 0.03317662860980524,
+   "Kayvon": 0.8828659201268457,
+   "Camp": 0.03290799194089993,
    "Twitchy": 0.0,
    "Franco": 0.0,
-   "Cajun": 0.05546770465880063
+   "Cajun": 0.05482295482295482
   }
  },
  "odds_B": {
@@ -2971,12 +2971,12 @@
    "Whole": 1.0,
    "Easy": 1.0,
    "EBris": 1.0,
-   "Calmer": 0.9255,
-   "Coolers": 0.6174,
-   "Achane": 0.1268,
-   "Bijan": 0.0111,
-   "Kayvon": 0.9369,
-   "Camp": 0.1631,
+   "Calmer": 0.9281,
+   "Coolers": 0.61415,
+   "Achane": 0.12685,
+   "Bijan": 0.0112,
+   "Kayvon": 0.9372,
+   "Camp": 0.1633,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.2192
@@ -2985,8 +2985,8 @@
    "Whole": 1.0,
    "Easy": 1.0,
    "EBris": 1.0,
-   "Calmer": 0.897,
-   "Coolers": 0.103,
+   "Calmer": 0.90065,
+   "Coolers": 0.09935,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 0.0,
@@ -2999,12 +2999,12 @@
    "Whole": 0.0,
    "Easy": 0.0,
    "EBris": 0.0,
-   "Calmer": 0.0285,
-   "Coolers": 0.5144,
-   "Achane": 0.1268,
-   "Bijan": 0.0111,
-   "Kayvon": 0.9369,
-   "Camp": 0.1631,
+   "Calmer": 0.02745,
+   "Coolers": 0.5148,
+   "Achane": 0.12685,
+   "Bijan": 0.0112,
+   "Kayvon": 0.9372,
+   "Camp": 0.1633,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.2192
@@ -3022,8 +3022,8 @@
    "Easy": [
     0.0,
     0.0,
-    0.4344,
-    0.5656,
+    0.44215,
+    0.55785,
     0.0,
     0.0,
     0.0
@@ -3031,8 +3031,8 @@
    "EBris": [
     0.0,
     0.0,
-    0.5656,
-    0.41185,
+    0.55785,
+    0.4196,
     0.02255,
     0.0,
     0.0
@@ -3042,18 +3042,18 @@
     0.0,
     0.0,
     0.02255,
-    0.87445,
+    0.8781,
     0.0,
-    0.0285
+    0.02745
    ],
    "Coolers": [
     0.0,
     0.0,
     0.0,
     0.0,
-    0.103,
-    0.25205,
-    0.26235
+    0.09935,
+    0.25075,
+    0.26405
    ],
    "Achane": [
     0.0,
@@ -3061,8 +3061,8 @@
     0.0,
     0.0,
     0.0,
-    0.0215,
-    0.1053
+    0.02145,
+    0.1054
    ],
    "Bijan": [
     0.0,
@@ -3071,7 +3071,7 @@
     0.0,
     0.0,
     0.0,
-    0.0111
+    0.0112
    ],
    "Kayvon": [
     0.0,
@@ -3079,8 +3079,8 @@
     0.0,
     0.0,
     0.0,
-    0.67525,
-    0.26165
+    0.676,
+    0.2612
    ],
    "Camp": [
     0.0,
@@ -3088,7 +3088,7 @@
     0.0,
     0.0,
     0.0,
-    0.01385,
+    0.01405,
     0.14925
    ],
    "Twitchy": [
@@ -3115,390 +3115,390 @@
     0.0,
     0.0,
     0.0,
-    0.03735,
-    0.18185
+    0.03775,
+    0.18145
    ]
   },
   "win": {
-   "Whole": 0.773,
-   "Easy": 0.55985,
-   "EBris": 0.227,
-   "Calmer": 0.50685,
-   "Coolers": 0.44015,
-   "Achane": 0.53635,
-   "Bijan": 0.41105,
-   "Kayvon": 0.49315,
+   "Whole": 0.7694,
+   "Easy": 0.57235,
+   "EBris": 0.2306,
+   "Calmer": 0.50455,
+   "Coolers": 0.42765,
+   "Achane": 0.5409,
+   "Bijan": 0.4095,
+   "Kayvon": 0.49545,
    "Camp": 0.62775,
    "Twitchy": 0.37225,
-   "Franco": 0.46365,
-   "Cajun": 0.58895
+   "Franco": 0.4591,
+   "Cajun": 0.5905
   },
-  "coolers_in_if_win": 0.9207088492559354,
-  "coolers_in_if_lose": 0.37894078771099404,
+  "coolers_in_if_win": 0.9228340933005963,
+  "coolers_in_if_lose": 0.3835065956145715,
   "cond_matchup": {
    "Easy vs Coolers": {
     "Whole": {
      "if_Easy": [
-      11197,
+      11447,
       0.0
      ],
      "if_Coolers": [
-      8803,
+      8553,
       0.0
      ]
     },
     "Easy": {
      "if_Easy": [
-      11197,
+      11447,
       0.0
      ],
      "if_Coolers": [
-      8803,
+      8553,
       0.0
      ]
     },
     "EBris": {
      "if_Easy": [
-      11197,
-      0.040278646065910514
+      11447,
+      0.03939896916222591
      ],
      "if_Coolers": [
-      8803,
+      8553,
       0.0
      ]
     },
     "Calmer": {
      "if_Easy": [
-      11197,
-      0.9597213539340895
+      11447,
+      0.960601030837774
      ],
      "if_Coolers": [
-      8803,
-      0.8307395206179712
+      8553,
+      0.8318718578276628
      ]
     },
     "Coolers": {
      "if_Easy": [
-      11197,
-      0.37894078771099404
+      11447,
+      0.3835065956145715
      ],
      "if_Coolers": [
-      8803,
-      0.9207088492559354
+      8553,
+      0.9228340933005963
      ]
     },
     "Achane": {
      "if_Easy": [
-      11197,
-      0.17745824774493169
+      11447,
+      0.17611601292915174
      ],
      "if_Coolers": [
-      8803,
-      0.06236510280586164
+      8553,
+      0.06091429907634748
      ]
     },
     "Bijan": {
      "if_Easy": [
-      11197,
-      0.014110922568545146
+      11447,
+      0.013977461343583472
      ],
      "if_Coolers": [
-      8803,
-      0.007270248778825401
+      8553,
+      0.007482754589033087
      ]
     },
     "Kayvon": {
      "if_Easy": [
-      11197,
-      0.9598999732071091
+      11447,
+      0.9599895169039923
      ],
      "if_Coolers": [
-      8803,
-      0.9076451209814835
+      8553,
+      0.9066994037179937
      ]
     },
     "Camp": {
      "if_Easy": [
-      11197,
-      0.20746628561221755
+      11447,
+      0.2061675548178562
      ],
      "if_Coolers": [
-      8803,
-      0.10666818130182892
+      8553,
+      0.10592774465099965
      ]
     },
     "Twitchy": {
      "if_Easy": [
-      11197,
+      11447,
       0.0
      ],
      "if_Coolers": [
-      8803,
+      8553,
       0.0
      ]
     },
     "Franco": {
      "if_Easy": [
-      11197,
+      11447,
       0.0
      ],
      "if_Coolers": [
-      8803,
+      8553,
       0.0
      ]
     },
     "Cajun": {
      "if_Easy": [
-      11197,
-      0.26212378315620255
+      11447,
+      0.26024285839084477
      ],
      "if_Coolers": [
-      8803,
-      0.16460297625809384
+      8553,
+      0.164269846837367
      ]
     }
    },
    "Whole vs EBris": {
     "Whole": {
      "if_Whole": [
-      15460,
+      15388,
       0.0
      ],
      "if_EBris": [
-      4540,
+      4612,
       0.0
      ]
     },
     "Easy": {
      "if_Whole": [
-      15460,
+      15388,
       0.0
      ],
      "if_EBris": [
-      4540,
+      4612,
       0.0
      ]
     },
     "EBris": {
      "if_Whole": [
-      15460,
-      0.029172056921086674
+      15388,
+      0.029308552118533924
      ],
      "if_EBris": [
-      4540,
+      4612,
       0.0
      ]
     },
     "Calmer": {
      "if_Whole": [
-      15460,
-      0.8974773609314359
+      15388,
+      0.9001169742656615
      ],
      "if_EBris": [
-      4540,
-      0.9215859030837005
+      4612,
+      0.9236773633998265
      ]
     },
     "Coolers": {
      "if_Whole": [
-      15460,
-      0.6153945666235446
+      15388,
+      0.6121653236288017
      ],
      "if_EBris": [
-      4540,
-      0.6242290748898679
+      4612,
+      0.6207718993928881
      ]
     },
     "Achane": {
      "if_Whole": [
-      15460,
-      0.127490297542044
+      15388,
+      0.12678710683649597
      ],
      "if_EBris": [
-      4540,
-      0.12444933920704845
+      4612,
+      0.12705984388551606
      ]
     },
     "Bijan": {
      "if_Whole": [
-      15460,
-      0.01093143596377749
+      15388,
+      0.011177540940992981
      ],
      "if_EBris": [
-      4540,
-      0.011674008810572687
+      4612,
+      0.011274934952298352
      ]
     },
     "Kayvon": {
      "if_Whole": [
-      15460,
-      0.9350582147477361
+      15388,
+      0.9355341824798544
      ],
      "if_EBris": [
-      4540,
-      0.9431718061674009
+      4612,
+      0.94275802254987
      ]
     },
     "Camp": {
      "if_Whole": [
-      15460,
-      0.16397153945666235
+      15388,
+      0.16415388614504808
      ],
      "if_EBris": [
-      4540,
-      0.16013215859030838
+      4612,
+      0.16045099739809193
      ]
     },
     "Twitchy": {
      "if_Whole": [
-      15460,
+      15388,
       0.0
      ],
      "if_EBris": [
-      4540,
+      4612,
       0.0
      ]
     },
     "Franco": {
      "if_Whole": [
-      15460,
+      15388,
       0.0
      ],
      "if_EBris": [
-      4540,
+      4612,
       0.0
      ]
     },
     "Cajun": {
      "if_Whole": [
-      15460,
-      0.2205045278137128
+      15388,
+      0.2207564335846114
      ],
      "if_EBris": [
-      4540,
-      0.21475770925110133
+      4612,
+      0.2140069384215091
      ]
     }
    },
    "Achane vs Franco": {
     "Whole": {
      "if_Achane": [
-      10727,
+      10818,
       0.0
      ],
      "if_Franco": [
-      9273,
+      9182,
       0.0
      ]
     },
     "Easy": {
      "if_Achane": [
-      10727,
+      10818,
       0.0
      ],
      "if_Franco": [
-      9273,
+      9182,
       0.0
      ]
     },
     "EBris": {
      "if_Achane": [
-      10727,
-      0.02144122308194276
+      10818,
+      0.021630615640599003
      ],
      "if_Franco": [
-      9273,
-      0.02383263237355764
+      9182,
+      0.02363319538226966
      ]
     },
     "Calmer": {
      "if_Achane": [
-      10727,
-      0.9785587769180573
+      10818,
+      0.978369384359401
      ],
      "if_Franco": [
-      9273,
-      0.8154858190445379
+      9182,
+      0.8197560444347637
      ]
     },
     "Coolers": {
      "if_Achane": [
-      10727,
-      0.5793791367577141
+      10818,
+      0.577093732667776
      ],
      "if_Franco": [
-      9273,
-      0.6613825083575974
+      9182,
+      0.6578087562622522
      ]
     },
     "Achane": {
      "if_Achane": [
-      10727,
-      0.20527640533233896
+      10818,
+      0.2057681641708264
      ],
      "if_Franco": [
-      9273,
-      0.036018548474064487
+      9182,
+      0.03387061642343716
      ]
     },
     "Bijan": {
      "if_Achane": [
-      10727,
-      0.006152698797427053
+      10818,
+      0.006100942872989462
      ],
      "if_Franco": [
-      9273,
-      0.016823034616628922
+      9182,
+      0.017207580047919842
      ]
     },
     "Kayvon": {
      "if_Achane": [
-      10727,
-      0.9214132562692272
+      10818,
+      0.9216121279349233
      ],
      "if_Franco": [
-      9273,
-      0.9548150544591826
+      9182,
+      0.9555652363319538
      ]
     },
     "Camp": {
      "if_Achane": [
-      10727,
-      0.11485037755197167
+      10818,
+      0.11619523017193566
      ],
      "if_Franco": [
-      9273,
-      0.21891512994715842
+      9182,
+      0.2187976475713352
      ]
     },
     "Twitchy": {
      "if_Achane": [
-      10727,
+      10818,
       0.0
      ],
      "if_Franco": [
-      9273,
+      9182,
       0.0
      ]
     },
     "Franco": {
      "if_Achane": [
-      10727,
+      10818,
       0.0
      ],
      "if_Franco": [
-      9273,
+      9182,
       0.0
      ]
     },
     "Cajun": {
      "if_Achane": [
-      10727,
-      0.17292812529132096
+      10818,
+      0.17322980218154926
      ],
      "if_Franco": [
-      9273,
-      0.2727272727272727
+      9182,
+      0.2733609235460684
      ]
     }
    },
@@ -3526,71 +3526,71 @@
     "EBris": {
      "if_Twitchy": [
       7445,
-      0.022565480188045668
+      0.022699798522498323
      ],
      "if_Camp": [
       12555,
-      0.022540820390282757
+      0.022461170848267622
      ]
     },
     "Calmer": {
      "if_Twitchy": [
       7445,
-      0.9100067159167227
+      0.9118871725990598
      ],
      "if_Camp": [
       12555,
-      0.8987654320987655
+      0.9017921146953405
      ]
     },
     "Coolers": {
      "if_Twitchy": [
       7445,
-      0.645265278710544
+      0.641773002014775
      ],
      "if_Camp": [
       12555,
-      0.6008761449621665
+      0.5977698128235762
      ]
     },
     "Achane": {
      "if_Twitchy": [
       7445,
-      0.16198791134989926
+      0.16225654801880457
      ],
      "if_Camp": [
       12555,
-      0.10593389088012745
+      0.1058542413381123
      ]
     },
     "Bijan": {
      "if_Twitchy": [
       7445,
-      0.01773002014775017
+      0.018132975151108125
      ],
      "if_Camp": [
       12555,
-      0.007168458781362007
+      0.007088809239346874
      ]
     },
     "Kayvon": {
      "if_Twitchy": [
       7445,
-      0.9441235728676964
+      0.9445265278710544
      ],
      "if_Camp": [
       12555,
-      0.9326164874551971
+      0.9328554360812426
      ]
     },
     "Camp": {
      "if_Twitchy": [
       7445,
-      0.029012760241773003
+      0.02928139691067831
      ],
      "if_Camp": [
       12555,
-      0.2426125049780964
+      0.24277180406212664
      ]
     },
     "Twitchy": {
@@ -3616,255 +3616,255 @@
     "Cajun": {
      "if_Twitchy": [
       7445,
-      0.26930826057756885
+      0.2694425789120215
      ],
      "if_Camp": [
       12555,
-      0.18948626045400238
+      0.18940661091198727
      ]
     }
    },
    "Cajun vs Bijan": {
     "Whole": {
      "if_Cajun": [
-      11779,
+      11810,
       0.0
      ],
      "if_Bijan": [
-      8221,
+      8190,
       0.0
      ]
     },
     "Easy": {
      "if_Cajun": [
-      11779,
+      11810,
       0.0
      ],
      "if_Bijan": [
-      8221,
+      8190,
       0.0
      ]
     },
     "EBris": {
      "if_Cajun": [
-      11779,
-      0.021478903132693777
+      11810,
+      0.021591871295512276
      ],
      "if_Bijan": [
-      8221,
-      0.02408466123342659
+      8190,
+      0.023931623931623933
      ]
     },
     "Calmer": {
      "if_Cajun": [
-      11779,
-      0.8975295016554886
+      11810,
+      0.8998306519898391
      ],
      "if_Bijan": [
-      8221,
-      0.9107164578518429
+      8190,
+      0.9137973137973138
      ]
     },
     "Coolers": {
      "if_Cajun": [
-      11779,
-      0.584514814500382
+      11810,
+      0.5811176968670618
      ],
      "if_Bijan": [
-      8221,
-      0.6645176985768154
+      8190,
+      0.6617826617826618
      ]
     },
     "Achane": {
      "if_Cajun": [
-      11779,
-      0.10747941251379574
+      11810,
+      0.10812870448772227
      ],
      "if_Bijan": [
-      8221,
-      0.15448242306288773
+      8190,
+      0.15384615384615385
      ]
     },
     "Bijan": {
      "if_Cajun": [
-      11779,
+      11810,
       0.0
      ],
      "if_Bijan": [
-      8221,
-      0.02700401411020557
+      8190,
+      0.02735042735042735
      ]
     },
     "Kayvon": {
      "if_Cajun": [
-      11779,
-      0.9169708803803379
+      11810,
+      0.9172734970364098
      ],
      "if_Bijan": [
-      8221,
-      0.9654543242914487
+      8190,
+      0.9659340659340659
      ]
     },
     "Camp": {
      "if_Cajun": [
-      11779,
-      0.1345615077680618
+      11810,
+      0.13513971210838271
      ],
      "if_Bijan": [
-      8221,
-      0.20398978226493128
+      8190,
+      0.2039072039072039
      ]
     },
     "Twitchy": {
      "if_Cajun": [
-      11779,
+      11810,
       0.0
      ],
      "if_Bijan": [
-      8221,
+      8190,
       0.0
      ]
     },
     "Franco": {
      "if_Cajun": [
-      11779,
+      11810,
       0.0
      ],
      "if_Bijan": [
-      8221,
+      8190,
       0.0
      ]
     },
     "Cajun": {
      "if_Cajun": [
-      11779,
-      0.3374649800492402
+      11810,
+      0.33691786621507197
      ],
      "if_Bijan": [
-      8221,
-      0.0497506386084418
+      8190,
+      0.04945054945054945
      ]
     }
    },
    "Kayvon vs Calmer": {
     "Whole": {
      "if_Kayvon": [
-      9863,
+      9909,
       0.0
      ],
      "if_Calmer": [
-      10137,
+      10091,
       0.0
      ]
     },
     "Easy": {
      "if_Kayvon": [
-      9863,
+      9909,
       0.0
      ],
      "if_Calmer": [
-      10137,
+      10091,
       0.0
      ]
     },
     "EBris": {
      "if_Kayvon": [
-      9863,
+      9909,
       0.0
      ],
      "if_Calmer": [
-      10137,
-      0.0444904804182697
+      10091,
+      0.044693291051431966
      ]
     },
     "Calmer": {
      "if_Kayvon": [
-      9863,
-      0.8489303457365913
+      9909,
+      0.8548794025633263
      ],
      "if_Calmer": [
-      10137,
-      0.9555095195817302
+      10091,
+      0.9553067089485681
      ]
     },
     "Coolers": {
      "if_Kayvon": [
-      9863,
-      0.6139105748757985
+      9909,
+      0.6095468765768494
      ],
      "if_Calmer": [
-      10137,
-      0.6207951070336392
+      10091,
+      0.6186701020711525
      ]
     },
     "Achane": {
      "if_Kayvon": [
-      9863,
-      0.11609043901449863
+      9909,
+      0.11635886567766676
      ],
      "if_Calmer": [
-      10137,
-      0.1372200848377232
+      10091,
+      0.13715191755029235
      ]
     },
     "Bijan": {
      "if_Kayvon": [
-      9863,
-      0.015208354456047856
+      9909,
+      0.015036835200322939
      ],
      "if_Calmer": [
-      10137,
-      0.007102693104468778
+      10091,
+      0.007432365474184917
      ]
     },
     "Kayvon": {
      "if_Kayvon": [
-      9863,
-      0.992902767920511
+      9909,
+      0.9925320415783631
      ],
      "if_Calmer": [
-      10137,
-      0.8824109697149057
+      10091,
+      0.8828659201268457
      ]
     },
     "Camp": {
      "if_Kayvon": [
-      9863,
-      0.1787488593734158
+      9909,
+      0.17832273690584316
      ],
      "if_Calmer": [
-      10137,
-      0.14787412449442636
+      10091,
+      0.14854821127737589
      ]
     },
     "Twitchy": {
      "if_Kayvon": [
-      9863,
+      9909,
       0.0
      ],
      "if_Calmer": [
-      10137,
+      10091,
       0.0
      ]
     },
     "Franco": {
      "if_Kayvon": [
-      9863,
+      9909,
       0.0
      ],
      "if_Calmer": [
-      10137,
+      10091,
       0.0
      ]
     },
     "Cajun": {
      "if_Kayvon": [
-      9863,
-      0.23420865862313697
+      9909,
+      0.23332324149762843
      ],
      "if_Calmer": [
-      10137,
-      0.20459702081483674
+      10091,
+      0.20533148350014865
      ]
     }
    }
@@ -3874,28 +3874,28 @@
    "Easy": 1.0,
    "EBris": 1.0,
    "Calmer": 1.0,
-   "Coolers": 0.9207088492559354,
-   "Achane": 0.20527640533233896,
-   "Bijan": 0.02700401411020557,
-   "Kayvon": 0.992902767920511,
-   "Camp": 0.2426125049780964,
+   "Coolers": 0.9228340933005963,
+   "Achane": 0.2057681641708264,
+   "Bijan": 0.02735042735042735,
+   "Kayvon": 0.9925320415783631,
+   "Camp": 0.24277180406212664,
    "Twitchy": 0.0,
    "Franco": 0.0,
-   "Cajun": 0.3374649800492402
+   "Cajun": 0.33691786621507197
   },
   "in_if_lose": {
    "Whole": 1.0,
    "Easy": 1.0,
    "EBris": 1.0,
-   "Calmer": 0.8489303457365913,
-   "Coolers": 0.37894078771099404,
-   "Achane": 0.036018548474064487,
+   "Calmer": 0.8548794025633263,
+   "Coolers": 0.3835065956145715,
+   "Achane": 0.03387061642343716,
    "Bijan": 0.0,
-   "Kayvon": 0.8824109697149057,
-   "Camp": 0.029012760241773003,
+   "Kayvon": 0.8828659201268457,
+   "Camp": 0.02928139691067831,
    "Twitchy": 0.0,
    "Franco": 0.0,
-   "Cajun": 0.0497506386084418
+   "Cajun": 0.04945054945054945
   }
  },
  "record": {
@@ -3949,21 +3949,21 @@
   ]
  },
  "sim_mean": {
-  "Coolers": 187.3,
-  "Easy": 195.4,
-  "Whole": 222.0,
+  "Coolers": 186.7,
+  "Easy": 196.7,
+  "Whole": 221.4,
   "EBris": 185.7,
   "Achane": 164.2,
-  "Franco": 159.9,
+  "Franco": 159.4,
   "Twitchy": 160.4,
   "Camp": 173.5,
   "Cajun": 165.6,
-  "Bijan": 156.7,
+  "Bijan": 156.5,
   "Kayvon": 160.2,
-  "Calmer": 161.3
+  "Calmer": 161.0
  },
  "unmatched": [],
- "runtime_s": 2.0,
+ "runtime_s": 2.1,
  "race": {
   "rows": [
    {
@@ -3979,15 +3979,15 @@
     "ap_proj": 2,
     "ap_total": 75.5,
     "live": 0.0,
-    "proj_final": 154.3,
+    "proj_final": 154.0,
     "left": 9,
     "started": true,
-    "p4": 0.74315,
-    "p56": 0.04585,
-    "pin": 0.83215,
-    "p4_B": 0.87445,
-    "p56_B": 0.0285,
-    "pin_B": 0.9255
+    "p4": 0.7489,
+    "p56": 0.04465,
+    "pin": 0.8356,
+    "p4_B": 0.8781,
+    "p56_B": 0.02745,
+    "pin_B": 0.9281
    },
    {
     "team": "Coolers",
@@ -4002,15 +4002,15 @@
     "ap_proj": 9,
     "ap_total": 81.5,
     "live": 12.0,
-    "proj_final": 188.1,
+    "proj_final": 187.5,
     "left": 9,
     "started": true,
-    "p4": 0.21305,
-    "p56": 0.4163,
-    "pin": 0.62935,
-    "p4_B": 0.103,
-    "p56_B": 0.5144,
-    "pin_B": 0.6174
+    "p4": 0.2084,
+    "p56": 0.41745,
+    "pin": 0.62585,
+    "p4_B": 0.09935,
+    "p56_B": 0.5147999999999999,
+    "pin_B": 0.61415
    },
    {
     "team": "Kayvon",
@@ -4029,11 +4029,11 @@
     "left": 9,
     "started": false,
     "p4": 0.0,
-    "p56": 0.9389,
-    "pin": 0.9389,
+    "p56": 0.9392499999999999,
+    "pin": 0.93925,
     "p4_B": 0.0,
-    "p56_B": 0.9369000000000001,
-    "pin_B": 0.9369
+    "p56_B": 0.9372,
+    "pin_B": 0.9372
    },
    {
     "team": "Camp",
@@ -4052,11 +4052,11 @@
     "left": 9,
     "started": false,
     "p4": 0.0,
-    "p56": 0.18745,
-    "pin": 0.18745,
+    "p56": 0.18725,
+    "pin": 0.18725,
     "p4_B": 0.0,
-    "p56_B": 0.1631,
-    "pin_B": 0.1631
+    "p56_B": 0.1633,
+    "pin_B": 0.1633
    },
    {
     "team": "Cajun",
@@ -4075,8 +4075,8 @@
     "left": 9,
     "started": false,
     "p4": 0.0,
-    "p56": 0.24219999999999997,
-    "pin": 0.2422,
+    "p56": 0.24235,
+    "pin": 0.24235,
     "p4_B": 0.0,
     "p56_B": 0.2192,
     "pin_B": 0.2192
@@ -4098,11 +4098,11 @@
     "left": 9,
     "started": false,
     "p4": 0.00065,
-    "p56": 0.1568,
-    "pin": 0.15745,
+    "p56": 0.15639999999999998,
+    "pin": 0.15705,
     "p4_B": 0.0,
-    "p56_B": 0.1268,
-    "pin_B": 0.1268
+    "p56_B": 0.12685,
+    "pin_B": 0.12685
    },
    {
     "team": "Bijan",
@@ -4117,15 +4117,15 @@
     "ap_proj": 1,
     "ap_total": 68.5,
     "live": 0.0,
-    "proj_final": 153.0,
+    "proj_final": 152.9,
     "left": 9,
     "started": true,
     "p4": 0.0,
-    "p56": 0.0125,
-    "pin": 0.0125,
+    "p56": 0.01265,
+    "pin": 0.01265,
     "p4_B": 0.0,
-    "p56_B": 0.0111,
-    "pin_B": 0.0111
+    "p56_B": 0.0112,
+    "pin_B": 0.0112
    }
   ],
   "locked": [
@@ -4136,8 +4136,7 @@
   "alive4": [
    "Calmer",
    "Coolers",
-   "EBris",
-   "Easy"
+   "EBris"
   ],
   "holders": {
    "4": [
@@ -4168,90 +4167,90 @@
     "team": "Coolers",
     "better": "Coolers",
     "worse": "Easy",
-    "hi": 0.9471770987163467,
-    "lo": 0.37947664553005267,
-    "swing": 0.567700453186294
+    "hi": 0.9494914065240266,
+    "lo": 0.3840307504149559,
+    "swing": 0.5654606561090707
    },
    {
     "matchup": "Easy vs Coolers",
     "team": "Calmer",
     "better": "Easy",
     "worse": "Coolers",
-    "hi": 0.9586496382959722,
-    "lo": 0.5732136771555152,
-    "swing": 0.385435961140457
+    "hi": 0.9595527212370053,
+    "lo": 0.5713784636969484,
+    "swing": 0.38817425754005686
    },
    {
     "matchup": "Cajun vs Bijan",
     "team": "Cajun",
     "better": "Cajun",
     "worse": "Bijan",
-    "hi": 0.3725273792342304,
-    "lo": 0.05546770465880063,
-    "swing": 0.3170596745754298
+    "hi": 0.3723962743437765,
+    "lo": 0.05482295482295482,
+    "swing": 0.3175733195208217
    },
    {
     "matchup": "Kayvon vs Calmer",
     "team": "Calmer",
     "better": "Calmer",
     "worse": "Kayvon",
-    "hi": 0.9148663312617145,
-    "lo": 0.659637027273649,
-    "swing": 0.2552293039880654
+    "hi": 0.9166584084828064,
+    "lo": 0.6681804420224039,
+    "swing": 0.24847796646040254
    },
    {
     "matchup": "Twitchy vs Camp",
     "team": "Camp",
     "better": "Camp",
     "worse": "Twitchy",
-    "hi": 0.2789326961369972,
-    "lo": 0.03317662860980524,
-    "swing": 0.24575606752719198
+    "hi": 0.27877339705296694,
+    "lo": 0.03290799194089993,
+    "swing": 0.245865405112067
    },
    {
     "matchup": "Achane vs Franco",
     "team": "Achane",
     "better": "Achane",
     "worse": "Franco",
-    "hi": 0.26214225785401324,
-    "lo": 0.03634206837053812,
-    "swing": 0.22580018948347513
+    "hi": 0.2612312811980033,
+    "lo": 0.03430625136135918,
+    "swing": 0.22692502983664414
    },
    {
     "matchup": "Kayvon vs Calmer",
     "team": "Kayvon",
     "better": "Kayvon",
     "worse": "Calmer",
-    "hi": 0.9969583291087905,
-    "lo": 0.8824109697149057,
-    "swing": 0.11454735939388472
+    "hi": 0.9966696942173782,
+    "lo": 0.8828659201268457,
+    "swing": 0.11380377409053244
    },
    {
     "matchup": "Twitchy vs Camp",
     "team": "Cajun",
     "better": "Twitchy",
     "worse": "Camp",
-    "hi": 0.29724647414372063,
+    "hi": 0.2976494291470786,
     "lo": 0.20955794504181602,
-    "swing": 0.08768852910190461
+    "swing": 0.08809148410526257
    },
    {
     "matchup": "Kayvon vs Calmer",
     "team": "Camp",
     "better": "Kayvon",
     "worse": "Calmer",
-    "hi": 0.22812531684071782,
-    "lo": 0.14787412449442636,
-    "swing": 0.08025119234629147
+    "hi": 0.2266626299323847,
+    "lo": 0.14854821127737589,
+    "swing": 0.07811441865500882
    },
    {
     "matchup": "Cajun vs Bijan",
     "team": "Camp",
     "better": "Bijan",
     "worse": "Cajun",
-    "hi": 0.2337915095487167,
-    "lo": 0.1551065455471602,
-    "swing": 0.0786849640015565
+    "hi": 0.2330891330891331,
+    "lo": 0.1554614733276884,
+    "swing": 0.0776276597614447
    }
   ]
  }
