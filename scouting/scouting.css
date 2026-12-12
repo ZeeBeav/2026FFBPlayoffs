@@ -17,3 +17,11 @@
 .sbars div.live{background:repeating-linear-gradient(45deg,var(--blue) 0 4px,#4d8fbf 4px 8px)}
 .xl{display:flex;gap:3px;font-size:9.5px;color:var(--mute);margin-top:2px}
 .xl span{flex:1 1 0;min-width:6px;text-align:center;overflow:hidden}
+
+.tpm td{text-align:center;font-weight:800;min-width:34px}
+.tpm td.zero{color:#3b5478;font-weight:400}
+.tpm td.hit{color:#4fd1a5;background:rgba(79,209,165,.08)}
+.tbars{display:flex;gap:3px;align-items:flex-end;height:120px}
+.tbars .tb{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:10px;color:var(--mute)}
+.tbars .tb i{display:block;width:100%;background:var(--blue);border-radius:3px 3px 0 0}
+.tbars .tb b{font-size:10px;color:var(--text)}

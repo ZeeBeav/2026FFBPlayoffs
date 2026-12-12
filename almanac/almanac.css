@@ -23,3 +23,11 @@
 .fin div.live{border-style:dashed}
 .sel-lbl{font-size:12.5px;font-weight:700;color:var(--mute)}
 .tag.warn{background:rgba(255,200,61,.12);color:var(--amber);border:1px solid rgba(255,200,61,.45)}
+
+.sumline.s2{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+@media (min-width:700px){.sumline.s5{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}}
+.rcpt .rc-txt{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;background:#071226;border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin:6px 0 10px;color:var(--text)}
+.rc-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.rc-row .btn{min-height:44px}
+.rc-ok{font-weight:800;color:#4fd1a5}
+b.pos{color:#4fd1a5}b.neg{color:#ff7a85}

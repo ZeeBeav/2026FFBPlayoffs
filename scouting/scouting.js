@@ -92,6 +92,62 @@
     series.forEach(function (se) { s += '<polyline fill="none" stroke="' + se.c + '" stroke-width="2" points="' + se.pts.map(function (p) { return x(p[0]) + ',' + yy(p[1]); }).join(' ') + '"/>'; });
     return s + '</svg><div class="lg">' + series.map(function (se) { return '<span><b style="color:' + se.c + '">\u25cf</b> ' + se.n + '</span>'; }).join('') + '</div>';
   }
+
+  /* ---------- wave 2: lineups, trades & draft legends ---------- */
+  function tabW2(host) {
+    var sub = 'ss', box = document.createElement('div'), W = D.w2;
+    host.appendChild(UI.pills([{ id: 'ss', label: 'Start/sit efficiency (2026)', icon: 'helmet' }, { id: 'trade', label: 'Trade partners', icon: 'swap' }, { id: 'halls', label: 'Draft hall of fame & shame', icon: 'star' }], sub, function (id) { sub = id; draw(); }, 'Lineup, trade and draft views'));
+    host.appendChild(box);
+    function row(id, cells) { return '<tr class="row' + (me(O[id].label) ? ' me' : '') + '" data-id="' + id + '" tabindex="0">' + cells + '</tr>'; }
+    function lst(items, fn) { return '<ol class="lst">' + items.map(function (x, i) { return '<li><span class="rk">' + (i + 1) + '</span>' + fn(x, i) + '</li>'; }).join('') + '</ol>'; }
+    function ssDrawer(id) {
+      var r = W.startsit.rows.filter(function (x) { return x.owner === id; })[0]; if (!r) return;
+      var wv = r.worst, h = '<div class="lead">' + kv('star', 'Lineup efficiency', r.eff.toFixed(1) + '%', UI.f0(r.act) + ' real of ' + UI.f0(r.opt) + ' best possible') + kv('down', 'Points left on the bench', UI.f0(r.left), 'Best possible minus real, Weeks 1\u201313') + kv('flag', 'Games swung by start/sit calls', String(r.swung.length), 'Losses the best lineup would have won') + '</div>';
+      if (wv) h += '<h3 style="margin-top:12px">' + ic('hourglass') + 'Worst single-week start/sit call</h3><p>Week ' + wv.week + ': scored ' + UI.f0(wv.act) + ', best possible ' + UI.f0(wv.opt) + ' (' + UI.f0(wv.gap) + ' left on the bench).</p>' +
+        '<div class="grid2"><div class="card"><h4>Sat on the bench</h4>' + lst(wv.sat, function (p) { return '<span>' + esc(p.player) + '</span><span class="big">' + UI.f0(p.pts) + '</span>'; }) + '</div><div class="card"><h4>Started instead</h4>' + lst(wv.started, function (p) { return '<span>' + esc(p.player) + '</span><span class="big">' + UI.f0(p.pts) + '</span>'; }) + '</div></div>';
+      h += '<h3 style="margin-top:12px">' + ic('flag') + 'Games swung (opponent keeps the real score)</h3>' + (r.swung.length ? UI.table([{ l: 'Week', n: 1 }, { l: 'Opponent' }, { l: 'Real score', n: 1 }, { l: 'Best possible', n: 1 }, { l: 'Opponent scored', n: 1 }], r.swung.map(function (g) { return '<tr><td class="n">' + g.week + '</td><td>' + fl(g.opp) + '</td><td class="n">' + UI.f0(g.act) + (g.was === 'T' ? ' (tie)' : '') + '</td><td class="n">' + UI.f0(g.opt) + '</td><td class="n">' + UI.f0(g.opp_pts) + '</td></tr>'; }).join('')) : '<p class="mute">None: no loss would have flipped with the best lineup.</p>');
+      UI.open(fl(id) + ' <small class="mute">2026 start/sit, Weeks 1\u201313</small>', h + UI.note(W.startsit.note));
+    }
+    function draw() {
+      var h = '';
+      if (sub === 'ss') {
+        var S = W.startsit, best = S.rows[0], worst = S.rows[S.rows.length - 1];
+        var mostLeft = S.rows.slice().sort(function (a, b) { return b.left - a.left; })[0], mostSw = S.rows.slice().sort(function (a, b) { return b.swung.length - a.swung.length; })[0];
+        h = '<div class="lead">' + kv('star', 'Best lineup setter (2026)', fl(best.owner), best.eff.toFixed(1) + '% of best possible') + kv('down', 'Most points left on the bench', fl(mostLeft.owner), UI.f0(mostLeft.left) + ' pts, Weeks 1\u201313') + kv('flag', 'Most games swung by start/sit calls', fl(mostSw.owner), mostSw.swung.length + ' losses the best lineup would have won') + kv('hourglass', 'Lowest lineup efficiency', fl(worst.owner), worst.eff.toFixed(1) + '%') + '</div>' +
+          '<div class="card" style="margin-top:10px"><h3>' + ic('helmet') + '2026 start/sit efficiency: real lineup vs best possible lineup, Weeks 1\u201313</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Lineup efficiency', n: 1 }, { l: 'Real points', n: 1 }, { l: 'Best possible', n: 1 }, { l: 'Points left on bench', n: 1 }, { l: 'Games swung', n: 1 }, { l: 'Worst week', n: 1 }], S.rows.map(function (r) {
+            return row(r.owner, '<td>' + fl(r.owner) + '</td><td class="n"><b>' + r.eff.toFixed(1) + '%</b></td><td class="n">' + UI.f0(r.act) + '</td><td class="n">' + UI.f0(r.opt) + '</td><td class="n">' + UI.f0(r.left) + '</td><td class="n">' + r.swung.length + '</td><td class="n">' + (r.worst ? 'Wk ' + r.worst.week + ' \u2212' + UI.f0(r.worst.gap) : '\u2014') + '</td>');
+          }).join('')) + UI.note(S.note + ' Tap a franchise for its worst call and every swung game.') + '</div>';
+      } else if (sub === 'trade') {
+        var T = W.trades, ids = Object.keys(T.per).sort(function (a, b) { return T.per[b] - T.per[a] || O[a].label.localeCompare(O[b].label); });
+        var pc = {}; T.pairs.forEach(function (p) { pc[p[0] + '|' + p[1]] = p[2]; pc[p[1] + '|' + p[0]] = p[2]; });
+        var never = OL.filter(function (o) { return !T.per[o.id]; });
+        var ys = Object.keys(T.by_season).map(Number).sort(function (a, b) { return T.by_season[b] - T.by_season[a] || b - a; });
+        var mx = T.by_season[ys[0]];
+        var top = T.pairs.filter(function (p) { return p[2] === T.pairs[0][2]; });
+        h = '<div class="lead">' + kv('swap', 'Total trades, 2007\u20132026', String(T.total), T.rows + ' trade rows in the logs, one trade per timestamp') + kv('users', 'Most frequent trade partners', top.map(function (p) { return wl(p[0], nm(p[0])) + ' &amp; ' + wl(p[1], nm(p[1])); }).join('; '), top[0][2] + ' trades together') + kv('cal', 'Busiest trade season', ys.filter(function (y) { return T.by_season[y] === mx; }).join(', '), mx + ' trades') + kv('hourglass', 'Never made a trade', never.length ? never.map(function (o) { return esc(o.label); }).join(', ') : 'Everyone has traded', never.length + ' of ' + OL.length + ' franchises') + '</div>' +
+          '<div class="card" style="margin-top:10px"><h3>' + ic('swap') + 'Trade partner matrix: number of trades between each pair, 2007\u20132026</h3><div class="tw"><table class="mx tpm" aria-label="Trades between each pair of franchises"><tr><th></th>' + ids.map(function (i) { return '<th title="' + esc(O[i].label) + '">' + esc(O[i].label.replace(/[^A-Za-z]/g, '').slice(0, 6)) + '</th>'; }).join('') + '<th>Total</th></tr>' +
+          ids.map(function (a) { return '<tr><th title="' + esc(O[a].label) + '">' + esc(O[a].label.replace(/[^A-Za-z]/g, '').slice(0, 6)) + '</th>' + ids.map(function (b) { var n = pc[a + '|' + b] || 0; return a === b ? '<td class="diag"></td>' : '<td class="' + (n ? 'hit' : 'zero') + '">' + (n || '\u00b7') + '</td>'; }).join('') + '<td><b>' + T.per[a] + '</b></td></tr>'; }).join('') + '</table></div>' + UI.note('Only franchises with at least one trade are shown in the grid. ' + T.note) + '</div>' +
+          '<div class="grid2" style="margin-top:10px"><div class="card"><h3>' + ic('cal') + 'Trades by season</h3><div class="tbars">' + Object.keys(T.by_season).map(Number).sort().map(function (y) { var n = T.by_season[y]; return '<div class="tb" title="' + y + ': ' + n + ' trades"><i style="height:' + Math.max(2, Math.round(100 * n / mx)) + '%"></i><span>' + String(y).slice(2) + '</span><b>' + n + '</b></div>'; }).join('') + '</div></div>' +
+          '<div class="card"><h3>' + ic('list') + 'Every trade on record</h3>' + lst(T.list.slice().reverse(), function (t) { return '<span>' + t.teams.map(function (f) { return wl(f, nm(f, t.season)); }).join(' \u21c4 ') + '<span class="sm">' + t.season + (t.week ? ' Wk ' + t.week : '') + ' \u00b7 ' + t.players + ' player' + (t.players === 1 ? '' : 's') + ' moved</span></span>'; }) + '</div></div>';
+      } else {
+        var H = W.halls;
+        var pick = function (p) { return '<span>' + esc(p.player) + '<span class="sm">' + nm(p.owner, p.season) + ' \u00b7 ' + p.season + ' \u00b7 Rd ' + p.round + ', #' + p.overall + ' overall</span></span>'; };
+        var p26 = function (p) { return '<span>' + esc(p.player) + ' <span class="mini">' + esc(p.pos) + '</span><span class="sm">' + nm(p.owner, 2026) + ' \u00b7 Rd ' + p.round + ', #' + p.overall + ' overall</span></span><span class="big">' + UI.f0(p.pts) + '</span>'; };
+        h = '<h3>' + ic('down') + 'Hall of Shame: the most egregious reaches</h3><div class="grid2">' +
+          [['qb', 'Earliest quarterbacks ever drafted'], ['te', 'Earliest tight ends ever drafted'], ['k', 'Earliest kickers ever drafted'], ['dst', 'Earliest defenses (D/ST) ever drafted']].map(function (x) { return '<div class="card"><h3>' + ic('draft') + x[1] + '</h3>' + lst(H[x[0]], pick) + '</div>'; }).join('') +
+          '</div><div class="card" style="margin-top:10px"><h3>' + ic('hourglass') + '2026 busts: Round 1\u20133 picks with the fewest 2026 points</h3>' + lst(H.busts, p26) + UI.note(H.note_pts) + '</div>' +
+          '<h3 style="margin-top:14px">' + ic('trophy') + 'Hall of Fame: late-round steals and draft habits</h3><div class="card"><h3>' + ic('star') + '2026 late-round steals: Round 8+ picks with the most 2026 points</h3>' + lst(H.steals, p26) + UI.note(H.note_pts) + '</div>' +
+          '<div class="card" style="margin-top:10px"><h3>' + ic('users') + 'All-time draft capital: where each franchise spends rounds 1\u20133</h3>' + UI.table([{ l: 'Franchise' }, { l: 'RB share', n: 1 }, { l: 'WR share', n: 1 }, { l: 'TE share', n: 1 }, { l: 'QB share', n: 1 }, { l: 'Avg round of first QB', n: 1 }, { l: 'Drafts', n: 1 }], H.capital.map(function (r) {
+            return row(r.owner, '<td>' + fl(r.owner) + '</td><td class="n"><b>' + r.rb + '%</b></td><td class="n">' + r.wr + '%</td><td class="n">' + r.te + '%</td><td class="n">' + r.qb + '%</td><td class="n">' + (r.qb_round == null ? '\u2014' : r.qb_round.toFixed(1)) + '</td><td class="n">' + r.drafts + '</td>');
+          }).join('')) + UI.note(H.note_cap) + '</div>';
+      }
+      box.innerHTML = h;
+    }
+    box.addEventListener('click', function (e) { var r = e.target.closest('tr.row'); if (r && sub === 'ss') ssDrawer(r.dataset.id); });
+    box.addEventListener('keydown', function (e) { if (e.key === 'Enter') { var r = e.target.closest('tr.row'); if (r && sub === 'ss') ssDrawer(r.dataset.id); } });
+    draw();
+  }
+
   function tabTR(host) {
     var sub = 'draft', box = document.createElement('div');
     host.appendChild(UI.pills([{ id: 'draft', label: 'Draft curves', icon: 'draft' }, { id: 'fab', label: 'FAB trends', icon: 'dollar' }, { id: 'hall', label: 'Hall of fame & shame', icon: 'star' }, { id: 'snip', label: 'Sniper vs big spender', icon: 'target' }, { id: 'best', label: 'Best moves', icon: 'trophy' }], sub, function (id) { sub = id; draw(); }, 'League trend views'));
@@ -140,8 +196,8 @@
     var bids = 0; Object.keys(D.fab).forEach(function (k) { bids += D.fab[k].wins; });
     document.getElementById('hero-stats').innerHTML = '<span><b>' + picks.toLocaleString('en-US') + '</b> draft picks</span><span><b>' + bids.toLocaleString('en-US') + '</b> FAB wins</span><span><b>20</b> drafts</span><span>FAB era <b>2014\u20132026</b></span>';
     tidbits();
-    UI.tabs(document.getElementById('tabhost'), [{ id: 'own', label: 'Owner scouting reports', icon: 'helmet' }, { id: 'tr', label: 'League trends', icon: 'rise' }]);
-    tabOWN(document.getElementById('pn-own')); tabTR(document.getElementById('pn-tr'));
+    UI.tabs(document.getElementById('tabhost'), [{ id: 'own', label: 'Owner scouting reports', icon: 'helmet' }, { id: 'tr', label: 'League trends', icon: 'rise' }, { id: 'w2', label: 'Lineups, trades & draft legends', icon: 'star' }]);
+    tabOWN(document.getElementById('pn-own')); tabTR(document.getElementById('pn-tr')); tabW2(document.getElementById('pn-w2'));
     document.getElementById('notes-l').innerHTML = D.notes.concat([D.fab_era.note, 'Ownership changes are footnoted below; stats follow the franchise.']).map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('');
     document.documentElement.setAttribute('data-ready', '1');
   }

@@ -21,7 +21,6 @@
     { id: 's26a', y: 'y26', from: 1, to: 13, label: '2026 \u00b7 Wks 1\u201313 (completed)' },
     { id: 's26b', y: 'y26', from: 1, to: 14, label: '2026 \u00b7 Wks 1\u201314 (Wk 14 in progress)' },
     { id: 's25a', y: 'y25', from: 1, to: 17, label: '2025 \u00b7 Weeks 1\u201317' },
-    { id: 's25b', y: 'y25', from: 1, to: 18, label: '2025 \u00b7 Full season, Wks 1\u201318' },
     { id: 'wk', label: 'Single week\u2026' }
   ];
   var scopeId = 's26a', posFilter = 'ALL', query = '', shown = 25, metric = 'tot';
