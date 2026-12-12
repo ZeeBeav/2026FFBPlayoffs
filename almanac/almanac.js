@@ -164,11 +164,18 @@
     if (s.nfl) h += '<div class="nfl">' + ic('helmet') + '<span><b>NFL that year:</b> ' + esc(s.nfl) + '</span></div>';
     h += '<h3 style="margin-top:12px">' + ic('whistle') + 'Quarter-by-quarter season headlines</h3><div class="qgrid">';
     s.quarterly_headlines.forEach(function (q) {
-      h += '<div class="q"><span class="qn">' + esc(q.q) + '</span>' + (q.headline ? '<h4>' + esc(q.headline) + '</h4><p>' + esc(q.summary) + '</p><div class="ng">' + esc(q.nugget) + '</div>' : '<h4>Coming when the weeks are played</h4>') + '</div>';
+      h += '<div class="q' + (q.headline ? ' qa' : '') + '"' + (q.headline ? ' role="button" tabindex="0" data-q="' + esc(q.q) + '" aria-label="Read the ' + y + ' ' + esc(q.q) + ' edition: ' + esc(q.headline) + '"' : '') + '><span class="qn">' + esc(q.q) + '</span>' + (q.headline ? '<h4>' + esc(q.headline) + '</h4><p>' + esc(q.summary) + '</p><div class="ng">' + esc(q.nugget) + '</div><span class="qread"><svg class="zi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M7 8h7M7 11h7M7 14h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Read the edition \u2192</span>' : '<h4>Coming when the weeks are played</h4>') + '</div>';
     });
     h += '</div><div style="margin-top:10px"><button type="button" class="btn" id="yfull">' + ic('list') + ' The ' + y + ' season in full</button></div>';
     el.innerHTML = h;
     document.getElementById('yfull').onclick = function () { yearDrawer(y); };
+    [].forEach.call(el.querySelectorAll('.q.qa'), function (c) {
+      function go() { openPaper(y, c.dataset.q); }
+      c.addEventListener('click', go);
+      c.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
+      c.addEventListener('pointerenter', function () { loadQ().catch(function () {}); }, { once: true });
+      c.addEventListener('focus', function () { loadQ().catch(function () {}); }, { once: true });
+    });
   }
 
   /* ---------- all-time view (default) ---------- */
@@ -211,6 +218,154 @@
     h += '<h3 style="margin-top:12px">' + ic('list') + (live ? 'Standings through Week 13' : 'Final standings') + '</h3>' + UI.table([{ l: '#', n: 1 }, { l: 'Team' }, { l: 'W\u2013L', n: 1 }, { l: 'Points scored', t: 'Total points scored', n: 1, t: live ? 'Regular-season points for' : 'Points for, including playoff games shown by CBS' }], rows);
     if (!live) h += UI.note('Order is the CBS final standing (champion first). W\u2013L is the regular season rebuilt from weekly results.');
     UI.open(esc(yearLbl(y)), h);
+  }
+  /* ---------- quarter editions: the newspaper modal behind each Q1-Q4 card ---------- */
+  var QD = null, QP = null, paperCur = null;
+  var QKEYS = ['Q1', 'Q2', 'Q3', 'Q4'], QWORD = { Q1: 'First', Q2: 'Second', Q3: 'Third', Q4: 'Fourth' };
+  function loadQ() {
+    if (QD) return Promise.resolve(QD);
+    if (!QP) QP = UI.fetchJSON(Z.BASE + 'data/quarters.json').then(function (j) { QD = j; return j; }, function (e) { QP = null; throw e; });
+    return QP;
+  }
+  function roman(n) { var m = [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']], s = ''; m.forEach(function (p) { while (n >= p[0]) { s += p[1]; n -= p[0]; } }); return s; }
+  function pwho(id, y) { return '<button type="button" class="pp-o" data-id="' + id + '">' + logo(id) + '<span>' + esc(lab(id, y)) + '</span></button>'; }
+  function qHead(y, q) { var s = D.seasons[y]; return ((s && s.quarterly_headlines) || []).filter(function (h) { return h.q === q; })[0]; }
+  function plural(n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); }
+  function pTitle(y, q) {
+    var ks = Object.keys(QD[y]).sort(), i = ks.indexOf(q), pv = ks[i - 1], nx = ks[i + 1];
+    return '<span class="pp-nav">' +
+      (pv ? '<button type="button" class="pp-fl" data-d="-1" aria-label="Previous edition: ' + y + ' ' + pv + '">\u2190 ' + pv + '</button>' : '<span class="pp-fl off" aria-hidden="true">\u2190</span>') +
+      '<span class="pp-cur">' + y + ' \u00b7 ' + q + ' edition</span>' +
+      (nx ? '<button type="button" class="pp-fl" data-d="1" aria-label="Next edition: ' + y + ' ' + nx + '">' + nx + ' \u2192</button>' : '<span class="pp-fl off" aria-hidden="true">\u2192</span>') + '</span>';
+  }
+  function pTiles(y, d) {
+    var s = d.st, sc = d.q === 'Q4' ? ' (regular season)' : '';
+    function t(k, v, sub) { return '<div class="pp-t"><div class="pp-tk">' + k + '</div><div class="pp-tv">' + v + '</div><div class="pp-ts">' + sub + '</div></div>'; }
+    function tie(n) { return n > 1 ? ' <span class="mute">(' + n + ' tied)</span>' : ''; }
+    return '<div class="pp-tiles">' +
+      t('Top score', UI.f1(s.hi[0]), pwho(s.hi[1], y) + ' \u00b7 <span class="nw">Wk ' + s.hi[2] + '</span>' + tie(s.hi[3])) +
+      t('Low score', UI.f1(s.lo[0]), pwho(s.lo[1], y) + ' \u00b7 <span class="nw">Wk ' + s.lo[2] + '</span>' + tie(s.lo[3])) +
+      t('Biggest margin', UI.f1(s.big[0]), pwho(s.big[1], y) + ' over ' + pwho(s.big[2], y) + ' \u00b7 <span class="nw">Wk ' + s.big[5] + '</span>' + tie(s.big[6])) +
+      t('Closest finish', UI.f1(s.close[0]), pwho(s.close[1], y) + ' over ' + pwho(s.close[2], y) + ' \u00b7 <span class="nw">Wk ' + s.close[5] + '</span>' + tie(s.close[6])) +
+      t('Average team score', UI.f1(s.avg), plural(s.games, 'matchup') + sc) + '</div>';
+  }
+  function pBadges(f) {
+    var b = '';
+    if (f.indexOf('T') > -1) b += '<span class="pp-bd ti">Championship</span>'; else if (f.indexOf('P') > -1) b += '<span class="pp-bd po">Playoffs</span>';
+    if (f.indexOf('C') > -1) b += '<span class="pp-bd gq">Game of the quarter</span>'; else if (f.indexOf('c') > -1) b += '<span class="pp-bd gq" title="Several games finished with this same closest margin">Closest finish (tied)</span>';
+    if (f.indexOf('B') > -1) b += '<span class="pp-bd bo">Biggest blowout</span>'; else if (f.indexOf('b') > -1) b += '<span class="pp-bd bo" title="Several games finished with this same biggest margin">Biggest blowout (tied)</span>';
+    return b;
+  }
+  function pGame(y, g) {
+    var f = g[4], b = pBadges(f);
+    return '<div class="pp-g' + (/[Cc]/.test(f) ? ' gq' : '') + (/[Bb]/.test(f) ? ' bo' : '') + '">' + (b ? '<div class="pp-gb">' + b + '</div>' : '') +
+      '<div class="pp-gr' + (g[1] > g[3] ? ' w' : '') + '">' + pwho(g[0], y) + '<b>' + UI.f1(g[1]) + '</b></div>' +
+      '<div class="pp-gr' + (g[3] > g[1] ? ' w' : '') + '">' + pwho(g[2], y) + '<b>' + UI.f1(g[3]) + '</b></div></div>';
+  }
+  function pBoard(y, d) {
+    var openW = null;
+    d.sb.forEach(function (w) { if (openW === null && w.g.some(function (g) { return /[Cc]/.test(g[4]); })) openW = w.w; });
+    if (openW === null) openW = d.sb[0].w;
+    var h = '<section class="pp-sec"><div class="pp-sech"><h4>Quarter scoreboard</h4><button type="button" class="pp-ea" data-a="1">Expand all weeks</button></div>';
+    d.sb.forEach(function (w) {
+      var fl_ = w.g.map(function (g) { return g[4]; }).join('');
+      var mk = '';
+      if (/[Cc]/.test(fl_)) mk += '<span class="pp-bd gq">Game of the quarter</span>'; if (/[Bb]/.test(fl_)) mk += '<span class="pp-bd bo">Biggest blowout</span>'; if (/T/.test(fl_)) mk += '<span class="pp-bd ti">Championship</span>';
+      h += '<details class="pp-wk"' + (w.w === openW ? ' open' : '') + '><summary><b>Week ' + w.w + '</b><span class="mute">' + (w.po ? 'Postseason \u00b7 ' : '') + plural(w.g.length, 'game') + '</span>' + mk + '</summary><div class="pp-gl">' + w.g.map(function (g) { return pGame(y, g); }).join('') + '</div>' +
+        (w.miss ? '<p class="pp-miss">' + plural(w.miss, 'game') + ' from this week ' + (w.miss === 1 ? 'is' : 'are') + ' not in the CBS archive.</p>' : '') + '</details>';
+    });
+    if (d.gap) h += '<p class="pp-miss">CBS shows only two games in Weeks 15\u201316 of ' + y + '; later-week scores for the other teams are not in the archive.</p>';
+    if (d.q === 'Q4' && !d.live) h += '<p class="pp-miss">Game of the quarter and biggest blowout are picked from regular-season weeks.</p>';
+    return h + '</section>';
+  }
+  function pStand(y, d) {
+    var s = D.seasons[y], ttl = d.live ? 'Standings through Week ' + d.wk[1] : d.q === 'Q4' ? 'Final regular-season standings' : 'Standings after Week ' + d.wk[1];
+    var rows = d.tab.map(function (r, i) {
+      var mv = r[8] == null ? '<span class="mute">\u2014</span>' : r[8] > 0 ? '<span class="up">\u25b2' + r[8] + '</span>' : r[8] < 0 ? '<span class="dn">\u25bc' + (-r[8]) + '</span>' : '<span class="mute">\u2013</span>';
+      var tag = r[9] === 'C' ? ' <span class="pp-tg c">Champion</span>' : r[9] === 'R' ? ' <span class="pp-tg r">Runner-up</span>' : r[9] === 'P' ? ' <span class="pp-tg">Playoffs</span>' : '';
+      return '<tr class="pp-r" data-id="' + r[0] + '"><td class="n">' + (i + 1) + '</td><td class="n pp-mv">' + mv + '</td><td>' + pwho(r[0], y) + tag + '</td><td class="n">' + rec(r[1], r[2], r[3]) + '</td><td class="n">' + rec(r[5], r[6], r[7]) + '</td><td class="n">' + UI.f1(r[4]) + '</td></tr>';
+    }).join('');
+    return '<section class="pp-sec"><h4>Standings &amp; movers</h4><p class="pp-cap">' + ttl + '</p><div class="tw"><table class="pp-st" aria-label="' + esc(ttl) + '"><thead><tr><th class="n">#</th><th class="n" title="Places gained or lost since the end of the previous quarter">Move</th><th>Team</th><th class="n">W\u2013L</th><th class="n" title="Record in this quarter\u2019s regular-season weeks">Qtr</th><th class="n">PF</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+      '<p class="pp-cap">Tap a team for its franchise profile.' + (d.q === 'Q1' ? '' : ' Move compares with the end of the previous quarter.') + '</p></section>';
+  }
+  function pWire(y, d) {
+    var t = d.tx, h = '<section class="pp-sec"><h4>Waiver wire &amp; trade ticker</h4>';
+    function busy() { return t.busy && t.busy.length ? ' Busiest: ' + t.busy.map(function (b) { return pwho(b[0], y); }).join(' &amp; ') + ' (' + plural(t.busy[0][1], t.kind === 'fab' ? 'claim' : 'add') + ').' : ''; }
+    function more(items, n, label) {
+      if (items.length <= n) return '<ul class="pp-li">' + items.join('') + '</ul>';
+      return '<ul class="pp-li">' + items.slice(0, n).join('') + '</ul><details class="pp-more"><summary>Show ' + (items.length - n) + ' more ' + label + '</summary><ul class="pp-li">' + items.slice(n).join('') + '</ul></details>';
+    }
+    if (t.kind === 'fab') {
+      if (t.n) {
+        h += '<p class="pp-cap">' + plural(t.n, 'FAB claim') + ' won for $' + t.spent + ' in all, with ' + plural(t.drops, 'drop') + '.' + busy() + '</p>';
+        h += more(t.bids.map(function (b) { return '<li><span class="pp-amt">$' + b[3] + '</span><span class="pp-pl">' + esc(b[1]) + ' <span class="mute">' + esc(b[2]) + '</span></span><span class="pp-by">' + pwho(b[0], y) + ' \u00b7 <span class="nw">Wk ' + b[4] + '</span></span></li>'; }), 5, 'top bids');
+        if (t.bids.length < t.n) h += '<p class="pp-cap">Showing the biggest bids of ' + t.n + '.</p>';
+      } else h += '<p class="pp-cap">No FAB claims were recorded in these weeks.</p>';
+    } else {
+      if (t.n) {
+        h += '<p class="pp-cap">' + plural(t.n, 'free-agent or waiver add') + ' and ' + plural(t.drops, 'drop') + '.' + busy() + '</p>';
+        h += more(t.adds.map(function (a) { return '<li><span class="pp-pl">' + esc(a[1]) + ' <span class="mute">' + esc(a[2]) + (a[3] ? ' \u00b7 ' + esc(a[3]) : '') + '</span></span><span class="pp-by">' + pwho(a[0], y) + ' \u00b7 <span class="nw">Wk ' + a[4] + '</span>' + (a[5] ? ' \u00b7 waiver claim' : '') + '</span></li>'; }), 5, 'adds');
+      } else h += '<p class="pp-cap">No adds or drops were recorded in these weeks.</p>';
+    }
+    if (t.trades && t.trades.length) {
+      h += '<h5 class="pp-h5">Trades</h5><ul class="pp-li">' + t.trades.map(function (tr) {
+        return '<li><span class="mute">Wk ' + tr.w + '</span><span class="pp-tr">' + tr.s.map(function (sd) { return pwho(sd[0], y) + ' got ' + sd[1].map(function (p) { return esc(p[0]) + ' <span class="mute">' + esc(p[1]) + '</span>'; }).join(', '); }).join(' <span class="mute">\u00b7</span> ') + '</span></li>';
+      }).join('') + '</ul>';
+    } else if (y >= 2014) h += '<p class="pp-cap">No trades in these weeks.</p>';
+    else h += '<p class="pp-cap">The 2007\u20132013 transaction archive lists free-agent and waiver moves only.</p>';
+    return h + '</section>';
+  }
+  function pSpot(y, d) {
+    if (!d.spot || !d.spot.length) return '';
+    var items = d.spot.map(function (r) { return '<li><span class="pp-amt">' + UI.f1(r[3]) + '</span><span class="pp-pl">' + esc(r[1]) + ' <span class="mute">' + esc(r[2]) + '</span></span><span class="pp-by">' + pwho(r[0], y) + ' \u00b7 <span class="nw">Wk ' + r[4] + '</span></span></li>'; });
+    return '<section class="pp-sec"><h4>2026 box-score spotlight</h4><p class="pp-cap">Top starter performances of the quarter, actual fantasy points.</p><ul class="pp-li">' + items.slice(0, 5).join('') + '</ul>' +
+      (items.length > 5 ? '<details class="pp-more"><summary>Show ' + (items.length - 5) + ' more</summary><ul class="pp-li">' + items.slice(5).join('') + '</ul></details>' : '') + '</section>';
+  }
+  function pFoot(y, q) {
+    var ks = Object.keys(QD[y]).sort(), i = ks.indexOf(q), pv = ks[i - 1], nx = ks[i + 1];
+    return '<div class="pp-foot">' + (pv ? '<button type="button" class="pp-fl" data-d="-1">\u2190 ' + pv + ' edition</button>' : '<span></span>') +
+      '<button type="button" class="pp-fl" data-close="1">Close</button>' + (nx ? '<button type="button" class="pp-fl" data-d="1">' + nx + ' edition \u2192</button>' : '<span></span>') + '</div>';
+  }
+  function paperHTML(y, q) {
+    var d = QD[y][q], s = D.seasons[y], hd = qHead(y, q), qi = QKEYS.indexOf(q) + 1;
+    var wk = d.live ? 'Week ' + d.wk[0] + ' \u00b7 season in progress' : (d.wk[0] === d.wk[1] ? 'Week ' + d.wk[0] : 'Weeks ' + d.wk[0] + '\u2013' + d.wk[1]);
+    return '<div class="pp" data-y="' + y + '" data-q="' + q + '"><header class="pp-mast"><div class="pp-dl"><span>Vol. ' + roman(y - 2006) + ' \u00b7 No. ' + qi + '</span><span>' + y + ' season \u00b7 ' + QWORD[q] + '-quarter edition</span><span>' + wk + '</span></div>' +
+      '<div class="pp-name">The LEAGUE Sports Page</div><div class="pp-dl pp-dl2"><span>' + esc(s.format) + (s.name ? ' \u00b7 ' + esc(s.name) : '') + '</span></div></header>' +
+      '<article><h2 class="pp-hl">' + esc(hd ? hd.headline : y + ' ' + q) + '</h2>' + (hd && hd.nugget ? '<p class="pp-sub">' + esc(hd.nugget) + '</p>' : '') +
+      '<div class="pp-cols"><div class="pp-main"><div class="pp-lead"><p>' + d.lead.map(esc).join(' ') + '</p></div>' + pTiles(y, d) + pBoard(y, d) + '</div>' +
+      '<aside class="pp-side">' + pStand(y, d) + pSpot(y, d) + pWire(y, d) + '</aside></div></article>' + pFoot(y, q) + '</div>';
+  }
+  function paperFill(m, y, q) {
+    var dlg = m.querySelector('.dlg'); paperCur = { y: y, q: q };
+    dlg.querySelector('#dlg-t').innerHTML = pTitle(y, q); dlg.querySelector('#dlg-b').innerHTML = paperHTML(y, q); dlg.scrollTop = 0;
+  }
+  function paperFlip(d) {
+    var m = document.getElementById('dlg-mask'); if (!paperCur || !m || !m.querySelector('.pp')) return;
+    var ks = Object.keys(QD[paperCur.y]).sort(), nq = ks[ks.indexOf(paperCur.q) + d]; if (!nq) return;
+    paperFill(m, paperCur.y, nq);
+    var dlg = m.querySelector('.dlg'), nb = dlg.querySelector('.dlg-h .pp-fl[data-d="' + d + '"]') || dlg; nb.focus();
+  }
+  function openPaper(y, q) {
+    loadQ().then(function () {
+      if (!QD[y] || !QD[y][q]) return;
+      var m = document.getElementById('dlg-mask');
+      if (m && m.querySelector('.pp')) { paperFill(m, y, q); return; }
+      UI.open(pTitle(y, q), paperHTML(y, q), function () {
+        var mk = document.getElementById('dlg-mask'); paperCur = { y: y, q: q };
+        mk.classList.add('pp-mask'); mk.querySelector('.dlg').classList.add('pp-dlg');
+        mk.addEventListener('click', function (e) {
+          var f = e.target.closest('.pp-fl[data-d]'); if (f) { paperFlip(+f.dataset.d); return; }
+          if (e.target.closest('[data-close]')) { UI.close(); return; }
+          var ea = e.target.closest('.pp-ea');
+          if (ea) { var ds = mk.querySelectorAll('.pp-wk'), open = ea.dataset.a === '1'; [].forEach.call(ds, function (x) { x.open = open; }); ea.dataset.a = open ? '0' : '1'; ea.textContent = open ? 'Collapse all weeks' : 'Expand all weeks'; return; }
+          var o = e.target.closest('[data-id]'); if (o && mk.querySelector('.pp')) { var yy = paperCur.y, qq = paperCur.q; franchiseDrawer(o.dataset.id, { y: yy, q: qq }); }
+        });
+        mk.addEventListener('keydown', function (e) {
+          if (e.target.closest('select,input,textarea') || e.altKey || e.ctrlKey || e.metaKey) return;
+          if (e.key === 'ArrowLeft') { e.preventDefault(); paperFlip(-1); } else if (e.key === 'ArrowRight') { e.preventDefault(); paperFlip(1); }
+        });
+      });
+    }).catch(function (e) { UI.open('Edition unavailable', '<p class="mute">The quarter edition could not be loaded. ' + esc(e.message || '') + '</p>'); });
   }
   function chart() {
     var el = document.getElementById('chartbox'); if (!el) return;
@@ -281,11 +436,12 @@
 
   /* ---------- tab 2: owners & trophies ---------- */
   /* owner switcher: every franchise in the Almanac, A\u2013Z by name */
-  function swFor(id) {
+  function swFor(id, back) {
     var list = OL.slice().sort(function (a, b) { return a.label.localeCompare(b.label); });
-    return { sw: { cur: id, label: 'Switch franchise', pick: franchiseDrawer, items: list.map(function (o) { return { id: o.id, html: fl(o.id), sub: o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) }; }) } };
+    return { sw: { cur: id, label: 'Switch franchise', pick: function (i) { franchiseDrawer(i, back); }, items: list.map(function (o) { return { id: o.id, html: fl(o.id), sub: o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) }; }) } };
   }
-  function franchiseDrawer(id) {
+  function franchiseDrawer(id, back) {
+    back = back && back.y && back.q ? back : null;
     var o = O[id], R = D.records.filter(function (r) { return r.owner === id; })[0], rk = D.rankings.rows.filter(function (r) { return r.owner === id; })[0];
     var rows = D.season_rows.filter(function (r) { return r.owner === id; }), bb = D.boom_bust.rows.filter(function (r) { return r.owner === id; })[0];
     var g = R.w + R.l + R.t;
@@ -302,7 +458,11 @@
       var n = p.w + p.l + p.t; return '<tr><td>' + fl(p.opp) + '</td><td class="n">' + rec(p.w, p.l, p.t) + '</td><td class="n">' + UI.pct((p.w + p.t / 2) / n) + '</td><td class="n">' + UI.f1(p.pf / n) + '\u2013' + UI.f1(p.pa / n) + '</td></tr>';
     }).join(''));
     if (bb) h += '<h3 style="margin-top:12px">' + ic('bolt') + 'Highest and lowest single-game scores</h3><div class="lead">' + kv('up', 'Highest single-game score', UI.f1(bb.ceil), bb.ceil_season + ' Wk ' + bb.ceil_week) + kv('down', 'Lowest single-game score', UI.f1(bb.floor), bb.floor_season + ' Wk ' + bb.floor_week) + kv('swap', 'Biggest jump between back-to-back games', bb.swing ? UI.f1(bb.swing.swing) : '\u2014', bb.swing ? bb.swing.season + ' Wk ' + bb.swing.from_week + '\u2192' + bb.swing.to_week : '') + '</div>';
-    UI.open(fl(id) + ' <small class="mute">' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + '</small>', h, null, swFor(id));
+    var fm = UI.open(fl(id) + ' <small class="mute">' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + '</small>', h, null, swFor(id, back));
+    if (back && fm) {
+      var fb = fm.querySelector('#dlg-b'); fb.insertAdjacentHTML('afterbegin', '<p class="pp-backrow"><button type="button" class="btn" id="pp-back">\u2190 Back to the ' + back.y + ' ' + back.q + ' edition</button></p>');
+      fb.querySelector('#pp-back').onclick = function () { openPaper(back.y, back.q); };
+    }
   }
   function tabOWN(host) {
     var sub = 'rank', box = document.createElement('div'), top = document.createElement('div'), fbar = document.createElement('div');
