@@ -233,7 +233,7 @@
   }
   function tabTL(host) {
     var opts = '<option value="all">All-Time (2007\u20132026)</option>'; for (var y = 2026; y >= 2007; y--) opts += '<option value="' + y + '">' + (y === 2026 ? '2026 (Current)' : y) + (D.seasons[y].name ? ' \u00b7 ' + esc(D.seasons[y].name) : '') + '</option>';
-    host.innerHTML = '<div class="card" id="ycard-wrap"><div class="ybar"><button type="button" class="btn" id="yprev" aria-label="Previous season">' + ic('prev') + '</button><label class="sel-lbl" for="yr">Season</label><select id="yr" aria-label="Season">' + opts + '</select><button type="button" class="btn" id="ynext" aria-label="Next season">' + ic('next') + '</button></div><div id="ycard"></div></div>' +
+    host.innerHTML = '<section aria-labelledby="h-ban" id="sec-ban"><h2 id="h-ban"><svg class="zi" aria-hidden="true"><use href="#i-pennant"/></svg> Championship banners</h2><div id="banners" class="strip" role="group" aria-label="Seasons and champions"></div></section>' + '<div class="card" id="ycard-wrap"><div class="ybar"><button type="button" class="btn" id="yprev" aria-label="Previous season">' + ic('prev') + '</button><label class="sel-lbl" for="yr">Season</label><select id="yr" aria-label="Season">' + opts + '</select><button type="button" class="btn" id="ynext" aria-label="Next season">' + ic('next') + '</button></div><div id="ycard"></div></div>' +
       '<div class="card" style="margin-top:10px"><h3>' + ic('rise') + 'Rise and fall: each franchise’s final standing by season</h3><div class="ybar"><label class="sel-lbl" for="co">Franchise</label><select id="co" aria-label="Franchise">' + OL.map(function (o) { return '<option value="' + o.id + '">' + esc(o.label) + ' (' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + ')</option>'; }).join('') + '</select></div><div id="chartbox"></div></div>';
     document.getElementById('yr').onchange = function (e) { setYear(e.target.value === 'all' ? 'all' : +e.target.value, false); };
     var yc = document.getElementById('ycard');
@@ -464,9 +464,8 @@
     charOwner = (OL.filter(function (o) { return me(o.label); })[0] || OL[0]).id;
     var champs = D.trophies.length;
     document.getElementById('hero-stats').innerHTML = '<span><b>' + D.seasons_covered.replace('\u2013', '\u2013') + '</b> seasons</span><span><b>' + D.games.toLocaleString('en-US') + '</b> games</span><span><b>' + champs + '</b> champions crowned</span><span><b>' + D.owners.length + '</b> franchises</span>';
-    banners();
     TABS = UI.tabs(document.getElementById('tabhost'), [{ id: 'tl', label: 'Timeline & headlines', icon: 'cal' }, { id: 'own', label: 'Owners & trophies', icon: 'trophy' }, { id: 'rec', label: 'Records & rivalries', icon: 'swap' }]);
-    tabTL(document.getElementById('pn-tl')); tabOWN(document.getElementById('pn-own')); tabREC(document.getElementById('pn-rec'));
+    tabTL(document.getElementById('pn-tl')); banners(); tabOWN(document.getElementById('pn-own')); tabREC(document.getElementById('pn-rec'));
     document.getElementById('notes-l').innerHTML = D.notes.map(function (n) { return '<li>' + esc(n.text) + '</li>'; }).join('');
     document.documentElement.setAttribute('data-ready', '1');
   }

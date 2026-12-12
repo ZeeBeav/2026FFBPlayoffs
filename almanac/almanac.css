@@ -57,3 +57,6 @@ b.pos{color:#4fd1a5}b.neg{color:#ff7a85}
 .ogf-b:hover{border-color:var(--gold)}
 .ogf-b[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1a1404}
 .ogf-b:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+
+/* Championship banners live inside Timeline & headlines */
+#pn-tl #sec-ban{margin:0 0 10px}
