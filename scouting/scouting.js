@@ -4,7 +4,7 @@
   var POS = ['QB', 'RB', 'WR', 'TE', 'K', 'DST'], PC = { QB: '#ff7a85', RB: '#4fd1a5', WR: '#7cc4ff', TE: '#ffb81c', K: '#c79bff', DST: '#9bb0cc' };
   function run(fn) { if (window.Z && window.UI) fn(); else document.addEventListener('z-ready', function () { setTimeout(function () { run(fn); }, 0); }, { once: true }); }
   function lab(id, season) { var o = O[id]; if (!o) return '?'; if (season) for (var i = 0; i < o.runs.length; i++) if (season >= o.runs[i].frm && season <= o.runs[i].to) return o.runs[i].who; return o.label; }
-  function me(s) { return s === 'Coleman Coolers'; }
+  function me(s) { return s === 'Pete'; }
   var LOGO = { f2: 'EBris.png', f3: 'Franco.png', f5: 'Camp.png', f6: 'Achane.png', f7: 'Cajun.png', f10: 'Twitchy.png', f14: 'Easy.png', f15: 'Whole.png', f20: 'Bijan.png', f21: 'Coolers.gif', f23: 'Calmer.png', f24: 'Kayvon.png' };
   function logo(id) {
     var o = O[id]; if (!o) return '';
@@ -21,11 +21,12 @@
 
   function tidbits() {
     var t = D.tidbits, pk = function (x) { return 'Rd ' + x.round + ', pick ' + x.pick + ' (#' + x.overall + ')'; };
+    var tie = function (x) { return x.ties && x.ties.length ? ' \u00b7 also #' + x.overall + ': ' + x.ties.map(function (q) { return esc(q.player) + ' (' + q.season + ')'; }).join(', ') : ''; };
     var items = [
-      ['qb', 'Earliest quarterback ever drafted', esc(t.earliest_qb.player), nm(t.earliest_qb.owner, t.earliest_qb.season) + ' \u00b7 ' + t.earliest_qb.season + ' \u00b7 ' + pk(t.earliest_qb)],
-      ['te', 'Earliest tight end ever drafted', esc(t.earliest_te.player), nm(t.earliest_te.owner, t.earliest_te.season) + ' \u00b7 ' + t.earliest_te.season + ' \u00b7 ' + pk(t.earliest_te)],
-      ['k', 'Earliest kicker ever drafted', esc(t.earliest_k.player), nm(t.earliest_k.owner, t.earliest_k.season) + ' \u00b7 ' + t.earliest_k.season + ' \u00b7 ' + pk(t.earliest_k)],
-      ['dst', 'Earliest defense (D/ST) ever drafted', esc(t.earliest_dst.player), nm(t.earliest_dst.owner, t.earliest_dst.season) + ' \u00b7 ' + t.earliest_dst.season + ' \u00b7 ' + pk(t.earliest_dst)],
+      ['qb', 'Earliest quarterback ever drafted', esc(t.earliest_qb.player), nm(t.earliest_qb.owner, t.earliest_qb.season) + ' \u00b7 ' + t.earliest_qb.season + ' \u00b7 ' + pk(t.earliest_qb) + tie(t.earliest_qb)],
+      ['te', 'Earliest tight end ever drafted', esc(t.earliest_te.player), nm(t.earliest_te.owner, t.earliest_te.season) + ' \u00b7 ' + t.earliest_te.season + ' \u00b7 ' + pk(t.earliest_te) + tie(t.earliest_te)],
+      ['k', 'Earliest kicker ever drafted', esc(t.earliest_k.player), nm(t.earliest_k.owner, t.earliest_k.season) + ' \u00b7 ' + t.earliest_k.season + ' \u00b7 ' + pk(t.earliest_k) + tie(t.earliest_k)],
+      ['dst', 'Earliest defense (D/ST) ever drafted', esc(t.earliest_dst.player), nm(t.earliest_dst.owner, t.earliest_dst.season) + ' \u00b7 ' + t.earliest_dst.season + ' \u00b7 ' + pk(t.earliest_dst) + tie(t.earliest_dst)],
       ['dollar', 'Biggest single FAB bid ever', money(t.biggest_bid.amt), esc(t.biggest_bid.player) + ' \u00b7 ' + nm(t.biggest_bid.owner, t.biggest_bid.season) + ' \u00b7 ' + ws(t.biggest_bid.season, t.biggest_bid.week)],
       ['gavel', 'Most winning FAB claims ever', t.most_active.n, nm(t.most_active.owner) + ' \u00b7 2014\u20132026'],
       ['coin', 'Most $0\u2013$1 FAB claims ever', t.most_cheap.n, nm(t.most_cheap.owner) + ' \u00b7 2014\u20132026'],

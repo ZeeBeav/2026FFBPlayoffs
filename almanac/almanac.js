@@ -1,7 +1,7 @@
 (function () {
   'use strict';
   var Z, UI, esc, D, O = {}, OL = [], ic;
-  var CYC = null, curYear = 2025, charOwner = null;
+  var CYC = null, curYear = 'all', charOwner = null;
   function run(fn) { if (window.Z && window.UI) fn(); else document.addEventListener('z-ready', function () { setTimeout(function () { run(fn); }, 0); }, { once: true }); }
   /* ---------- labels ---------- */
   function lab(id, season) {
@@ -17,7 +17,7 @@
     return '<span class="tlogo mono" aria-hidden="true">' + esc(mono) + '</span>';
   }
   function wl(id, html) { return '<span class="who">' + logo(id) + html + '</span>'; }
-  function me(s) { return s === 'Coleman Coolers'; }
+  function me(s) { return s === 'Pete'; }
   function nm(id, season, fnref) {
     var l = lab(id, season), r = '';
     if (fnref && O[id] && O[id].fn) r = Z.Foot.ref(O[id].fn);
@@ -25,7 +25,7 @@
   }
   function fl(id) { return wl(id, nm(id, null, true)); }
   function short(id) {
-    var l = O[id].label; if (me(l)) return 'CoCo';
+    var l = O[id].label;
     return l.replace(/[^A-Za-z]/g, '').slice(0, 6);
   }
   function ws(w, wk) { return w + ' Wk ' + wk; }
@@ -48,10 +48,13 @@
   function setYear(y, scroll) {
     curYear = y; var sel = document.getElementById('yr'); if (sel) sel.value = y;
     [].forEach.call(document.querySelectorAll('.ban'), function (b) { b.setAttribute('aria-pressed', +b.dataset.y === y ? 'true' : 'false'); });
+    var pv = document.getElementById('yprev'), nx = document.getElementById('ynext');
+    if (pv) pv.disabled = (y === 2007); if (nx) nx.disabled = (y === 'all');
     renderYear();
     if (scroll) { var t = document.getElementById('ycard'); if (t && t.scrollIntoView) t.scrollIntoView({ block: 'start' }); }
   }
   function renderYear() {
+    if (curYear === 'all') { renderAll(); return; }
     var y = curYear, s = D.seasons[y], el = document.getElementById('ycard'); if (!el) return;
     var live = s.status !== 'complete', f = s.final;
     var h = '<div class="sumline">' +
@@ -67,6 +70,35 @@
     h += '</div><div style="margin-top:10px"><button type="button" class="btn" id="yfull">' + ic('list') + ' The ' + y + ' season in full</button></div>';
     el.innerHTML = h;
     document.getElementById('yfull').onclick = function () { yearDrawer(y); };
+  }
+
+  /* ---------- all-time view (default) ---------- */
+  function topBy(R, f) {
+    var m = -Infinity; R.forEach(function (r) { if (f(r) > m) m = f(r); });
+    return { v: m, rows: R.filter(function (r) { return f(r) === m; }) };
+  }
+  function namesOf(rows) { return rows.map(function (r) { return wl(r.owner, nm(r.owner, null, false)); }).join(' &amp; '); }
+  function renderAll() {
+    var el = document.getElementById('ycard'); if (!el) return;
+    var R = D.records, g = function (r) { return r.w + r.l + r.t; };
+    var t1 = topBy(R, function (r) { return r.titles; });
+    var rest = R.filter(function (r) { return r.titles < t1.v; }), t2 = topBy(rest, function (r) { return r.titles; });
+    var ru = topBy(R, function (r) { return r.runner_ups; });
+    var wn = topBy(R, function (r) { return r.w; });
+    var pf = topBy(R, function (r) { return r.pf; });
+    var champs = {}; D.trophies.forEach(function (t) { champs[t.champion] = 1; });
+    var h = '<div class="sumline">' +
+      kv('trophy', 'Most championships', namesOf(t1.rows), t1.v + ' titles' + (t2.rows.length ? ' \u00b7 next: ' + t2.rows.map(function (r) { return esc(O[r.owner].label); }).join(' &amp; ') + ', ' + t2.v : '')) +
+      kv('flag', 'Most title-game losses', namesOf(ru.rows), ru.v + (ru.rows.length > 1 ? ' each' : '') + ' runner-up finishes') +
+      kv('up', 'Most regular-season wins', namesOf(wn.rows), wn.v + ' wins, 2007\u20132026') +
+      kv('bolt', 'Most points scored, career', namesOf(pf.rows), esc(UI.f0(pf.v)) + ' pts, 2007\u20132026') + '</div>';
+    h += '<p class="mini" style="margin-top:10px">' + ic('cal') + ' ' + D.trophies.length + ' championship games so far, won by ' + Object.keys(champs).length + ' different franchises. ' + D.games.toLocaleString('en-US') + ' games played across ' + R.length + ' franchises. 2026 is in progress, through Week 13.</p>';
+    var rs = R.slice().sort(function (a, b) { return b.titles - a.titles || (b.w - a.w); });
+    h += '<h3 style="margin-top:12px">' + ic('users') + 'All-time franchise standings, 2007\u20132026</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Years' }, { l: 'W\u2013L\u2013T', n: 1 }, { l: 'Win %', n: 1 }, { l: 'Points per game', t: 'Average points scored per game', n: 1 }, { l: 'Points allowed per game', n: 1 }, { l: 'Titles', n: 1, t: 'Championships won' }], rs.map(function (r) {
+      var n = g(r); return '<tr class="row' + (me(O[r.owner].label) ? ' me' : '') + '" data-id="' + r.owner + '" tabindex="0"><td>' + fl(r.owner) + '</td><td>' + r.first + '\u2013' + (r.last === 2026 ? 'now' : r.last) + '</td><td class="n">' + rec(r.w, r.l, r.t) + '</td><td class="n">' + UI.pct((r.w + r.t / 2) / n) + '</td><td class="n">' + UI.f1(r.pf / n) + '</td><td class="n">' + UI.f1(r.pa / n) + '</td><td class="n">' + r.titles + '</td></tr>';
+    }).join(''), { label: 'All-time franchise standings, 2007 to 2026' });
+    h += UI.note('Tap a franchise for its deep-dive. Regular season, 2007\u20132026 (2026 through Week 13); totals follow each franchise through ownership changes, including Chuck\u2019s, which had no team in 2020. 2009\u20132014 count two games a week, so win totals run higher in those years. Pick a year above to see a single season.');
+    el.innerHTML = h;
   }
   function yearDrawer(y) {
     var s = D.seasons[y], live = s.status !== 'complete';
@@ -101,12 +133,15 @@
     el.innerHTML = sv + '</svg><div class="lg"><span class="who">' + logo(charOwner) + '<b>' + esc(lab(charOwner)) + '</b>' + (O[charOwner].fn ? Z.Foot.ref(O[charOwner].fn) : '') + '</span><span>Gold dot = champion</span><span>Blue fill = runner-up</span><span>Lower is better; 2026 is the current standing</span></div>';
   }
   function tabTL(host) {
-    var opts = ''; for (var y = 2026; y >= 2007; y--) opts += '<option value="' + y + '">' + (D.seasons[y].name ? y + ' \u00b7 ' + esc(D.seasons[y].name) : y) + '</option>';
+    var opts = '<option value="all">All-Time (2007\u20132026)</option>'; for (var y = 2026; y >= 2007; y--) opts += '<option value="' + y + '">' + (y === 2026 ? '2026 (Current)' : y) + (D.seasons[y].name ? ' \u00b7 ' + esc(D.seasons[y].name) : '') + '</option>';
     host.innerHTML = '<div class="card" id="ycard-wrap"><div class="ybar"><button type="button" class="btn" id="yprev" aria-label="Previous season">' + ic('prev') + '</button><label class="sel-lbl" for="yr">Season</label><select id="yr" aria-label="Season">' + opts + '</select><button type="button" class="btn" id="ynext" aria-label="Next season">' + ic('next') + '</button></div><div id="ycard"></div></div>' +
       '<div class="card" style="margin-top:10px"><h3>' + ic('rise') + 'Rise and fall: each franchise’s final standing by season</h3><div class="ybar"><label class="sel-lbl" for="co">Franchise</label><select id="co" aria-label="Franchise">' + OL.map(function (o) { return '<option value="' + o.id + '">' + esc(o.label) + ' (' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + ')</option>'; }).join('') + '</select></div><div id="chartbox"></div></div>';
-    document.getElementById('yr').onchange = function (e) { setYear(+e.target.value, false); };
-    document.getElementById('yprev').onclick = function () { setYear(Math.max(2007, curYear - 1)); };
-    document.getElementById('ynext').onclick = function () { setYear(Math.min(2026, curYear + 1)); };
+    document.getElementById('yr').onchange = function (e) { setYear(e.target.value === 'all' ? 'all' : +e.target.value, false); };
+    var yc = document.getElementById('ycard');
+    yc.addEventListener('click', function (e) { var r = e.target.closest('tr.row'); if (r) franchiseDrawer(r.dataset.id); });
+    yc.addEventListener('keydown', function (e) { if (e.key === 'Enter') { var r = e.target.closest('tr.row'); if (r) franchiseDrawer(r.dataset.id); } });
+    document.getElementById('yprev').onclick = function () { setYear(curYear === 'all' ? 2026 : Math.max(2007, curYear - 1)); };
+    document.getElementById('ynext').onclick = function () { if (curYear !== 'all') setYear(curYear === 2026 ? 'all' : curYear + 1); };
     var co = document.getElementById('co'); co.value = charOwner; co.onchange = function () { charOwner = co.value; chart(); };
     document.getElementById('chartbox').addEventListener('click', function (e) { var c = e.target.closest('.dot'); if (c) setYear(+c.dataset.y, true); });
     setYear(curYear); chart();
@@ -265,34 +300,6 @@
     draw();
   }
 
-  /* ---------- tab 4: trivia ---------- */
-  function tabTRIV(host) {
-    var cats = ['All'], seen = {}; D.trivia.forEach(function (c) { if (!seen[c.cat]) { seen[c.cat] = 1; cats.push(c.cat); } });
-    var cat = 'All', list = D.trivia.slice(), i = 0, shown = false;
-    host.innerHTML = '<div class="cats" id="tcats"></div><div class="tcar" id="tcar" tabindex="0" aria-label="League trivia card"></div><div class="tnav" style="margin-top:10px"><button type="button" class="btn" id="tprev">' + ic('prev') + ' Prev</button><span class="ct" id="tct" aria-live="polite"></span><button type="button" class="btn" id="tshuf">' + ic('shuffle') + ' Shuffle</button><button type="button" class="btn" id="tnext">Next ' + ic('next') + '</button></div>';
-    document.getElementById('tcats').appendChild(UI.pills(cats.map(function (c) { return { id: c, label: c }; }), cat, function (c) { cat = c; list = D.trivia.filter(function (x) { return c === 'All' || x.cat === c; }); i = 0; draw(); }, 'Trivia categories'));
-    function draw() {
-      var c = list[i]; shown = false;
-      var el = document.getElementById('tcar');
-      el.innerHTML = '<span class="badge">' + ic(c.icon) + esc(c.cat) + '</span><div class="qq">' + esc(c.q) + '</div><div id="tans"><button type="button" class="btn on" id="treveal">' + ic('check') + ' Tap to reveal the answer</button></div>';
-      document.getElementById('tct').textContent = (i + 1) + ' / ' + list.length;
-      document.getElementById('treveal').onclick = reveal;
-    }
-    function reveal() {
-      var c = list[i]; shown = true;
-      document.getElementById('tans').innerHTML = '<div class="ans"><b>' + esc(c.answer) + '</b><ul>' + c.highlights.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul><div class="proof">' + ic('check') + ' ' + esc(c.proof) + '</div></div>';
-    }
-    function go(d) { i = (i + d + list.length) % list.length; draw(); }
-    document.getElementById('tprev').onclick = function () { go(-1); };
-    document.getElementById('tnext').onclick = function () { go(1); };
-    document.getElementById('tshuf').onclick = function () { var j = Math.floor(Math.random() * list.length); if (list.length > 1 && j === i) j = (j + 1) % list.length; i = j; draw(); };
-    host.addEventListener('keydown', function (e) {
-      if (e.target.closest('select,input')) return;
-      if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); } else if (e.key === 'ArrowRight') { go(1); e.preventDefault(); } else if ((e.key === 'Enter' || e.key === ' ') && e.target.id === 'tcar') { reveal(); e.preventDefault(); }
-    });
-    draw();
-  }
-
   var TABS;
   function start() {
     Z = window.Z; UI = window.UI; esc = UI.esc; ic = UI.ic;
@@ -309,8 +316,8 @@
     var champs = D.trophies.length;
     document.getElementById('hero-stats').innerHTML = '<span><b>' + D.seasons_covered.replace('\u2013', '\u2013') + '</b> seasons</span><span><b>' + D.games.toLocaleString('en-US') + '</b> games</span><span><b>' + champs + '</b> champions crowned</span><span><b>' + D.owners.length + '</b> franchises</span>';
     banners();
-    TABS = UI.tabs(document.getElementById('tabhost'), [{ id: 'tl', label: 'Timeline & headlines', icon: 'cal' }, { id: 'own', label: 'Owners & trophies', icon: 'trophy' }, { id: 'rec', label: 'Records & rivalries', icon: 'swap' }, { id: 'triv', label: 'League trivia', icon: 'star' }]);
-    tabTL(document.getElementById('pn-tl')); tabOWN(document.getElementById('pn-own')); tabREC(document.getElementById('pn-rec')); tabTRIV(document.getElementById('pn-triv'));
+    TABS = UI.tabs(document.getElementById('tabhost'), [{ id: 'tl', label: 'Timeline & headlines', icon: 'cal' }, { id: 'own', label: 'Owners & trophies', icon: 'trophy' }, { id: 'rec', label: 'Records & rivalries', icon: 'swap' }]);
+    tabTL(document.getElementById('pn-tl')); tabOWN(document.getElementById('pn-own')); tabREC(document.getElementById('pn-rec'));
     document.getElementById('notes-l').innerHTML = D.notes.map(function (n) { return '<li>' + esc(n.text) + '</li>'; }).join('');
     document.documentElement.setAttribute('data-ready', '1');
   }

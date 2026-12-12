@@ -1,0 +1,299 @@
+{
+ "version": 1,
+ "status": "ready",
+ "count": 22,
+ "seconds": 22,
+ "base_points": 100,
+ "bonus_points": 900,
+ "max_score": 22000,
+ "built": "2026-12-12",
+ "source": "League history archive 2007–2026 (2026 results through Week 13); every answer is computed from the archive.",
+ "questions": [
+  {
+   "n": 1,
+   "cat": "CHAMPIONS",
+   "q": "Who has won the most league championships?",
+   "options": [
+    "Kade",
+    "Evan",
+    "Dan",
+    "Stuart"
+   ],
+   "answer": 2,
+   "fact": "Dan has 6 titles: 2008, 2010, 2014, 2020, 2023, 2025. Next best is Kade with 4."
+  },
+  {
+   "n": 2,
+   "cat": "CHAMPIONS",
+   "q": "Who won the very first league championship, back in 2007?",
+   "options": [
+    "Franz",
+    "Evan",
+    "Dan",
+    "Rich"
+   ],
+   "answer": 1,
+   "fact": "Evan beat Franz 179.0–161.0 in the 2007 final. Rich had the best record that year (12–2) and lost out."
+  },
+  {
+   "n": 3,
+   "cat": "LEAGUE HISTORY",
+   "q": "In what year did the league grow from 10 teams to 12?",
+   "options": [
+    "2009",
+    "2010",
+    "2011",
+    "2013"
+   ],
+   "answer": 2,
+   "fact": "The league went to 12 teams in 2011, the year Stuart and John arrived."
+  },
+  {
+   "n": 4,
+   "cat": "DRAFT",
+   "q": "Which player has been drafted in round 1 more often than anyone else?",
+   "options": [
+    "Adrian Peterson",
+    "Alvin Kamara",
+    "Christian McCaffrey",
+    "Saquon Barkley"
+   ],
+   "answer": 2,
+   "fact": "Christian McCaffrey went in round 1 in 9 drafts (2018–2026). Runner-up: Adrian Peterson with 8."
+  },
+  {
+   "n": 5,
+   "cat": "RECORD BOOK",
+   "q": "Who holds the single-week scoring record, a monster 318.0 points?",
+   "options": [
+    "Stuart",
+    "Eric",
+    "Rob",
+    "Kevin"
+   ],
+   "answer": 0,
+   "fact": "Stuart hit 318.0 in Week 11 of 2018, the most any team has scored in one week. The next best is 312.0."
+  },
+  {
+   "n": 6,
+   "cat": "RECORD BOOK",
+   "q": "Which team posted the lowest single-week score ever, just 70.0 points?",
+   "options": [
+    "OD-Wan",
+    "Pete",
+    "Kade",
+    "Kevin"
+   ],
+   "answer": 1,
+   "fact": "Pete scored 70.0 in Week 7 of 2019 against Stuart. Next lowest is 71.5."
+  },
+  {
+   "n": 7,
+   "cat": "STREAKS",
+   "q": "Who owns the longest winning streak in league history, 15 straight wins?",
+   "options": [
+    "Rob",
+    "Matthew",
+    "Rich",
+    "Kade"
+   ],
+   "answer": 3,
+   "fact": "Kade won 15 in a row, from 2015 Week 5 to 2016 Week 4. The next longest is 13."
+  },
+  {
+   "n": 8,
+   "cat": "SEASONS",
+   "q": "Which owner went 1–13 in 2024 and then 10–4 in 2025, the biggest one-year turnaround ever?",
+   "options": [
+    "Justin",
+    "Nick D.",
+    "John",
+    "Stuart"
+   ],
+   "answer": 3,
+   "fact": "Stuart jumped 64 points of win percentage in a year, then reached the 2025 title game (lost to Dan 229.0–208.0)."
+  },
+  {
+   "n": 9,
+   "cat": "WAIVER WIRE",
+   "q": "Which player drew the biggest winning FAB bid ever, $97?",
+   "options": [
+    "Jeremy Langford",
+    "Adrian Peterson",
+    "Elijah Mitchell",
+    "Josh Jacobs"
+   ],
+   "answer": 2,
+   "fact": "Elijah Mitchell went for $97 in Week 2 of 2021 (OD-Wan’s bid). The next biggest bids: $92, $90, $87."
+  },
+  {
+   "n": 10,
+   "cat": "DRAFT",
+   "q": "No quarterback has ever gone earlier than No. 3 overall. Three QBs share that spot. Which of these was NOT one of them?",
+   "options": [
+    "Patrick Mahomes",
+    "Tom Brady",
+    "Andrew Luck",
+    "Aaron Rodgers"
+   ],
+   "answer": 3,
+   "fact": "Brady (2012), Luck (2015) and Mahomes (2019) each went No. 3 overall. Rodgers’ earliest was No. 4, in 2012."
+  },
+  {
+   "n": 11,
+   "cat": "CHAMPIONS",
+   "q": "Chuck’s franchise won the 2022 championship. Which owner did it beat in the final?",
+   "options": [
+    "Kevin",
+    "Evan",
+    "John",
+    "Stuart"
+   ],
+   "answer": 0,
+   "fact": "Chuck beat Kevin 133.0–121.0. It was a rematch: Kevin had won the 2021 final 249.0–208.0 over this franchise."
+  },
+  {
+   "n": 12,
+   "cat": "CHAMPIONS",
+   "q": "Two title games were decided by just 2.0 points. Which owner won both?",
+   "options": [
+    "Kade",
+    "Dan",
+    "Rudi",
+    "Evan"
+   ],
+   "answer": 0,
+   "fact": "Kade edged Rudi 231.5–229.5 in 2011 and Dan 220.5–218.5 in 2015."
+  },
+  {
+   "n": 13,
+   "cat": "RECORD BOOK",
+   "q": "What is the smallest margin of victory ever in this league?",
+   "options": [
+    "0.5 points",
+    "1.0 points",
+    "1.5 points",
+    "2.0 points"
+   ],
+   "answer": 0,
+   "fact": "Six games have been decided by 0.5, from Nick D. 209.5–209.0 over Rich (2009 Week 1) to a 2014 playoff game, Kade 190.5–190.0 over Kevin."
+  },
+  {
+   "n": 14,
+   "cat": "UPSETS",
+   "q": "In Week 6 of 2017, a 1–4 Chuck beat an unbeaten 5–0 team, the widest record-gap upset in league history. Who got upset?",
+   "options": [
+    "Stuart",
+    "Kade",
+    "Kevin",
+    "Pete"
+   ],
+   "answer": 3,
+   "fact": "Chuck beat Pete 209.0–125.0. Counting Week 6 on, with both teams 5+ games in, no regular-season upset has had a wider record gap."
+  },
+  {
+   "n": 15,
+   "cat": "HEARTBREAK",
+   "q": "Who scored the most points ever in a LOSS, a painful 270.0?",
+   "options": [
+    "Dan",
+    "Franz",
+    "Rob",
+    "Stuart"
+   ],
+   "answer": 0,
+   "fact": "Dan lost 270.0–295.0 to Evan in Week 14 of 2024. No one has ever scored more and lost."
+  },
+  {
+   "n": 16,
+   "cat": "STREAKS",
+   "q": "Kevin lost 12 straight, the longest losing streak ever. Who else has lost 12 in a row?",
+   "options": [
+    "Nick D.",
+    "Rudi",
+    "Stuart",
+    "Kade"
+   ],
+   "answer": 0,
+   "fact": "Kevin’s 12 ran 2009 Week 12 to 2010 Week 3. Nick D.’s ran 2025 Week 5 to 2026 Week 2."
+  },
+  {
+   "n": 17,
+   "cat": "RECORD BOOK",
+   "q": "Who delivered the biggest beatdown ever, a 182.0-point blowout?",
+   "options": [
+    "Stuart",
+    "Kevin",
+    "John",
+    "Rob"
+   ],
+   "answer": 1,
+   "fact": "Kevin won 309.0–127.0 over Stuart in Week 5 of 2022. Stuart, who owns the single-week record, was on the wrong end."
+  },
+  {
+   "n": 18,
+   "cat": "SEASONS",
+   "q": "Who averaged a league-record 227.5 points per game in a single season?",
+   "options": [
+    "Stuart",
+    "Dan",
+    "Matthew",
+    "Kevin"
+   ],
+   "answer": 1,
+   "fact": "Dan did it in 2015: 2,958 points over 13 games (9–4). Next best is 222.7."
+  },
+  {
+   "n": 19,
+   "cat": "LEAGUE HISTORY",
+   "q": "Which franchise has been run by the most different managers, three?",
+   "options": [
+    "Chuck",
+    "Rusty",
+    "Eric",
+    "Pete"
+   ],
+   "answer": 3,
+   "fact": "Pete’s franchise: Nick B. (2015–2016) → Kurtis (2017) → Pete (2018–2026). Stats follow the franchise."
+  },
+  {
+   "n": 20,
+   "cat": "RIVALRIES",
+   "q": "Which two owners have faced each other the most times, 39 games?",
+   "options": [
+    "Dan & Rob",
+    "Dan & Nick D.",
+    "Evan & Kevin",
+    "Evan & Kade"
+   ],
+   "answer": 0,
+   "fact": "Dan & Rob have met 39 times; Dan leads 21–18. Next most: Evan & Kevin at 38."
+  },
+  {
+   "n": 21,
+   "cat": "RIVALRIES",
+   "q": "Justin owns the most lopsided rivalry in the league (12+ games), 13–2 over which owner?",
+   "options": [
+    "Rob",
+    "Dan",
+    "Nick D.",
+    "Pete"
+   ],
+   "answer": 2,
+   "fact": "Justin is 13–2 against Nick D., the biggest edge of any pairing with 12 or more games."
+  },
+  {
+   "n": 22,
+   "cat": "WAIVER WIRE",
+   "q": "Who has won the most FAB waiver claims since the dollars started in 2014?",
+   "options": [
+    "Kade",
+    "Dan",
+    "Evan",
+    "Chuck"
+   ],
+   "answer": 1,
+   "fact": "Dan has won 414 FAB claims. Next: Kade with 292, Chuck with 282, Evan with 274."
+  }
+ ]
+}
