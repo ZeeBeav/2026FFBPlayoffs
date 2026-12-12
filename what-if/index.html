@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZeeBeav ~ Scoring What-Ifs</title>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#08111f">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/sub.css">
+<link rel="stylesheet" href="../assets/z.css">
+<link rel="stylesheet" href="what-if.css">
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <div class="hero-tags"><span class="tag league">2026 Return of the RB</span><span class="tag live"><svg class="zi" aria-hidden="true"><use href="#i-board"/></svg> Real 2025–2026 NFL stats</span></div>
+  <h1>Scoring What-Ifs</h1>
+  <p class="sub">Flip a scoring rule and every player re-ranks instantly. Starts on the league's real CBS rules, so nothing moves until you change something.</p>
+</header>
+
+<div class="mini" id="mini" hidden aria-live="polite">
+  <div class="mini-in">
+    <span class="mini-sum" id="mini-sum"></span>
+    <span class="mini-mv up" id="mini-rise"></span>
+    <span class="mini-mv dn" id="mini-fall"></span>
+    <button class="btn mini-reset" id="mini-reset" type="button"><svg class="zi" aria-hidden="true"><use href="#i-reset"/></svg> Reset</button>
+  </div>
+</div>
+
+<section id="controls" aria-label="Scoring rules">
+  <div class="card qb">
+    <div class="qb-row"><span class="qb-lbl"><svg class="zi" aria-hidden="true"><use href="#i-sliders"/></svg> Preset</span><div class="row-presets" id="presets" role="group" aria-label="Scoring presets"></div></div>
+    <div class="qb-row qb-toggles">
+      <div class="qt"><span class="qb-lbl">PPR</span><div class="seg2" id="qt-ppr" role="group" aria-label="Points per reception"></div></div>
+      <div class="qt"><span class="qb-lbl">Pass TD</span><div class="seg2" id="qt-ptd" role="group" aria-label="Points per passing touchdown"></div></div>
+      <div class="qt"><span class="qb-lbl">TE bonus</span><div class="seg2" id="qt-te" role="group" aria-label="Tight end reception bonus"></div></div>
+      <label class="qt qt-scope"><span class="qb-lbl" for="scope">Scope</span><select id="scope" aria-label="Season and weeks"></select></label>
+      <label class="fld" id="wk-fld" hidden><span class="seglbl">Season</span><select id="wk-season" aria-label="Season"><option value="y26">2026</option><option value="y25">2025</option></select></label>
+      <label class="fld" id="wk-fld2" hidden><span class="seglbl">Week</span><select id="wk-week" aria-label="Week"></select></label>
+      <button class="btn" id="reset" type="button"><svg class="zi" aria-hidden="true"><use href="#i-reset"/></svg> Reset</button>
+    </div>
+    <p class="qb-status"><span id="preset-sub"></span> <span id="changed" aria-live="polite"></span></p>
+    <div id="scope-note" class="note" hidden></div>
+    <details class="more" id="rd"><summary><svg class="zi" aria-hidden="true"><use href="#i-sliders"/></svg> Fine-tune every rule <svg class="zi chev" aria-hidden="true"><use href="#i-chev"/></svg></summary><div class="ctl-grid" id="ctl"></div>
+      <details class="more" id="kd"><summary><svg class="zi" aria-hidden="true"><use href="#i-k"/></svg> Kickers and defenses <small class="mute">(presets leave these on league rules)</small></summary><div class="ctl-grid" id="ctl-kd"></div></details>
+    </details>
+  </div>
+</section>
+
+<div id="status" class="wait" hidden></div>
+
+<section id="facts-sec" class="facts" aria-label="Stats and Info" hidden><div class="card" id="facts"></div></section>
+
+<div id="wtabs" class="wtabs" role="tablist" aria-label="What-If views"></div>
+<div id="wp-imp" class="wpanel">
+<section id="balance" aria-labelledby="h-bal" hidden>
+  <h2 id="h-bal"><svg class="zi" aria-hidden="true"><use href="#i-scale"/></svg> Position balance</h2>
+  <div class="grid2" id="bal"></div>
+</section>
+
+<section id="movers" aria-labelledby="h-mov" hidden>
+  <h2 id="h-mov"><svg class="zi" aria-hidden="true"><use href="#i-up"/></svg> Biggest risers &amp; fallers</h2>
+  <div class="grid2" id="mov"></div>
+</section>
+
+</div>
+<div id="wp-lb" class="wpanel" hidden>
+<section id="board" aria-labelledby="h-lb" hidden>
+  <h2 id="h-lb"><svg class="zi" aria-hidden="true"><use href="#i-trophy"/></svg> Player leaderboard</h2>
+  <div class="lb-tools">
+    <div class="lb-pos" id="posf" role="group" aria-label="Filter by position"></div>
+    <div class="seg2" id="metric" role="group" aria-label="Points shown"><button type="button" data-m="tot" aria-pressed="true">Total pts</button><button type="button" data-m="pg" aria-pressed="false">Pts/game</button></div>
+    <label class="srch"><svg class="zi" aria-hidden="true"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search player or team" aria-label="Search players" autocomplete="off"></label>
+  </div>
+  <div class="lb" id="lb" role="table" aria-label="Player leaderboard"></div>
+  <div class="lb-more"><button class="btn" id="more" type="button" hidden>Show more</button></div>
+  <p class="mute small" id="foot-note"></p>
+</section>
+</div>
+</div>
+<script src="../assets/z.js" defer></script>
+<script src="engine.js" defer></script>
+<script src="app.js" defer></script>
+<script src="wtabs.js" defer></script>
+</body>
+</html>
