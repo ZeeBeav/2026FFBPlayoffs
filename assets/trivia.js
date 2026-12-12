@@ -90,7 +90,7 @@
     var g = null, timer = null, board = { entries: [], source: 'device' }, myEntry = null, lastResult = null;
     host.innerHTML = '<section class="bt" id="bt" data-state="' + st + '" data-mode="idle" aria-label="League bar trivia">' +
       '<div class="bt-bar"><div class="bt-badge"><b>The LEAGUE Bar Trivia</b><small>' + NQ + ' questions &middot; ' + SECS + ' seconds each &middot; faster = more points</small></div>' +
-      '<div class="bt-hi" aria-live="polite"><span class="bt-hi-k">#1 high score</span><span class="bt-hi-v bt-mono" id="bt-hi">&hellip;</span></div>' +
+      '<button type="button" class="bt-hi" id="bt-hi-btn" aria-label="Top scores. Open the Top 10 leaderboard"><span class="bt-hi-k" id="bt-hi-k">#1 high score</span><span class="bt-hi-v bt-mono bt-roll" id="bt-hi">&hellip;</span></button>' +
       '<div class="bt-actions"><button type="button" class="bt-btn pri bt-play" id="bt-play">Play ' + NQ + '-Question Bar Trivia</button>' +
       '<button type="button" class="bt-btn bt-top" id="bt-top">Top 10</button>' +
       '<button type="button" class="bt-tog" id="bt-tog" aria-expanded="' + (st !== 'hidden') + '" aria-controls="bt-body" aria-label="Hide Bar Trivia">' + CHEV + '</button></div></div>' +
@@ -109,9 +109,41 @@
     function announce(t) { live.textContent = ''; setTimeout(function () { live.textContent = t; }, 30); }
     function scrollTo() { try { root.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {} }
 
+    /* high-score roller: with 2+ scores, the top 3 roll upward one at a time (#1 -> #2 -> #3 -> #1) */
+    var roll = { items: [], idx: 0, timer: null, paused: false, key: '' };
+    function rollLine(e, rank) { return '<span class="bt-rl"><b class="bt-rk">#' + rank + '</b> <em>' + esc(e.initials) + '</em> \u00b7 ' + fmt(e.score) + '</span>'; }
+    function rollStop() { if (roll.timer) { clearTimeout(roll.timer); roll.timer = null; } }
+    function rollSchedule() {
+      rollStop();
+      if (roll.items.length < 2) return;
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      roll.timer = setTimeout(rollStep, 3500);
+    }
+    function rollStep() {
+      roll.timer = null;
+      var track = $('bt-roll-t'); if (!track) return;
+      if (roll.paused || document.hidden) { rollSchedule(); return; }
+      var h = track.firstChild ? track.firstChild.getBoundingClientRect().height : 0;
+      roll.idx++;
+      track.style.transition = 'transform .6s cubic-bezier(.4,0,.2,1)';
+      track.style.transform = 'translateY(' + (-roll.idx * h) + 'px)';
+      setTimeout(function () {
+        if (roll.idx >= roll.items.length) { roll.idx = 0; track.style.transition = 'none'; track.style.transform = 'translateY(0)'; }
+        rollSchedule();
+      }, 650);
+    }
     function paintHi(entries) {
       var el = $('bt-hi'); if (!el) return;
-      el.innerHTML = entries.length ? '<em>' + esc(entries[0].initials) + '</em> ' + fmt(entries[0].score) : 'No scores yet';
+      var top = entries.slice(0, 3), key = top.map(function (e, i) { return (i + 1) + e.initials + e.score; }).join('|');
+      if (key === roll.key && el.querySelector('.bt-rl')) return;   /* unchanged board: keep rolling where it is */
+      roll.key = key; rollStop(); roll.idx = 0; roll.items = top;
+      var k = $('bt-hi-k');
+      if (!top.length) { el.innerHTML = '<span class="bt-rl">No scores yet</span>'; if (k) k.textContent = '#1 high score'; return; }
+      if (k) k.textContent = top.length > 1 ? 'Top scores' : '#1 high score';
+      var lines = top.map(function (e, i) { return rollLine(e, i + 1); });
+      if (top.length > 1) lines.push(rollLine(top[0], 1));   /* clone of #1 so the loop rolls upward seamlessly */
+      el.innerHTML = '<span class="bt-roll-t" id="bt-roll-t">' + lines.join('') + '</span>';
+      rollSchedule();
     }
     function refreshBoard() { return Board.sync().then(function () { return Board.top(); }).then(function (b) { board = b; paintHi(b.entries); return b; }); }
 
@@ -265,6 +297,13 @@
     /* --- wiring --- */
     $('bt-play').onclick = startGame;
     $('bt-top').onclick = openBoard;
+    (function () {
+      var hb = $('bt-hi-btn'); if (!hb) return;
+      hb.onclick = openBoard;
+      var pause = function () { roll.paused = true; }, resume = function () { roll.paused = false; };
+      hb.addEventListener('mouseenter', pause); hb.addEventListener('mouseleave', resume);
+      hb.addEventListener('focus', pause); hb.addEventListener('blur', resume);
+    })();
     $('bt-tog').onclick = function () {
       if (st === 'hidden') { setState('compact'); return; }
       if (st === 'open') { if (g && !g.finished && !g.quit && root.getAttribute('data-mode') === 'play') { askQuit(); return; } closeBody(); return; }

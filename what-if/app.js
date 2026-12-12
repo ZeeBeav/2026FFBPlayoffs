@@ -276,12 +276,24 @@
   var MOVERS = { up: null, dn: null };
   function renderMovers(skill) {
     var lim = R.sc.from === R.sc.to ? 60 : 100;
-    var pool = skill.filter(function (r) { return Math.min(r.rank, r.brank) <= lim; });
+    /* Default (What-If rules = league rules): show how the league's rules move players versus Standard (0 PPR) */
+    var vsStd = changedCount() === 0, list = skill, cap;
+    if (vsStd) {
+      var std = {}, lg = {};
+      E.compute(PLAYERS, R.sc, E.PRESETS.filter(function (p) { return p.id === 'std'; })[0].make()).forEach(function (r) { std[r.p.id] = r.pts; });
+      skill.forEach(function (r) { lg[r.p.id] = r.bpts; });
+      list = skill.map(function (r) { return { p: r.p, pts: lg[r.p.id] || 0, bpts: std[r.p.id] || 0 }; });
+      list.forEach(function (r) { r.d = r.pts - r.bpts; });
+      var A = rankMap(list, 'pts'), Bs = rankMap(list, 'bpts');
+      list.forEach(function (r) { r.rank = A.rank[r.p.id]; r.brank = Bs.rank[r.p.id]; r.dr = r.brank - r.rank; });
+      cap = 'Overall rank among QB, RB, WR and TE: your league\u2019s rules vs. Standard (0 PPR). Change any rule above to compare against league rules.';
+    } else cap = 'Overall rank among QB, RB, WR and TE, league rules versus your rules (top ' + lim + ' by either).';
+    var pool = list.filter(function (r) { return Math.min(r.rank, r.brank) <= lim; });
     var ups = pool.filter(function (r) { return r.dr > 0; }).sort(function (a, b) { return b.dr - a.dr || b.d - a.d; }).slice(0, 8);
     var dns = pool.filter(function (r) { return r.dr < 0; }).sort(function (a, b) { return a.dr - b.dr || a.d - b.d; }).slice(0, 8);
     MOVERS.up = ups[0] || null; MOVERS.dn = dns[0] || null;
     $('mov').innerHTML = '<div class="card"><h3 class="up">' + ic('up') + ' Risers</h3>' + moverHtml(ups, true) + '</div><div class="card"><h3 class="dn">' + ic('down') + ' Fallers</h3>' + moverHtml(dns, false) + '</div>' +
-      '<p class="mute small" style="grid-column:1/-1">Overall rank among QB, RB, WR and TE, league rules versus your rules (top ' + lim + ' by either).</p>';
+      '<p class="mute small" style="grid-column:1/-1">' + cap + '</p>';
   }
   function renderPosFilter() {
     var items = [['ALL', 'All skill', 'list'], ['QB', 'QB', 'qb'], ['RB', 'RB', 'rb'], ['WR', 'WR', 'wr'], ['TE', 'TE', 'te'], ['K', 'K', 'k'], ['DEF', 'DST', 'dst']];

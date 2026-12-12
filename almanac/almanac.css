@@ -31,3 +31,29 @@
 .rc-row .btn{min-height:44px}
 .rc-ok{font-weight:800;color:#4fd1a5}
 b.pos{color:#4fd1a5}b.neg{color:#ff7a85}
+
+/* ---------- Founding Six (Owners & Trophies) ---------- */
+.ogb{display:inline-block;flex:none;margin-left:5px;padding:0 4px;border-radius:4px;border:1px solid rgba(255,184,28,.55);background:rgba(255,184,28,.12);color:var(--gold);font-size:9.5px;font-weight:900;letter-spacing:.06em;line-height:14px;vertical-align:middle;white-space:nowrap}
+.ogb.big{margin-left:0;font-size:11px;line-height:18px;padding:0 6px}
+.f6{margin:0 0 10px;border-color:#5b4a1a;background:linear-gradient(180deg,#1a1608,#0f1d33 70%)}
+.f6-h{display:flex;align-items:center;gap:8px}
+.f6-h h3{margin:0;color:var(--gold)}
+.f6-p{margin:4px 0 8px;font-size:13.5px;color:#cfdcee}
+.f6-chips{display:flex;flex-wrap:wrap;gap:6px}
+.f6-c{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:4px 10px 4px 6px;border-radius:999px;border:1px solid #5b4a1a;background:#0b1730;color:var(--text);font-size:14px;white-space:nowrap}
+.f6-c:hover,.f6-c:focus-visible{border-color:var(--gold);background:#172c4d}
+.f6-c .tlogo{width:24px;height:24px}
+.f6-c .f6-t{font-size:12px;font-weight:800;color:var(--gold)}
+.f6-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+.f6-s{background:#0b1730;border:1px solid var(--line);border-radius:10px;padding:8px 10px;min-width:0}
+.f6-s .k{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:800;color:var(--mute);text-transform:uppercase;letter-spacing:.03em}
+.f6-s .k .zi{width:14px;height:14px;color:var(--gold);flex:none}
+.f6-s .v{font-size:20px;font-weight:900;margin-top:2px;color:var(--text)}
+.f6-s .v small{font-size:13px;color:var(--gold);font-weight:800}
+.f6-s .s{font-size:12.5px;color:#cfdcee;margin-top:1px}
+@media (max-width:720px){.f6-stats{grid-template-columns:1fr}}
+.ogf{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.ogf-b{display:inline-flex;align-items:center;min-height:36px;padding:3px 12px;border-radius:999px;border:1px solid #5b4a1a;background:#0b1730;color:var(--text);font-weight:800;font-size:12.5px;white-space:nowrap}
+.ogf-b:hover{border-color:var(--gold)}
+.ogf-b[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1a1404}
+.ogf-b:focus-visible{outline:2px solid var(--blue);outline-offset:1px}

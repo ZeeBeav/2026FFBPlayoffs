@@ -61,10 +61,10 @@
       '</div>';
   }
   function nemView() {
-    var rows = OL.map(function (o) { return o.id; }).filter(function (id) { return D.w2.nemesis.rows[id]; });
+    var rows = OL.map(function (o) { return o.id; }).filter(function (id) { return D.w2.nemesis.rows[id] && ogPass(id); });
     return '<div class="card"><h3>' + ic('flame') + 'Nemesis, punching bag and playoff clutch for every franchise</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Owns (punching bag)' }, { l: 'Owned by (nemesis)' }, { l: 'Regular-season win %', n: 1 }, { l: 'Playoff record', n: 1 }, { l: 'Playoff vs regular season', n: 1 }], rows.map(function (id) {
       var r = D.w2.nemesis.rows[id], rp = pctTxt(r.reg[0], r.reg[1], r.reg[2]), pp = pctTxt(r.po[0], r.po[1], r.po[2]), d = pp == null ? null : Math.round((pp - rp) * 100);
-      return '<tr class="row' + (me(O[id].label) ? ' me' : '') + '" data-id="' + id + '" tabindex="0"><td>' + fl(id) + '</td><td>' + (r.bag ? wl(r.bag.opp, nm(r.bag.opp)) + ' <span class="mini">' + rec(r.bag.w, r.bag.l, r.bag.t) + '</span>' : '\u2014') + '</td><td>' + (r.nem ? wl(r.nem.opp, nm(r.nem.opp)) + ' <span class="mini">' + rec(r.nem.w, r.nem.l, r.nem.t) + '</span>' : '\u2014') + '</td><td class="n">' + UI.pct(rp) + '</td><td class="n">' + (pp == null ? 'No playoff games' : rec(r.po[0], r.po[1], r.po[2])) + '</td><td class="n">' + (d == null ? '\u2014' : '<b class="' + (d > 0 ? 'pos' : d < 0 ? 'neg' : '') + '">' + (d > 0 ? '+' : d < 0 ? '\u2212' : '\u00b1') + Math.abs(d) + '%</b>') + '</td></tr>';
+      return '<tr class="row' + (me(O[id].label) ? ' me' : '') + '" data-id="' + id + '" tabindex="0"><td>' + flo(id) + '</td><td>' + (r.bag ? wl(r.bag.opp, nm(r.bag.opp) + ogb(r.bag.opp)) + ' <span class="mini">' + rec(r.bag.w, r.bag.l, r.bag.t) + '</span>' : '\u2014') + '</td><td>' + (r.nem ? wl(r.nem.opp, nm(r.nem.opp) + ogb(r.nem.opp)) + ' <span class="mini">' + rec(r.nem.w, r.nem.l, r.nem.t) + '</span>' : '\u2014') + '</td><td class="n">' + UI.pct(rp) + '</td><td class="n">' + (pp == null ? 'No playoff games' : rec(r.po[0], r.po[1], r.po[2])) + '</td><td class="n">' + (d == null ? '\u2014' : '<b class="' + (d > 0 ? 'pos' : d < 0 ? 'neg' : '') + '">' + (d > 0 ? '+' : d < 0 ? '\u2212' : '\u00b1') + Math.abs(d) + '%</b>') + '</td></tr>';
     }).join('')) + UI.note(D.w2.nemesis.note + ' Tap a franchise for its full deep-dive.') + '</div>';
   }
   var RC = null;
@@ -246,6 +246,39 @@
     setYear(curYear); chart();
   }
 
+  /* ---------- Founding Six: franchises that played every season since 2007 ---------- */
+  var OG = {}, ogFilter = 'all';
+  function ogInit() { D.records.forEach(function (r) { if (r.seasons === 20 && r.first === 2007) OG[r.owner] = 1; }); }
+  var OG_TIP = 'Founding member \u00b7 all 20 seasons (2007\u20132026)';
+  function ogb(id) { return OG[id] ? '<span class="ogb" title="' + OG_TIP + '" aria-label="' + OG_TIP + '">OG</span>' : ''; }
+  function ogPass(id) { return ogFilter === 'all' || (ogFilter === 'og' ? !!OG[id] : !OG[id]); }
+  /* name + logo with the OG badge, for Owners & Trophies */
+  function flo(id) { return wl(id, nm(id, null, true) + ogb(id)); }
+  function ogBanner() {
+    var ids = Object.keys(OG).sort(function (a, b) { return ringOf(b) - ringOf(a) || O[a].label.localeCompare(O[b].label); });
+    var rec = {}; D.records.forEach(function (r) { rec[r.owner] = r; });
+    function agg(list) { var w = 0, l = 0, t = 0, ti = 0; list.forEach(function (id) { var r = rec[id]; w += r.w; l += r.l; t += r.t; ti += r.titles; }); return { w: w, l: l, t: t, ti: ti, pct: UI.pct((w + t / 2) / (w + l + t)) }; }
+    var all = D.records.map(function (r) { return r.owner; });
+    var A = agg(ids), B = agg(all.filter(function (id) { return !OG[id]; }));
+    var hw = 0, hl = 0, ht = 0;
+    D.h2h.forEach(function (p) { var ao = !!OG[p.a], bo = !!OG[p.b]; if (ao === bo) return; if (ao) { hw += p.aw; hl += p.bw; } else { hw += p.bw; hl += p.aw; } ht += p.t; });
+    var nRest = all.length - ids.length;
+    return '<div class="card f6" id="f6"><div class="f6-h"><span class="ogb big" aria-hidden="true">OG</span><h3>The Founding Six</h3></div>' +
+      '<p class="f6-p">Six franchises have played every single season since Day 1, 2007\u20132026.</p>' +
+      '<div class="f6-chips">' + ids.map(function (id) { var t = rec[id].titles; return '<button type="button" class="f6-c" data-og="' + id + '" title="' + esc(O[id].label) + ': ' + t + ' title' + (t === 1 ? '' : 's') + '">' + logo(id) + '<b>' + esc(O[id].label) + '</b><span class="f6-t">' + t + '\u00d7\u2605</span></button>'; }).join('') + '</div>' +
+      '<div class="f6-stats">' +
+        '<div class="f6-s"><div class="k">' + ic('trophy') + 'Championships</div><div class="v">' + A.ti + ' of ' + (A.ti + B.ti) + '</div><div class="s">won by the Founding Six \u00b7 ' + B.ti + ' by the other ' + nRest + ' franchises</div></div>' +
+        '<div class="f6-s"><div class="k">' + ic('users') + 'Combined regular-season record</div><div class="v">' + rec2(A) + ' <small>' + A.pct + '</small></div><div class="s">Founding Six \u00b7 The Riff-Raff (' + nRest + '): ' + rec2(B) + ', ' + B.pct + '</div></div>' +
+        '<div class="f6-s"><div class="k">' + ic('swap') + 'Head-to-head: Founding Six vs The Riff-Raff</div><div class="v">' + hw + '\u2013' + hl + (ht ? '\u2013' + ht : '') + '</div><div class="s">Founding Six wins\u2013losses' + (ht ? '\u2013ties' : '') + ' in games between the two groups</div></div>' +
+      '</div></div>';
+  }
+  function rec2(x) { return x.w + '\u2013' + x.l + (x.t ? '\u2013' + x.t : ''); }
+  function ogFilterBar() {
+    var n = D.records.length, no = Object.keys(OG).length;
+    return '<div class="ogf" role="group" aria-label="Show franchises">' + [['all', 'All ' + n], ['og', 'The ' + no + ' OGs (2007\u2013now)'], ['rest', 'The Riff-Raff (' + (n - no) + ')']].map(function (x) {
+      return '<button type="button" class="ogf-b" data-ogf="' + x[0] + '" aria-pressed="' + (ogFilter === x[0] ? 'true' : 'false') + '">' + x[1] + '</button>'; }).join('') + '</div>';
+  }
+
   /* ---------- tab 2: owners & trophies ---------- */
   /* owner switcher: every franchise in the Almanac, A\u2013Z by name */
   function swFor(id) {
@@ -272,7 +305,13 @@
     UI.open(fl(id) + ' <small class="mute">' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + '</small>', h, null, swFor(id));
   }
   function tabOWN(host) {
-    var sub = 'rank', box = document.createElement('div');
+    var sub = 'rank', box = document.createElement('div'), top = document.createElement('div'), fbar = document.createElement('div');
+    host.appendChild(top); host.appendChild(fbar);
+    top.innerHTML = ogBanner();
+    top.addEventListener('click', function (e) { var b = e.target.closest('.f6-c'); if (b) franchiseDrawer(b.dataset.og); });
+    function drawFilter() { fbar.innerHTML = ogFilterBar(); }
+    drawFilter();
+    fbar.addEventListener('click', function (e) { var b = e.target.closest('.ogf-b'); if (!b) return; ogFilter = b.dataset.ogf; drawFilter(); draw(); fbar.querySelector('[data-ogf="' + ogFilter + '"]').focus(); });
     host.appendChild(UI.pills([{ id: 'rank', label: 'Historical rankings', icon: 'star' }, { id: 'case', label: 'Trophy case & droughts', icon: 'trophy' }, { id: 'all', label: 'All-time records', icon: 'users' }, { id: 'nem', label: 'Nemesis & playoff clutch', icon: 'flame' }], sub, function (id) { sub = id; draw(); }, 'Owner views'));
     host.appendChild(box);
     box.addEventListener('click', function (e) { var r = e.target.closest('tr.row'); if (r) franchiseDrawer(r.dataset.id); });
@@ -283,21 +322,21 @@
       if (sub === 'nem') { box.innerHTML = nemView(); return; }
       if (sub === 'rank') {
         var rk = D.rankings;
-        h += '<div class="card"><h3>' + ic('star') + 'Franchise historical rankings</h3>' + UI.table([{ l: '#', n: 1 }, { l: 'Franchise' }, { l: 'Rating', n: 1, t: rk.formula }, { l: '' }, { l: 'Titles', n: 1, t: 'Championships won' }, { l: 'Title games', n: 1, t: 'Championship games reached' }, { l: 'Playoffs', n: 1 }, { l: 'Win %', n: 1 }, { l: 'Seasons', n: 1 }], rk.rows.map(function (r) {
-          return row(r.owner, '<td class="n">' + r.rank + '</td><td>' + fl(r.owner) + '</td><td class="n"><b>' + r.score.toFixed(1) + '</b></td><td style="width:90px"><div class="bar"><i style="width:' + Math.max(2, r.score) + '%"></i></div></td><td class="n">' + r.titles + '</td><td class="n">' + r.finals + '</td><td class="n">' + r.playoffs + '</td><td class="n">' + UI.pct(r.win_pct) + '</td><td class="n">' + r.seasons + '</td>');
+        h += '<div class="card"><h3>' + ic('star') + 'Franchise historical rankings</h3>' + UI.table([{ l: '#', n: 1 }, { l: 'Franchise' }, { l: 'Rating', n: 1, t: rk.formula }, { l: '' }, { l: 'Titles', n: 1, t: 'Championships won' }, { l: 'Title games', n: 1, t: 'Championship games reached' }, { l: 'Playoffs', n: 1 }, { l: 'Win %', n: 1 }, { l: 'Seasons', n: 1 }], rk.rows.filter(function (r) { return ogPass(r.owner); }).map(function (r) {
+          return row(r.owner, '<td class="n">' + r.rank + '</td><td>' + flo(r.owner) + '</td><td class="n"><b>' + r.score.toFixed(1) + '</b></td><td style="width:90px"><div class="bar"><i style="width:' + Math.max(2, r.score) + '%"></i></div></td><td class="n">' + r.titles + '</td><td class="n">' + r.finals + '</td><td class="n">' + r.playoffs + '</td><td class="n">' + UI.pct(r.win_pct) + '</td><td class="n">' + r.seasons + '</td>');
         }).join(''), { label: 'Franchise historical rankings: best all-time franchises, 2007\u20132025' }) +
           '<details style="margin-top:8px"><summary class="mini" style="cursor:pointer;min-height:36px;display:flex;align-items:center">How the score works</summary><p class="mini" style="margin-top:6px">' + esc(rk.formula) + '</p></details>' + UI.note('Tap a row for the franchise deep-dive. 2007\u20132025 completed seasons only; franchises with fewer seasons are ranked on the seasons they played, so read short tenures with care.') + '</div>';
       } else if (sub === 'case') {
         var dr = D.droughts, act = {}; dr.forEach(function (r) { act[r.owner] = r; });
-        h += '<div class="card"><h3>' + ic('trophy') + 'Trophy case and championship drought tracker</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Titles', n: 1, t: 'Championships won' }, { l: 'Runner-up', t: 'Lost in the championship game', n: 1 }, { l: 'Playoffs', n: 1 }, { l: 'Last title', n: 1 }, { l: 'Title drought', t: 'Completed seasons since the last championship', n: 1, t: 'Completed seasons since the last title (or since joining)' }, { l: 'Last playoff', n: 1 }], dr.map(function (r) {
-          return row(r.owner, '<td>' + fl(r.owner) + '</td><td class="n">' + r.titles + '</td><td class="n">' + r.runner_ups + '</td><td class="n">' + r.playoffs + '/' + r.seasons + '</td><td class="n">' + (r.last_title || 'Never') + '</td><td class="n"><b class="' + (r.never_title ? 'dn' : '') + '">' + r.title_drought + (r.never_title ? ' (never won)' : '') + '</b></td><td class="n">' + (r.last_playoff || 'None') + '</td>');
-        }).join('')) + '<h3 style="margin-top:14px">' + ic('users') + 'Retired franchises: titles and playoff appearances</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Years' }, { l: 'Titles', n: 1, t: 'Championships won' }, { l: 'Runner-up', t: 'Lost in the championship game', n: 1 }, { l: 'Playoffs', n: 1 }], D.records.filter(function (r) { return !act[r.owner]; }).map(function (r) {
-          return row(r.owner, '<td>' + fl(r.owner) + '</td><td>' + r.first + '\u2013' + r.last + '</td><td class="n">' + r.titles + '</td><td class="n">' + r.runner_ups + '</td><td class="n">' + r.playoffs + '/' + r.seasons + '</td>');
-        }).join('')) + UI.note('Drought counts completed seasons through 2025 (2026 is still being played). Playoff appearances are teams that appear in CBS playoff-week matchups.') + '</div>';
+        h += '<div class="card"><h3>' + ic('trophy') + 'Trophy case and championship drought tracker</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Titles', n: 1, t: 'Championships won' }, { l: 'Runner-up', t: 'Lost in the championship game', n: 1 }, { l: 'Playoffs', n: 1 }, { l: 'Last title', n: 1 }, { l: 'Title drought', t: 'Completed seasons since the last championship', n: 1, t: 'Completed seasons since the last title (or since joining)' }, { l: 'Last playoff', n: 1 }], dr.filter(function (r) { return ogPass(r.owner); }).map(function (r) {
+          return row(r.owner, '<td>' + flo(r.owner) + '</td><td class="n">' + r.titles + '</td><td class="n">' + r.runner_ups + '</td><td class="n">' + r.playoffs + '/' + r.seasons + '</td><td class="n">' + (r.last_title || 'Never') + '</td><td class="n"><b class="' + (r.never_title ? 'dn' : '') + '">' + r.title_drought + (r.never_title ? ' (never won)' : '') + '</b></td><td class="n">' + (r.last_playoff || 'None') + '</td>');
+        }).join('')) + (function () { var rr = D.records.filter(function (r) { return !act[r.owner] && ogPass(r.owner); }); if (!rr.length) return ''; return '<h3 style="margin-top:14px">' + ic('users') + 'Retired franchises: titles and playoff appearances</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Years' }, { l: 'Titles', n: 1, t: 'Championships won' }, { l: 'Runner-up', t: 'Lost in the championship game', n: 1 }, { l: 'Playoffs', n: 1 }], rr.map(function (r) {
+          return row(r.owner, '<td>' + flo(r.owner) + '</td><td>' + r.first + '\u2013' + r.last + '</td><td class="n">' + r.titles + '</td><td class="n">' + r.runner_ups + '</td><td class="n">' + r.playoffs + '/' + r.seasons + '</td>');
+        }).join('')); })() + UI.note('Drought counts completed seasons through 2025 (2026 is still being played). Playoff appearances are teams that appear in CBS playoff-week matchups.') + '</div>';
       } else {
-        var rs = D.records.slice().sort(function (a, b) { return b.titles - a.titles || (b.w - a.w); });
+        var rs = D.records.filter(function (r) { return ogPass(r.owner); }).sort(function (a, b) { return b.titles - a.titles || (b.w - a.w); });
         h += '<div class="card"><h3>' + ic('users') + 'All-time franchise records: wins, losses and points</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Years' }, { l: 'W\u2013L\u2013T', n: 1 }, { l: 'Win %', n: 1 }, { l: 'Points per game', t: 'Average points scored per game', n: 1 }, { l: 'Points allowed per game', n: 1 }, { l: 'Titles', n: 1, t: 'Championships won' }], rs.map(function (r) {
-          var g = r.w + r.l + r.t; return row(r.owner, '<td>' + fl(r.owner) + '</td><td>' + r.first + '\u2013' + (r.last === 2026 ? 'now' : r.last) + '</td><td class="n">' + rec(r.w, r.l, r.t) + '</td><td class="n">' + UI.pct((r.w + r.t / 2) / g) + '</td><td class="n">' + UI.f1(r.pf / g) + '</td><td class="n">' + UI.f1(r.pa / g) + '</td><td class="n">' + r.titles + '</td>');
+          var g = r.w + r.l + r.t; return row(r.owner, '<td>' + flo(r.owner) + '</td><td>' + r.first + '\u2013' + (r.last === 2026 ? 'now' : r.last) + '</td><td class="n">' + rec(r.w, r.l, r.t) + '</td><td class="n">' + UI.pct((r.w + r.t / 2) / g) + '</td><td class="n">' + UI.f1(r.pf / g) + '</td><td class="n">' + UI.f1(r.pa / g) + '</td><td class="n">' + r.titles + '</td>');
         }).join('')) + UI.note('Regular season, 2007\u20132026 (2026 through Week 13). 2009\u20132014 count two games a week, so win totals run higher in those years.') + '</div>';
       }
       box.innerHTML = h;
@@ -420,6 +459,7 @@
     if (D.status !== 'ready') { var s = document.getElementById('status'); s.hidden = false; s.className = 'wait'; s.innerHTML = UI.ic('hourglass') + '<div><b>Almanac loading from the archive</b><span>The 2007\u20132026 history is being added.</span></div>'; return; }
     var fnOwner = {}; (window.Z.Foot.notes || []).forEach(function (n) { fnOwner[n.owner] = n.id; });
     D.owners.forEach(function (o) { o.fn = fnOwner[o.id] || null; O[o.id] = o; });
+    ogInit();
     OL = D.owners.slice().sort(function (a, b) { return a.first - b.first || a.id.localeCompare(b.id, 'en', { numeric: true }); });
     charOwner = (OL.filter(function (o) { return me(o.label); })[0] || OL[0]).id;
     var champs = D.trophies.length;

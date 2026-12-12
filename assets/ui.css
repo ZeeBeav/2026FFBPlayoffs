@@ -18,9 +18,7 @@ table.t td{padding:7px 8px;border-bottom:1px solid rgba(34,58,92,.55);white-spac
 table.t td.n,table.t th.n{text-align:right}
 table.t tr.row{cursor:pointer}
 table.t tr.row:hover td,table.t tr.row:focus-visible td{background:#10294a}
-table.t tr.me td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
 .own{font-weight:800}
-.own.me{color:var(--gold)}
 .mini{font-size:12px;color:var(--mute)}
 .lead{display:flex;flex-wrap:wrap;gap:8px}
 .kv{background:#0b1730;border:1px solid var(--line);border-radius:12px;padding:9px 11px;min-width:0;flex:1 1 150px}
