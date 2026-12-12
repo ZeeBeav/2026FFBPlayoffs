@@ -138,17 +138,19 @@
       h += '<button type="button" class="ban' + (live ? ' live' : '') + '" data-y="' + y + '" aria-pressed="false" title="' + esc(s.name ? y + ' ' + s.name : String(y)) + '">' + ic(live ? 'flag' : 'trophy') + '<b>' + y + '</b>' + (live ? '' : logo(s.champion)) + '<span>' + (live ? 'LIVE' : esc(lab(s.champion, y))) + '</span></button>';
     }
     var el = document.getElementById('banners'); el.innerHTML = h;
-    el.addEventListener('click', function (e) { var b = e.target.closest('.ban'); if (!b) return; TABS.show('tl'); setYear(+b.dataset.y, true); });
+    el.addEventListener('click', function (e) { var b = e.target.closest('.ban'); if (!b) return; setYear(+b.dataset.y, false); });
   }
 
   /* ---------- tab 1: timeline & headlines ---------- */
   function setYear(y, scroll) {
+    var keepY = window.scrollY, keepX = window.scrollX;
     curYear = y; var sel = document.getElementById('yr'); if (sel) sel.value = y;
     [].forEach.call(document.querySelectorAll('.ban'), function (b) { b.setAttribute('aria-pressed', +b.dataset.y === y ? 'true' : 'false'); });
     var pv = document.getElementById('yprev'), nx = document.getElementById('ynext');
     if (pv) pv.disabled = (y === 2007); if (nx) nx.disabled = (y === 'all');
     renderYear();
     if (scroll) { var t = document.getElementById('ycard'); if (t && t.scrollIntoView) t.scrollIntoView({ block: 'start' }); }
+    else if (window.scrollY !== keepY || window.scrollX !== keepX) window.scrollTo(keepX, keepY);
   }
   function renderYear() {
     if (curYear === 'all') { renderAll(); return; }
@@ -240,11 +242,16 @@
     document.getElementById('yprev').onclick = function () { setYear(curYear === 'all' ? 2026 : Math.max(2007, curYear - 1)); };
     document.getElementById('ynext').onclick = function () { if (curYear !== 'all') setYear(curYear === 2026 ? 'all' : curYear + 1); };
     var co = document.getElementById('co'); co.value = charOwner; co.onchange = function () { charOwner = co.value; chart(); };
-    document.getElementById('chartbox').addEventListener('click', function (e) { var c = e.target.closest('.dot'); if (c) setYear(+c.dataset.y, true); });
+    document.getElementById('chartbox').addEventListener('click', function (e) { var c = e.target.closest('.dot'); if (c) setYear(+c.dataset.y, false); });
     setYear(curYear); chart();
   }
 
   /* ---------- tab 2: owners & trophies ---------- */
+  /* owner switcher: every franchise in the Almanac, A\u2013Z by name */
+  function swFor(id) {
+    var list = OL.slice().sort(function (a, b) { return a.label.localeCompare(b.label); });
+    return { sw: { cur: id, label: 'Switch franchise', pick: franchiseDrawer, items: list.map(function (o) { return { id: o.id, html: fl(o.id), sub: o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) }; }) } };
+  }
   function franchiseDrawer(id) {
     var o = O[id], R = D.records.filter(function (r) { return r.owner === id; })[0], rk = D.rankings.rows.filter(function (r) { return r.owner === id; })[0];
     var rows = D.season_rows.filter(function (r) { return r.owner === id; }), bb = D.boom_bust.rows.filter(function (r) { return r.owner === id; })[0];
@@ -262,7 +269,7 @@
       var n = p.w + p.l + p.t; return '<tr><td>' + fl(p.opp) + '</td><td class="n">' + rec(p.w, p.l, p.t) + '</td><td class="n">' + UI.pct((p.w + p.t / 2) / n) + '</td><td class="n">' + UI.f1(p.pf / n) + '\u2013' + UI.f1(p.pa / n) + '</td></tr>';
     }).join(''));
     if (bb) h += '<h3 style="margin-top:12px">' + ic('bolt') + 'Highest and lowest single-game scores</h3><div class="lead">' + kv('up', 'Highest single-game score', UI.f1(bb.ceil), bb.ceil_season + ' Wk ' + bb.ceil_week) + kv('down', 'Lowest single-game score', UI.f1(bb.floor), bb.floor_season + ' Wk ' + bb.floor_week) + kv('swap', 'Biggest jump between back-to-back games', bb.swing ? UI.f1(bb.swing.swing) : '\u2014', bb.swing ? bb.swing.season + ' Wk ' + bb.swing.from_week + '\u2192' + bb.swing.to_week : '') + '</div>';
-    UI.open(fl(id) + ' <small class="mute">' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + '</small>', h);
+    UI.open(fl(id) + ' <small class="mute">' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + '</small>', h, null, swFor(id));
   }
   function tabOWN(host) {
     var sub = 'rank', box = document.createElement('div');

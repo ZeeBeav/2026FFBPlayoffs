@@ -47,6 +47,12 @@
     });
     return h + '</div>';
   }
+  function yrs(o) { return o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last); }
+  /* owner switcher: list of franchises for this modal, A\u2013Z by name */
+  function swFor(id, ids, pick, label) {
+    var list = OL.filter(function (o) { return !ids || ids.indexOf(o.id) >= 0; }).slice().sort(function (a, b) { return a.label.localeCompare(b.label); });
+    return { sw: { cur: id, label: label, pick: pick, items: list.map(function (o) { return { id: o.id, html: fl(o.id), sub: yrs(o) }; }) } };
+  }
   function ownerDrawer(id) {
     var d = D.draft[id], f = D.fab[id], o = O[id];
     var h = '<div class="lead">' + kv('draft', 'Drafts this franchise took part in', d.seasons, d.picks + ' picks') + kv('list', 'Average round each position was drafted', ['RB', 'WR', 'QB', 'TE'].map(function (p) { return p + ' ' + (d.avg_round[p] == null ? '\u2014' : d.avg_round[p]); }).join(' \u00b7 '), 'Rounds are the average round each position is taken') +
@@ -63,7 +69,7 @@
       h += '<h3 style="margin-top:12px">' + ic('flame') + 'How fast this franchise spends its FAB budget during a season</h3>' + burn(f.burn_curve) + UI.note('Average cumulative FAB dollars by week across completed seasons (2026 excluded). Budget: $200 is confirmed for 2026; earlier budgets are not recorded.');
       h += '<h3 style="margin-top:12px">' + ic('dollar') + 'Biggest winning FAB bids by this franchise</h3><ol class="lst">' + f.top_bids.map(function (b, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + esc(b.player) + ' <span class="mini">' + esc(b.pos || '') + '</span><span class="sm">' + ws(b.season, b.week) + '</span></span><span class="big">' + money(b.amt) + '</span></li>'; }).join('') + '</ol>';
     }
-    UI.open(fl(id) + ' <small class="mute">' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + '</small>', h);
+    UI.open(fl(id) + ' <small class="mute">' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + '</small>', h, null, swFor(id, Object.keys(D.draft), ownerDrawer, 'Switch owner'));
   }
   function burn(c) {
     var W = 320, H = 110, L = 28, R = 6, T = 8, B = 18, mx = 1; c.forEach(function (v) { if (v != null && v > mx) mx = v; });
@@ -106,7 +112,7 @@
       if (wv) h += '<h3 style="margin-top:12px">' + ic('hourglass') + 'Worst single-week start/sit call</h3><p>Week ' + wv.week + ': scored ' + UI.f0(wv.act) + ', best possible ' + UI.f0(wv.opt) + ' (' + UI.f0(wv.gap) + ' left on the bench).</p>' +
         '<div class="grid2"><div class="card"><h4>Sat on the bench</h4>' + lst(wv.sat, function (p) { return '<span>' + esc(p.player) + '</span><span class="big">' + UI.f0(p.pts) + '</span>'; }) + '</div><div class="card"><h4>Started instead</h4>' + lst(wv.started, function (p) { return '<span>' + esc(p.player) + '</span><span class="big">' + UI.f0(p.pts) + '</span>'; }) + '</div></div>';
       h += '<h3 style="margin-top:12px">' + ic('flag') + 'Games swung (opponent keeps the real score)</h3>' + (r.swung.length ? UI.table([{ l: 'Week', n: 1 }, { l: 'Opponent' }, { l: 'Real score', n: 1 }, { l: 'Best possible', n: 1 }, { l: 'Opponent scored', n: 1 }], r.swung.map(function (g) { return '<tr><td class="n">' + g.week + '</td><td>' + fl(g.opp) + '</td><td class="n">' + UI.f0(g.act) + (g.was === 'T' ? ' (tie)' : '') + '</td><td class="n">' + UI.f0(g.opt) + '</td><td class="n">' + UI.f0(g.opp_pts) + '</td></tr>'; }).join('')) : '<p class="mute">None: no loss would have flipped with the best lineup.</p>');
-      UI.open(fl(id) + ' <small class="mute">2026 start/sit, Weeks 1\u201313</small>', h + UI.note(W.startsit.note));
+      UI.open(fl(id) + ' <small class="mute">2026 start/sit, Weeks 1\u201313</small>', h + UI.note(W.startsit.note), null, swFor(id, W.startsit.rows.map(function (x) { return x.owner; }), ssDrawer, 'Switch franchise'));
     }
     function draw() {
       var h = '';
