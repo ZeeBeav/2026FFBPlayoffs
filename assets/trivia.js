@@ -5,9 +5,9 @@
    With no URL (or if it is unreachable) scores are kept in this browser only (localStorage). */
 (function () {
   'use strict';
-  var LEADERBOARD_API_URL = '';   /* <-- paste the Cloudflare Worker / Apps Script web-app URL here to turn on the shared league-wide Top 10 */
+  var LEADERBOARD_API_URL = 'https://script.google.com/macros/s/AKfycbzoqvGjMAyvct1ktq82TmXc4RDzDzDoS_x0fgJboC2ssm7-x3WeylA-fF3Z_ZUeHIHXIQ/exec';   /* <-- paste the Cloudflare Worker / Apps Script web-app URL here to turn on the shared league-wide Top 10 */
   if (window.LEADERBOARD_API_URL) LEADERBOARD_API_URL = String(window.LEADERBOARD_API_URL);
-  var LS_BOARD = 'zb.trivia.board.v1', LS_UI = 'zb.trivia.ui.v1';
+  var LS_BOARD = 'zb.trivia.board.v1', LS_UI = 'zb.trivia.ui.v1', LS_SYNC = 'zb.trivia.synced.v1';
   var NQ = 22, SECS = 22, MS = SECS * 1000, BASE_PTS = 100, BONUS_PTS = 900, MAX_SCORE = NQ * (BASE_PTS + BONUS_PTS);
   var cs = document.currentScript;
   var ROOT = (cs && cs.src) ? cs.src.replace(/assets\/trivia\.js.*$/, '') : './';
@@ -54,13 +54,32 @@
         .then(function (j) { return { entries: cleanList(Array.isArray(j) ? j : (j.entries || j.top || [])).slice(0, 10), source: 'league', offline: false }; })
         .catch(function () { return dev(true); });
     },
+    send: function (e) {   /* POST one entry; resolves true only when the league board accepted it */
+      return withTimeout(LEADERBOARD_API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(e) }, 8000)
+        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json().catch(function () { return { ok: true }; }); })
+        .then(function (j) { if (j && j.ok === false) throw new Error(j.error || 'rejected'); return true; });
+    },
+    key: function (e) { return e.initials + '|' + e.score + '|' + e.correct + '|' + e.playedAt; },
+    synced: function () { var l = lsGet(LS_SYNC, []); return Array.isArray(l) ? l : []; },
+    markSynced: function (e) { var l = Board.synced(), k = Board.key(e); if (l.indexOf(k) < 0) { l.push(k); lsSet(LS_SYNC, l.slice(-200)); } },
     post: function (e) {   /* -> Promise<'league'|'device'|'device-offline'> */
       Board.saveLocal(e);
       if (!Board.configured()) return Promise.resolve('device');
-      return withTimeout(LEADERBOARD_API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(e) }, 8000)
-        .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json().catch(function () { return { ok: true }; }); })
-        .then(function (j) { if (j && j.ok === false) throw new Error(j.error || 'rejected'); return 'league'; })
-        .catch(function () { return 'device-offline'; });
+      return Board.send(e).then(function () { Board.markSynced(e); return 'league'; }, function () { return 'device-offline'; });
+    },
+    /* one-time carry-over: device scores saved before the shared board existed (or while it was unreachable) are posted once each */
+    syncing: null,
+    sync: function () {
+      if (!Board.configured()) return Promise.resolve(false);
+      if (Board.syncing) return Board.syncing;
+      var done = Board.synced(), todo = Board.local().filter(function (e) { return done.indexOf(Board.key(e)) < 0; });
+      if (!todo.length) return Promise.resolve(false);
+      var posted = false, chain = Promise.resolve();
+      todo.slice().reverse().forEach(function (e) {   /* oldest/lowest first so the newest high score lands last */
+        chain = chain.then(function () { return Board.send(e).then(function () { Board.markSynced(e); posted = true; }, function () { /* stays unsynced: retried on the next load */ }); });
+      });
+      Board.syncing = chain.then(function () { Board.syncing = null; return posted; });
+      return Board.syncing;
     }
   };
 
@@ -70,7 +89,7 @@
     var ui = lsGet(LS_UI, null) || {}; var st = ui.state === 'hidden' ? 'hidden' : 'compact';
     var g = null, timer = null, board = { entries: [], source: 'device' }, myEntry = null, lastResult = null;
     host.innerHTML = '<section class="bt" id="bt" data-state="' + st + '" data-mode="idle" aria-label="League bar trivia">' +
-      '<div class="bt-bar"><div class="bt-badge"><b>Bar Trivia</b><small>' + NQ + ' questions &middot; ' + SECS + ' seconds each &middot; faster = more points</small></div>' +
+      '<div class="bt-bar"><div class="bt-badge"><b>The LEAGUE Bar Trivia</b><small>' + NQ + ' questions &middot; ' + SECS + ' seconds each &middot; faster = more points</small></div>' +
       '<div class="bt-hi" aria-live="polite"><span class="bt-hi-k">#1 high score</span><span class="bt-hi-v bt-mono" id="bt-hi">&hellip;</span></div>' +
       '<div class="bt-actions"><button type="button" class="bt-btn pri bt-play" id="bt-play">Play ' + NQ + '-Question Bar Trivia</button>' +
       '<button type="button" class="bt-btn bt-top" id="bt-top">Top 10</button>' +
@@ -94,7 +113,7 @@
       var el = $('bt-hi'); if (!el) return;
       el.innerHTML = entries.length ? '<em>' + esc(entries[0].initials) + '</em> ' + fmt(entries[0].score) : 'No scores yet';
     }
-    function refreshBoard() { return Board.top().then(function (b) { board = b; paintHi(b.entries); return b; }); }
+    function refreshBoard() { return Board.sync().then(function () { return Board.top(); }).then(function (b) { board = b; paintHi(b.entries); return b; }); }
 
     /* --- timer --- */
     function stopTimer() { if (timer) { clearInterval(timer); timer = null; } }

@@ -97,3 +97,11 @@ details.notes ul{margin:0 0 10px;padding-left:18px;display:grid;gap:6px;font-siz
 .chart{width:100%;height:auto;display:block}
 .chart text{fill:var(--mute);font-size:10px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* sortable column headers */
+table.t th.srt{cursor:pointer;user-select:none;-webkit-user-select:none;transition:color .12s,background .12s}
+table.t th.srt:hover{color:var(--text);background:#10294a}
+table.t th.srt:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+table.t th.srt[aria-sort="ascending"],table.t th.srt[aria-sort="descending"]{color:var(--gold)}
+table.t th .srt-a{display:inline-block;margin-left:4px;font-size:10px;line-height:1;color:var(--gold)}
+table.t th .srt-a:empty{display:none}
