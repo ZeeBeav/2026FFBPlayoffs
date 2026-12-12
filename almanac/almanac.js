@@ -9,16 +9,24 @@
     if (season && o.runs) for (var i = 0; i < o.runs.length; i++) if (season >= o.runs[i].frm && season <= o.runs[i].to) return o.runs[i].who;
     return o.label;
   }
+  var LOGO = { f2: 'EBris.png', f3: 'Franco.png', f5: 'Camp.png', f6: 'Achane.png', f7: 'Cajun.png', f10: 'Twitchy.png', f14: 'Easy.png', f15: 'Whole.png', f20: 'Bijan.png', f21: 'Coolers.gif', f23: 'Calmer.png', f24: 'Kayvon.png' };
+  function logo(id) {
+    var o = O[id]; if (!o) return '';
+    if (LOGO[id]) return '<img class="tlogo" src="../assets/logos/' + LOGO[id] + '" alt="" width="22" height="22" decoding="async">';
+    var mono = o.label.replace(/[^A-Za-z]/g, '').slice(0, 2).toUpperCase();
+    return '<span class="tlogo mono" aria-hidden="true">' + esc(mono) + '</span>';
+  }
+  function wl(id, html) { return '<span class="who">' + logo(id) + html + '</span>'; }
   function me(s) { return s === 'Coleman Coolers'; }
   function nm(id, season, fnref) {
     var l = lab(id, season), r = '';
     if (fnref && O[id] && O[id].fn) r = Z.Foot.ref(O[id].fn);
     return '<span class="own' + (me(l) ? ' me' : '') + '">' + esc(l) + '</span>' + r;
   }
-  function fl(id) { return nm(id, null, true); }
+  function fl(id) { return wl(id, nm(id, null, true)); }
   function short(id) {
     var l = O[id].label; if (me(l)) return 'CoCo';
-    var m = l.match(/\u2019(\d\d)/); return l.replace(/[^A-Z]/g, '') + (m ? m[1] : '');
+    return l.replace(/[^A-Za-z]/g, '').slice(0, 6);
   }
   function ws(w, wk) { return w + ' Wk ' + wk; }
   function rec(w, l, t) { return w + '\u2013' + l + (t ? '\u2013' + t : ''); }
@@ -30,7 +38,7 @@
     var h = '';
     for (var y = 2007; y <= 2026; y++) {
       var s = D.seasons[y], live = s.status !== 'complete';
-      h += '<button type="button" class="ban' + (live ? ' live' : '') + '" data-y="' + y + '" aria-pressed="false" title="' + esc(s.name ? y + ' ' + s.name : String(y)) + '">' + ic(live ? 'flag' : 'trophy') + '<b>' + y + '</b><span>' + (live ? 'LIVE' : esc(lab(s.champion, y))) + '</span></button>';
+      h += '<button type="button" class="ban' + (live ? ' live' : '') + '" data-y="' + y + '" aria-pressed="false" title="' + esc(s.name ? y + ' ' + s.name : String(y)) + '">' + ic(live ? 'flag' : 'trophy') + '<b>' + y + '</b>' + (live ? '' : logo(s.champion)) + '<span>' + (live ? 'LIVE' : esc(lab(s.champion, y))) + '</span></button>';
     }
     var el = document.getElementById('banners'); el.innerHTML = h;
     el.addEventListener('click', function (e) { var b = e.target.closest('.ban'); if (!b) return; TABS.show('tl'); setYear(+b.dataset.y, true); });
@@ -47,12 +55,12 @@
     var y = curYear, s = D.seasons[y], el = document.getElementById('ycard'); if (!el) return;
     var live = s.status !== 'complete', f = s.final;
     var h = '<div class="sumline">' +
-      kv('trophy', 'Champion', live ? 'In progress' : nm(s.champion, y), live ? 'No 2026 champion yet' : (f ? esc(UI.f1(f.cp)) + '\u2013' + esc(UI.f1(f.rp)) + ' final' : '')) +
-      kv('flag', live ? 'Runner-up' : 'Runner-up', live ? 'TBD' : nm(s.runner_up, y), live ? '' : 'Title game, Week ' + (f ? f.week : '\u2014')) +
-      kv('up', live ? 'Leader' : 'Top seed', nm(s.top_seed.owner, y), esc(s.top_seed.rec) + (live ? ' through Week 13' : ' regular season')) +
-      kv('bolt', 'Points leader', nm(s.points_leader.owner, y), esc(UI.f0(s.points_leader.pf)) + ' pts \u00b7 ' + esc(UI.f1(s.points_leader.ppg)) + ' per game') + '</div>';
+      kv('trophy', 'Season champion', live ? 'In progress' : wl(s.champion, nm(s.champion, y)), live ? 'No 2026 champion yet' : (f ? esc(UI.f1(f.cp)) + '\u2013' + esc(UI.f1(f.rp)) + ' final' : '')) +
+      kv('flag', live ? 'Runner-up' : 'Championship game runner-up', live ? 'TBD' : wl(s.runner_up, nm(s.runner_up, y)), live ? '' : 'Title game, Week ' + (f ? f.week : '\u2014')) +
+      kv('up', live ? 'Current standings leader' : 'Best regular-season record (top seed)', nm(s.top_seed.owner, y), esc(s.top_seed.rec) + (live ? ' through Week 13' : ' regular season')) +
+      kv('bolt', 'Most points scored that season', nm(s.points_leader.owner, y), esc(UI.f0(s.points_leader.pf)) + ' pts \u00b7 ' + esc(UI.f1(s.points_leader.ppg)) + ' per game') + '</div>';
     if (s.nfl) h += '<div class="nfl">' + ic('helmet') + '<span><b>NFL that year:</b> ' + esc(s.nfl) + '</span></div>';
-    h += '<h3 style="margin-top:12px">' + ic('whistle') + 'Quarterly headlines</h3><div class="qgrid">';
+    h += '<h3 style="margin-top:12px">' + ic('whistle') + 'Quarter-by-quarter season headlines</h3><div class="qgrid">';
     s.quarterly_headlines.forEach(function (q) {
       h += '<div class="q"><span class="qn">' + esc(q.q) + '</span>' + (q.headline ? '<h4>' + esc(q.headline) + '</h4><p>' + esc(q.summary) + '</p><div class="ng">' + esc(q.nugget) + '</div>' : '<h4>Coming when the weeks are played</h4>') + '</div>';
     });
@@ -62,14 +70,14 @@
   }
   function yearDrawer(y) {
     var s = D.seasons[y], live = s.status !== 'complete';
-    var h = '<div class="lead">' + kv('cal', 'Format', esc(s.format), s.name ? 'League name: ' + esc(s.name) : '') + kv('bolt', 'Top week', esc(UI.f1(s.top_week.pts)), nm(s.top_week.owner, y) + ' \u00b7 Week ' + s.top_week.week) +
-      kv('draft', 'First pick', esc(s.draft.first.player), nm(s.draft.first.owner, y) + ' \u00b7 ' + s.draft.rounds + ' rounds') +
-      (s.fab ? kv('dollar', 'Biggest FAB bid', '$' + s.fab.biggest.amt, esc(s.fab.biggest.player) + ' \u00b7 ' + nm(s.fab.biggest.owner, y)) + kv('coin', 'Top spender', '$' + s.fab.top_spender.spent, nm(s.fab.top_spender.owner, y) + ' \u00b7 most active: ' + nm(s.fab.most_active.owner, y) + ' (' + s.fab.most_active.n + ')') : kv('coin', 'FAB', 'None', 'FAB dollars start in 2014')) + '</div>';
+    var h = '<div class="lead">' + kv('cal', 'Format', esc(s.format), s.name ? 'League name: ' + esc(s.name) : '') + kv('bolt', 'Highest single-game score that season', esc(UI.f1(s.top_week.pts)), nm(s.top_week.owner, y) + ' \u00b7 Week ' + s.top_week.week) +
+      kv('draft', 'First overall draft pick that year', esc(s.draft.first.player), nm(s.draft.first.owner, y) + ' \u00b7 ' + s.draft.rounds + ' rounds') +
+      (s.fab ? kv('dollar', 'Biggest single FAB bid that season', '$' + s.fab.biggest.amt, esc(s.fab.biggest.player) + ' \u00b7 ' + nm(s.fab.biggest.owner, y)) + kv('coin', 'Most FAB dollars spent that season', '$' + s.fab.top_spender.spent, nm(s.fab.top_spender.owner, y) + ' \u00b7 most active: ' + nm(s.fab.most_active.owner, y) + ' (' + s.fab.most_active.n + ')') : kv('coin', 'FAB', 'None', 'FAB dollars start in 2014')) + '</div>';
     var rows = s.standings.map(function (r) {
       
       return '<tr><td class="n">' + r.rank + '</td><td>' + nm(r.owner, y) + (r.owner === s.champion ? ' ' + ic('trophy', '') : '') + '</td><td class="n">' + esc(r.rec) + '</td><td class="n">' + UI.f1(r.pf) + '</td></tr>';
     }).join('');
-    h += '<h3 style="margin-top:12px">' + ic('list') + (live ? 'Standings through Week 13' : 'Final standings') + '</h3>' + UI.table([{ l: '#', n: 1 }, { l: 'Team' }, { l: 'W\u2013L', n: 1 }, { l: 'PF', n: 1, t: live ? 'Regular-season points for' : 'Points for, including playoff games shown by CBS' }], rows);
+    h += '<h3 style="margin-top:12px">' + ic('list') + (live ? 'Standings through Week 13' : 'Final standings') + '</h3>' + UI.table([{ l: '#', n: 1 }, { l: 'Team' }, { l: 'W\u2013L', n: 1 }, { l: 'Points scored', t: 'Total points scored', n: 1, t: live ? 'Regular-season points for' : 'Points for, including playoff games shown by CBS' }], rows);
     if (!live) h += UI.note('Order is the CBS final standing (champion first). W\u2013L is the regular season rebuilt from weekly results.');
     UI.open(esc(yearLbl(y)), h);
   }
@@ -80,19 +88,22 @@
     for (var p = 1; p <= teams; p += 1) sv += '<line class="gl" x1="' + L + '" x2="' + (W - R) + '" y1="' + yy(p) + '" y2="' + yy(p) + '"/>' + ((p === 1 || p % 3 === 0) ? '<text x="' + (L - 5) + '" y="' + (yy(p) + 3) + '" text-anchor="end">' + p + '</text>' : '');
     for (var yr = 2007; yr <= 2026; yr += 3) sv += '<text x="' + x(yr) + '" y="' + (H - 6) + '" text-anchor="middle">' + yr + '</text>';
     var by = {}; D.season_rows.forEach(function (r) { (by[r.owner] = by[r.owner] || []).push(r); });
-    OL.forEach(function (o) { if (o.id === charOwner) return; var pts = (by[o.id] || []).map(function (r) { return x(r.season) + ',' + yy(r.finish); }).join(' '); sv += '<polyline class="dim" points="' + pts + '"/>'; });
-    var rs = by[charOwner] || [], pts = rs.map(function (r) { return x(r.season) + ',' + yy(r.finish); }).join(' ');
-    sv += '<polyline class="ln" stroke="#7cc4ff" points="' + pts + '"/>';
+    function runsOf(rows) { var out = [], cur = []; rows.slice().sort(function (a, b) { return a.season - b.season; }).forEach(function (r) { if (cur.length && r.season !== cur[cur.length - 1].season + 1) { out.push(cur); cur = []; } cur.push(r); }); if (cur.length) out.push(cur); return out; }
+    function lines(rows, cls, extra) { return runsOf(rows).map(function (seg) { var pts = seg.map(function (r) { return x(r.season) + ',' + yy(r.finish); }).join(' '); return seg.length > 1 ? '<polyline class="' + cls + '" ' + (extra || '') + 'points="' + pts + '"/>' : ''; }).join(''); }
+    OL.forEach(function (o) { if (o.id === charOwner) return; sv += lines(by[o.id] || [], 'dim'); });
+    var rs = by[charOwner] || [];
+    sv += lines(rs, 'ln', 'stroke="#7cc4ff" ');
+    runsOf(rs).slice(1).forEach(function (seg) { var gy = seg[0].season - 1; sv += '<text class="gaplbl" x="' + x(gy) + '" y="' + (T + 10) + '" text-anchor="middle">no ' + gy + '</text>'; });
     rs.forEach(function (r) {
       var c = r.champion ? '#ffb81c' : r.runner_up ? '#7cc4ff' : '#0b1730';
       sv += '<circle class="dot" data-y="' + r.season + '" cx="' + x(r.season) + '" cy="' + yy(r.finish) + '" r="' + (r.champion ? 6 : 4.2) + '" fill="' + c + '" stroke="#7cc4ff" stroke-width="1.5"><title>' + r.season + ': ' + (r.season === 2026 ? 'currently ' : '') + r.finish + (r.champion ? ' (champion)' : r.runner_up ? ' (runner-up)' : '') + '</title></circle>';
     });
-    el.innerHTML = sv + '</svg><div class="lg"><span><b>' + esc(lab(charOwner)) + '</b></span><span>Gold dot = champion</span><span>Blue fill = runner-up</span><span>Lower is better; 2026 is the current standing</span></div>';
+    el.innerHTML = sv + '</svg><div class="lg"><span class="who">' + logo(charOwner) + '<b>' + esc(lab(charOwner)) + '</b>' + (O[charOwner].fn ? Z.Foot.ref(O[charOwner].fn) : '') + '</span><span>Gold dot = champion</span><span>Blue fill = runner-up</span><span>Lower is better; 2026 is the current standing</span></div>';
   }
   function tabTL(host) {
     var opts = ''; for (var y = 2026; y >= 2007; y--) opts += '<option value="' + y + '">' + (D.seasons[y].name ? y + ' \u00b7 ' + esc(D.seasons[y].name) : y) + '</option>';
     host.innerHTML = '<div class="card" id="ycard-wrap"><div class="ybar"><button type="button" class="btn" id="yprev" aria-label="Previous season">' + ic('prev') + '</button><label class="sel-lbl" for="yr">Season</label><select id="yr" aria-label="Season">' + opts + '</select><button type="button" class="btn" id="ynext" aria-label="Next season">' + ic('next') + '</button></div><div id="ycard"></div></div>' +
-      '<div class="card" style="margin-top:10px"><h3>' + ic('rise') + 'Rise &amp; fall</h3><div class="ybar"><label class="sel-lbl" for="co">Franchise</label><select id="co" aria-label="Franchise">' + OL.map(function (o) { return '<option value="' + o.id + '">' + esc(o.label) + ' (' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + ')</option>'; }).join('') + '</select></div><div id="chartbox"></div></div>';
+      '<div class="card" style="margin-top:10px"><h3>' + ic('rise') + 'Rise and fall: each franchise’s final standing by season</h3><div class="ybar"><label class="sel-lbl" for="co">Franchise</label><select id="co" aria-label="Franchise">' + OL.map(function (o) { return '<option value="' + o.id + '">' + esc(o.label) + ' (' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + ')</option>'; }).join('') + '</select></div><div id="chartbox"></div></div>';
     document.getElementById('yr').onchange = function (e) { setYear(+e.target.value, false); };
     document.getElementById('yprev').onclick = function () { setYear(Math.max(2007, curYear - 1)); };
     document.getElementById('ynext').onclick = function () { setYear(Math.min(2026, curYear + 1)); };
@@ -106,18 +117,18 @@
     var o = O[id], R = D.records.filter(function (r) { return r.owner === id; })[0], rk = D.rankings.rows.filter(function (r) { return r.owner === id; })[0];
     var rows = D.season_rows.filter(function (r) { return r.owner === id; }), bb = D.boom_bust.rows.filter(function (r) { return r.owner === id; })[0];
     var g = R.w + R.l + R.t;
-    var h = '<div class="lead">' + kv('trophy', 'Titles', R.titles, R.runner_ups + ' runner-up') + kv('flag', 'Playoffs', R.playoffs, 'of ' + R.seasons + ' seasons') + kv('up', 'Win %', UI.pct((R.w + R.t / 2) / g), rec(R.w, R.l, R.t) + ' regular season') +
-      kv('star', 'Legacy rank', rk ? '#' + rk.rank : '\u2014', rk ? 'Score ' + rk.score : 'Not ranked') + '</div>';
+    var h = '<div class="lead">' + kv('trophy', 'Championships won', R.titles, R.runner_ups + ' runner-up') + kv('flag', 'Playoff appearances', R.playoffs, 'of ' + R.seasons + ' seasons') + kv('up', 'Regular-season win percentage', UI.pct((R.w + R.t / 2) / g), rec(R.w, R.l, R.t) + ' regular season') +
+      kv('star', 'All-time franchise ranking', rk ? '#' + rk.rank : '\u2014', rk ? 'Score ' + rk.score : 'Not ranked') + '</div>';
     h += '<p class="note" style="margin-top:8px">' + ic('users') + '<span>Managers: ' + o.runs.map(function (r) { return esc(r.who) + ' (' + (r.frm === r.to ? r.frm : r.frm + '\u2013' + (r.to === 2026 ? 'now' : r.to)) + ')'; }).join(' \u2192 ') + '</span></p>';
-    h += '<h3 style="margin-top:12px">' + ic('cal') + 'Year by year (finish)</h3><div class="fin">' + rows.map(function (r) {
+    h += '<h3 style="margin-top:12px">' + ic('cal') + 'Year by year: final standing each season</h3><div class="fin">' + rows.map(function (r) {
       return '<div class="' + (r.champion ? 'ti' : r.runner_up ? 'ru' : '') + (r.season === 2026 ? ' live' : '') + '" title="' + esc(r.season + ': ' + rec(r.w, r.l, r.t) + ', ' + UI.f1(r.pf) + ' PF') + '"><b>' + r.finish + '' + '</b>' + r.season + (r.champion ? ' \u2605' : r.runner_up ? ' \u25cf' : '') + '</div>';
     }).join('') + '</div>' + UI.note('\u2605 champion, \u25cf runner-up. Finish is the CBS final standing; 2026 is the standing so far.');
     var pairs = D.h2h.filter(function (p) { return p.a === id || p.b === id; }).map(function (p) { var mineA = p.a === id; return { opp: mineA ? p.b : p.a, w: mineA ? p.aw : p.bw, l: mineA ? p.bw : p.aw, t: p.t, pf: mineA ? p.apf : p.bpf, pa: mineA ? p.bpf : p.apf }; });
     pairs.sort(function (a, b) { return (b.w + b.l + b.t) - (a.w + a.l + a.t) || a.opp.localeCompare(b.opp); });
-    h += '<h3 style="margin-top:12px">' + ic('swap') + 'Head-to-head splits</h3>' + UI.table([{ l: 'Opponent' }, { l: 'W\u2013L', n: 1 }, { l: 'Win %', n: 1 }, { l: 'PF\u2013PA / game', n: 1 }], pairs.map(function (p) {
+    h += '<h3 style="margin-top:12px">' + ic('swap') + 'Head-to-head record against every opponent</h3>' + UI.table([{ l: 'Opponent' }, { l: 'W\u2013L', n: 1 }, { l: 'Win %', n: 1 }, { l: 'Points scored\u2013allowed per game', n: 1 }], pairs.map(function (p) {
       var n = p.w + p.l + p.t; return '<tr><td>' + fl(p.opp) + '</td><td class="n">' + rec(p.w, p.l, p.t) + '</td><td class="n">' + UI.pct((p.w + p.t / 2) / n) + '</td><td class="n">' + UI.f1(p.pf / n) + '\u2013' + UI.f1(p.pa / n) + '</td></tr>';
     }).join(''));
-    if (bb) h += '<h3 style="margin-top:12px">' + ic('bolt') + 'Boom / bust</h3><div class="lead">' + kv('up', 'Ceiling', UI.f1(bb.ceil), bb.ceil_season + ' Wk ' + bb.ceil_week) + kv('down', 'Floor', UI.f1(bb.floor), bb.floor_season + ' Wk ' + bb.floor_week) + kv('swap', 'Biggest swing', bb.swing ? UI.f1(bb.swing.swing) : '\u2014', bb.swing ? bb.swing.season + ' Wk ' + bb.swing.from_week + '\u2192' + bb.swing.to_week : '') + '</div>';
+    if (bb) h += '<h3 style="margin-top:12px">' + ic('bolt') + 'Highest and lowest single-game scores</h3><div class="lead">' + kv('up', 'Highest single-game score', UI.f1(bb.ceil), bb.ceil_season + ' Wk ' + bb.ceil_week) + kv('down', 'Lowest single-game score', UI.f1(bb.floor), bb.floor_season + ' Wk ' + bb.floor_week) + kv('swap', 'Biggest jump between back-to-back games', bb.swing ? UI.f1(bb.swing.swing) : '\u2014', bb.swing ? bb.swing.season + ' Wk ' + bb.swing.from_week + '\u2192' + bb.swing.to_week : '') + '</div>';
     UI.open(fl(id) + ' <small class="mute">' + o.first + '\u2013' + (o.last === 2026 ? 'now' : o.last) + '</small>', h);
   }
   function tabOWN(host) {
@@ -131,20 +142,20 @@
       var h = '';
       if (sub === 'rank') {
         var rk = D.rankings;
-        h += '<div class="card"><h3>' + ic('star') + 'Franchise historical rankings</h3>' + UI.table([{ l: '#', n: 1 }, { l: 'Franchise' }, { l: 'Score', n: 1, t: rk.formula }, { l: '' }, { l: 'Titles', n: 1 }, { l: 'Finals', n: 1 }, { l: 'Playoffs', n: 1 }, { l: 'Win %', n: 1 }, { l: 'Seasons', n: 1 }], rk.rows.map(function (r) {
+        h += '<div class="card"><h3>' + ic('star') + 'Franchise historical rankings</h3>' + UI.table([{ l: '#', n: 1 }, { l: 'Franchise' }, { l: 'Rating', n: 1, t: rk.formula }, { l: '' }, { l: 'Titles', n: 1, t: 'Championships won' }, { l: 'Title games', n: 1, t: 'Championship games reached' }, { l: 'Playoffs', n: 1 }, { l: 'Win %', n: 1 }, { l: 'Seasons', n: 1 }], rk.rows.map(function (r) {
           return row(r.owner, '<td class="n">' + r.rank + '</td><td>' + fl(r.owner) + '</td><td class="n"><b>' + r.score.toFixed(1) + '</b></td><td style="width:90px"><div class="bar"><i style="width:' + Math.max(2, r.score) + '%"></i></div></td><td class="n">' + r.titles + '</td><td class="n">' + r.finals + '</td><td class="n">' + r.playoffs + '</td><td class="n">' + UI.pct(r.win_pct) + '</td><td class="n">' + r.seasons + '</td>');
-        }).join(''), { label: 'Franchise historical rankings' }) +
+        }).join(''), { label: 'Franchise historical rankings: best all-time franchises, 2007\u20132025' }) +
           '<details style="margin-top:8px"><summary class="mini" style="cursor:pointer;min-height:36px;display:flex;align-items:center">How the score works</summary><p class="mini" style="margin-top:6px">' + esc(rk.formula) + '</p></details>' + UI.note('Tap a row for the franchise deep-dive. 2007\u20132025 completed seasons only; franchises with fewer seasons are ranked on the seasons they played, so read short tenures with care.') + '</div>';
       } else if (sub === 'case') {
         var dr = D.droughts, act = {}; dr.forEach(function (r) { act[r.owner] = r; });
-        h += '<div class="card"><h3>' + ic('trophy') + 'Trophy case &amp; drought tracker</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Titles', n: 1 }, { l: 'Runner-up', n: 1 }, { l: 'Playoffs', n: 1 }, { l: 'Last title', n: 1 }, { l: 'Title drought', n: 1, t: 'Completed seasons since the last title (or since joining)' }, { l: 'Last playoff', n: 1 }], dr.map(function (r) {
+        h += '<div class="card"><h3>' + ic('trophy') + 'Trophy case and championship drought tracker</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Titles', n: 1, t: 'Championships won' }, { l: 'Runner-up', t: 'Lost in the championship game', n: 1 }, { l: 'Playoffs', n: 1 }, { l: 'Last title', n: 1 }, { l: 'Title drought', t: 'Completed seasons since the last championship', n: 1, t: 'Completed seasons since the last title (or since joining)' }, { l: 'Last playoff', n: 1 }], dr.map(function (r) {
           return row(r.owner, '<td>' + fl(r.owner) + '</td><td class="n">' + r.titles + '</td><td class="n">' + r.runner_ups + '</td><td class="n">' + r.playoffs + '/' + r.seasons + '</td><td class="n">' + (r.last_title || 'Never') + '</td><td class="n"><b class="' + (r.never_title ? 'dn' : '') + '">' + r.title_drought + (r.never_title ? ' (never won)' : '') + '</b></td><td class="n">' + (r.last_playoff || 'None') + '</td>');
-        }).join('')) + '<h3 style="margin-top:14px">' + ic('users') + 'Former franchises</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Years' }, { l: 'Titles', n: 1 }, { l: 'Runner-up', n: 1 }, { l: 'Playoffs', n: 1 }], D.records.filter(function (r) { return !act[r.owner]; }).map(function (r) {
+        }).join('')) + '<h3 style="margin-top:14px">' + ic('users') + 'Retired franchises: titles and playoff appearances</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Years' }, { l: 'Titles', n: 1, t: 'Championships won' }, { l: 'Runner-up', t: 'Lost in the championship game', n: 1 }, { l: 'Playoffs', n: 1 }], D.records.filter(function (r) { return !act[r.owner]; }).map(function (r) {
           return row(r.owner, '<td>' + fl(r.owner) + '</td><td>' + r.first + '\u2013' + r.last + '</td><td class="n">' + r.titles + '</td><td class="n">' + r.runner_ups + '</td><td class="n">' + r.playoffs + '/' + r.seasons + '</td>');
         }).join('')) + UI.note('Drought counts completed seasons through 2025 (2026 is still being played). Playoff appearances are teams that appear in CBS playoff-week matchups.') + '</div>';
       } else {
         var rs = D.records.slice().sort(function (a, b) { return b.titles - a.titles || (b.w - a.w); });
-        h += '<div class="card"><h3>' + ic('users') + 'All-time owner records</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Years' }, { l: 'W\u2013L\u2013T', n: 1 }, { l: 'Win %', n: 1 }, { l: 'PF / game', n: 1 }, { l: 'PA / game', n: 1 }, { l: 'Titles', n: 1 }], rs.map(function (r) {
+        h += '<div class="card"><h3>' + ic('users') + 'All-time franchise records: wins, losses and points</h3>' + UI.table([{ l: 'Franchise' }, { l: 'Years' }, { l: 'W\u2013L\u2013T', n: 1 }, { l: 'Win %', n: 1 }, { l: 'Points per game', t: 'Average points scored per game', n: 1 }, { l: 'Points allowed per game', n: 1 }, { l: 'Titles', n: 1, t: 'Championships won' }], rs.map(function (r) {
           var g = r.w + r.l + r.t; return row(r.owner, '<td>' + fl(r.owner) + '</td><td>' + r.first + '\u2013' + (r.last === 2026 ? 'now' : r.last) + '</td><td class="n">' + rec(r.w, r.l, r.t) + '</td><td class="n">' + UI.pct((r.w + r.t / 2) / g) + '</td><td class="n">' + UI.f1(r.pf / g) + '</td><td class="n">' + UI.f1(r.pa / g) + '</td><td class="n">' + r.titles + '</td>');
         }).join('')) + UI.note('Regular season, 2007\u20132026 (2026 through Week 13). 2009\u20132014 count two games a week, so win totals run higher in those years.') + '</div>';
       }
@@ -166,12 +177,12 @@
       if (sub === 'stats') {
         var tm = f.narrowest_title_margin, ws_ = f.longest_win_streak, ls_ = f.longest_loss_streak, mp = f.most_points_missed_playoffs, hs = f.highest_scoring_loss, ta = f.biggest_turnaround;
         h = '<div class="lead">' +
-          kv('scale', 'Highest-scoring loss', UI.f1(hs.pts), nm(hs.owner, hs.season) + ' lost to ' + nm(hs.opp, hs.season) + ' (' + UI.f1(hs.opp_pts) + '), ' + ws(hs.season, hs.week)) +
-          kv('down', 'Most points, missed playoffs', UI.f1(mp.ppg) + '<small class="mute"> / game</small>', nm(mp.owner, mp.season) + ', ' + mp.season + ' \u00b7 ' + mp.record + ' \u00b7 ' + UI.f0(mp.pf) + ' PF') +
-          kv('flame', 'Longest win streak', ws_.length + ' games', ws_.ties.map(function (t) { return nm(t.owner, +t.from.slice(0, 4)) + ' ' + esc(t.from + ' to ' + t.to); }).join('<br>')) +
-          kv('hourglass', 'Longest losing streak', ls_.length + ' games', ls_.ties.map(function (t) { return nm(t.owner, +t.from.slice(0, 4)) + ' ' + esc(t.from + ' to ' + t.to); }).join('<br>')) +
-          kv('flag', 'Narrowest title game', UI.f1(tm.margin) + ' pts', tm.ties.map(function (t) { return t.season + ': ' + nm(t.champion, t.season) + ' ' + esc(t.score) + ' over ' + nm(t.runner_up, t.season); }).join('<br>')) +
-          kv('rise', 'Biggest turnaround', esc(ta.label), nm(ta.owner, ta.to_season) + ': ' + esc(ta.from_rec) + ' (' + ta.from_season + ') to ' + esc(ta.to_rec) + ' (' + ta.to_season + ')') +
+          kv('scale', 'Highest score ever in a loss', UI.f1(hs.pts), nm(hs.owner, hs.season) + ' lost to ' + nm(hs.opp, hs.season) + ' (' + UI.f1(hs.opp_pts) + '), ' + ws(hs.season, hs.week)) +
+          kv('down', 'Most points per game by a team that missed the playoffs', UI.f1(mp.ppg) + '<small class="mute"> / game</small>', nm(mp.owner, mp.season) + ', ' + mp.season + ' \u00b7 ' + mp.record + ' \u00b7 ' + UI.f0(mp.pf) + ' PF') +
+          kv('flame', 'Longest win streak ever', ws_.length + ' games', ws_.ties.map(function (t) { return nm(t.owner, +t.from.slice(0, 4)) + ' ' + esc(t.from + ' to ' + t.to); }).join('<br>')) +
+          kv('hourglass', 'Longest losing streak ever', ls_.length + ' games', ls_.ties.map(function (t) { return nm(t.owner, +t.from.slice(0, 4)) + ' ' + esc(t.from + ' to ' + t.to); }).join('<br>')) +
+          kv('flag', 'Closest championship game ever', UI.f1(tm.margin) + ' pts', tm.ties.map(function (t) { return t.season + ': ' + nm(t.champion, t.season) + ' ' + esc(t.score) + ' over ' + nm(t.runner_up, t.season); }).join('<br>')) +
+          kv('rise', 'Biggest one-year turnaround ever', esc(ta.label), nm(ta.owner, ta.to_season) + ': ' + esc(ta.from_rec) + ' (' + ta.from_season + ') to ' + esc(ta.to_rec) + ' (' + ta.to_season + ')') +
           f.extra.map(function (x) { return kv('star', x.label, esc(x.value), esc(x.text)); }).join('') + '</div>' +
           UI.note('Streaks count games across seasons, regular season and playoffs. 2009\u20132014 were two-games-a-week seasons. "Most points, missed playoffs" is per regular-season game, 2007\u20132020, where the playoff field is fully shown.');
       } else if (sub === 'book') {
@@ -180,13 +191,13 @@
         h = ''; box.innerHTML = '<div class="card" id="h2hc"></div>'; h2h(); return;
       } else if (sub === 'heart') {
         var hb = D.heartbreak, un = true;
-        h = '<div class="grid2"><div class="card"><h3>' + ic('scale') + 'Highest scores in a loss</h3><ol class="lst">' + hb.highest_losing.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.loser, g.season) + ' lost to ' + nm(g.winner, g.season) + '<span class="sm">' + ws(g.season, g.week) + (g.post ? ' \u00b7 playoffs' : '') + ' \u00b7 by ' + UI.f1(g.margin) + '</span></span><span class="big">' + UI.f1(g.lp) + '</span></li>'; }).join('') + '</ol></div>' +
-          '<div class="card"><h3>' + ic('hourglass') + 'Closest finishes</h3><ol class="lst">' + hb.closest.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.owner, g.season) + ' over ' + nm(g.opp, g.season) + '<span class="sm">' + ws(g.season, g.week) + (g.post ? ' \u00b7 playoffs' : '') + ' \u00b7 ' + UI.f1(g.pts) + '\u2013' + UI.f1(g.opp_pts) + '</span></span><span class="big">' + UI.f1(g.margin) + '</span></li>'; }).join('') + '</ol></div></div>' +
-          '<div class="card" style="margin-top:10px"><h3>' + ic('down') + 'Unluckiest schedules</h3><ol class="lst">' + hb.unlucky.map(function (g, i) { return luck(g, i); }).join('') + '</ol><h3 style="margin-top:12px">' + ic('up') + 'Luckiest schedules</h3><ol class="lst">' + hb.lucky.map(function (g, i) { return luck(g, i); }).join('') + '</ol>' + UI.note(hb.note + ' Luck = actual wins minus expected wins; it is a record-versus-scoring measure, not a judgment of lineup moves.') + '</div>';
+        h = '<div class="grid2"><div class="card"><h3>' + ic('scale') + 'Highest scores ever by a team that lost the game</h3><ol class="lst">' + hb.highest_losing.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.loser, g.season) + ' lost to ' + nm(g.winner, g.season) + '<span class="sm">' + ws(g.season, g.week) + (g.post ? ' \u00b7 playoffs' : '') + ' \u00b7 by ' + UI.f1(g.margin) + '</span></span><span class="big">' + UI.f1(g.lp) + '</span></li>'; }).join('') + '</ol></div>' +
+          '<div class="card"><h3>' + ic('hourglass') + 'Closest games ever (smallest margins of victory)</h3><ol class="lst">' + hb.closest.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.owner, g.season) + ' over ' + nm(g.opp, g.season) + '<span class="sm">' + ws(g.season, g.week) + (g.post ? ' \u00b7 playoffs' : '') + ' \u00b7 ' + UI.f1(g.pts) + '\u2013' + UI.f1(g.opp_pts) + '</span></span><span class="big">' + UI.f1(g.margin) + '</span></li>'; }).join('') + '</ol></div></div>' +
+          '<div class="card" style="margin-top:10px"><h3>' + ic('down') + 'Unluckiest seasons: scored a lot of points but won few games</h3><ol class="lst">' + hb.unlucky.map(function (g, i) { return luck(g, i); }).join('') + '</ol><h3 style="margin-top:12px">' + ic('up') + 'Luckiest schedules</h3><ol class="lst">' + hb.lucky.map(function (g, i) { return luck(g, i); }).join('') + '</ol>' + UI.note(hb.note + ' Luck = actual wins minus expected wins; it is a record-versus-scoring measure, not a judgment of lineup moves.') + '</div>';
       } else if (sub === 'ups') {
         var u = D.upsets;
-        h = '<div class="grid2"><div class="card"><h3>' + ic('up') + 'Biggest regular-season upsets</h3><ol class="lst">' + u.season.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.winner, g.season) + ' (' + esc(g.w_rec) + ') beat ' + nm(g.loser, g.season) + ' (' + esc(g.l_rec) + ')<span class="sm">' + ws(g.season, g.week) + ' \u00b7 ' + UI.f1(g.wp) + '\u2013' + UI.f1(g.lp) + '</span></span><span class="big">+' + Math.round(g.gap * 100) + '</span></li>'; }).join('') + '</ol></div>' +
-          '<div class="card"><h3>' + ic('trophy') + 'Biggest playoff upsets</h3><ol class="lst">' + u.playoff.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.winner, g.season) + ' (seed ' + g.w_seed + ') beat ' + nm(g.loser, g.season) + ' (seed ' + g.l_seed + ')<span class="sm">' + ws(g.season, g.week) + ' \u00b7 ' + UI.f1(g.wp) + '\u2013' + UI.f1(g.lp) + '</span></span><span class="big">' + g.gap + '</span></li>'; }).join('') + '</ol></div></div>' + UI.note(u.note + ' The number on the right is the win-percentage gap in points (regular season) or the seed gap (playoffs).');
+        h = '<div class="grid2"><div class="card"><h3>' + ic('up') + 'Biggest regular-season upsets ever (worst record beat best record)</h3><ol class="lst">' + u.season.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.winner, g.season) + ' (' + esc(g.w_rec) + ') beat ' + nm(g.loser, g.season) + ' (' + esc(g.l_rec) + ')<span class="sm">' + ws(g.season, g.week) + ' \u00b7 ' + UI.f1(g.wp) + '\u2013' + UI.f1(g.lp) + '</span></span><span class="big">+' + Math.round(g.gap * 100) + '</span></li>'; }).join('') + '</ol></div>' +
+          '<div class="card"><h3>' + ic('trophy') + 'Biggest playoff upsets ever (lowest seed beat highest seed)</h3><ol class="lst">' + u.playoff.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.winner, g.season) + ' (seed ' + g.w_seed + ') beat ' + nm(g.loser, g.season) + ' (seed ' + g.l_seed + ')<span class="sm">' + ws(g.season, g.week) + ' \u00b7 ' + UI.f1(g.wp) + '\u2013' + UI.f1(g.lp) + '</span></span><span class="big">' + g.gap + '</span></li>'; }).join('') + '</ol></div></div>' + UI.note(u.note + ' The number on the right is the win-percentage gap in points (regular season) or the seed gap (playoffs).');
       } else {
         h = boomView(); box.innerHTML = h; bindBoom(); return;
       }
@@ -197,13 +208,13 @@
     function bookView() {
       var th = D.team_highs, wk = th.week, lo = D.weeks.lows;
       var s = (bookMode === 'ppg' ? th.season_ppg : th.season_total);
-      return '<div class="lead">' + kv('bolt', 'Highest week', UI.f1(rb.high.pts), nm(rb.high.owner, rb.high.season) + ' \u00b7 ' + ws(rb.high.season, rb.high.week)) + kv('down', 'Lowest week', UI.f1(rb.low.pts), nm(rb.low.owner, rb.low.season) + ' \u00b7 ' + ws(rb.low.season, rb.low.week)) +
-        kv('boom', 'Biggest blowout', UI.f1(rb.biggest_blowout.margin), nm(rb.biggest_blowout.owner, rb.biggest_blowout.season) + ' ' + UI.f1(rb.biggest_blowout.pts) + '\u2013' + UI.f1(rb.biggest_blowout.opp_pts) + ', ' + ws(rb.biggest_blowout.season, rb.biggest_blowout.week)) +
-        kv('scale', 'Closest finish', UI.f1(rb.closest_finish.margin), nm(rb.closest_finish.owner, rb.closest_finish.season) + ' over ' + nm(rb.closest_finish.opp, rb.closest_finish.season) + ', ' + ws(rb.closest_finish.season, rb.closest_finish.week)) + '</div>' +
-        '<div class="grid2" style="margin-top:10px"><div class="card"><h3>' + ic('bolt') + 'Highest-scoring team: single week</h3><ol class="lst">' + wk.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.owner, g.season) + '<span class="sm">' + ws(g.season, g.week) + ' vs ' + nm(g.opp, g.season) + ' (' + UI.f1(g.opp_pts) + ')</span></span><span class="big">' + UI.f1(g.pts) + '</span></li>'; }).join('') + '</ol></div>' +
-        '<div class="card"><h3>' + ic('trophy') + 'Highest-scoring team: single season</h3><div class="pills" role="group" aria-label="Season measure"><button type="button" class="pill-b" data-bm="ppg" aria-pressed="' + (bookMode === 'ppg') + '">Per game</button><button type="button" class="pill-b" data-bm="tot" aria-pressed="' + (bookMode === 'tot') + '">Total points</button></div><ol class="lst">' + s.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.owner, g.season) + ', ' + g.season + (g.live ? ' (live)' : '') + '<span class="sm">' + g.rec + ' \u00b7 ' + g.g + ' games \u00b7 ' + (bookMode === 'ppg' ? UI.f0(g.pf) + ' total' : UI.f1(g.ppg) + ' per game') + '</span></span><span class="big">' + (bookMode === 'ppg' ? UI.f1(g.ppg) : UI.f0(g.pf)) + '</span></li>'; }).join('') + '</ol>' + UI.note(th.note) + '</div></div>' +
-        '<div class="grid2" style="margin-top:10px"><div class="card"><h3>' + ic('down') + 'Lowest single-week scores</h3><ol class="lst">' + lo.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.owner, g.season) + '<span class="sm">' + ws(g.season, g.week) + ' vs ' + nm(g.opp, g.season) + '</span></span><span class="big">' + UI.f1(g.pts) + '</span></li>'; }).join('') + '</ol>' + UI.note('Zero-point bye rows, such as the 2012 TBA 0.0 entries, are not counted.') + '</div>' +
-        '<div class="card"><h3>' + ic('helmet') + 'Highest-scoring player in a game (2026)</h3><ol class="lst">' + D.player_highs.rows.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + esc(g.player) + ' <span class="mini">' + esc(g.nfl) + '</span><span class="sm">' + nm(g.owner, 2026) + ' \u00b7 Week ' + g.week + ' starter</span></span><span class="big">' + UI.f1(g.pts) + '</span></li>'; }).join('') + '</ol>' + UI.note(D.player_highs.note) + '</div></div>';
+      return '<div class="lead">' + kv('bolt', 'Most points scored in a single game ever', UI.f1(rb.high.pts), nm(rb.high.owner, rb.high.season) + ' \u00b7 ' + ws(rb.high.season, rb.high.week)) + kv('down', 'Fewest points scored in a single game ever', UI.f1(rb.low.pts), nm(rb.low.owner, rb.low.season) + ' \u00b7 ' + ws(rb.low.season, rb.low.week)) +
+        kv('boom', 'Biggest blowout ever (largest margin of victory)', UI.f1(rb.biggest_blowout.margin), nm(rb.biggest_blowout.owner, rb.biggest_blowout.season) + ' ' + UI.f1(rb.biggest_blowout.pts) + '\u2013' + UI.f1(rb.biggest_blowout.opp_pts) + ', ' + ws(rb.biggest_blowout.season, rb.biggest_blowout.week)) +
+        kv('scale', 'Closest game ever (smallest margin)', UI.f1(rb.closest_finish.margin), nm(rb.closest_finish.owner, rb.closest_finish.season) + ' over ' + nm(rb.closest_finish.opp, rb.closest_finish.season) + ', ' + ws(rb.closest_finish.season, rb.closest_finish.week)) + '</div>' +
+        '<div class="grid2" style="margin-top:10px"><div class="card"><h3>' + ic('bolt') + 'Most points scored by a team in a single game (all-time top list)</h3><ol class="lst">' + wk.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.owner, g.season) + '<span class="sm">' + ws(g.season, g.week) + ' vs ' + nm(g.opp, g.season) + ' (' + UI.f1(g.opp_pts) + ')</span></span><span class="big">' + UI.f1(g.pts) + '</span></li>'; }).join('') + '</ol></div>' +
+        '<div class="card"><h3>' + ic('trophy') + 'Highest-scoring team seasons ever</h3><div class="pills" role="group" aria-label="Season measure"><button type="button" class="pill-b" data-bm="ppg" aria-pressed="' + (bookMode === 'ppg') + '">Per game</button><button type="button" class="pill-b" data-bm="tot" aria-pressed="' + (bookMode === 'tot') + '">Total points</button></div><ol class="lst">' + s.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.owner, g.season) + ', ' + g.season + (g.live ? ' (live)' : '') + '<span class="sm">' + g.rec + ' \u00b7 ' + g.g + ' games \u00b7 ' + (bookMode === 'ppg' ? UI.f0(g.pf) + ' total' : UI.f1(g.ppg) + ' per game') + '</span></span><span class="big">' + (bookMode === 'ppg' ? UI.f1(g.ppg) : UI.f0(g.pf)) + '</span></li>'; }).join('') + '</ol>' + UI.note(th.note) + '</div></div>' +
+        '<div class="grid2" style="margin-top:10px"><div class="card"><h3>' + ic('down') + 'Fewest points scored by a team in a single game (all-time low list)</h3><ol class="lst">' + lo.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + nm(g.owner, g.season) + '<span class="sm">' + ws(g.season, g.week) + ' vs ' + nm(g.opp, g.season) + '</span></span><span class="big">' + UI.f1(g.pts) + '</span></li>'; }).join('') + '</ol>' + UI.note('Zero-point bye rows, such as the 2012 TBA 0.0 entries, are not counted.') + '</div>' +
+        '<div class="card"><h3>' + ic('helmet') + 'Highest-scoring player in a single game (2026 starters only)</h3><ol class="lst">' + D.player_highs.rows.map(function (g, i) { return '<li><span class="rk">' + (i + 1) + '</span><span>' + esc(g.player) + ' <span class="mini">' + esc(g.nfl) + '</span><span class="sm">' + nm(g.owner, 2026) + ' \u00b7 Week ' + g.week + ' starter</span></span><span class="big">' + UI.f1(g.pts) + '</span></li>'; }).join('') + '</ol>' + UI.note(D.player_highs.note) + '</div></div>';
     }
     box.addEventListener('click', function (e) { var b = e.target.closest('[data-bm]'); if (b) { bookMode = b.dataset.bm; box.innerHTML = bookView(); } });
     var boomSort = 'ceil';
@@ -211,8 +222,8 @@
       var rows = D.boom_bust.rows.slice();
       var key = { ceil: function (r) { return -r.ceil; }, floor: function (r) { return -r.floor; }, sd: function (r) { return -r.sd; }, swing: function (r) { return r.swing ? -r.swing.swing : 0; } }[boomSort];
       rows.sort(function (a, b) { return key(a) - key(b); });
-      return '<div class="card"><h3>' + ic('flame') + 'Boom / bust meter</h3><div class="pills" role="group" aria-label="Sort by">' + [['ceil', 'Highest ceiling'], ['floor', 'Best floor'], ['sd', 'Most volatile'], ['swing', 'Biggest swing']].map(function (x) { return '<button type="button" class="pill-b" data-bs="' + x[0] + '" aria-pressed="' + (boomSort === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div>' +
-        UI.table([{ l: 'Franchise' }, { l: 'Ceiling', n: 1 }, { l: 'Floor', n: 1 }, { l: 'Avg', n: 1 }, { l: 'Std dev', n: 1, t: 'Standard deviation of weekly scores' }, { l: 'Biggest week-to-week swing', n: 1 }], rows.map(function (r) {
+      return '<div class="card"><h3>' + ic('flame') + 'Boom or bust: each franchise’s highest and lowest single-game scores</h3><div class="pills" role="group" aria-label="Sort by">' + [['ceil', 'Highest single-game score'], ['floor', 'Highest lowest-game score (best floor)'], ['sd', 'Most up-and-down scoring'], ['swing', 'Biggest jump between back-to-back games']].map(function (x) { return '<button type="button" class="pill-b" data-bs="' + x[0] + '" aria-pressed="' + (boomSort === x[0]) + '">' + x[1] + '</button>'; }).join('') + '</div>' +
+        UI.table([{ l: 'Franchise' }, { l: 'Highest game', t: 'Highest single-game score', n: 1 }, { l: 'Lowest game', t: 'Lowest single-game score', n: 1 }, { l: 'Average', t: 'Average single-game score', n: 1 }, { l: 'Swing', t: 'Standard deviation of single-game scores: higher means more up-and-down', n: 1, t: 'Standard deviation of weekly scores' }, { l: 'Biggest week-to-week swing', n: 1 }], rows.map(function (r) {
           return '<tr class="row" data-id="' + r.owner + '" tabindex="0"><td>' + fl(r.owner) + '</td><td class="n">' + UI.f1(r.ceil) + ' <span class="mini">' + r.ceil_season + ' W' + r.ceil_week + '</span></td><td class="n">' + UI.f1(r.floor) + ' <span class="mini">' + r.floor_season + ' W' + r.floor_week + '</span></td><td class="n">' + UI.f1(r.avg) + '</td><td class="n">' + UI.f1(r.sd) + '</td><td class="n">' + (r.swing ? UI.f1(r.swing.swing) + ' <span class="mini">' + r.swing.season + ' W' + r.swing.from_week + '\u2192' + r.swing.to_week + '</span>' : '\u2014') + '</td></tr>';
         }).join('')) + UI.note(D.boom_bust.note) + '</div>';
     }
@@ -236,7 +247,7 @@
         }).join('') + '</tr>';
       }).join('');
       var opts = function (v) { return ids.map(function (i) { return '<option value="' + i + '"' + (i === v ? ' selected' : '') + '>' + esc(O[i].label) + '</option>'; }).join(''); };
-      c.innerHTML = '<h3>' + ic('swap') + 'Who owns whom \u2014 head-to-head matrix</h3><div class="sel"><label class="sel-lbl" for="ha">Franchise</label><select id="ha">' + opts(A_) + '</select><span class="mini">vs</span><select id="hb" aria-label="Opponent">' + opts(B_) + '</select></div><div id="hd"></div>' +
+      c.innerHTML = '<h3>' + ic('swap') + 'Who owns whom: all-time head-to-head record between every pair of franchises</h3><div class="sel"><label class="sel-lbl" for="ha">Franchise</label><select id="ha">' + opts(A_) + '</select><span class="mini">vs</span><select id="hb" aria-label="Opponent">' + opts(B_) + '</select></div><div id="hd"></div>' +
         '<div class="tw" style="margin-top:10px"><table class="mx" aria-label="Head-to-head matrix: row franchise wins to column franchise wins">' + head + body + '</table></div>' + UI.note('Cell = row franchise\u2019s wins\u2013losses against the column franchise, 2007\u20132026, regular season and playoffs. Green = winning record, red = losing. A dash means the two never overlapped. 2009\u20132014 count two games a week.');
       detail();
       c.querySelector('.mx').addEventListener('click', function (e) { var b = e.target.closest('button[data-a]'); if (b) { A_ = b.dataset.a; B_ = b.dataset.b; h2h(); document.getElementById('hd').scrollIntoView({ block: 'nearest' }); } });
@@ -249,7 +260,7 @@
       var f = p.a === A_, aw = f ? p.aw : p.bw, bw = f ? p.bw : p.aw, apf = f ? p.apf : p.bpf, bpf = f ? p.bpf : p.apf, sa = f ? p.sa : p.sb, sb = f ? p.sb : p.sa, n = aw + bw + p.t;
       var bl = p.blow, cl = p.close;
       hd.innerHTML = '<div class="card" style="background:#0b1730"><div class="vs"><div class="nm">' + fl(A_) + '</div><div class="big">' + aw + '\u2013' + bw + (p.t ? '\u2013' + p.t : '') + '</div><div class="nm">' + fl(B_) + '</div></div>' +
-        '<div class="lead" style="margin-top:8px">' + kv('flame', 'Longest win streak', esc(UI.name(lab(A_))) + ' ' + sa + ' \u00b7 ' + esc(lab(B_)) + ' ' + sb, 'Consecutive games in the series') + kv('boom', 'Biggest blowout', bl ? UI.f1(bl.margin) : '\u2014', bl ? nm(bl.w, bl.season) + ' ' + UI.f1(bl.pts) + '\u2013' + UI.f1(bl.opp_pts) + ', ' + ws(bl.season, bl.week) : '') + kv('scale', 'Closest nail-biter', cl ? UI.f1(cl.margin) : '\u2014', cl ? nm(cl.w, cl.season) + ' ' + UI.f1(cl.pts) + '\u2013' + UI.f1(cl.opp_pts) + ', ' + ws(cl.season, cl.week) : '') + kv('bolt', 'Scoring', UI.f1(apf / n) + ' to ' + UI.f1(bpf / n), n + ' meetings, points per game') + '</div></div>';
+        '<div class="lead" style="margin-top:8px">' + kv('flame', 'Longest win streak ever', esc(UI.name(lab(A_))) + ' ' + sa + ' \u00b7 ' + esc(lab(B_)) + ' ' + sb, 'Consecutive games in the series') + kv('boom', 'Biggest blowout ever (largest margin of victory)', bl ? UI.f1(bl.margin) : '\u2014', bl ? nm(bl.w, bl.season) + ' ' + UI.f1(bl.pts) + '\u2013' + UI.f1(bl.opp_pts) + ', ' + ws(bl.season, bl.week) : '') + kv('scale', 'Closest game between these two', cl ? UI.f1(cl.margin) : '\u2014', cl ? nm(cl.w, cl.season) + ' ' + UI.f1(cl.pts) + '\u2013' + UI.f1(cl.opp_pts) + ', ' + ws(cl.season, cl.week) : '') + kv('bolt', 'Average points per game, head-to-head', UI.f1(apf / n) + ' to ' + UI.f1(bpf / n), n + ' meetings, points per game') + '</div></div>';
     }
     draw();
   }
