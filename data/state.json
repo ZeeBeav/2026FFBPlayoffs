@@ -1,8 +1,8 @@
 {
  "week": 14,
- "updated": "Sat Dec 12, 11:22 AM ET",
- "updated_iso": "2026-12-12T11:22:27-05:00",
- "snapshot": "2026-12-12 11:22 AM ET (read from CBS by TheRig)",
+ "updated": "Sat Dec 12, 12:22 PM ET",
+ "updated_iso": "2026-12-12T12:22:27-05:00",
+ "snapshot": "2026-12-12 12:22 PM ET (read from CBS by TheRig)",
  "games": {
   "total": 15,
   "started": 1,
@@ -979,23 +979,6 @@
     },
     {
      "slot": "WR-TE",
-     "name": "Jaylen Waddle",
-     "pos": "WR",
-     "team": "DEN",
-     "pid": "7526",
-     "matched": "Jaylen Waddle",
-     "live": 0.0,
-     "parts": {},
-     "proj_raw": 15.16,
-     "frac": 0.0,
-     "bye": false,
-     "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
-     "note": "not started",
-     "proj": 15.26,
-     "remaining": 15.26
-    },
-    {
-     "slot": "FLEX",
      "name": "Tyler Warren",
      "pos": "TE",
      "team": "IND",
@@ -1010,6 +993,23 @@
      "note": "not started",
      "proj": 14.32,
      "remaining": 14.32
+    },
+    {
+     "slot": "FLEX",
+     "name": "Jaylen Waddle",
+     "pos": "WR",
+     "team": "DEN",
+     "pid": "7526",
+     "matched": "Jaylen Waddle",
+     "live": 0.0,
+     "parts": {},
+     "proj_raw": 15.16,
+     "frac": 0.0,
+     "bye": false,
+     "game": "DEN @ NYJ 12/13 - 1:00 PM EST",
+     "note": "not started",
+     "proj": 15.26,
+     "remaining": 15.26
     },
     {
      "slot": "K",
