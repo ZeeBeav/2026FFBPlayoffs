@@ -153,6 +153,23 @@ button:focus-visible,.row:focus-visible,.mline:focus-visible{outline:3px solid v
 .wrap{padding:14px 10px 24px}
 .mline{grid-template-columns:minmax(0,1fr) 54px 54px}
 }
+/* CBS chat backup substitutions (optional players[].backup) */
+.p .bk-pill{display:inline-block;padding:1px 7px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;line-height:1.5;white-space:nowrap;vertical-align:1px;border:1px solid transparent}
+.bk-pill.deck{color:#c9d6ea;border-color:#4a6286;background:#16294a}
+.bk-pill.notused{color:#9fb0c8;border-color:#3a4f70;background:transparent;border-style:dashed}
+.bk-pill.in{color:#062314;background:var(--green);border-color:var(--green);margin-left:6px}
+.p.bk-sub{border-top:0;padding:0 0 7px;margin-top:-3px}
+.p.bk-sub .bk-box{display:block;padding:5px 8px 6px;border-left:3px dashed #4a6286;border-radius:0 8px 8px 0;background:rgba(155,176,204,.06);color:#8fa3c0;font-weight:600;font-size:12.5px;line-height:1.4;overflow-wrap:anywhere}
+.p.bk-sub .bk-box .bk-pill{margin-right:6px}
+.p.bk-sub .bk-name{color:#a9bad3;font-weight:700}
+.p.bk-sub .bk-meta{font-weight:500}
+.p.bk-sub .bk-why,.bk-why{display:block;font-size:11.5px;font-weight:500;color:#8397b4;margin-top:1px}
+.p .nm .bk-out{display:block;color:var(--mute);font-weight:600;font-size:13px;line-height:1.3;margin:0 0 2px;overflow-wrap:anywhere}
+.p .nm .bk-out s{text-decoration:line-through;text-decoration-thickness:1.5px}
+.p .nm .bk-out small{display:inline;font-size:11.5px;color:#7f93b0;font-weight:500;margin-left:4px}
+.p .nm .bk-why{color:var(--mute)}
+@media (max-width:559px){.p.bk-sub .nm{grid-column:2 / -1}.p.bk-sub .n{display:none}}
+.bk-nw{white-space:nowrap}
 /* odds bar chart (mockup) */
 .ochart{margin-top:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 12px 10px}
 .ochart h2{font-size:16px;margin:0 0 8px}
@@ -348,9 +365,37 @@ function starters(k){
     var extra=[p.bye?'bye':'',p.game&&!p.bye?p.game:'',p.note||''].filter(Boolean).join(' · ');
     var parts=p.parts&&typeof p.parts==='object'?Object.keys(p.parts).map(function(x){return x+' '+p.parts[x];}).join(', '):'';
     var pf=num(p.remaining)?(p.live||0)+p.remaining:p.proj;
+    var bk=backupOf(p);
+    if(bk&&bk.status==='active'){
+      var rep=bk.replaced_name?playerName(bk.replaced_name):'';
+      var repsub=[bk.replaced_pos,bk.replaced_nfl||bk.replaced_team].filter(Boolean).join(' · ');
+      var src=bk.source?' title="'+esc(bk.source)+'"':'';
+      h+='<div class="p bk-in"><span class="sl">'+esc(p.slot)+'</span><span class="nm">';
+      if(rep)h+='<span class="bk-out"'+src+'><s>'+esc(rep)+'</s>'+(repsub?'<small>'+esc(repsub)+'</small>':'')+'<span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"> (replaced)</span></span>';
+      h+='<span class="bk-nw">'+esc(playerName(p.name))+' <span class="bk-pill in" style="margin-left:2px">SUB IN</span></span>'+'<small>'+esc(sub)+(extra?' · '+esc(extra):'')+(parts?' · '+esc(parts):'')+'</small>';
+      if(bk.reason)h+='<span class="bk-why"'+src+'>'+esc(bk.reason)+'</span>';
+      h+='</span><span class="n">'+fmt1(p.live)+'</span><span class="n dim">'+fmt1(pf)+'</span></div>';
+      return;
+    }
     h+='<div class="p"><span class="sl">'+esc(p.slot)+'</span><span class="nm">'+esc(playerName(p.name))+'<small>'+esc(sub)+(extra?' · '+esc(extra):'')+(parts?' · '+esc(parts):'')+'</small></span><span class="n">'+fmt1(p.live)+'</span><span class="n dim">'+fmt1(pf)+'</span></div>';
+    if(bk){
+      var bsub=[bk.pos,bk.nfl||bk.team].filter(Boolean).join(' · ');
+      var meta=[];if(bsub)meta.push('('+bsub+')');
+      if(num(bk.live)&&bk.live!==0)meta.push('live '+fmt1(bk.live));
+      if(num(bk.proj))meta.push('proj '+fmt1(bk.proj));
+      var src2=bk.source?' title="'+esc(bk.source)+'"':'';
+      h+='<div class="p bk-sub"><span class="sl" aria-hidden="true"></span><span class="nm"><span class="bk-box"'+src2+'><span class="bk-pill '+(bk.status==='unused'?'notused':'deck')+'">'+(bk.status==='unused'?'SUB NOT USED':'SUB ON DECK')+'</span><span class="bk-name">'+esc(playerName(bk.name))+'</span>'+(meta.length?' <span class="bk-meta">'+meta.map(function(x){return '<span class="bk-nw">'+esc(x)+'</span>';}).join(' · ')+'</span>':'')+(bk.reason?'<span class="bk-why">'+esc(bk.reason)+'</span>':'')+'</span></span><span class="n" aria-hidden="true"></span><span class="n" aria-hidden="true"></span></div>';
+    }
   });
   return h+'</div>';
+}
+/* Optional CBS chat backup on a starter row. Returns the backup with a normalized status, or null (row renders as before). */
+function backupOf(p){
+  var b=p&&p.backup;if(!b||typeof b!=='object'||Array.isArray(b))return null;
+  var st=String(b.status||'').toLowerCase();
+  if(st==='active')return b.replaced_name||p.name?Object.assign({},b,{status:'active'}):null;
+  if((st==='pending'||st==='unused')&&b.name)return Object.assign({},b,{status:st});
+  return null;
 }
 function playerName(n){
   var s=String(n==null?'':n).trim();
