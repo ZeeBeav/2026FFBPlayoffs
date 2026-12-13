@@ -1,7 +1,7 @@
 {
  "week": 14,
- "updated": "Sun Dec 13, 10:22 AM ET",
- "updated_iso": "2026-12-13T10:22:30-05:00",
+ "updated": "Sun Dec 13, 10:56 AM ET",
+ "updated_iso": "2026-12-13T10:56:58-05:00",
  "snapshot": "2026-12-13 10:22 AM ET (read from CBS by TheRig)",
  "games": {
   "total": 15,
@@ -505,7 +505,19 @@
      "game": "LAR @ SF 12/13 - 4:25 PM EST",
      "note": "not started",
      "proj": 23.15,
-     "remaining": 23.15
+     "remaining": 23.15,
+     "backup": {
+      "status": "pending",
+      "name": "Derrick Henry",
+      "pos": "RB",
+      "nfl": "BAL",
+      "live": 0.0,
+      "proj": 17.37,
+      "frac": 0.0,
+      "game": "TB @ BAL 12/13 - 1:00 PM EST",
+      "reason": "On deck for M. Evans (Q \u00b7 4:25 PM) \u00b7 only usable if M. Evans is ruled out before BAL kickoff 1:00 PM",
+      "source": "CBS chat \u00b7 Dec 13 8:12 AM"
+     }
     },
     {
      "slot": "K",
@@ -3973,7 +3985,7 @@
   "Calmer": 166.0
  },
  "unmatched": [],
- "runtime_s": 1.8,
+ "runtime_s": 2.1,
  "race": {
   "rows": [
    {
@@ -4262,6 +4274,25 @@
     "hi": 0.26752303825747,
     "lo": 0.17565041283689048,
     "swing": 0.0918726254205795
+   }
+  ]
+ },
+ "backups": {
+  "Easy": [
+   {
+    "starter": "Jahmyr Gibbs",
+    "backup": "Sione Vaki",
+    "status": "skipped",
+    "reason": "backup already in CBS starting lineup"
+   }
+  ],
+  "Whole": [
+   {
+    "starter": "Mike Evans",
+    "backup": "Derrick Henry",
+    "status": "pending",
+    "reason": "On deck for M. Evans (Q \u00b7 4:25 PM) \u00b7 only usable if M. Evans is ruled out before BAL kickoff 1:00 PM",
+    "starter_status": "Questionable"
    }
   ]
  }
