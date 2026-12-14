@@ -616,7 +616,7 @@ function renderBreaking(){
   var lines=Array.isArray(b.lines)?b.lines:[];
   var open=el.classList.contains('open');
   el.className=(b.status==='clinched'?'done':b.status==='eliminated'?'out':'')+(open?' open':'');
-  var all=lines.join('   \u25C6   ');
+  var all=(typeof b.ticker==='string'&&b.ticker.trim())?b.ticker.trim():(b.headline||lines[0]||'');  /* ribbon = short summary (breaking.ticker); full detail stays in the expanded list */
   var dur=Math.max(40,Math.round(all.length/6));
   el.innerHTML='<div class="bn-top" data-bn="1" role="button" tabindex="0" aria-expanded="'+open+'"><span class="bn-tag">BREAKING NEWS</span><span class="bn-head">'+esc(b.headline)+'</span><span class="bn-more">'+(open?'tap to collapse':'tap for details')+'</span></div>'
    +'<div class="bn-tick" aria-hidden="true"><span style="--bn-dur:'+dur+'s">'+esc(all)+'</span></div>'
