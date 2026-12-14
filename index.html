@@ -197,6 +197,27 @@ button:focus-visible,.row:focus-visible,.mline:focus-visible{outline:3px solid v
 .oc-pct{font-size:24px}
 .oc-name{font-size:13px}
 }
+
+#breaking{position:relative;z-index:5;background:#c4161f;color:#fff;border-bottom:2px solid #ff6b6f;box-shadow:0 2px 10px rgba(0,0,0,.5)}
+#breaking[hidden]{display:none}
+#breaking .bn-top{display:flex;align-items:center;gap:10px;padding:8px 14px;max-width:1100px;margin:0 auto;cursor:pointer}
+#breaking .bn-tag{background:#fff;color:#c4161f;font-weight:800;letter-spacing:.08em;font-size:12px;padding:3px 8px;border-radius:4px;white-space:nowrap;animation:bnpulse 1.6s ease-in-out infinite}
+#breaking .bn-head{font-weight:700;font-size:15px;line-height:1.3;flex:1;overflow-wrap:anywhere}
+#breaking .bn-more{font-size:12px;opacity:.85;white-space:nowrap}
+#breaking .bn-tick{background:#8e0f16;overflow:hidden;white-space:nowrap;border-top:1px solid rgba(255,255,255,.25)}
+#breaking .bn-tick span{display:inline-block;padding:5px 0 5px 100%;font-size:14px;animation:bnscroll var(--bn-dur,60s) linear infinite}
+#breaking .bn-tick:hover span{animation-play-state:paused}
+#breaking .bn-list{display:none;max-width:1100px;margin:0 auto;padding:8px 14px 12px 14px;background:#8e0f16}
+#breaking.open .bn-list{display:block}
+#breaking.open .bn-tick{display:none}
+#breaking .bn-list p{margin:0 0 6px;font-size:14px;line-height:1.4}
+#breaking.done{background:#1b7a3d;border-bottom-color:#3ddc84}
+#breaking.done .bn-tag{color:#1b7a3d}
+#breaking.done .bn-tick,#breaking.done .bn-list{background:#14592d}
+#breaking.out{background:#555;border-bottom-color:#999}
+@keyframes bnscroll{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@keyframes bnpulse{50%{opacity:.65}}
+@media (prefers-reduced-motion:reduce){#breaking .bn-tick span{animation:none;padding-left:14px;white-space:normal}#breaking .bn-tick{white-space:normal}#breaking .bn-tag{animation:none}}
 </style>
 <link rel="stylesheet" href="./assets/z.css?v=20261212c">
 <link rel="stylesheet" href="./assets/trivia.css?v=20261212c">
@@ -209,6 +230,7 @@ button:focus-visible,.row:focus-visible,.mline:focus-visible{outline:3px solid v
   </script>
 </head>
 <body>
+<div id="breaking" role="region" aria-label="Breaking news" hidden></div>
 <div class="wrap">
 <div id="bar-trivia"></div>
 <header>
@@ -587,16 +609,34 @@ function notes(){
   var tb=S.mode==='B'?"head-to-head first":"'most points breaks ties'";
   return '<div class="notes"><p>Odds: '+esc((o.N||0).toLocaleString('en-US'))+' sims per update. Tiebreak: '+tb+'. Seeds 1-4 by record; seeds 5-6 by all-play among the rest.</p><p>All-play: a team gets 1 win per other team it outscores that week (ties 0). \'So far\' counts only teams whose games have started.'+(snap?' Lineups: CBS snapshot '+esc(snap)+'.':'')+'</p><p class="disc">Live scores computed from public NFL stats with league scoring; DST and bonus points may not match CBS exactly. Lineup changes after the last snapshot aren\'t reflected.</p></div>';
 }
+function renderBreaking(){
+  var el=document.getElementById('breaking');if(!el)return;
+  var b=S.data&&S.data.breaking;
+  if(!b||!b.headline){el.hidden=true;el.innerHTML='';return;}
+  var lines=Array.isArray(b.lines)?b.lines:[];
+  var open=el.classList.contains('open');
+  el.className=(b.status==='clinched'?'done':b.status==='eliminated'?'out':'')+(open?' open':'');
+  var all=lines.join('   \u25C6   ');
+  var dur=Math.max(40,Math.round(all.length/6));
+  el.innerHTML='<div class="bn-top" data-bn="1" role="button" tabindex="0" aria-expanded="'+open+'"><span class="bn-tag">BREAKING NEWS</span><span class="bn-head">'+esc(b.headline)+'</span><span class="bn-more">'+(open?'tap to collapse':'tap for details')+'</span></div>'
+   +'<div class="bn-tick" aria-hidden="true"><span style="--bn-dur:'+dur+'s">'+esc(all)+'</span></div>'
+   +'<div class="bn-list">'+lines.map(function(l){return '<p>'+esc(l)+'</p>';}).join('')+'</div>';
+  el.hidden=false;
+}
+document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-bn]');if(t){document.getElementById('breaking').classList.toggle('open');renderBreaking();}});
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('[data-bn]')){e.preventDefault();e.target.click();}});
 function render(){
   var act=document.activeElement,fid=act&&act.getAttribute&&(act.getAttribute('data-toggle')||act.getAttribute('data-sort')||act.getAttribute('data-mode'));
   var fkind=act&&act.getAttribute&&(act.hasAttribute('data-toggle')?'data-toggle':act.hasAttribute('data-sort')?'data-sort':act.hasAttribute('data-mode')?'data-mode':'');
   var app=document.getElementById('app');
   if(!S.data){
+    try{renderBreaking();}catch(e){}
     document.getElementById('bar').innerHTML='';renderPick();renderChart();
     document.getElementById('gsub').textContent='';
     app.innerHTML='<div class="empty" role="status"><h2>Waiting for live data</h2><p>The board appears when the first update arrives. Checking again every '+(REFRESH_MS/1000)+' seconds.</p></div>'+'<div class="notes"><p class="disc">Live scores computed from public NFL stats with league scoring; DST and bonus points may not match CBS exactly. Lineup changes after the last snapshot aren\'t reflected.</p></div>';
     return;
   }
+  try{renderBreaking();}catch(e){}
   resolveTeam();renderPick();renderChart();
   var d=S.data,gm=d.games||{};
   document.getElementById('gsub').textContent='Week '+d.week+' · '+(gm.started||0)+'/'+(gm.total||0)+' NFL games started · '+(gm.final||0)+' final';
