@@ -1,0 +1,419 @@
+{
+ "version": 1,
+ "status": "ready",
+ "count": 29,
+ "seconds": 22,
+ "base_points": 100,
+ "bonus_points": 900,
+ "max_score": 29000,
+ "built": "2026-12-14",
+ "source": "League history archive 2007–2026 (2026 results through Week 13); every answer is computed from the archive. Page 2 = questions 1–22, El Speciale playoff bonus = questions 23–29.",
+ "questions": [
+  {
+   "n": 1,
+   "cat": "RECORD BOOK",
+   "q": "What was the biggest margin of victory in the 2018 season?",
+   "options": [
+    "152.0 points",
+    "146.0 points",
+    "155.0 points",
+    "143.0 points"
+   ],
+   "answer": 2,
+   "fact": "John beat Rusty 307.0–152.0 in Week 4 of 2018, a 155.0-point margin. The same season produced the 318.0 league-record week (Stuart, Week 11). Runners-up in other years: 152.0 (2019, 2021), 146.0 (2016), 143.0 (2023).",
+   "stage": "page2"
+  },
+  {
+   "n": 2,
+   "cat": "RECORD BOOK",
+   "q": "Who scored a league-high 308.0 points in Week 12 of 2020?",
+   "options": [
+    "Dan",
+    "Kevin",
+    "Kade",
+    "Rob"
+   ],
+   "answer": 3,
+   "fact": "Rob hit 308.0 against Evan's 224.0, the top score of the 2020 season. Only 318.0 (Stuart, 2018), 312.0 (2007) and 309.0 (Kevin, 2022) are higher. Rob had also scored exactly 308.0 once before, in Week 6 of 2009.",
+   "stage": "page2"
+  },
+  {
+   "n": 3,
+   "cat": "RECORD BOOK",
+   "q": "How many regular-season games in league history have ended in an exact tie?",
+   "options": [
+    "7",
+    "9",
+    "11",
+    "13"
+   ],
+   "answer": 2,
+   "fact": "Eleven, starting with Matthew 243.0–243.0 Dan in Week 8 of 2008. 2019 and 2021 each had two. Pete has been in two of them: 149.0–149.0 with Justin (2019 Week 13) and 189.0–189.0 with Dan (2020 Week 3). The most recent was John and Rob at 191.0 in Week 5 of 2023.",
+   "stage": "page2"
+  },
+  {
+   "n": 4,
+   "cat": "CHAMPIONS",
+   "q": "Which owner lost three championship games without ever winning one?",
+   "options": [
+    "Kevin",
+    "Matthew",
+    "Franz",
+    "John"
+   ],
+   "answer": 2,
+   "fact": "Franz lost the 2007 final to Evan (179.0–161.0), the 2009 final to Matthew (235.0–222.5) and the 2012 final to Rob (260.5–218.0). Matthew and Kevin also lost three finals each, but both have a title (2009 and 2021).",
+   "stage": "page2"
+  },
+  {
+   "n": 5,
+   "cat": "CHAMPIONS",
+   "q": "What is the biggest margin of victory in a championship game?",
+   "options": [
+    "59.0 points",
+    "73.0 points",
+    "70.0 points",
+    "96.0 points"
+   ],
+   "answer": 3,
+   "fact": "Dan beat OD-Wan 236.0–140.0 in the 2020 final, a 96.0-point margin. Next: Dan over Kade 179.5–106.5 in 2014 (73.0). Dan's 2023 win over John (240.0–170.0) and Kade's 2024 win over Evan (276.0–206.0) were both 70.0.",
+   "stage": "page2"
+  },
+  {
+   "n": 6,
+   "cat": "CHAMPIONS",
+   "q": "Which champion had the worst regular-season record in league history?",
+   "options": [
+    "Kevin",
+    "Evan",
+    "Chuck",
+    "Dan"
+   ],
+   "answer": 2,
+   "fact": "Chuck went 6–7–1 in the 2022 regular season, then won the title, beating Kevin 133.0–121.0. No other champion finished below .500: Evan was 7–7 in 2007, and Dan was 13–13 in the 2014 double-matchup season.",
+   "stage": "page2"
+  },
+  {
+   "n": 7,
+   "cat": "SEASONS",
+   "q": "Which owner had the luckiest regular season, the biggest gap between actual wins and what weekly all-play (beat every team that week) predicted?",
+   "options": [
+    "Kade, 2016",
+    "Evan, 2018",
+    "Nick D., 2024",
+    "Justin, 2022"
+   ],
+   "answer": 1,
+   "fact": "Evan went 9–4 in 2018 but won only 62.5 of 143 weekly all-play matchups, about 5.7 expected wins, a gap of +3.3. Nick D. in 2024 (+3.1) and Justin in 2022 (+2.7) follow. Evan won the title anyway, 201.0–186.0 over Kevin.",
+   "stage": "page2"
+  },
+  {
+   "n": 8,
+   "cat": "DRAFT",
+   "q": "Who went No. 1 overall in the league’s very first draft, in 2007?",
+   "options": [
+    "Steven Jackson",
+    "Larry Johnson",
+    "LaDainian Tomlinson",
+    "Frank Gore"
+   ],
+   "answer": 2,
+   "fact": "LaDainian Tomlinson went first to Rich's team, The Dan Marino of FF. Steven Jackson, Frank Gore (Dan's pick) and Larry Johnson went 2–4. Rich finished 2007 with the league's best record, 12–2.",
+   "stage": "page2"
+  },
+  {
+   "n": 9,
+   "cat": "DRAFT",
+   "q": "Which receiver was the first non-running back ever taken No. 1 overall?",
+   "options": [
+    "Demaryius Thomas",
+    "Julio Jones",
+    "Calvin Johnson",
+    "Randy Moss"
+   ],
+   "answer": 0,
+   "fact": "Every No. 1 pick from 2007 through 2013 was a running back. Demaryius Thomas broke the streak in 2014, taken first by Nick D. Other receivers at No. 1 since: Antonio Brown (2016), Justin Jefferson (2023) and Ja'Marr Chase (2025).",
+   "stage": "page2"
+  },
+  {
+   "n": 10,
+   "cat": "WAIVER WIRE",
+   "q": "In which season did Dan win a league-record 44 FAB waiver claims?",
+   "options": [
+    "2019",
+    "2021",
+    "2022",
+    "2025"
+   ],
+   "answer": 1,
+   "fact": "Dan won 44 FAB claims in 2021, the most in any season since the dollars started in 2014. He also has 42 in 2022 and 40 in 2025. Kade's best is 36, also in 2021.",
+   "stage": "page2"
+  },
+  {
+   "n": 11,
+   "cat": "WAIVER WIRE",
+   "q": "Which quarterback drew the biggest FAB bid ever placed on a QB, $87 in 2025?",
+   "options": [
+    "Alex Smith",
+    "Brock Purdy",
+    "Michael Penix Jr.",
+    "Bryce Young"
+   ],
+   "answer": 1,
+   "fact": "John won Brock Purdy for $87 (effective Week 8 of 2025). Pete's Coolers were right behind: Michael Penix Jr. for $86 (Week 10). Next biggest QB bids: Bryce Young $59 (2026) and Alex Smith $58 (2016).",
+   "stage": "page2"
+  },
+  {
+   "n": 12,
+   "cat": "CHAMPIONS",
+   "q": "Who has scored the most points in a championship game?",
+   "options": [
+    "Kevin",
+    "Dan",
+    "Kade",
+    "Rob"
+   ],
+   "answer": 2,
+   "fact": "Kade scored 276.0 in the 2024 final, beating Evan 276.0–206.0. Kade's 263.0 in the 2019 final is next, ahead of Rob's 260.5 in 2012. No losing finalist has topped 229.5.",
+   "stage": "page2"
+  },
+  {
+   "n": 13,
+   "cat": "RECORD BOOK",
+   "q": "Whose franchise has scored the most points in league history?",
+   "options": [
+    "Kade",
+    "Evan",
+    "Dan",
+    "Kevin"
+   ],
+   "answer": 2,
+   "fact": "Dan's Franco's Italian Army leads CBS's all-time points-for table with 75,663.0 as of mid-December 2026. Kevin is next at 72,958.5, then Evan (72,515.5) and Kade (72,246.0). Totals include the 2009–2014 double-matchup seasons.",
+   "stage": "page2"
+  },
+  {
+   "n": 14,
+   "cat": "RECORD BOOK",
+   "q": "Who posted the highest single-game score of 2014, 290.5 points in Week 9?",
+   "options": [
+    "Evan",
+    "Dan",
+    "Kade",
+    "Jesse"
+   ],
+   "answer": 3,
+   "fact": "Jesse's Silent But Deadly scored 290.5 that week. 2014 was a double-matchup season, so he beat Franz (150.0) and John (188.5) with the same score. His 140.5-point margin over Franz was also the largest of the 2014 season.",
+   "stage": "page2"
+  },
+  {
+   "n": 15,
+   "cat": "DRAFT",
+   "q": "Which player was the No. 1 overall pick in 2009, 2013 and 2015?",
+   "options": [
+    "Adrian Peterson",
+    "Chris Johnson",
+    "Arian Foster",
+    "LaDainian Tomlinson"
+   ],
+   "answer": 0,
+   "fact": "Adrian Peterson went first for Kade in 2009, for Franz in 2013 and for Stuart in 2015. Chris Johnson went No. 1 in 2010 (Dan) and 2011 (Kade), and Arian Foster in 2012.",
+   "stage": "page2"
+  },
+  {
+   "n": 16,
+   "cat": "CHAMPIONS",
+   "q": "Dan beat the same owner in both the 2008 and 2010 championship games. Who?",
+   "options": [
+    "Matthew",
+    "Franz",
+    "Rich",
+    "Kade"
+   ],
+   "answer": 0,
+   "fact": "Dan beat Matthew 192.0–135.0 in 2008 and 219.0–199.5 in 2010. Matthew's own title came in between, 235.0–222.5 over Franz in 2009.",
+   "stage": "page2"
+  },
+  {
+   "n": 17,
+   "cat": "SEASONS",
+   "q": "Who went 24–4 in the 2010 regular season but still lost the championship game?",
+   "options": [
+    "Rob",
+    "Evan",
+    "Dan",
+    "Matthew"
+   ],
+   "answer": 3,
+   "fact": "Matthew's 24–4 (.857) came in a double-matchup season, with two games a week from 2009 to 2014. That ties Rich's 12–2 in 2007 for the best regular-season win percentage ever. Dan beat him 219.0–199.5 in the final.",
+   "stage": "page2"
+  },
+  {
+   "n": 18,
+   "cat": "LEAGUE HISTORY",
+   "q": "Stuart won titles in 2013 and 2017 under which two team names?",
+   "options": [
+    "Upper Deckers and Hyde and 'Reek",
+    "Upper Deckers and Bend the Knee",
+    "Hyde and 'Reek and Wildcat is Back",
+    "Easy Drake Oven and The Dak Stack"
+   ],
+   "answer": 0,
+   "fact": "Stuart beat Dan 219.0–208.5 in 2013 as Upper Deckers and Kevin 202.0–143.0 in 2017 as Hyde and 'Reek. Wildcat is Back (2012, Rob) and Bend the Knee (2021, Kevin) were other owners' title teams.",
+   "stage": "page2"
+  },
+  {
+   "n": 19,
+   "cat": "LEAGUE HISTORY",
+   "q": "Which owner has used the same team name every season since 2007?",
+   "options": [
+    "Evan",
+    "Kade",
+    "Kevin",
+    "Dan"
+   ],
+   "answer": 3,
+   "fact": "Dan has kept Franco's Italian Army for all 20 seasons. Kade has used two names and Evan three; Kevin has used seven.",
+   "stage": "page2"
+  },
+  {
+   "n": 20,
+   "cat": "LEAGUE HISTORY",
+   "q": "Which owner has used the most different team names?",
+   "options": [
+    "Kevin",
+    "Stuart",
+    "Nick D.",
+    "Rob"
+   ],
+   "answer": 1,
+   "fact": "Stuart has used 13 team names across 2011–2026, including Upper Deckers, Hyde and 'Reek, The Dak Stack and now Easy Drake Oven. Nick D. is next with nine, then Rob (eight) and Kevin (seven).",
+   "stage": "page2"
+  },
+  {
+   "n": 21,
+   "cat": "DRAFT",
+   "q": "Who did Pete take with the No. 1 overall pick in the 2024 draft?",
+   "options": [
+    "Ja'Marr Chase",
+    "Bijan Robinson",
+    "Christian McCaffrey",
+    "Breece Hall"
+   ],
+   "answer": 2,
+   "fact": "Coleman Coolers held the top pick and took Christian McCaffrey, who has now been the No. 1 pick three times: 2020 (Stuart), 2021 (John) and 2024 (Pete).",
+   "stage": "page2"
+  },
+  {
+   "n": 22,
+   "cat": "CHAMPIONS",
+   "q": "How many different owners have won a championship in the league’s 19 seasons (2007–2025)?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "fact": "Eight: Dan (6), Kade (4), Evan (3), Stuart (2), and one each for Matthew (2009), Rob (2012), Kevin (2021) and Chuck (2022). Nobody has ever won back-to-back titles: all 19 titles went to a different owner than the year before.",
+   "stage": "page2"
+  },
+  {
+   "n": 23,
+   "cat": "2026 SEASON",
+   "q": "Which team posted the highest score of the 2026 season through Week 13?",
+   "options": [
+    "Coleman Coolers",
+    "EBrisingUP",
+    "Easy Drake Oven",
+    "Kayvon the Barbarian"
+   ],
+   "answer": 0,
+   "fact": "Coleman Coolers scored 279.0 in Week 5 and beat Cajun Coons 279.0–231.0. The combined 510.0 is the highest-scoring game of 2026. Next on the list: Kayvon the Barbarian's 265.0 (Week 10), EBrisingUP's 259.0 (Week 4) and Easy Drake Oven's 258.0 (Week 1).",
+   "stage": "el_speciale"
+  },
+  {
+   "n": 24,
+   "cat": "2026 SEASON",
+   "q": "Which player had the biggest single-week score for a starter in 2026 through Week 13?",
+   "options": [
+    "Jahmyr Gibbs",
+    "Tetairoa McMillan",
+    "Joe Burrow",
+    "Justin Jefferson"
+   ],
+   "answer": 0,
+   "fact": "Jahmyr Gibbs scored 76.0 for Easy Drake Oven in Week 12: 205 rushing yards, three rushing TDs (1, 1 and 70 yards) and five catches. He also had 71.0 in Week 10 and 62.0 in Week 5. Next best: Joe Burrow 70.0 (Week 8), Tetairoa McMillan 69.0 (Week 4) and Justin Jefferson 68.0 (Week 13, for Coleman Coolers).",
+   "stage": "el_speciale"
+  },
+  {
+   "n": 25,
+   "cat": "2026 SEASON",
+   "q": "Which team won the biggest blowout of 2026 through Week 13, by 121 points?",
+   "options": [
+    "EBrisingUP",
+    "Achane Reaction",
+    "Kayvon the Barbarian",
+    "Coleman Coolers"
+   ],
+   "answer": 0,
+   "fact": "EBrisingUP beat Easy Drake Oven 259.0–138.0 in Week 4. Next: Achane Reaction 236.0–128.0 over Coleman Coolers in Week 10 (108.0). Coleman Coolers also won two 105.0-point games: 223.0–118.0 over Kayvon (Week 8) and 228.0–123.0 over Camp Bad Decisions (Week 12).",
+   "stage": "el_speciale"
+  },
+  {
+   "n": 26,
+   "cat": "2026 SEASON",
+   "q": "How many 2026 games through Week 13 were decided by exactly 1.0 point?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "fact": "Three: EBrisingUP 183.0–182.0 over Coleman Coolers (Week 9), Easy Drake Oven 178.0–177.0 over Twitchy (Week 10) and Easy Drake Oven 191.0–190.0 over Kayvon the Barbarian (Week 11). There have been no ties in 2026.",
+   "stage": "el_speciale"
+  },
+  {
+   "n": 27,
+   "cat": "2026 SEASON",
+   "q": "Entering Week 14, how many teams were stuck at 7–6 in the standings?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "fact": "Three: Coleman Coolers, Achane Reaction and To Infinity and Bijan. Calmer Than You Are was 8–5, and Kayvon the Barbarian (6–7) and Camp Bad Decisions (5–8) were behind. Whole lotta Love led at 10–3, with Easy Drake Oven and EBrisingUP at 9–4.",
+   "stage": "el_speciale"
+  },
+  {
+   "n": 28,
+   "cat": "2026 SEASON",
+   "q": "Which player drew the biggest FAB bid of 2026 so far, $92 in Week 2?",
+   "options": [
+    "Bryce Young",
+    "Devaughn Vele",
+    "Josh Jacobs",
+    "Josh Cameron"
+   ],
+   "answer": 2,
+   "fact": "Kade's Cajun Coons won Josh Jacobs for $92 (effective Week 2), the second-biggest bid in league history behind Elijah Mitchell's $97 in 2021. Next in 2026: Bryce Young $59 (Franco's Italian Army) and Devaughn Vele $56 (Camp Bad Decisions).",
+   "stage": "el_speciale"
+  },
+  {
+   "n": 29,
+   "cat": "2026 SEASON",
+   "q": "Which two teams share the longest 2026 losing streak, six straight games, through Week 13?",
+   "options": [
+    "Twitchy and Franco’s Italian Army",
+    "Cajun Coons and Twitchy",
+    "Cajun Coons and Camp Bad Decisions",
+    "Camp Bad Decisions and Franco’s Italian Army"
+   ],
+   "answer": 2,
+   "fact": "Cajun Coons lost Weeks 1–6 and are 2–11. Camp Bad Decisions lost Weeks 8–13, yet still entered Week 14 in the chase for the last playoff spot. The longest win streak is five, by Whole lotta Love in Weeks 5–9.",
+   "stage": "el_speciale"
+  }
+ ]
+}
