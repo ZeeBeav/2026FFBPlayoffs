@@ -1,7 +1,7 @@
 {
  "week": 14,
- "updated": "Mon Dec 14, 12:22 AM ET",
- "updated_iso": "2026-12-14T00:22:32-05:00",
+ "updated": "Mon Dec 14, 12:27 AM ET",
+ "updated_iso": "2026-12-14T00:27:42-05:00",
  "snapshot": "2026-12-14 12:22 AM ET (read from CBS by TheRig)",
  "games": {
   "total": 15,
@@ -4482,7 +4482,7 @@
   "Calmer": 171.0
  },
  "unmatched": [],
- "runtime_s": 2.6,
+ "runtime_s": 2.2,
  "race": {
   "rows": [
    {
@@ -4705,7 +4705,71 @@
   ]
  },
  "breaking": {
-  "updated": "Mon Dec 14, 12:22 AM ET",
+  "updated": "Mon Dec 14, 12:27 AM ET",
+  "odds": {
+   "scenarios": [
+    {
+     "team": "EBris",
+     "short": "Little",
+     "name": "Cam Little",
+     "thr": 18.0,
+     "k": 18,
+     "p": 0.415187,
+     "own_n": 12,
+     "own_mean": 17.1
+    },
+    {
+     "team": "Bijan",
+     "short": "Meyers",
+     "name": "Jakobi Meyers",
+     "thr": 39.0,
+     "k": 39,
+     "p": 0.005434,
+     "own_n": 12,
+     "own_mean": 14.9
+    },
+    {
+     "team": "Calmer",
+     "short": "Metcalf",
+     "name": "DK Metcalf",
+     "thr": 40.0,
+     "k": 40,
+     "p": 0.004719,
+     "own_n": 12,
+     "own_mean": 13.4
+    },
+    {
+     "team": "Twitchy",
+     "short": "Warren",
+     "name": "Jaylen Warren",
+     "thr": 75.0,
+     "k": 75,
+     "p": 0.000937,
+     "own_n": 12,
+     "own_mean": 22.1
+    }
+   ],
+   "corr": {
+    "H": "Coolers",
+    "X": "Camp",
+    "H_in": 0.5847333333333333,
+    "X_in": 0.4152666666666667
+   },
+   "indep": {
+    "H_in": 0.5842,
+    "X_in": 0.4158
+   },
+   "combos": {
+    "Little": 0.4079,
+    "none": 0.5824,
+    "Little,Warren": 0.0004333333333333333,
+    "Metcalf": 0.0025666666666666667,
+    "Meyers": 0.0021,
+    "Warren": 0.0004333333333333333,
+    "Little,Meyers": 0.0020666666666666667,
+    "Little,Metcalf": 0.0021
+   }
+  },
   "status": "open",
   "headline": "BREAKING: Coleman Coolers vs Camp Bad Decisions for the last playoff spot comes down to Monday night",
   "lines": [
@@ -4713,7 +4777,10 @@
    "Camp Bad Decisions are finished at 221.0 points, with no players left to play.",
    "What flips it Monday night: EBrisingUP must reach 197.0 (they have 179.0), which needs 18.0+ from Cam Little (board projects 14.7). Then Coleman Coolers drop an all-play win (the tie goes to Camp Bad Decisions) and Camp Bad Decisions jump in.",
    "Longer shots: To Infinity and Bijan need 39.0+ from Meyers; Calmer Than You Are need 40.0+ from DK Metcalf; Twitchy need 75.0+ from Jaylen Warren.",
-   "Board odds: Coleman Coolers 61% to get in, Camp Bad Decisions 39%.",
+   "Odds of each flip (our model from each player's 2026 weekly scores): EBrisingUP: Little 18.0+ = 41.5%; To Infinity and Bijan: Meyers 39.0+ = 0.5%; Calmer Than You Are: Metcalf 40.0+ = 0.5%; Twitchy: Warren 75.0+ = <0.1%.",
+   "Combined, Monday night decides it: Coleman Coolers keep the spot 58.5%, Camp Bad Decisions get in 41.5% (all four players are in the same PIT @ JAX game, so scores are linked; if they were independent: 58.4% / 41.6%).",
+   "Ways it happens: Little alone 40.8%; Metcalf alone 0.3%; Meyers alone 0.2%; Little + Metcalf together 0.2%; nobody hits 58.2%.",
+   "Board simulation (older number): Coleman Coolers 61%, Camp Bad Decisions 39%.",
    "If nobody gets there, Coleman Coolers clinch seed 6 when Monday night ends."
   ]
  },
