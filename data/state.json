@@ -1,8 +1,8 @@
 {
  "week": 14,
- "updated": "Mon Dec 14, 2:22 PM ET",
- "updated_iso": "2026-12-14T14:22:32-05:00",
- "snapshot": "2026-12-14 2:22 PM ET (read from CBS by TheRig)",
+ "updated": "Mon Dec 14, 3:22 PM ET",
+ "updated_iso": "2026-12-14T15:22:33-05:00",
+ "snapshot": "2026-12-14 3:22 PM ET (read from CBS by TheRig)",
  "games": {
   "total": 15,
   "started": 14,
@@ -4482,7 +4482,7 @@
   "Calmer": 171.0
  },
  "unmatched": [],
- "runtime_s": 2.7,
+ "runtime_s": 2.6,
  "race": {
   "rows": [
    {
@@ -4705,7 +4705,7 @@
   ]
  },
  "breaking": {
-  "updated": "Mon Dec 14, 2:22 PM ET",
+  "updated": "Mon Dec 14, 3:22 PM ET",
   "odds": {
    "scenarios": [
     {
@@ -4782,7 +4782,15 @@
    "Ways it happens: Little alone 40.8%; Metcalf alone 0.3%; Meyers alone 0.2%; Little + Metcalf together 0.2%; nobody hits 58.2%.",
    "Board simulation (older number): Coleman Coolers 61%, Camp Bad Decisions 39%.",
    "If nobody gets there, Coleman Coolers clinch seed 6 when Monday night ends."
-  ]
+  ],
+  "ticker": "CIVIL WAR: Coleman Coolers vs Camp Bad Decisions for seed 6 \u00b7 Coolers 58.5% / Camp 41.5% \u00b7 Camp needs Cam Little 18.0+ tonight"
+ },
+ "poll": {
+  "closed": false,
+  "reason": "open (before kickoff)",
+  "closed_at": null,
+  "game_period": 0,
+  "game_status": "pre"
  },
  "backups": {
   "Easy": [
