@@ -1,12 +1,12 @@
 {
  "week": 14,
- "updated": "Mon Dec 14, 11:00 PM ET",
- "updated_iso": "2026-12-14T23:00:03-05:00",
+ "updated": "Mon Dec 14, 11:10 PM ET",
+ "updated_iso": "2026-12-14T23:10:03-05:00",
  "snapshot": "2026-12-14 8:17 PM ET (read from CBS by TheRig)",
  "games": {
   "total": 15,
   "started": 15,
-  "final": 14
+  "final": 15
  },
  "matchups": [
   [
@@ -680,8 +680,8 @@
    "cbs_proj": 180.03,
    "k": 0.949,
    "live": 188.0,
-   "proj_final": 189.0,
-   "r": 0.0056657223796034,
+   "proj_final": 188.0,
+   "r": 0.0,
    "started": 9,
    "players": [
     {
@@ -849,12 +849,12 @@
       "fg_dist": 0
      },
      "proj_raw": 15.47,
-     "frac": 0.9302777777777778,
+     "frac": 1.0,
      "bye": false,
-     "game": "PIT @ JAX 4:11 - 4th",
+     "game": "PIT @ JAX Final",
      "note": "",
      "proj": 14.68,
-     "remaining": 1.02
+     "remaining": 0.0
     },
     {
      "slot": "DST",
@@ -1303,9 +1303,9 @@
    "name": "Twitchy",
    "cbs_proj": 165.7,
    "k": 1.055,
-   "live": 131.0,
-   "proj_final": 132.0,
-   "r": 0.0062156779916721985,
+   "live": 133.0,
+   "proj_final": 133.0,
+   "r": 0.0,
    "started": 9,
    "players": [
     {
@@ -1364,20 +1364,20 @@
      "team": "PIT",
      "pid": "8228",
      "matched": "Jaylen Warren",
-     "live": 9.0,
+     "live": 11.0,
      "parts": {
-      "rec": 4.0,
+      "rec": 6.0,
       "rush_yd_tier": 2,
       "rec_yd_tier": 1,
       "rush_att_tier": 2
      },
      "proj_raw": 13.98,
-     "frac": 0.9302777777777778,
+     "frac": 1.0,
      "bye": false,
-     "game": "PIT @ JAX 4:11 - 4th",
+     "game": "PIT @ JAX Final",
      "note": "",
      "proj": 14.75,
-     "remaining": 1.03
+     "remaining": 0.0
     },
     {
      "slot": "WR-TE",
@@ -1944,8 +1944,8 @@
    "cbs_proj": 157.39,
    "k": 0.973,
    "live": 191.0,
-   "proj_final": 192.0,
-   "r": 0.0061626429479034305,
+   "proj_final": 191.0,
+   "r": 0.0,
    "started": 9,
    "players": [
     {
@@ -2097,12 +2097,12 @@
       "rec_avg": 2
      },
      "proj_raw": 14.36,
-     "frac": 0.9302777777777778,
+     "frac": 1.0,
      "bye": false,
-     "game": "PIT @ JAX 4:11 - 4th",
+     "game": "PIT @ JAX Final",
      "note": "",
      "proj": 13.98,
-     "remaining": 0.97
+     "remaining": 0.0
     },
     {
      "slot": "K",
@@ -2361,8 +2361,8 @@
    "cbs_proj": 161.11,
    "k": 1.011,
    "live": 180.0,
-   "proj_final": 180.7,
-   "r": 0.00409657997641363,
+   "proj_final": 180.0,
+   "r": 0.0,
    "started": 9,
    "players": [
     {
@@ -2511,12 +2511,12 @@
       "rec_avg": 10
      },
      "proj_raw": 9.42,
-     "frac": 0.9302777777777778,
+     "frac": 1.0,
      "bye": false,
-     "game": "PIT @ JAX 4:11 - 4th",
+     "game": "PIT @ JAX Final",
      "note": "",
      "proj": 9.52,
-     "remaining": 0.66
+     "remaining": 0.0
     },
     {
      "slot": "K",
@@ -2575,11 +2575,11 @@
    "Easy": 1.0,
    "EBris": 1.0,
    "Calmer": 1.0,
-   "Coolers": 0.98545,
+   "Coolers": 1.0,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
-   "Camp": 0.01455,
+   "Camp": 0.0,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -2603,11 +2603,11 @@
    "Easy": 0.0,
    "EBris": 0.0,
    "Calmer": 0.0,
-   "Coolers": 0.98545,
+   "Coolers": 1.0,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
-   "Camp": 0.01455,
+   "Camp": 0.0,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -2656,7 +2656,7 @@
     0.0,
     0.0,
     0.0,
-    0.98545
+    1.0
    ],
    "Achane": [
     0.0,
@@ -2692,7 +2692,7 @@
     0.0,
     0.0,
     0.0,
-    0.01455
+    0.0
    ],
    "Twitchy": [
     0.0,
@@ -2737,7 +2737,7 @@
    "Cajun": 0.0
   },
   "coolers_in_if_win": 0.0,
-  "coolers_in_if_lose": 0.98545,
+  "coolers_in_if_lose": 1.0,
   "cond_matchup": {
    "Easy vs Coolers": {
     "Whole": {
@@ -2783,7 +2783,7 @@
     "Coolers": {
      "if_Easy": [
       20000,
-      0.98545
+      1.0
      ],
      "if_Coolers": [
       0,
@@ -2823,7 +2823,7 @@
     "Camp": {
      "if_Easy": [
       20000,
-      0.01455
+      0.0
      ],
      "if_Coolers": [
       0,
@@ -2905,7 +2905,7 @@
     "Coolers": {
      "if_Whole": [
       20000,
-      0.98545
+      1.0
      ],
      "if_EBris": [
       0,
@@ -2945,7 +2945,7 @@
     "Camp": {
      "if_Whole": [
       20000,
-      0.01455
+      0.0
      ],
      "if_EBris": [
       0,
@@ -3027,7 +3027,7 @@
     "Coolers": {
      "if_Achane": [
       20000,
-      0.98545
+      1.0
      ],
      "if_Franco": [
       0,
@@ -3067,7 +3067,7 @@
     "Camp": {
      "if_Achane": [
       20000,
-      0.01455
+      0.0
      ],
      "if_Franco": [
       0,
@@ -3153,7 +3153,7 @@
      ],
      "if_Camp": [
       20000,
-      0.98545
+      1.0
      ]
     },
     "Achane": {
@@ -3193,7 +3193,7 @@
      ],
      "if_Camp": [
       20000,
-      0.01455
+      0.0
      ]
     },
     "Twitchy": {
@@ -3275,7 +3275,7 @@
      ],
      "if_Bijan": [
       20000,
-      0.98545
+      1.0
      ]
     },
     "Achane": {
@@ -3315,7 +3315,7 @@
      ],
      "if_Bijan": [
       20000,
-      0.01455
+      0.0
      ]
     },
     "Twitchy": {
@@ -3397,7 +3397,7 @@
      ],
      "if_Calmer": [
       20000,
-      0.98545
+      1.0
      ]
     },
     "Achane": {
@@ -3437,7 +3437,7 @@
      ],
      "if_Calmer": [
       20000,
-      0.01455
+      0.0
      ]
     },
     "Twitchy": {
@@ -3481,7 +3481,7 @@
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 0.0,
-   "Camp": 0.01455,
+   "Camp": 0.0,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -3491,7 +3491,7 @@
    "Easy": 0.0,
    "EBris": 1.0,
    "Calmer": 0.0,
-   "Coolers": 0.98545,
+   "Coolers": 1.0,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
@@ -3509,11 +3509,11 @@
    "Easy": 1.0,
    "EBris": 1.0,
    "Calmer": 1.0,
-   "Coolers": 0.98545,
+   "Coolers": 1.0,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
-   "Camp": 0.01455,
+   "Camp": 0.0,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -3537,11 +3537,11 @@
    "Easy": 0.0,
    "EBris": 0.0,
    "Calmer": 0.0,
-   "Coolers": 0.98545,
+   "Coolers": 1.0,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
-   "Camp": 0.01455,
+   "Camp": 0.0,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -3590,7 +3590,7 @@
     0.0,
     0.0,
     0.0,
-    0.98545
+    1.0
    ],
    "Achane": [
     0.0,
@@ -3626,7 +3626,7 @@
     0.0,
     0.0,
     0.0,
-    0.01455
+    0.0
    ],
    "Twitchy": [
     0.0,
@@ -3671,7 +3671,7 @@
    "Cajun": 0.0
   },
   "coolers_in_if_win": 0.0,
-  "coolers_in_if_lose": 0.98545,
+  "coolers_in_if_lose": 1.0,
   "cond_matchup": {
    "Easy vs Coolers": {
     "Whole": {
@@ -3717,7 +3717,7 @@
     "Coolers": {
      "if_Easy": [
       20000,
-      0.98545
+      1.0
      ],
      "if_Coolers": [
       0,
@@ -3757,7 +3757,7 @@
     "Camp": {
      "if_Easy": [
       20000,
-      0.01455
+      0.0
      ],
      "if_Coolers": [
       0,
@@ -3839,7 +3839,7 @@
     "Coolers": {
      "if_Whole": [
       20000,
-      0.98545
+      1.0
      ],
      "if_EBris": [
       0,
@@ -3879,7 +3879,7 @@
     "Camp": {
      "if_Whole": [
       20000,
-      0.01455
+      0.0
      ],
      "if_EBris": [
       0,
@@ -3961,7 +3961,7 @@
     "Coolers": {
      "if_Achane": [
       20000,
-      0.98545
+      1.0
      ],
      "if_Franco": [
       0,
@@ -4001,7 +4001,7 @@
     "Camp": {
      "if_Achane": [
       20000,
-      0.01455
+      0.0
      ],
      "if_Franco": [
       0,
@@ -4087,7 +4087,7 @@
      ],
      "if_Camp": [
       20000,
-      0.98545
+      1.0
      ]
     },
     "Achane": {
@@ -4127,7 +4127,7 @@
      ],
      "if_Camp": [
       20000,
-      0.01455
+      0.0
      ]
     },
     "Twitchy": {
@@ -4209,7 +4209,7 @@
      ],
      "if_Bijan": [
       20000,
-      0.98545
+      1.0
      ]
     },
     "Achane": {
@@ -4249,7 +4249,7 @@
      ],
      "if_Bijan": [
       20000,
-      0.01455
+      0.0
      ]
     },
     "Twitchy": {
@@ -4331,7 +4331,7 @@
      ],
      "if_Calmer": [
       20000,
-      0.98545
+      1.0
      ]
     },
     "Achane": {
@@ -4371,7 +4371,7 @@
      ],
      "if_Calmer": [
       20000,
-      0.01455
+      0.0
      ]
     },
     "Twitchy": {
@@ -4415,7 +4415,7 @@
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 0.0,
-   "Camp": 0.01455,
+   "Camp": 0.0,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -4425,7 +4425,7 @@
    "Easy": 0.0,
    "EBris": 1.0,
    "Calmer": 0.0,
-   "Coolers": 0.98545,
+   "Coolers": 1.0,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
@@ -4489,15 +4489,15 @@
   "Coolers": 197.0,
   "Easy": 203.0,
   "Whole": 215.0,
-  "EBris": 189.0,
+  "EBris": 188.0,
   "Achane": 144.0,
   "Franco": 132.0,
-  "Twitchy": 132.0,
+  "Twitchy": 133.0,
   "Camp": 221.0,
   "Cajun": 169.0,
-  "Bijan": 192.0,
+  "Bijan": 191.0,
   "Kayvon": 150.0,
-  "Calmer": 180.7
+  "Calmer": 180.0
  },
  "unmatched": [],
  "runtime_s": 2.3,
@@ -4516,8 +4516,8 @@
     "ap_proj": 5,
     "ap_total": 78.5,
     "live": 180.0,
-    "proj_final": 180.7,
-    "left": 1,
+    "proj_final": 180.0,
+    "left": 0,
     "started": true,
     "p4": 1.0,
     "p56": 0.0,
@@ -4566,11 +4566,11 @@
     "left": 0,
     "started": true,
     "p4": 0.0,
-    "p56": 0.98545,
-    "pin": 0.98545,
+    "p56": 1.0,
+    "pin": 1.0,
     "p4_B": 0.0,
-    "p56_B": 0.98545,
-    "pin_B": 0.98545
+    "p56_B": 1.0,
+    "pin_B": 1.0
    },
    {
     "team": "Camp",
@@ -4589,11 +4589,11 @@
     "left": 0,
     "started": true,
     "p4": 0.0,
-    "p56": 0.01455,
-    "pin": 0.01455,
+    "p56": 0.0,
+    "pin": 0.0,
     "p4_B": 0.0,
-    "p56_B": 0.01455,
-    "pin_B": 0.01455
+    "p56_B": 0.0,
+    "pin_B": 0.0
    }
   ],
   "locked": [
@@ -4601,6 +4601,7 @@
    "Easy",
    "EBris",
    "Calmer",
+   "Coolers",
    "Kayvon"
   ],
   "alive4": [
@@ -4649,6 +4650,15 @@
     "swing": 1.0
    },
    {
+    "matchup": "Easy vs Coolers",
+    "team": "Coolers",
+    "better": "Easy",
+    "worse": "Coolers",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   },
+   {
     "matchup": "Whole vs EBris",
     "team": "Calmer",
     "better": "Whole",
@@ -4660,6 +4670,15 @@
    {
     "matchup": "Whole vs EBris",
     "team": "Kayvon",
+    "better": "Whole",
+    "worse": "EBris",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   },
+   {
+    "matchup": "Whole vs EBris",
+    "team": "Coolers",
     "better": "Whole",
     "worse": "EBris",
     "hi": 1.0,
@@ -4685,37 +4704,19 @@
     "swing": 1.0
    },
    {
-    "matchup": "Twitchy vs Camp",
-    "team": "Calmer",
-    "better": "Camp",
-    "worse": "Twitchy",
+    "matchup": "Achane vs Franco",
+    "team": "Coolers",
+    "better": "Achane",
+    "worse": "Franco",
     "hi": 1.0,
     "lo": 0.0,
     "swing": 1.0
    },
    {
     "matchup": "Twitchy vs Camp",
-    "team": "Kayvon",
+    "team": "Calmer",
     "better": "Camp",
     "worse": "Twitchy",
-    "hi": 1.0,
-    "lo": 0.0,
-    "swing": 1.0
-   },
-   {
-    "matchup": "Cajun vs Bijan",
-    "team": "Calmer",
-    "better": "Bijan",
-    "worse": "Cajun",
-    "hi": 1.0,
-    "lo": 0.0,
-    "swing": 1.0
-   },
-   {
-    "matchup": "Cajun vs Bijan",
-    "team": "Kayvon",
-    "better": "Bijan",
-    "worse": "Cajun",
     "hi": 1.0,
     "lo": 0.0,
     "swing": 1.0
@@ -4723,32 +4724,23 @@
   ]
  },
  "breaking": {
-  "updated": "Mon Dec 14, 11:00 PM ET",
-  "status": "open",
-  "headline": "CIVIL WAR: Coleman Coolers vs Camp Bad Decisions for the last playoff spot, decided Monday night",
+  "updated": "Mon Dec 14, 11:10 PM ET",
+  "status": "clinched",
+  "headline": "CLINCHED: Coleman Coolers take playoff seed 6; Camp Bad Decisions are out",
   "lines": [
-   "WHAT'S ON THE LINE: a seat in the playoff field. The league's $1,650 prize pool pays $825 to the champion, $495 to the runner-up and $165 to third place, and another $165 goes to the best regular-season record (per the league rules page). Making the field pays nothing by itself. The bottom four seeds, seed 6 included, open the playoffs in Week 15, and only the top two scores advance.",
-   "FOR COLEMAN COOLERS: the first playoff trip since 2017, ending a drought of 8 straight seasons out (2018-2025), for a franchise that has never played in a title game. FOR CAMP BAD DECISIONS: a berth would be their 9th in 12 seasons (2015-2026) after missing the last 3.",
-   "CAMP BAD DECISIONS (in the league since 2007; formerly Jacking my Johnson and Bend the Knee): the 2021 champions, with 4 title-game trips (2017, 2018, 2021, 2022; 1-3 in finals) and 8 straight playoff berths from 2015 to 2022, and none in the 3 seasons since.",
-   "COLEMAN COOLERS (in the league since 2015; formerly Flying Dutchmen and Stairway to Tevin): no titles, no title-game appearances, 3 playoff trips (2015, 2016, 2017) and none since.",
-   "THE SERIES: Camp Bad Decisions lead 12-4 over 16 meetings since 2015, outscoring Coleman Coolers 3,049.0 to 2,662.5. They have never met in the playoffs. Biggest win for Camp Bad Decisions: 230-104 in Week 8, 2019 (126 points). Biggest win for Coleman Coolers: 223-116 in Week 1, 2018 (107 points). Closest: Camp Bad Decisions 146-143 in Week 10, 2025.",
-   "LAST MEETING: Week 12 this season. Coleman Coolers 228, Camp Bad Decisions 123, a 105-point win for Coleman Coolers and their first over Camp Bad Decisions since 2022, snapping 5 straight Camp Bad Decisions wins. Camp Bad Decisions had taken Week 1, 187-158.",
-   "LAST TIME IT CAME DOWN TO THESE TWO: the archive shows no season in which they fought head-to-head for the very last spot, and no playoff meeting. The closest precedent is 2016, when both took the two all-play berths: Camp Bad Decisions (then Jacking my Johnson) and Coleman Coolers (then the Flying Dutchmen). The Coleman Coolers franchise's last playoff trip came the next year, 2017, by the same all-play route.",
-   "THE RACE: Coleman Coolers hold seed 6 tonight. Coleman Coolers and Camp Bad Decisions are tied at 80.5 all-play wins, and Coleman Coolers win the points tiebreaker, 2,618.0 to 2,491.0.",
-   "CAMP BAD DECISIONS ARE DONE: they finished at 221.0 points with no players left to play. Their fate is in other teams' hands.",
-   "THE ONLY PATH TO AN UPSET: To Infinity and Bijan must reach 197.0 (they have 191.0), which needs 6.0+ from Meyers (board projects 1.0). Then Coleman Coolers drop an all-play win (the tie goes to Camp Bad Decisions) and Camp Bad Decisions jump in.",
-   "LONG SHOTS: EBrisingUP need 9.0+ from Cam Little; Calmer Than You Are need 17.0+ from DK Metcalf; Twitchy need 66.0+ from Jaylen Warren.",
-   "Board odds: Coleman Coolers 99% to get in, Camp Bad Decisions 1%.",
-   "IF NOBODY GETS THERE: Coleman Coolers clinch seed 6 when Monday night ends."
+   "All games are final. Coleman Coolers finish with 197.0 points and 80.5 all-play wins.",
+   "Camp Bad Decisions finish at 80.5 all-play wins (221.0 points) and miss the final spot.",
+   "FOR THE HISTORY BOOKS: Coleman Coolers are back in the playoffs for the first time since 2017, ending a drought of 8 straight seasons.",
+   "Camp Bad Decisions miss for the 4th straight season after 8 straight berths (2015-2022)."
   ],
-  "ticker": "CIVIL WAR: Coleman Coolers vs Camp Bad Decisions for seed 6 \u00b7 Coolers 98.5% / Camp 1.5% \u00b7 Meyers has 33.0, needs 6.0 more for Camp"
+  "ticker": "CIVIL WAR OVER: Coleman Coolers clinch seed 6"
  },
  "poll": {
   "closed": true,
   "reason": "end of 1st quarter",
   "closed_at": "Mon Dec 14, 9:00 PM ET",
   "game_period": 4,
-  "game_status": "in"
+  "game_status": "post"
  },
  "backups": {
   "Easy": [
