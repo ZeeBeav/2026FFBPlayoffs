@@ -57,6 +57,8 @@
   if (saved && saved.choice && OPTIONS.some(function (o) { return o.key === saved.choice; })) S.myVote = saved.choice;
   var cached = lsGet(LS_CACHE);
   if (cached && validPoll(cached)) { S.poll = cached; }
+  /* archive page: frozen final tally (shown even if the backend is unreachable; a live read replaces it) */
+  if (window.POLL_FINAL && validPoll(window.POLL_FINAL)) { S.poll = window.POLL_FINAL; S.ready = true; S.closedFlag = true; }
 
   function isClosed() { return S.closedFlag || timeUp() || !!(S.poll && S.poll.closed === true); }
 

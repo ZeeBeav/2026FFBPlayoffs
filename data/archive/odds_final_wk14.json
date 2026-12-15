@@ -1,0 +1,4764 @@
+{
+ "week": 14,
+ "updated": "Tue Dec 15, 10:22 AM ET",
+ "updated_iso": "2026-12-15T10:22:27-05:00",
+ "snapshot": "2026-12-14 8:17 PM ET (read from CBS by TheRig)",
+ "games": {
+  "total": 15,
+  "started": 15,
+  "final": 15
+ },
+ "matchups": [
+  [
+   "Easy",
+   "Coolers"
+  ],
+  [
+   "Whole",
+   "EBris"
+  ],
+  [
+   "Achane",
+   "Franco"
+  ],
+  [
+   "Twitchy",
+   "Camp"
+  ],
+  [
+   "Cajun",
+   "Bijan"
+  ],
+  [
+   "Kayvon",
+   "Calmer"
+  ]
+ ],
+ "teams": {
+  "Coolers": {
+   "name": "Coleman Coolers",
+   "cbs_proj": 189.11,
+   "k": 1.033,
+   "live": 197.0,
+   "proj_final": 197.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "Sam Darnold",
+     "pos": "QB",
+     "team": "SEA",
+     "pid": "4943",
+     "matched": "Sam Darnold",
+     "live": 44.0,
+     "parts": {
+      "pass_td": 30.0,
+      "pass_yd_tier": 7,
+      "pass_cmp_tier": 2,
+      "cmp_pct": 5
+     },
+     "proj_raw": 16.44,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NYG @ SEA Final",
+     "note": "",
+     "proj": 16.98,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "team": "CAR",
+     "pid": "7594",
+     "matched": "Chuba Hubbard",
+     "live": 56.0,
+     "parts": {
+      "rec": 4.0,
+      "rush_td": 18.0,
+      "rush_yd_tier": 20,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 5,
+      "rush_avg": 8
+     },
+     "proj_raw": 27.08,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NO @ CAR Final",
+     "note": "",
+     "proj": 27.97,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "team": "TB",
+     "pid": "11584",
+     "matched": "Bucky Irving",
+     "live": 13.0,
+     "parts": {
+      "rec": 8.0,
+      "rush_yd_tier": 2,
+      "rush_att_tier": 3
+     },
+     "proj_raw": 25.74,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TB @ BAL Final",
+     "note": "",
+     "proj": 26.58,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "team": "MIN",
+     "pid": "6794",
+     "matched": "Justin Jefferson",
+     "live": 23.0,
+     "parts": {
+      "rec": 14.0,
+      "rec_yd_tier": 7,
+      "rec_avg": 2
+     },
+     "proj_raw": 26.78,
+     "frac": 1.0,
+     "bye": false,
+     "game": "MIN @ NE Final",
+     "note": "",
+     "proj": 27.66,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Travis Kelce",
+     "pos": "TE",
+     "team": "KC",
+     "pid": "1466",
+     "matched": "Travis Kelce",
+     "live": 31.0,
+     "parts": {
+      "rec": 14.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 7,
+      "rec_avg": 4
+     },
+     "proj_raw": 19.16,
+     "frac": 1.0,
+     "bye": false,
+     "game": "KC @ CIN Final",
+     "note": "",
+     "proj": 19.79,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Sam LaPorta",
+     "pos": "TE",
+     "team": "DET",
+     "pid": "10859",
+     "matched": "Sam LaPorta",
+     "live": 9.0,
+     "parts": {
+      "rec": 6.0,
+      "rec_yd_tier": 1,
+      "rec_avg": 2
+     },
+     "proj_raw": 19.7,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TEN @ DET Final",
+     "note": "",
+     "proj": 20.34,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "team": "PHI",
+     "pid": "4866",
+     "matched": "Saquon Barkley",
+     "live": 7.0,
+     "parts": {
+      "rec": 2.0,
+      "rush_yd_tier": 2,
+      "rush_att_tier": 1,
+      "rush_avg": 2
+     },
+     "proj_raw": 16.34,
+     "frac": 1.0,
+     "bye": false,
+     "game": "IND @ PHI Final",
+     "note": "",
+     "proj": 16.87,
+     "remaining": 0.0
+    },
+    {
+     "slot": "K",
+     "name": "Jason Myers",
+     "pos": "K",
+     "team": "SEA",
+     "pid": "2747",
+     "matched": "Jason Myers",
+     "live": 8.0,
+     "parts": {
+      "xp": 5.0,
+      "fg": 3.0,
+      "fg_dist": 0
+     },
+     "proj_raw": 14.2,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NYG @ SEA Final",
+     "note": "",
+     "proj": 14.66,
+     "remaining": 0.0
+    },
+    {
+     "slot": "DST",
+     "name": "Falcons",
+     "pos": "DST",
+     "team": "ATL",
+     "pid": "ATL",
+     "matched": "Falcons",
+     "live": 6.0,
+     "parts": {
+      "sack": 2.0,
+      "int": 0.0,
+      "ff": 2.0,
+      "def_td": 0.0,
+      "safe": 0.0,
+      "pa": 2,
+      "ya": 0
+     },
+     "proj_raw": 17.68,
+     "frac": 1.0,
+     "bye": false,
+     "game": "ATL @ CLE Final",
+     "note": "",
+     "proj": 18.26,
+     "remaining": 0.0
+    }
+   ]
+  },
+  "Easy": {
+   "name": "Easy Drake Oven",
+   "cbs_proj": 160.88,
+   "k": 1.061,
+   "live": 203.0,
+   "proj_final": 203.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "Shedeur Sanders",
+     "pos": "QB",
+     "team": "CLE",
+     "pid": "12524",
+     "matched": "Shedeur Sanders",
+     "live": 24.0,
+     "parts": {
+      "pass_td": 6.0,
+      "pass_yd_tier": 7,
+      "pass_cmp_tier": 5,
+      "rush_yd_tier": 1,
+      "cmp_pct": 5
+     },
+     "proj_raw": 15.4,
+     "frac": 1.0,
+     "bye": false,
+     "game": "ATL @ CLE Final",
+     "note": "",
+     "proj": 16.34,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Blake Corum",
+     "pos": "RB",
+     "team": "LAR",
+     "pid": "11586",
+     "matched": "Blake Corum",
+     "live": 22.0,
+     "parts": {
+      "rec": 2.0,
+      "rush_yd_tier": 7,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 2,
+      "rush_avg": 10
+     },
+     "proj_raw": 22.32,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAR @ SF Final",
+     "note": "",
+     "proj": 23.68,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "team": "NE",
+     "pid": "7611",
+     "matched": "Rhamondre Stevenson",
+     "live": 11.0,
+     "parts": {
+      "rec": 8.0,
+      "rush_yd_tier": 1,
+      "rush_att_tier": 2
+     },
+     "proj_raw": 17.84,
+     "frac": 1.0,
+     "bye": false,
+     "game": "MIN @ NE Final",
+     "note": "",
+     "proj": 18.92,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "K. Allen",
+     "pos": "WR",
+     "team": "SF",
+     "pid": "1479",
+     "matched": "Keenan Allen",
+     "live": 9.0,
+     "parts": {
+      "rec": 6.0,
+      "rec_yd_tier": 1,
+      "rec_avg": 2
+     },
+     "proj_raw": 7.16,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAR @ SF Final",
+     "note": "",
+     "proj": 7.6,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Drake London",
+     "pos": "WR",
+     "team": "ATL",
+     "pid": "8112",
+     "matched": "Drake London",
+     "live": 43.0,
+     "parts": {
+      "rec": 16.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 15,
+      "rec_avg": 6
+     },
+     "proj_raw": 24.44,
+     "frac": 1.0,
+     "bye": false,
+     "game": "ATL @ CLE Final",
+     "note": "",
+     "proj": 25.93,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Moore",
+     "pos": "WR",
+     "team": "BUF",
+     "pid": "4983",
+     "matched": "DJ Moore",
+     "live": 29.0,
+     "parts": {
+      "rec": 14.0,
+      "rec_td": 6.0,
+      "fum_lost": -2.0,
+      "rec_yd_tier": 7,
+      "rec_avg": 4
+     },
+     "proj_raw": 20.34,
+     "frac": 1.0,
+     "bye": false,
+     "game": "BUF @ GB Final",
+     "note": "",
+     "proj": 21.58,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "team": "DET",
+     "pid": "11729",
+     "matched": "Sione Vaki",
+     "live": 13.0,
+     "parts": {
+      "rec": 4.0,
+      "rush_yd_tier": 2,
+      "rush_att_tier": 1,
+      "rush_avg": 6
+     },
+     "proj_raw": 18.86,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TEN @ DET Final",
+     "note": "",
+     "proj": 20.01,
+     "remaining": 0.0
+    },
+    {
+     "slot": "K",
+     "name": "Evan McPherson",
+     "pos": "K",
+     "team": "CIN",
+     "pid": "7839",
+     "matched": "Evan McPherson",
+     "live": 33.0,
+     "parts": {
+      "xp": 3.0,
+      "fg": 9.0,
+      "fg_dist": 21
+     },
+     "proj_raw": 13.24,
+     "frac": 1.0,
+     "bye": false,
+     "game": "KC @ CIN Final",
+     "note": "",
+     "proj": 14.04,
+     "remaining": 0.0
+    },
+    {
+     "slot": "DST",
+     "name": "Patriots",
+     "pos": "DST",
+     "team": "NE",
+     "pid": "NE",
+     "matched": "Patriots",
+     "live": 19.0,
+     "parts": {
+      "sack": 4.0,
+      "int": 4.0,
+      "ff": 0.0,
+      "def_td": 0.0,
+      "safe": 0.0,
+      "pa": 6,
+      "ya": 5
+     },
+     "proj_raw": 12.06,
+     "frac": 1.0,
+     "bye": false,
+     "game": "MIN @ NE Final",
+     "note": "",
+     "proj": 12.79,
+     "remaining": 0.0
+    }
+   ]
+  },
+  "Whole": {
+   "name": "Whole lotta Love",
+   "cbs_proj": 196.92,
+   "k": 1.103,
+   "live": 215.0,
+   "proj_final": 215.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "Jordan Love",
+     "pos": "QB",
+     "team": "GB",
+     "pid": "6804",
+     "matched": "Jordan Love",
+     "live": 42.0,
+     "parts": {
+      "pass_td": 18.0,
+      "rush_td": 6.0,
+      "pass_yd_tier": 10,
+      "pass_cmp_tier": 4,
+      "cmp_pct": 4
+     },
+     "proj_raw": 22.4,
+     "frac": 1.0,
+     "bye": false,
+     "game": "BUF @ GB Final",
+     "note": "",
+     "proj": 24.71,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "team": "SEA",
+     "pid": "9753",
+     "matched": "Zach Charbonnet",
+     "live": 18.0,
+     "parts": {
+      "rec": 4.0,
+      "rec_td": 6.0,
+      "rush_yd_tier": 4,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 3
+     },
+     "proj_raw": 23.18,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NYG @ SEA Final",
+     "note": "",
+     "proj": 25.57,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "J. Coleman",
+     "pos": "RB",
+     "team": "DEN",
+     "pid": "13345",
+     "matched": "Jonah Coleman",
+     "live": 12.0,
+     "parts": {
+      "rec": 2.0,
+      "rush_td": 6.0,
+      "rush_yd_tier": 2,
+      "rush_att_tier": 2
+     },
+     "proj_raw": 17.82,
+     "frac": 1.0,
+     "bye": false,
+     "game": "DEN @ NYJ Final",
+     "note": "",
+     "proj": 19.65,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Luther Burden",
+     "pos": "WR",
+     "team": "CHI",
+     "pid": "12519",
+     "matched": "Luther Burden III",
+     "live": 14.0,
+     "parts": {
+      "rec": 4.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 4
+     },
+     "proj_raw": 19.82,
+     "frac": 1.0,
+     "bye": false,
+     "game": "CHI @ MIA Final",
+     "note": "",
+     "proj": 21.86,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "team": "GB",
+     "pid": "12501",
+     "matched": "Matthew Golden",
+     "live": 35.0,
+     "parts": {
+      "rec": 8.0,
+      "rec_td": 12.0,
+      "rec_yd_tier": 7,
+      "rec_avg": 8
+     },
+     "proj_raw": 25.52,
+     "frac": 1.0,
+     "bye": false,
+     "game": "BUF @ GB Final",
+     "note": "",
+     "proj": 28.15,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "team": "SEA",
+     "pid": "9488",
+     "matched": "Jaxon Smith-Njigba",
+     "live": 62.0,
+     "parts": {
+      "rec": 14.0,
+      "rec_td": 18.0,
+      "rec_yd_tier": 20,
+      "rec_avg": 10
+     },
+     "proj_raw": 30.72,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NYG @ SEA Final",
+     "note": "",
+     "proj": 33.88,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "Mike Evans",
+     "pos": "WR",
+     "team": "SF",
+     "pid": "2216",
+     "matched": "Mike Evans",
+     "live": 3.0,
+     "parts": {
+      "rec": 2.0,
+      "rec_yd_tier": 1
+     },
+     "proj_raw": 20.94,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAR @ SF Final",
+     "note": "",
+     "proj": 23.1,
+     "remaining": 0.0,
+     "backup": {
+      "status": "unused",
+      "name": "Derrick Henry",
+      "pos": "RB",
+      "nfl": "BAL",
+      "live": 9.0,
+      "proj": 17.47,
+      "frac": 1.0,
+      "game": "TB @ BAL Final",
+      "reason": "Starter active / locked in (Rule #8)",
+      "source": "CBS chat \u00b7 Dec 13 8:12 AM"
+     }
+    },
+    {
+     "slot": "K",
+     "name": "Brandon Aubrey",
+     "pos": "K",
+     "team": "DAL",
+     "pid": "11533",
+     "matched": "Brandon Aubrey",
+     "live": 0.0,
+     "parts": {},
+     "proj_raw": 0.0,
+     "frac": 1.0,
+     "bye": true,
+     "game": "BYE",
+     "note": "bye/no game",
+     "proj": 0.0,
+     "remaining": 0
+    },
+    {
+     "slot": "DST",
+     "name": "Vikings",
+     "pos": "DST",
+     "team": "MIN",
+     "pid": "MIN",
+     "matched": "Vikings",
+     "live": 29.0,
+     "parts": {
+      "sack": 6.0,
+      "int": 4.0,
+      "ff": 0.0,
+      "def_td": 0.0,
+      "safe": 0.0,
+      "pa": 6,
+      "ya": 13
+     },
+     "proj_raw": 18.14,
+     "frac": 1.0,
+     "bye": false,
+     "game": "MIN @ NE Final",
+     "note": "",
+     "proj": 20.01,
+     "remaining": 0.0
+    }
+   ]
+  },
+  "EBris": {
+   "name": "EBrisingUP",
+   "cbs_proj": 180.03,
+   "k": 0.949,
+   "live": 188.0,
+   "proj_final": 188.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "Jared Goff",
+     "pos": "QB",
+     "team": "DET",
+     "pid": "3163",
+     "matched": "Jared Goff",
+     "live": 37.0,
+     "parts": {
+      "pass_td": 12.0,
+      "rush_td": 6.0,
+      "pass_yd_tier": 10,
+      "pass_cmp_tier": 4,
+      "rush_att_tier": 1,
+      "cmp_pct": 4
+     },
+     "proj_raw": 36.12,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TEN @ DET Final",
+     "note": "",
+     "proj": 34.28,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Salvon Ahmed",
+     "pos": "RB",
+     "team": "CHI",
+     "pid": "6918",
+     "matched": "Salvon Ahmed",
+     "live": 3.0,
+     "parts": {
+      "rec": 2.0,
+      "rush_yd_tier": 1
+     },
+     "proj_raw": 6.38,
+     "frac": 1.0,
+     "bye": false,
+     "game": "CHI @ MIA Final",
+     "note": "",
+     "proj": 6.05,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "team": "IND",
+     "pid": "6813",
+     "matched": "Jonathan Taylor",
+     "live": 30.0,
+     "parts": {
+      "rec": 8.0,
+      "rec_td": 6.0,
+      "rush_yd_tier": 10,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 5
+     },
+     "proj_raw": 22.36,
+     "frac": 1.0,
+     "bye": false,
+     "game": "IND @ PHI Final",
+     "note": "",
+     "proj": 21.22,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Nico Collins",
+     "pos": "WR",
+     "team": "HOU",
+     "pid": "7569",
+     "matched": "Nico Collins",
+     "live": 23.0,
+     "parts": {
+      "rec": 14.0,
+      "rec_yd_tier": 7,
+      "rec_avg": 2
+     },
+     "proj_raw": 20.8,
+     "frac": 1.0,
+     "bye": false,
+     "game": "HOU @ WSH Final/OT",
+     "note": "",
+     "proj": 19.74,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "team": "CAR",
+     "pid": "12526",
+     "matched": "Tetairoa McMillan",
+     "live": 24.0,
+     "parts": {
+      "rec": 10.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 4,
+      "rec_avg": 4
+     },
+     "proj_raw": 25.46,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NO @ CAR Final",
+     "note": "",
+     "proj": 24.16,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Christian Watson",
+     "pos": "WR",
+     "team": "GB",
+     "pid": "8167",
+     "matched": "Christian Watson",
+     "live": 20.0,
+     "parts": {
+      "rec": 12.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 2
+     },
+     "proj_raw": 25.54,
+     "frac": 1.0,
+     "bye": false,
+     "game": "BUF @ GB Final",
+     "note": "",
+     "proj": 24.24,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "Downs",
+     "pos": "WR",
+     "team": "KC",
+     "pid": "9500",
+     "matched": "Josh Downs",
+     "live": 5.0,
+     "parts": {
+      "rec": 4.0,
+      "rec_yd_tier": 1
+     },
+     "proj_raw": 16.28,
+     "frac": 1.0,
+     "bye": false,
+     "game": "KC @ CIN Final",
+     "note": "",
+     "proj": 15.45,
+     "remaining": 0.0
+    },
+    {
+     "slot": "K",
+     "name": "Cam Little",
+     "pos": "K",
+     "team": "JAC",
+     "pid": "11786",
+     "matched": "Cam Little",
+     "live": 9.0,
+     "parts": {
+      "xp": 3.0,
+      "fg": 6.0,
+      "fg_dist": 0
+     },
+     "proj_raw": 15.47,
+     "frac": 1.0,
+     "bye": false,
+     "game": "PIT @ JAX Final",
+     "note": "",
+     "proj": 14.68,
+     "remaining": 0.0
+    },
+    {
+     "slot": "DST",
+     "name": "Seahawks",
+     "pos": "DST",
+     "team": "SEA",
+     "pid": "SEA",
+     "matched": "Seahawks",
+     "live": 37.0,
+     "parts": {
+      "sack": 12.0,
+      "int": 4.0,
+      "ff": 4.0,
+      "def_td": 0.0,
+      "safe": 0.0,
+      "pa": 6,
+      "ya": 11
+     },
+     "proj_raw": 21.3,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NYG @ SEA Final",
+     "note": "",
+     "proj": 20.21,
+     "remaining": 0.0
+    }
+   ]
+  },
+  "Achane": {
+   "name": "Achane Reaction",
+   "cbs_proj": 162.7,
+   "k": 0.973,
+   "live": 144.0,
+   "proj_final": 144.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "team": "CIN",
+     "pid": "6770",
+     "matched": "Joe Burrow",
+     "live": 18.0,
+     "parts": {
+      "rush_td": 6.0,
+      "fum_lost": -2.0,
+      "pass_yd_tier": 7,
+      "pass_cmp_tier": 3,
+      "rush_yd_tier": 1,
+      "rush_att_tier": 1,
+      "cmp_pct": 2
+     },
+     "proj_raw": 29.12,
+     "frac": 1.0,
+     "bye": false,
+     "game": "KC @ CIN Final",
+     "note": "",
+     "proj": 28.33,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Ashton Jeanty",
+     "pos": "RB",
+     "team": "LV",
+     "pid": "12527",
+     "matched": "Ashton Jeanty",
+     "live": 16.0,
+     "parts": {
+      "rec": 8.0,
+      "rush_yd_tier": 4,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 3
+     },
+     "proj_raw": 17.66,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAC @ LV Final",
+     "note": "",
+     "proj": 17.18,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Dylan Sampson",
+     "pos": "RB",
+     "team": "CLE",
+     "pid": "12469",
+     "matched": "Dylan Sampson",
+     "live": 23.0,
+     "parts": {
+      "rec": 12.0,
+      "rush_yd_tier": 2,
+      "rec_yd_tier": 4,
+      "rush_att_tier": 1,
+      "rush_avg": 2,
+      "rec_avg": 2
+     },
+     "proj_raw": 12.6,
+     "frac": 1.0,
+     "bye": false,
+     "game": "ATL @ CLE Final",
+     "note": "",
+     "proj": 12.26,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Harold Fannin",
+     "pos": "TE",
+     "team": "CLE",
+     "pid": "12506",
+     "matched": "Harold Fannin Jr.",
+     "live": 20.0,
+     "parts": {
+      "rec": 12.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 2
+     },
+     "proj_raw": 13.5,
+     "frac": 1.0,
+     "bye": false,
+     "game": "ATL @ CLE Final",
+     "note": "",
+     "proj": 13.13,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Rashee Rice",
+     "pos": "WR",
+     "team": "KC",
+     "pid": "10229",
+     "matched": "Rashee Rice",
+     "live": 7.0,
+     "parts": {
+      "rec": 6.0,
+      "rec_yd_tier": 1
+     },
+     "proj_raw": 19.3,
+     "frac": 1.0,
+     "bye": false,
+     "game": "KC @ CIN Final",
+     "note": "",
+     "proj": 18.77,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "team": "DET",
+     "pid": "7547",
+     "matched": "Amon-Ra St. Brown",
+     "live": 35.0,
+     "parts": {
+      "rec": 20.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 7,
+      "rec_avg": 2
+     },
+     "proj_raw": 31.28,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TEN @ DET Final",
+     "note": "",
+     "proj": 30.43,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "Xavier Restrepo",
+     "pos": "RB-WR-TE",
+     "team": "TEN",
+     "pid": "12520",
+     "matched": "Xavier Restrepo",
+     "live": 9.0,
+     "parts": {
+      "rec": 8.0,
+      "rec_yd_tier": 1
+     },
+     "proj_raw": 10.88,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TEN @ DET Final",
+     "note": "",
+     "proj": 10.58,
+     "remaining": 0.0
+    },
+    {
+     "slot": "K",
+     "name": "Shrader",
+     "pos": "K",
+     "team": "IND",
+     "pid": "12185",
+     "matched": "Spencer Shrader",
+     "live": 4.0,
+     "parts": {
+      "xp": 3.0,
+      "fg": 0.0,
+      "fg_dist": 1
+     },
+     "proj_raw": 14.72,
+     "frac": 1.0,
+     "bye": false,
+     "game": "IND @ PHI Final",
+     "note": "",
+     "proj": 14.32,
+     "remaining": 0.0
+    },
+    {
+     "slot": "DST",
+     "name": "Broncos",
+     "pos": "DST",
+     "team": "DEN",
+     "pid": "DEN",
+     "matched": "Broncos",
+     "live": 12.0,
+     "parts": {
+      "sack": 2.0,
+      "int": 0.0,
+      "ff": 0.0,
+      "def_td": 0.0,
+      "safe": 0.0,
+      "pa": 2,
+      "ya": 8
+     },
+     "proj_raw": 18.2,
+     "frac": 1.0,
+     "bye": false,
+     "game": "DEN @ NYJ Final",
+     "note": "",
+     "proj": 17.7,
+     "remaining": 0.0
+    }
+   ]
+  },
+  "Franco": {
+   "name": "Franco's Italian Army",
+   "cbs_proj": 170.51,
+   "k": 1.11,
+   "live": 132.0,
+   "proj_final": 132.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "Bryce Young",
+     "pos": "QB",
+     "team": "CAR",
+     "pid": "9228",
+     "matched": "Bryce Young",
+     "live": 48.0,
+     "parts": {
+      "pass_td": 24.0,
+      "pass_yd_tier": 15,
+      "pass_cmp_tier": 4,
+      "cmp_pct": 5
+     },
+     "proj_raw": 22.16,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NO @ CAR Final",
+     "note": "",
+     "proj": 24.6,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Omarion Hampton",
+     "pos": "RB",
+     "team": "LAC",
+     "pid": "12507",
+     "matched": "Omarion Hampton",
+     "live": 15.0,
+     "parts": {
+      "rec": 2.0,
+      "rush_td": 6.0,
+      "rush_yd_tier": 4,
+      "rush_att_tier": 3
+     },
+     "proj_raw": 19.24,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAC @ LV Final",
+     "note": "",
+     "proj": 21.36,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "team": "SF",
+     "pid": "4034",
+     "matched": "Christian McCaffrey",
+     "live": 21.0,
+     "parts": {
+      "rec": 6.0,
+      "rush_yd_tier": 4,
+      "rec_yd_tier": 2,
+      "rush_att_tier": 3,
+      "rush_avg": 2,
+      "rec_avg": 4
+     },
+     "proj_raw": 20.24,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAR @ SF Final",
+     "note": "",
+     "proj": 22.47,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Jordan Addison",
+     "pos": "WR",
+     "team": "MIN",
+     "pid": "9756",
+     "matched": "Jordan Addison",
+     "live": 16.0,
+     "parts": {
+      "rec": 8.0,
+      "rec_yd_tier": 4,
+      "rec_avg": 4
+     },
+     "proj_raw": 17.86,
+     "frac": 1.0,
+     "bye": false,
+     "game": "MIN @ NE Final",
+     "note": "",
+     "proj": 19.83,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "team": "PHI",
+     "pid": "7525",
+     "matched": "DeVonta Smith",
+     "live": 0,
+     "parts": {},
+     "proj_raw": 24.74,
+     "frac": 1.0,
+     "bye": false,
+     "game": "IND @ PHI Final",
+     "note": "",
+     "proj": 27.47,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Tyler Warren",
+     "pos": "TE",
+     "team": "IND",
+     "pid": "12518",
+     "matched": "Tyler Warren",
+     "live": 9.0,
+     "parts": {
+      "rec": 6.0,
+      "rec_yd_tier": 1,
+      "rec_avg": 2
+     },
+     "proj_raw": 14.22,
+     "frac": 1.0,
+     "bye": false,
+     "game": "IND @ PHI Final",
+     "note": "",
+     "proj": 15.79,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "Kaytron Allen",
+     "pos": "RB",
+     "team": "MIA",
+     "pid": "13405",
+     "matched": "Kaytron Allen",
+     "live": 8.0,
+     "parts": {
+      "rec": 2.0,
+      "rush_yd_tier": 4,
+      "rush_att_tier": 2
+     },
+     "proj_raw": 4.56,
+     "frac": 1.0,
+     "bye": false,
+     "game": "CHI @ MIA Final",
+     "note": "",
+     "proj": 5.06,
+     "remaining": 0.0
+    },
+    {
+     "slot": "K",
+     "name": "Tyler Bass",
+     "pos": "K",
+     "team": "BUF",
+     "pid": "7042",
+     "matched": "Tyler Bass",
+     "live": 2.0,
+     "parts": {
+      "xp": 2.0,
+      "fg": 0.0,
+      "fg_dist": 0
+     },
+     "proj_raw": 13.46,
+     "frac": 1.0,
+     "bye": false,
+     "game": "BUF @ GB Final",
+     "note": "",
+     "proj": 14.94,
+     "remaining": 0.0
+    },
+    {
+     "slot": "DST",
+     "name": "Texans",
+     "pos": "DST",
+     "team": "HOU",
+     "pid": "HOU",
+     "matched": "Texans",
+     "live": 13.0,
+     "parts": {
+      "sack": 6.0,
+      "int": 0.0,
+      "ff": 0.0,
+      "def_td": 0.0,
+      "safe": 0.0,
+      "pa": 2,
+      "ya": 5
+     },
+     "proj_raw": 17.1,
+     "frac": 1.0,
+     "bye": false,
+     "game": "HOU @ WSH Final/OT",
+     "note": "",
+     "proj": 18.99,
+     "remaining": 0.0
+    }
+   ]
+  },
+  "Twitchy": {
+   "name": "Twitchy",
+   "cbs_proj": 165.7,
+   "k": 1.055,
+   "live": 133.0,
+   "proj_final": 133.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "Patrick Mahomes",
+     "pos": "QB",
+     "team": "KC",
+     "pid": "4046",
+     "matched": "Patrick Mahomes",
+     "live": 18.0,
+     "parts": {
+      "pass_td": 12.0,
+      "pass_int": -4.0,
+      "fum_lost": -2.0,
+      "pass_yd_tier": 7,
+      "pass_cmp_tier": 3,
+      "rush_yd_tier": 1,
+      "cmp_pct": 1
+     },
+     "proj_raw": 28.14,
+     "frac": 1.0,
+     "bye": false,
+     "game": "KC @ CIN Final",
+     "note": "",
+     "proj": 29.68,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Chase Brown",
+     "pos": "RB",
+     "team": "CIN",
+     "pid": "9224",
+     "matched": "Chase Brown",
+     "live": 29.0,
+     "parts": {
+      "rec": 8.0,
+      "rush_td": 6.0,
+      "rush_yd_tier": 7,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 3,
+      "rush_avg": 4
+     },
+     "proj_raw": 12.9,
+     "frac": 1.0,
+     "bye": false,
+     "game": "KC @ CIN Final",
+     "note": "",
+     "proj": 13.61,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "team": "PIT",
+     "pid": "8228",
+     "matched": "Jaylen Warren",
+     "live": 11.0,
+     "parts": {
+      "rec": 6.0,
+      "rush_yd_tier": 2,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 2
+     },
+     "proj_raw": 13.98,
+     "frac": 1.0,
+     "bye": false,
+     "game": "PIT @ JAX Final",
+     "note": "",
+     "proj": 14.75,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Stefon Diggs",
+     "pos": "WR",
+     "team": "WAS",
+     "pid": "2449",
+     "matched": "Stefon Diggs",
+     "live": 12.0,
+     "parts": {
+      "rec": 8.0,
+      "rec_yd_tier": 2,
+      "rec_avg": 2
+     },
+     "proj_raw": 18.76,
+     "frac": 1.0,
+     "bye": false,
+     "game": "HOU @ WSH Final/OT",
+     "note": "",
+     "proj": 19.79,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Rome Odunze",
+     "pos": "WR-TE",
+     "team": "CHI",
+     "pid": "11620",
+     "matched": "Rome Odunze",
+     "live": 18.0,
+     "parts": {
+      "rec": 8.0,
+      "rec_yd_tier": 4,
+      "rec_avg": 6
+     },
+     "proj_raw": 20.52,
+     "frac": 1.0,
+     "bye": false,
+     "game": "CHI @ MIA Final",
+     "note": "",
+     "proj": 21.65,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Garrett Wilson",
+     "pos": "WR-TE",
+     "team": "NYJ",
+     "pid": "8146",
+     "matched": "Garrett Wilson",
+     "live": 14.0,
+     "parts": {
+      "rec": 10.0,
+      "rec_yd_tier": 2,
+      "rec_avg": 2
+     },
+     "proj_raw": 19.96,
+     "frac": 1.0,
+     "bye": false,
+     "game": "DEN @ NYJ Final",
+     "note": "",
+     "proj": 21.06,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "Breece Hall",
+     "pos": "RB",
+     "team": "NYJ",
+     "pid": "8155",
+     "matched": "Breece Hall",
+     "live": 11.0,
+     "parts": {
+      "rec": 6.0,
+      "rush_yd_tier": 2,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 2
+     },
+     "proj_raw": 11.88,
+     "frac": 1.0,
+     "bye": false,
+     "game": "DEN @ NYJ Final",
+     "note": "",
+     "proj": 12.53,
+     "remaining": 0.0
+    },
+    {
+     "slot": "K",
+     "name": "Cameron Dicker",
+     "pos": "K",
+     "team": "LAC",
+     "pid": "8259",
+     "matched": "Cameron Dicker",
+     "live": 5.0,
+     "parts": {
+      "xp": 5.0,
+      "fg": 0.0,
+      "fg_dist": 0
+     },
+     "proj_raw": 13.1,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAC @ LV Final",
+     "note": "",
+     "proj": 13.82,
+     "remaining": 0.0
+    },
+    {
+     "slot": "DST",
+     "name": "Lions",
+     "pos": "DST",
+     "team": "DET",
+     "pid": "DET",
+     "matched": "Lions",
+     "live": 15.0,
+     "parts": {
+      "sack": 8.0,
+      "int": 0.0,
+      "ff": 0.0,
+      "def_td": 0.0,
+      "safe": 0.0,
+      "pa": 2,
+      "ya": 5
+     },
+     "proj_raw": 17.84,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TEN @ DET Final",
+     "note": "",
+     "proj": 18.82,
+     "remaining": 0.0
+    }
+   ]
+  },
+  "Camp": {
+   "name": "Camp Bad Decisions",
+   "cbs_proj": 173.0,
+   "k": 0.888,
+   "live": 221.0,
+   "proj_final": 221.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "Cam Ward",
+     "pos": "QB",
+     "team": "TEN",
+     "pid": "12522",
+     "matched": "Cam Ward",
+     "live": 42.0,
+     "parts": {
+      "pass_td": 12.0,
+      "pass_yd_tier": 10,
+      "pass_cmp_tier": 5,
+      "rush_yd_tier": 1,
+      "cmp_pct": 4,
+      "rush_avg": 10
+     },
+     "proj_raw": 23.94,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TEN @ DET Final",
+     "note": "",
+     "proj": 21.27,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "James Cook",
+     "pos": "RB",
+     "team": "BUF",
+     "pid": "8138",
+     "matched": "James Cook III",
+     "live": 38.0,
+     "parts": {
+      "rec": 6.0,
+      "rush_td": 6.0,
+      "rec_td": 6.0,
+      "rush_yd_tier": 7,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 2,
+      "rush_avg": 10
+     },
+     "proj_raw": 22.1,
+     "frac": 1.0,
+     "bye": false,
+     "game": "BUF @ GB Final",
+     "note": "",
+     "proj": 19.63,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Kenneth Walker",
+     "pos": "RB",
+     "team": "KC",
+     "pid": "8151",
+     "matched": "Kenneth Walker III",
+     "live": 14.0,
+     "parts": {
+      "rec": 6.0,
+      "rush_yd_tier": 4,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 3
+     },
+     "proj_raw": 36.16,
+     "frac": 1.0,
+     "bye": false,
+     "game": "KC @ CIN Final",
+     "note": "",
+     "proj": 32.13,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "team": "LV",
+     "pid": "11604",
+     "matched": "Brock Bowers",
+     "live": 16.0,
+     "parts": {
+      "rec": 6.0,
+      "rec_yd_tier": 4,
+      "rec_avg": 6
+     },
+     "proj_raw": 26.6,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAC @ LV Final",
+     "note": "",
+     "proj": 23.63,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Dalton Kincaid",
+     "pos": "TE",
+     "team": "BUF",
+     "pid": "10236",
+     "matched": "Dalton Kincaid",
+     "live": 12.0,
+     "parts": {
+      "rec": 8.0,
+      "rec_yd_tier": 2,
+      "rec_avg": 2
+     },
+     "proj_raw": 14.34,
+     "frac": 1.0,
+     "bye": false,
+     "game": "BUF @ GB Final",
+     "note": "",
+     "proj": 12.74,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "team": "DET",
+     "pid": "8148",
+     "matched": "Jameson Williams",
+     "live": 47.0,
+     "parts": {
+      "rec": 12.0,
+      "rush_td": 6.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 15,
+      "rec_avg": 8
+     },
+     "proj_raw": 22.14,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TEN @ DET Final",
+     "note": "",
+     "proj": 19.67,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "Travis Etienne",
+     "pos": "RB",
+     "team": "NO",
+     "pid": "7543",
+     "matched": "Travis Etienne Jr.",
+     "live": 20.0,
+     "parts": {
+      "rec": 6.0,
+      "rush_td": 6.0,
+      "rush_yd_tier": 1,
+      "rec_yd_tier": 2,
+      "rush_att_tier": 1,
+      "rec_avg": 4
+     },
+     "proj_raw": 16.12,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NO @ CAR Final",
+     "note": "",
+     "proj": 14.32,
+     "remaining": 0.0
+    },
+    {
+     "slot": "K",
+     "name": "Jake Bates",
+     "pos": "K",
+     "team": "DET",
+     "pid": "11539",
+     "matched": "Jake Bates",
+     "live": 18.0,
+     "parts": {
+      "xp": 4.0,
+      "fg": 3.0,
+      "fg_dist": 11
+     },
+     "proj_raw": 14.84,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TEN @ DET Final",
+     "note": "",
+     "proj": 13.18,
+     "remaining": 0.0
+    },
+    {
+     "slot": "DST",
+     "name": "Buccaneers",
+     "pos": "DST",
+     "team": "TB",
+     "pid": "TB",
+     "matched": "Buccaneers",
+     "live": 14.0,
+     "parts": {
+      "sack": 2.0,
+      "int": 2.0,
+      "ff": 4.0,
+      "def_td": 6.0,
+      "safe": 0.0,
+      "pa": 0,
+      "ya": 0
+     },
+     "proj_raw": 18.48,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TB @ BAL Final",
+     "note": "",
+     "proj": 16.42,
+     "remaining": 0.0
+    }
+   ]
+  },
+  "Cajun": {
+   "name": "Cajun Coons",
+   "cbs_proj": 158.61,
+   "k": 1.063,
+   "live": 169.0,
+   "proj_final": 169.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "team": "CHI",
+     "pid": "11560",
+     "matched": "Caleb Williams",
+     "live": 22.0,
+     "parts": {
+      "pass_td": 12.0,
+      "pass_int": -2.0,
+      "pass_yd_tier": 7,
+      "pass_cmp_tier": 2,
+      "rush_yd_tier": 1,
+      "rush_avg": 2
+     },
+     "proj_raw": 29.22,
+     "frac": 1.0,
+     "bye": false,
+     "game": "CHI @ MIA Final",
+     "note": "",
+     "proj": 31.06,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "team": "GB",
+     "pid": "5850",
+     "matched": "Josh Jacobs",
+     "live": 25.0,
+     "parts": {
+      "rec": 6.0,
+      "rush_td": 6.0,
+      "rush_yd_tier": 7,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 3,
+      "rush_avg": 2
+     },
+     "proj_raw": 14.84,
+     "frac": 1.0,
+     "bye": false,
+     "game": "BUF @ GB Final",
+     "note": "",
+     "proj": 15.78,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Kyren Williams",
+     "pos": "RB",
+     "team": "LAR",
+     "pid": "8150",
+     "matched": "Kyren Williams",
+     "live": 10,
+     "parts": {
+      "rush_yd_tier": 1,
+      "rush_att_tier": 1,
+      "rush_avg": 8
+     },
+     "proj_raw": 11.9,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAR @ SF Final",
+     "note": "",
+     "proj": 12.65,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Emeka Egbuka",
+     "pos": "WR",
+     "team": "TB",
+     "pid": "12514",
+     "matched": "Emeka Egbuka",
+     "live": 12.0,
+     "parts": {
+      "rec": 10.0,
+      "rec_yd_tier": 2
+     },
+     "proj_raw": 15.8,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TB @ BAL Final",
+     "note": "",
+     "proj": 16.8,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Tate",
+     "pos": "WR",
+     "team": "TEN",
+     "pid": "13279",
+     "matched": "Carnell Tate",
+     "live": 34.0,
+     "parts": {
+      "rec": 12.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 10,
+      "rec_avg": 6
+     },
+     "proj_raw": 20.68,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TEN @ DET Final",
+     "note": "",
+     "proj": 21.99,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Tyson",
+     "pos": "WR",
+     "team": "NO",
+     "pid": "13281",
+     "matched": "Jordyn Tyson",
+     "live": 13.0,
+     "parts": {
+      "rec": 6.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 1
+     },
+     "proj_raw": 8.7,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NO @ CAR Final",
+     "note": "",
+     "proj": 9.25,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "Mumpfield",
+     "pos": "FLEX",
+     "team": "LAR",
+     "pid": "12718",
+     "matched": "Konata Mumpfield",
+     "live": 14.0,
+     "parts": {
+      "rec": 10.0,
+      "rec_yd_tier": 2,
+      "rec_avg": 2
+     },
+     "proj_raw": 13.68,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAR @ SF Final",
+     "note": "",
+     "proj": 14.54,
+     "remaining": 0.0
+    },
+    {
+     "slot": "K",
+     "name": "Ka'imi Fairbairn",
+     "pos": "K",
+     "team": "HOU",
+     "pid": "3451",
+     "matched": "Ka'imi Fairbairn",
+     "live": 23.0,
+     "parts": {
+      "xp": 1.0,
+      "fg": 12.0,
+      "fg_dist": 10
+     },
+     "proj_raw": 15.51,
+     "frac": 1.0,
+     "bye": false,
+     "game": "HOU @ WSH Final/OT",
+     "note": "",
+     "proj": 16.49,
+     "remaining": 0.0
+    },
+    {
+     "slot": "DST",
+     "name": "Browns",
+     "pos": "DST",
+     "team": "CLE",
+     "pid": "CLE",
+     "matched": "Browns",
+     "live": 16.0,
+     "parts": {
+      "sack": 2.0,
+      "int": 0.0,
+      "ff": 0.0,
+      "def_td": 0.0,
+      "safe": 0.0,
+      "pa": 6,
+      "ya": 8
+     },
+     "proj_raw": 18.86,
+     "frac": 1.0,
+     "bye": false,
+     "game": "ATL @ CLE Final",
+     "note": "",
+     "proj": 20.05,
+     "remaining": 0.0
+    }
+   ]
+  },
+  "Bijan": {
+   "name": "To Infinity and Bijan",
+   "cbs_proj": 157.39,
+   "k": 0.973,
+   "live": 191.0,
+   "proj_final": 191.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "team": "BUF",
+     "pid": "4984",
+     "matched": "Josh Allen",
+     "live": 55.0,
+     "parts": {
+      "pass_td": 24.0,
+      "rush_td": 6.0,
+      "pass_int": -2.0,
+      "pass_yd_tier": 10,
+      "pass_cmp_tier": 5,
+      "rush_yd_tier": 2,
+      "rush_att_tier": 1,
+      "cmp_pct": 5,
+      "rush_avg": 4
+     },
+     "proj_raw": 27.12,
+     "frac": 1.0,
+     "bye": false,
+     "game": "BUF @ GB Final",
+     "note": "",
+     "proj": 26.39,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Kyle Monangai",
+     "pos": "RB",
+     "team": "CHI",
+     "pid": "12534",
+     "matched": "Kyle Monangai",
+     "live": 19.0,
+     "parts": {
+      "rec": 2.0,
+      "rush_td": 6.0,
+      "rush_yd_tier": 7,
+      "rush_att_tier": 4
+     },
+     "proj_raw": 19.94,
+     "frac": 1.0,
+     "bye": false,
+     "game": "CHI @ MIA Final",
+     "note": "",
+     "proj": 19.41,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Bijan Robinson",
+     "pos": "RB",
+     "team": "ATL",
+     "pid": "9509",
+     "matched": "Bijan Robinson",
+     "live": 15.0,
+     "parts": {
+      "rec": 6.0,
+      "rec_td": 6.0,
+      "rush_yd_tier": 1,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 1
+     },
+     "proj_raw": 30.88,
+     "frac": 1.0,
+     "bye": false,
+     "game": "ATL @ CLE Final",
+     "note": "",
+     "proj": 30.05,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Concepcion",
+     "pos": "WR",
+     "team": "CLE",
+     "pid": "13298",
+     "matched": "KC Concepcion Jr.",
+     "live": 25.0,
+     "parts": {
+      "rec": 18.0,
+      "rec_yd_tier": 7
+     },
+     "proj_raw": 15.46,
+     "frac": 1.0,
+     "bye": false,
+     "game": "ATL @ CLE Final",
+     "note": "",
+     "proj": 15.05,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Demario Douglas",
+     "pos": "WR-TE",
+     "team": "NE",
+     "pid": "9501",
+     "matched": "DeMario Douglas",
+     "live": 16.0,
+     "parts": {
+      "rec": 6.0,
+      "rec_yd_tier": 4,
+      "rec_avg": 6
+     },
+     "proj_raw": 8.8,
+     "frac": 1.0,
+     "bye": false,
+     "game": "MIN @ NE Final",
+     "note": "",
+     "proj": 8.56,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Courtland Sutton",
+     "pos": "WR",
+     "team": "DEN",
+     "pid": "5045",
+     "matched": "Courtland Sutton",
+     "live": 7.0,
+     "parts": {
+      "rec": 4.0,
+      "rec_2pt": 2.0,
+      "rec_yd_tier": 1
+     },
+     "proj_raw": 5.62,
+     "frac": 1.0,
+     "bye": false,
+     "game": "DEN @ NYJ Final",
+     "note": "",
+     "proj": 5.47,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "Meyers",
+     "pos": "FLEX",
+     "team": "JAC",
+     "pid": "5947",
+     "matched": "Jakobi Meyers",
+     "live": 33.0,
+     "parts": {
+      "rec": 18.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 7,
+      "rec_avg": 2
+     },
+     "proj_raw": 14.36,
+     "frac": 1.0,
+     "bye": false,
+     "game": "PIT @ JAX Final",
+     "note": "",
+     "proj": 13.98,
+     "remaining": 0.0
+    },
+    {
+     "slot": "K",
+     "name": "Fitzgerald",
+     "pos": "K",
+     "team": "CAR",
+     "pid": "12961",
+     "matched": "Ryan Fitzgerald",
+     "live": 13.0,
+     "parts": {
+      "xp": 7.0,
+      "fg": 3.0,
+      "fg_dist": 3
+     },
+     "proj_raw": 12.84,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NO @ CAR Final",
+     "note": "",
+     "proj": 12.5,
+     "remaining": 0.0
+    },
+    {
+     "slot": "DST",
+     "name": "Bears",
+     "pos": "DST",
+     "team": "CHI",
+     "pid": "CHI",
+     "matched": "Bears",
+     "live": 8.0,
+     "parts": {
+      "sack": 4.0,
+      "int": 0.0,
+      "ff": 2.0,
+      "def_td": 0.0,
+      "safe": 0.0,
+      "pa": 2,
+      "ya": 0
+     },
+     "proj_raw": 26.7,
+     "frac": 1.0,
+     "bye": false,
+     "game": "CHI @ MIA Final",
+     "note": "",
+     "proj": 25.99,
+     "remaining": 0.0
+    }
+   ]
+  },
+  "Kayvon": {
+   "name": "Kayvon the Barbarian",
+   "cbs_proj": 149.62,
+   "k": 0.98,
+   "live": 150.0,
+   "proj_final": 150.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "team": "SF",
+     "pid": "8183",
+     "matched": "Brock Purdy",
+     "live": 28.0,
+     "parts": {
+      "pass_td": 12.0,
+      "pass_yd_tier": 7,
+      "pass_cmp_tier": 3,
+      "rush_yd_tier": 1,
+      "rush_att_tier": 1,
+      "cmp_pct": 4
+     },
+     "proj_raw": 27.7,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAR @ SF Final",
+     "note": "",
+     "proj": 27.14,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Audric Estime",
+     "pos": "RB",
+     "team": "NO",
+     "pid": "11579",
+     "matched": "Audric Estime",
+     "live": 0,
+     "parts": {},
+     "proj_raw": 10.98,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NO @ CAR Final",
+     "note": "",
+     "proj": 10.76,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "E. Johnson",
+     "pos": "RB",
+     "team": "KC",
+     "pid": "13337",
+     "matched": "Emmett Johnson",
+     "live": 0,
+     "parts": {},
+     "proj_raw": 7.3,
+     "frac": 1.0,
+     "bye": false,
+     "game": "KC @ CIN Final",
+     "note": "",
+     "proj": 7.15,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Zay Flowers",
+     "pos": "WR-TE",
+     "team": "BAL",
+     "pid": "9997",
+     "matched": "Zay Flowers",
+     "live": 32.0,
+     "parts": {
+      "rec": 8.0,
+      "rec_td": 6.0,
+      "fum_lost": -2.0,
+      "rec_yd_tier": 10,
+      "rec_avg": 10
+     },
+     "proj_raw": 24.84,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TB @ BAL Final",
+     "note": "",
+     "proj": 24.34,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "team": "NYG",
+     "pid": "8131",
+     "matched": "Isaiah Likely",
+     "live": 26.0,
+     "parts": {
+      "rec": 14.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 4,
+      "rec_avg": 2
+     },
+     "proj_raw": 15.96,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NYG @ SEA Final",
+     "note": "",
+     "proj": 15.64,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "team": "LAC",
+     "pid": "11635",
+     "matched": "Ladd McConkey",
+     "live": 24.0,
+     "parts": {
+      "rec": 12.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 4,
+      "rec_avg": 2
+     },
+     "proj_raw": 20.96,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAC @ LV Final",
+     "note": "",
+     "proj": 20.54,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "Caleb Douglas",
+     "pos": "RB-WR-TE",
+     "team": "MIA",
+     "pid": "13296",
+     "matched": "Caleb Douglas",
+     "live": 15.0,
+     "parts": {
+      "rec": 6.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 1,
+      "rec_avg": 2
+     },
+     "proj_raw": 13.7,
+     "frac": 1.0,
+     "bye": false,
+     "game": "CHI @ MIA Final",
+     "note": "",
+     "proj": 13.42,
+     "remaining": 0.0
+    },
+    {
+     "slot": "K",
+     "name": "McLaughlin",
+     "pos": "K",
+     "team": "TB",
+     "pid": "6650",
+     "matched": "Chase McLaughlin",
+     "live": 2.0,
+     "parts": {
+      "xp": 2.0,
+      "fg": 0.0,
+      "fg_dist": 0
+     },
+     "proj_raw": 13.71,
+     "frac": 1.0,
+     "bye": false,
+     "game": "TB @ BAL Final",
+     "note": "",
+     "proj": 13.43,
+     "remaining": 0.0
+    },
+    {
+     "slot": "DST",
+     "name": "49ers",
+     "pos": "DST",
+     "team": "SF",
+     "pid": "SF",
+     "matched": "49ers",
+     "live": 23.0,
+     "parts": {
+      "sack": 8.0,
+      "int": 4.0,
+      "ff": 0.0,
+      "def_td": 0.0,
+      "safe": 0.0,
+      "pa": 6,
+      "ya": 5
+     },
+     "proj_raw": 17.54,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAR @ SF Final",
+     "note": "",
+     "proj": 17.19,
+     "remaining": 0.0
+    }
+   ]
+  },
+  "Calmer": {
+   "name": "Calmer Than You Are",
+   "cbs_proj": 161.11,
+   "k": 1.011,
+   "live": 180.0,
+   "proj_final": 180.0,
+   "r": 0.0,
+   "started": 9,
+   "players": [
+    {
+     "slot": "QB",
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "team": "HOU",
+     "pid": "9758",
+     "matched": "C.J. Stroud",
+     "live": 22.0,
+     "parts": {
+      "pass_td": 6.0,
+      "pass_int": -2.0,
+      "pass_yd_tier": 10,
+      "pass_cmp_tier": 5,
+      "rush_yd_tier": 1,
+      "cmp_pct": 2
+     },
+     "proj_raw": 29.6,
+     "frac": 1.0,
+     "bye": false,
+     "game": "HOU @ WSH Final/OT",
+     "note": "",
+     "proj": 29.92,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "RJ Harvey",
+     "pos": "RB",
+     "team": "DEN",
+     "pid": "12489",
+     "matched": "RJ Harvey",
+     "live": 21.0,
+     "parts": {
+      "rec": 14.0,
+      "rush_yd_tier": 1,
+      "rec_yd_tier": 4,
+      "rec_avg": 2
+     },
+     "proj_raw": 11.4,
+     "frac": 1.0,
+     "bye": false,
+     "game": "DEN @ NYJ Final",
+     "note": "",
+     "proj": 11.52,
+     "remaining": 0.0
+    },
+    {
+     "slot": "RB",
+     "name": "Woody Marks",
+     "pos": "RB",
+     "team": "HOU",
+     "pid": "12474",
+     "matched": "Woody Marks",
+     "live": 11.0,
+     "parts": {
+      "rec": 6.0,
+      "rush_yd_tier": 2,
+      "rec_yd_tier": 1,
+      "rush_att_tier": 2
+     },
+     "proj_raw": 11.18,
+     "frac": 1.0,
+     "bye": false,
+     "game": "HOU @ WSH Final/OT",
+     "note": "",
+     "proj": 11.3,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "team": "CIN",
+     "pid": "7564",
+     "matched": "Ja'Marr Chase",
+     "live": 23.0,
+     "parts": {
+      "rec": 14.0,
+      "rec_yd_tier": 7,
+      "rec_avg": 2
+     },
+     "proj_raw": 26.24,
+     "frac": 1.0,
+     "bye": false,
+     "game": "KC @ CIN Final",
+     "note": "",
+     "proj": 26.53,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "George Kittle",
+     "pos": "TE",
+     "team": "SF",
+     "pid": "4217",
+     "matched": "George Kittle",
+     "live": 13.0,
+     "parts": {
+      "rec": 6.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 1
+     },
+     "proj_raw": 20.0,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAR @ SF Final",
+     "note": "",
+     "proj": 20.22,
+     "remaining": 0.0
+    },
+    {
+     "slot": "WR-TE",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "team": "NO",
+     "pid": "8144",
+     "matched": "Chris Olave",
+     "live": 43.0,
+     "parts": {
+      "rec": 14.0,
+      "rec_td": 6.0,
+      "rec_yd_tier": 15,
+      "rec_avg": 8
+     },
+     "proj_raw": 20.24,
+     "frac": 1.0,
+     "bye": false,
+     "game": "NO @ CAR Final",
+     "note": "",
+     "proj": 20.46,
+     "remaining": 0.0
+    },
+    {
+     "slot": "FLEX",
+     "name": "DK Metcalf",
+     "pos": "WR",
+     "team": "PIT",
+     "pid": "5846",
+     "matched": "DK Metcalf",
+     "live": 23.0,
+     "parts": {
+      "rec": 6.0,
+      "rec_yd_tier": 7,
+      "rec_avg": 10
+     },
+     "proj_raw": 9.42,
+     "frac": 1.0,
+     "bye": false,
+     "game": "PIT @ JAX Final",
+     "note": "",
+     "proj": 9.52,
+     "remaining": 0.0
+    },
+    {
+     "slot": "K",
+     "name": "Will Reichard",
+     "pos": "K",
+     "team": "MIN",
+     "pid": "11792",
+     "matched": "Will Reichard",
+     "live": 13.0,
+     "parts": {
+      "xp": 1.0,
+      "fg": 3.0,
+      "fg_dist": 9
+     },
+     "proj_raw": 15.21,
+     "frac": 1.0,
+     "bye": false,
+     "game": "MIN @ NE Final",
+     "note": "",
+     "proj": 15.38,
+     "remaining": 0.0
+    },
+    {
+     "slot": "DST",
+     "name": "Raiders",
+     "pos": "DST",
+     "team": "LV",
+     "pid": "LV",
+     "matched": "Raiders",
+     "live": 11.0,
+     "parts": {
+      "sack": 6.0,
+      "int": 2.0,
+      "ff": 0.0,
+      "def_td": 0.0,
+      "safe": 0.0,
+      "pa": 0,
+      "ya": 3
+     },
+     "proj_raw": 16.08,
+     "frac": 1.0,
+     "bye": false,
+     "game": "LAC @ LV Final",
+     "note": "",
+     "proj": 16.26,
+     "remaining": 0.0
+    }
+   ]
+  }
+ },
+ "odds_A": {
+  "N": 20000,
+  "mode": "A",
+  "probIn": {
+   "Whole": 1.0,
+   "Easy": 1.0,
+   "EBris": 1.0,
+   "Calmer": 1.0,
+   "Coolers": 1.0,
+   "Achane": 0.0,
+   "Bijan": 0.0,
+   "Kayvon": 1.0,
+   "Camp": 0.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  },
+  "probRec": {
+   "Whole": 1.0,
+   "Easy": 1.0,
+   "EBris": 1.0,
+   "Calmer": 1.0,
+   "Coolers": 0.0,
+   "Achane": 0.0,
+   "Bijan": 0.0,
+   "Kayvon": 0.0,
+   "Camp": 0.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  },
+  "probAP": {
+   "Whole": 0.0,
+   "Easy": 0.0,
+   "EBris": 0.0,
+   "Calmer": 0.0,
+   "Coolers": 1.0,
+   "Achane": 0.0,
+   "Bijan": 0.0,
+   "Kayvon": 1.0,
+   "Camp": 0.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  },
+  "seeds": {
+   "Whole": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Easy": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "EBris": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Calmer": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "Coolers": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "Achane": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Bijan": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Kayvon": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "Camp": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Twitchy": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Franco": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Cajun": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "win": {
+   "Whole": 1.0,
+   "Easy": 1.0,
+   "EBris": 0.0,
+   "Calmer": 1.0,
+   "Coolers": 0.0,
+   "Achane": 1.0,
+   "Bijan": 1.0,
+   "Kayvon": 0.0,
+   "Camp": 1.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  },
+  "coolers_in_if_win": 0.0,
+  "coolers_in_if_lose": 1.0,
+  "cond_matchup": {
+   "Easy vs Coolers": {
+    "Whole": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Easy": [
+      20000,
+      1.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Coolers": {
+     "if_Easy": [
+      20000,
+      1.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Achane": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Easy": [
+      20000,
+      1.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Camp": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "Whole vs EBris": {
+    "Whole": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Whole": [
+      20000,
+      1.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Coolers": {
+     "if_Whole": [
+      20000,
+      1.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Achane": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Whole": [
+      20000,
+      1.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Camp": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "Achane vs Franco": {
+    "Whole": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Achane": [
+      20000,
+      1.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Coolers": {
+     "if_Achane": [
+      20000,
+      1.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Achane": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Achane": [
+      20000,
+      1.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Camp": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "Twitchy vs Camp": {
+    "Whole": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      1.0
+     ]
+    },
+    "Coolers": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      1.0
+     ]
+    },
+    "Achane": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      1.0
+     ]
+    },
+    "Camp": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    }
+   },
+   "Cajun vs Bijan": {
+    "Whole": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      1.0
+     ]
+    },
+    "Coolers": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      1.0
+     ]
+    },
+    "Achane": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      1.0
+     ]
+    },
+    "Camp": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    }
+   },
+   "Kayvon vs Calmer": {
+    "Whole": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      1.0
+     ]
+    },
+    "Coolers": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      1.0
+     ]
+    },
+    "Achane": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      1.0
+     ]
+    },
+    "Camp": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    }
+   }
+  },
+  "in_if_win": {
+   "Whole": 1.0,
+   "Easy": 1.0,
+   "EBris": 0.0,
+   "Calmer": 1.0,
+   "Coolers": 0.0,
+   "Achane": 0.0,
+   "Bijan": 0.0,
+   "Kayvon": 0.0,
+   "Camp": 0.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  },
+  "in_if_lose": {
+   "Whole": 0.0,
+   "Easy": 0.0,
+   "EBris": 1.0,
+   "Calmer": 0.0,
+   "Coolers": 1.0,
+   "Achane": 0.0,
+   "Bijan": 0.0,
+   "Kayvon": 1.0,
+   "Camp": 0.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  }
+ },
+ "odds_B": {
+  "N": 20000,
+  "mode": "B",
+  "probIn": {
+   "Whole": 1.0,
+   "Easy": 1.0,
+   "EBris": 1.0,
+   "Calmer": 1.0,
+   "Coolers": 1.0,
+   "Achane": 0.0,
+   "Bijan": 0.0,
+   "Kayvon": 1.0,
+   "Camp": 0.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  },
+  "probRec": {
+   "Whole": 1.0,
+   "Easy": 1.0,
+   "EBris": 1.0,
+   "Calmer": 1.0,
+   "Coolers": 0.0,
+   "Achane": 0.0,
+   "Bijan": 0.0,
+   "Kayvon": 0.0,
+   "Camp": 0.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  },
+  "probAP": {
+   "Whole": 0.0,
+   "Easy": 0.0,
+   "EBris": 0.0,
+   "Calmer": 0.0,
+   "Coolers": 1.0,
+   "Achane": 0.0,
+   "Bijan": 0.0,
+   "Kayvon": 1.0,
+   "Camp": 0.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  },
+  "seeds": {
+   "Whole": [
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Easy": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "EBris": [
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Calmer": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "Coolers": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "Achane": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Bijan": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Kayvon": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0
+   ],
+   "Camp": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Twitchy": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Franco": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "Cajun": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "win": {
+   "Whole": 1.0,
+   "Easy": 1.0,
+   "EBris": 0.0,
+   "Calmer": 1.0,
+   "Coolers": 0.0,
+   "Achane": 1.0,
+   "Bijan": 1.0,
+   "Kayvon": 0.0,
+   "Camp": 1.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  },
+  "coolers_in_if_win": 0.0,
+  "coolers_in_if_lose": 1.0,
+  "cond_matchup": {
+   "Easy vs Coolers": {
+    "Whole": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Easy": [
+      20000,
+      1.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Coolers": {
+     "if_Easy": [
+      20000,
+      1.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Achane": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Easy": [
+      20000,
+      1.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Camp": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Easy": [
+      20000,
+      0.0
+     ],
+     "if_Coolers": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "Whole vs EBris": {
+    "Whole": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Whole": [
+      20000,
+      1.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Coolers": {
+     "if_Whole": [
+      20000,
+      1.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Achane": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Whole": [
+      20000,
+      1.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Camp": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Whole": [
+      20000,
+      0.0
+     ],
+     "if_EBris": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "Achane vs Franco": {
+    "Whole": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Achane": [
+      20000,
+      1.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Coolers": {
+     "if_Achane": [
+      20000,
+      1.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Achane": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Achane": [
+      20000,
+      1.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Camp": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Achane": [
+      20000,
+      0.0
+     ],
+     "if_Franco": [
+      0,
+      0.0
+     ]
+    }
+   },
+   "Twitchy vs Camp": {
+    "Whole": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      1.0
+     ]
+    },
+    "Coolers": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      1.0
+     ]
+    },
+    "Achane": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      1.0
+     ]
+    },
+    "Camp": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Twitchy": [
+      0,
+      0.0
+     ],
+     "if_Camp": [
+      20000,
+      0.0
+     ]
+    }
+   },
+   "Cajun vs Bijan": {
+    "Whole": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      1.0
+     ]
+    },
+    "Coolers": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      1.0
+     ]
+    },
+    "Achane": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      1.0
+     ]
+    },
+    "Camp": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Cajun": [
+      0,
+      0.0
+     ],
+     "if_Bijan": [
+      20000,
+      0.0
+     ]
+    }
+   },
+   "Kayvon vs Calmer": {
+    "Whole": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Easy": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "EBris": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Calmer": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      1.0
+     ]
+    },
+    "Coolers": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      1.0
+     ]
+    },
+    "Achane": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Bijan": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Kayvon": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      1.0
+     ]
+    },
+    "Camp": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Twitchy": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Franco": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    },
+    "Cajun": {
+     "if_Kayvon": [
+      0,
+      0.0
+     ],
+     "if_Calmer": [
+      20000,
+      0.0
+     ]
+    }
+   }
+  },
+  "in_if_win": {
+   "Whole": 1.0,
+   "Easy": 1.0,
+   "EBris": 0.0,
+   "Calmer": 1.0,
+   "Coolers": 0.0,
+   "Achane": 0.0,
+   "Bijan": 0.0,
+   "Kayvon": 0.0,
+   "Camp": 0.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  },
+  "in_if_lose": {
+   "Whole": 0.0,
+   "Easy": 0.0,
+   "EBris": 1.0,
+   "Calmer": 0.0,
+   "Coolers": 1.0,
+   "Achane": 0.0,
+   "Bijan": 0.0,
+   "Kayvon": 1.0,
+   "Camp": 0.0,
+   "Twitchy": 0.0,
+   "Franco": 0.0,
+   "Cajun": 0.0
+  }
+ },
+ "record": {
+  "Whole": [
+   10,
+   3
+  ],
+  "Easy": [
+   9,
+   4
+  ],
+  "EBris": [
+   9,
+   4
+  ],
+  "Calmer": [
+   8,
+   5
+  ],
+  "Coolers": [
+   7,
+   6
+  ],
+  "Achane": [
+   7,
+   6
+  ],
+  "Bijan": [
+   7,
+   6
+  ],
+  "Kayvon": [
+   6,
+   7
+  ],
+  "Camp": [
+   5,
+   8
+  ],
+  "Twitchy": [
+   4,
+   9
+  ],
+  "Franco": [
+   4,
+   9
+  ],
+  "Cajun": [
+   2,
+   11
+  ]
+ },
+ "sim_mean": {
+  "Coolers": 197.0,
+  "Easy": 203.0,
+  "Whole": 215.0,
+  "EBris": 188.0,
+  "Achane": 144.0,
+  "Franco": 132.0,
+  "Twitchy": 133.0,
+  "Camp": 221.0,
+  "Cajun": 169.0,
+  "Bijan": 191.0,
+  "Kayvon": 150.0,
+  "Calmer": 180.0
+ },
+ "unmatched": [],
+ "runtime_s": 2.6,
+ "race": {
+  "rows": [
+   {
+    "team": "Calmer",
+    "name": "Calmer Than You Are",
+    "rank": 4,
+    "seed_now": 4,
+    "seed_now_B": 4,
+    "rec": "8-5",
+    "rec_proj": "9-4",
+    "ap_season": 73.5,
+    "ap_live": 5,
+    "ap_proj": 5,
+    "ap_total": 78.5,
+    "live": 180.0,
+    "proj_final": 180.0,
+    "left": 0,
+    "started": true,
+    "p4": 1.0,
+    "p56": 0.0,
+    "pin": 1.0,
+    "p4_B": 1.0,
+    "p56_B": 0.0,
+    "pin_B": 1.0
+   },
+   {
+    "team": "Kayvon",
+    "name": "Kayvon the Barbarian",
+    "rank": 5,
+    "seed_now": 5,
+    "seed_now_B": 5,
+    "rec": "6-7",
+    "rec_proj": "6-7",
+    "ap_season": 78.5,
+    "ap_live": 3,
+    "ap_proj": 3,
+    "ap_total": 81.5,
+    "live": 150.0,
+    "proj_final": 150.0,
+    "left": 0,
+    "started": true,
+    "p4": 0.0,
+    "p56": 1.0,
+    "pin": 1.0,
+    "p4_B": 0.0,
+    "p56_B": 1.0,
+    "pin_B": 1.0
+   },
+   {
+    "team": "Coolers",
+    "name": "Coleman Coolers",
+    "rank": 6,
+    "seed_now": 6,
+    "seed_now_B": 6,
+    "rec": "7-6",
+    "rec_proj": "7-6",
+    "ap_season": 72.5,
+    "ap_live": 8,
+    "ap_proj": 8,
+    "ap_total": 80.5,
+    "live": 197.0,
+    "proj_final": 197.0,
+    "left": 0,
+    "started": true,
+    "p4": 0.0,
+    "p56": 1.0,
+    "pin": 1.0,
+    "p4_B": 0.0,
+    "p56_B": 1.0,
+    "pin_B": 1.0
+   },
+   {
+    "team": "Camp",
+    "name": "Camp Bad Decisions",
+    "rank": 7,
+    "seed_now": 0,
+    "seed_now_B": 0,
+    "rec": "5-8",
+    "rec_proj": "6-7",
+    "ap_season": 69.5,
+    "ap_live": 11,
+    "ap_proj": 11,
+    "ap_total": 80.5,
+    "live": 221.0,
+    "proj_final": 221.0,
+    "left": 0,
+    "started": true,
+    "p4": 0.0,
+    "p56": 0.0,
+    "pin": 0.0,
+    "p4_B": 0.0,
+    "p56_B": 0.0,
+    "pin_B": 0.0
+   }
+  ],
+  "locked": [
+   "Whole",
+   "Easy",
+   "EBris",
+   "Calmer",
+   "Coolers",
+   "Kayvon"
+  ],
+  "alive4": [
+   "Calmer"
+  ],
+  "holders": {
+   "4": [
+    "Calmer"
+   ],
+   "5": [
+    "Kayvon"
+   ],
+   "6": [
+    "Coolers"
+   ]
+  },
+  "holders_B": {
+   "4": [
+    "Calmer"
+   ],
+   "5": [
+    "Kayvon"
+   ],
+   "6": [
+    "Coolers"
+   ]
+  },
+  "started_any": true,
+  "swings": [
+   {
+    "matchup": "Easy vs Coolers",
+    "team": "Calmer",
+    "better": "Easy",
+    "worse": "Coolers",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   },
+   {
+    "matchup": "Easy vs Coolers",
+    "team": "Kayvon",
+    "better": "Easy",
+    "worse": "Coolers",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   },
+   {
+    "matchup": "Easy vs Coolers",
+    "team": "Coolers",
+    "better": "Easy",
+    "worse": "Coolers",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   },
+   {
+    "matchup": "Whole vs EBris",
+    "team": "Calmer",
+    "better": "Whole",
+    "worse": "EBris",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   },
+   {
+    "matchup": "Whole vs EBris",
+    "team": "Kayvon",
+    "better": "Whole",
+    "worse": "EBris",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   },
+   {
+    "matchup": "Whole vs EBris",
+    "team": "Coolers",
+    "better": "Whole",
+    "worse": "EBris",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   },
+   {
+    "matchup": "Achane vs Franco",
+    "team": "Calmer",
+    "better": "Achane",
+    "worse": "Franco",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   },
+   {
+    "matchup": "Achane vs Franco",
+    "team": "Kayvon",
+    "better": "Achane",
+    "worse": "Franco",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   },
+   {
+    "matchup": "Achane vs Franco",
+    "team": "Coolers",
+    "better": "Achane",
+    "worse": "Franco",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   },
+   {
+    "matchup": "Twitchy vs Camp",
+    "team": "Calmer",
+    "better": "Camp",
+    "worse": "Twitchy",
+    "hi": 1.0,
+    "lo": 0.0,
+    "swing": 1.0
+   }
+  ]
+ },
+ "breaking": {
+  "updated": "Tue Dec 15, 10:22 AM ET",
+  "status": "clinched",
+  "headline": "CLINCHED: Coleman Coolers take playoff seed 6; Camp Bad Decisions are out",
+  "lines": [
+   "All games are final. Coleman Coolers finish with 197.0 points and 80.5 all-play wins.",
+   "Camp Bad Decisions finish at 80.5 all-play wins (221.0 points) and miss the final spot.",
+   "FOR THE HISTORY BOOKS: Coleman Coolers are back in the playoffs for the first time since 2017, ending a drought of 8 straight seasons.",
+   "Camp Bad Decisions miss for the 4th straight season after 8 straight berths (2015-2022)."
+  ],
+  "ticker": "CIVIL WAR OVER: Coleman Coolers clinch seed 6"
+ },
+ "poll": {
+  "closed": true,
+  "reason": "end of 1st quarter",
+  "closed_at": "Mon Dec 14, 9:00 PM ET",
+  "game_period": 4,
+  "game_status": "post"
+ },
+ "backups": {
+  "Easy": [
+   {
+    "starter": "Jahmyr Gibbs",
+    "backup": "Sione Vaki",
+    "status": "skipped",
+    "reason": "backup already in CBS starting lineup"
+   }
+  ],
+  "Whole": [
+   {
+    "starter": "Mike Evans",
+    "backup": "Derrick Henry",
+    "status": "unused",
+    "reason": "Starter active / locked in (Rule #8)",
+    "starter_status": "Questionable"
+   }
+  ]
+ }
+}

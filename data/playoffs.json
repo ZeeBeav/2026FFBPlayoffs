@@ -1,0 +1,576 @@
+{
+ "updated": "Tue Dec 15, 2026",
+ "verified": "Standings and Week 14 finals checked against CBS on Tue Dec 15, 10:26 AM ET",
+ "seeds": [
+  "Whole",
+  "Easy",
+  "EBris",
+  "Calmer",
+  "Kayvon",
+  "Coolers"
+ ],
+ "power": [
+  "Whole",
+  "Easy",
+  "Coolers",
+  "EBris",
+  "Kayvon",
+  "Calmer"
+ ],
+ "teams": {
+  "Whole": {
+   "name": "Whole lotta Love",
+   "logo": "assets/logos/Whole.png",
+   "seed": 1,
+   "power_rank": 1,
+   "w": 11,
+   "l": 3,
+   "pf": 2841.0,
+   "pf_rank": 1,
+   "avg": 202.9,
+   "ap_w": 122,
+   "ap_l": 32,
+   "ap_rank": 1,
+   "l4_avg": 192.2,
+   "l4_rec": [
+    3,
+    1
+   ],
+   "l4_scores": [
+    204.0,
+    162.0,
+    188.0,
+    215.0
+   ],
+   "hi": 243.0,
+   "hi_wk": [
+    3
+   ],
+   "lo": 162.0,
+   "lo_wk": [
+    4,
+    12
+   ],
+   "sd": 23.8,
+   "cons_rank": 1,
+   "blurb": "Best record (11-3) and most points (2,841). The $165 regular-season prize is already banked. The one thing missing: a title. One final (runner-up 2023) and 3rd place in 2021, 2022, 2024 and 2025.",
+   "history": "No titles yet; runner-up 2023; 3rd place 2021, 2022, 2024 and 2025",
+   "first_season": 2011,
+   "last_berth": 2025,
+   "players": [
+    {
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "nfl": "SEA",
+     "ppg": 38.9,
+     "wk15": "@ PHI",
+     "when": "Sat 5:00 PM",
+     "inj": null
+    },
+    {
+     "name": "Jordan Love",
+     "pos": "QB",
+     "nfl": "GB",
+     "ppg": 30.2,
+     "wk15": "vs MIA",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    },
+    {
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "nfl": "GB",
+     "ppg": 26.3,
+     "wk15": "vs MIA",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    }
+   ],
+   "injured": [
+    {
+     "name": "Mike Evans",
+     "pos": "WR",
+     "nfl": "SF",
+     "inj": "Questionable"
+    }
+   ],
+   "odds": {
+    "r1": 100.0,
+    "final": 66.0,
+    "champ": 41.0,
+    "second": 25.0,
+    "third": 21.4,
+    "ev": 497,
+    "rs": 165,
+    "ev_total": 662
+   }
+  },
+  "Easy": {
+   "name": "Easy Drake Oven",
+   "logo": "assets/logos/Easy.png",
+   "seed": 2,
+   "power_rank": 2,
+   "w": 10,
+   "l": 4,
+   "pf": 2700.0,
+   "pf_rank": 2,
+   "avg": 192.9,
+   "ap_w": 94.5,
+   "ap_l": 59.5,
+   "ap_rank": 2,
+   "l4_avg": 207.5,
+   "l4_rec": [
+    4,
+    0
+   ],
+   "l4_scores": [
+    191.0,
+    251.0,
+    185.0,
+    203.0
+   ],
+   "hi": 258.0,
+   "hi_wk": [
+    1
+   ],
+   "lo": 138.0,
+   "lo_wk": [
+    4
+   ],
+   "sd": 31.7,
+   "cons_rank": 2,
+   "blurb": "The only team in the field unbeaten over the last four weeks (4-0, 207.5 a week). Two titles (2013 and 2017) and last year's runner-up.",
+   "history": "2 titles (2013 and 2017); runner-up 2019 and 2025",
+   "first_season": 2011,
+   "last_berth": 2025,
+   "players": [
+    {
+     "name": "Drake London",
+     "pos": "WR",
+     "nfl": "ATL",
+     "ppg": 24.7,
+     "wk15": "@ WSH",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    },
+    {
+     "name": "Blake Corum",
+     "pos": "RB",
+     "nfl": "LAR",
+     "ppg": 21.1,
+     "wk15": "vs DAL",
+     "when": "Sun 4:25 PM",
+     "inj": null
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "nfl": "NE",
+     "ppg": 19.9,
+     "wk15": "@ KC",
+     "when": "Mon 8:15 PM",
+     "inj": null
+    }
+   ],
+   "injured": [
+    {
+     "name": "Sione Vaki",
+     "pos": "RB",
+     "nfl": "DET",
+     "inj": "Out"
+    }
+   ],
+   "odds": {
+    "r1": 100.0,
+    "final": 48.7,
+    "champ": 22.8,
+    "second": 25.9,
+    "third": 26.5,
+    "ev": 360,
+    "rs": 0,
+    "ev_total": 360
+   }
+  },
+  "EBris": {
+   "name": "EBrisingUP",
+   "logo": "assets/logos/EBris.png",
+   "seed": 3,
+   "power_rank": 4,
+   "w": 9,
+   "l": 5,
+   "pf": 2667.0,
+   "pf_rank": 3,
+   "avg": 190.5,
+   "ap_w": 92,
+   "ap_l": 62,
+   "ap_rank": 3,
+   "l4_avg": 188.5,
+   "l4_rec": [
+    2,
+    2
+   ],
+   "l4_scores": [
+    168.0,
+    255.0,
+    143.0,
+    188.0
+   ],
+   "hi": 259.0,
+   "hi_wk": [
+    4
+   ],
+   "lo": 143.0,
+   "lo_wk": [
+    8,
+    13
+   ],
+   "sd": 38.1,
+   "cons_rank": 5,
+   "blurb": "Three titles (2007, 2016 and 2018), the most in this field, plus runner-up in 2024. Third in points (2,667), but 2-2 over the last four and dropped the last two.",
+   "history": "3 titles (2007, 2016 and 2018); runner-up 2024",
+   "first_season": 2007,
+   "last_berth": 2024,
+   "players": [
+    {
+     "name": "Jared Goff",
+     "pos": "QB",
+     "nfl": "DET",
+     "ppg": 29.8,
+     "wk15": "@ MIN",
+     "when": "Sun 8:20 PM",
+     "inj": null
+    },
+    {
+     "name": "Christian Watson",
+     "pos": "WR",
+     "nfl": "GB",
+     "ppg": 27.8,
+     "wk15": "vs MIA",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    },
+    {
+     "name": "Jonathan Taylor",
+     "pos": "RB",
+     "nfl": "IND",
+     "ppg": 24.2,
+     "wk15": "@ TEN",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    }
+   ],
+   "injured": [],
+   "odds": {
+    "r1": 53.0,
+    "final": 23.7,
+    "champ": 10.7,
+    "second": 13.0,
+    "third": 14.1,
+    "ev": 176,
+    "rs": 0,
+    "ev_total": 176
+   }
+  },
+  "Calmer": {
+   "name": "Calmer Than You Are",
+   "logo": "assets/logos/Calmer.png",
+   "seed": 4,
+   "power_rank": 6,
+   "w": 9,
+   "l": 5,
+   "pf": 2590.0,
+   "pf_rank": 5,
+   "avg": 185.0,
+   "ap_w": 78.5,
+   "ap_l": 75.5,
+   "ap_rank": 7,
+   "l4_avg": 178.0,
+   "l4_rec": [
+    3,
+    1
+   ],
+   "l4_scores": [
+    160.0,
+    202.0,
+    170.0,
+    180.0
+   ],
+   "hi": 252.0,
+   "hi_wk": [
+    9
+   ],
+   "lo": 114.0,
+   "lo_wk": [
+    8
+   ],
+   "sd": 35.5,
+   "cons_rank": 3,
+   "blurb": "Won the last three to grab the 4 seed at 9-5. Franchise title in 2022 and runner-up 2021 (franchise record since 2021). Lowest low among the six (114).",
+   "history": "1 title (2022); runner-up 2021",
+   "first_season": 2021,
+   "last_berth": 2025,
+   "players": [
+    {
+     "name": "C.J. Stroud",
+     "pos": "QB",
+     "nfl": "HOU",
+     "ppg": 30.1,
+     "wk15": "vs JAX",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    },
+    {
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "nfl": "CIN",
+     "ppg": 28.9,
+     "wk15": "@ CAR",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    },
+    {
+     "name": "Chris Olave",
+     "pos": "WR",
+     "nfl": "NO",
+     "ppg": 25.7,
+     "wk15": "@ TB",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    }
+   ],
+   "injured": [],
+   "odds": {
+    "r1": 49.6,
+    "final": 20.8,
+    "champ": 8.6,
+    "second": 12.2,
+    "third": 12.9,
+    "ev": 152,
+    "rs": 0,
+    "ev_total": 152
+   }
+  },
+  "Kayvon": {
+   "name": "Kayvon the Barbarian",
+   "logo": "assets/logos/Kayvon.png",
+   "seed": 5,
+   "power_rank": 5,
+   "w": 6,
+   "l": 8,
+   "pf": 2554.0,
+   "pf_rank": 6,
+   "avg": 182.4,
+   "ap_w": 81.5,
+   "ap_l": 72.5,
+   "ap_rank": 4,
+   "l4_avg": 170.5,
+   "l4_rec": [
+    1,
+    3
+   ],
+   "l4_scores": [
+    190.0,
+    161.0,
+    182.0,
+    149.0
+   ],
+   "hi": 265.0,
+   "hi_wk": [
+    10
+   ],
+   "lo": 118.0,
+   "lo_wk": [
+    8
+   ],
+   "sd": 35.7,
+   "cons_rank": 4,
+   "blurb": "Second season in the league, first playoff berth. In at 6-8 on all-play (81.5 wins, best of the rest). Went 1-3 over the last four at 170.5 a week.",
+   "history": "No titles yet",
+   "first_season": 2025,
+   "last_berth": null,
+   "players": [
+    {
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "nfl": "SF",
+     "ppg": 34.8,
+     "wk15": "@ LAC",
+     "when": "Thu 8:15 PM",
+     "inj": null
+    },
+    {
+     "name": "Zay Flowers",
+     "pos": "WR-TE",
+     "nfl": "BAL",
+     "ppg": 25.1,
+     "wk15": "@ PIT",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    },
+    {
+     "name": "Isaiah Likely",
+     "pos": "TE",
+     "nfl": "NYG",
+     "ppg": 21.0,
+     "wk15": "vs CLE",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    }
+   ],
+   "injured": [
+    {
+     "name": "Caleb Douglas",
+     "pos": "RB-WR-TE",
+     "nfl": "MIA",
+     "inj": "Questionable"
+    }
+   ],
+   "odds": {
+    "r1": 45.9,
+    "final": 17.6,
+    "champ": 6.8,
+    "second": 10.8,
+    "third": 11.9,
+    "ev": 130,
+    "rs": 0,
+    "ev_total": 130
+   }
+  },
+  "Coolers": {
+   "name": "Coleman Coolers",
+   "logo": "assets/logos/Coolers.gif",
+   "seed": 6,
+   "power_rank": 3,
+   "w": 7,
+   "l": 7,
+   "pf": 2618.0,
+   "pf_rank": 4,
+   "avg": 187.0,
+   "ap_w": 80.5,
+   "ap_l": 73.5,
+   "ap_rank": 5,
+   "l4_avg": 216.2,
+   "l4_rec": [
+    3,
+    1
+   ],
+   "l4_scores": [
+    208.0,
+    228.0,
+    232.0,
+    197.0
+   ],
+   "hi": 279.0,
+   "hi_wk": [
+    5
+   ],
+   "lo": 121.0,
+   "lo_wk": [
+    3
+   ],
+   "sd": 43.9,
+   "cons_rank": 6,
+   "blurb": "Back in the playoffs for the first time since 2017. Tied Camp Bad Decisions at 80.5 all-play wins and took the last spot on points (2,618 to 2,491). Highest last-four average in the field (216.2), and the wildest swings (high 279, low 121).",
+   "history": "No titles yet",
+   "first_season": 2015,
+   "last_berth": 2017,
+   "players": [
+    {
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "nfl": "CAR",
+     "ppg": 32.8,
+     "wk15": "vs CIN",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    },
+    {
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "nfl": "TB",
+     "ppg": 26.2,
+     "wk15": "vs NO",
+     "when": "Sun 1:00 PM",
+     "inj": null
+    },
+    {
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "nfl": "MIN",
+     "ppg": 24.3,
+     "wk15": "vs DET",
+     "when": "Sun 8:20 PM",
+     "inj": null
+    }
+   ],
+   "injured": [],
+   "odds": {
+    "r1": 51.5,
+    "final": 23.2,
+    "champ": 10.2,
+    "second": 13.0,
+    "third": 13.2,
+    "ev": 170,
+    "rs": 0,
+    "ev_total": 170
+   }
+  }
+ },
+ "pay": {
+  "entry": 150,
+  "pot": 1650,
+  "champ": 825,
+  "second": 495,
+  "third": 165,
+  "rs": 165,
+  "captured": "2026-12-11T23:02:40",
+  "teams": 12
+ },
+ "rs_winner": "Whole",
+ "kickoff": {
+  "utc": "2026-12-18T01:15Z",
+  "et": "Thu Dec 17, 8:15 PM ET",
+  "game": "SF @ LAC",
+  "iso_et": "2026-12-17T20:15:00-05:00"
+ },
+ "format": [
+  "Week 15: seeds 3-6 play an all-play. The top two scores advance. Seeds 1 and 2 have a bye.",
+  "Week 16: the final four play an all-play. The top two scores reach the final.",
+  "Week 17: head-to-head championship. The Week 16 non-finalists meet for 3rd place (league practice 2021-2025; not written in the rules)."
+ ],
+ "model": "Each playoff week, every team's score is drawn from its own 14 regular-season scores with a little random smoothing; 200,000 runs of the Week 15-17 format.",
+ "favorite": "Whole",
+ "w15": [
+  "EBris",
+  "Coolers",
+  "Calmer",
+  "Kayvon"
+ ],
+ "story": [
+  {
+   "h": "The drought is over",
+   "p": "Coleman Coolers are in for the first time since 2017, ending 8 straight seasons on the outside. The franchise has never played in a final."
+  },
+  {
+   "h": "Civil war, settled by points",
+   "p": "Coleman Coolers and Camp Bad Decisions finished tied at 80.5 all-play wins for the 6 seed. Coleman Coolers won it on total points, 2,618 to 2,491. Camp Bad Decisions miss for the 4th straight season."
+  },
+  {
+   "h": "No defending champ",
+   "p": "Last year's champion, Franco's Italian Army, finished 4-10 and missed. Last year's runner-up, Easy Drake Oven, is the 2 seed with a bye."
+  },
+  {
+   "h": "Whole lotta Love, still chasing one",
+   "p": "Regular-season champs with the $165 prize locked, but no title in 15 seasons, with 3rd place in 2021, 2022, 2024 and 2025."
+  },
+  {
+   "h": "A first for Kayvon the Barbarian",
+   "p": "In their second season, the 6-8 Kayvon the Barbarian ride the all-play rule into the field as the 5 seed."
+  },
+  {
+   "h": "$1,485 still on the table",
+   "p": "$825 to the champ, $495 to the runner-up and $165 for 3rd. Only the $165 regular-season prize is settled."
+  }
+ ],
+ "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15."
+}

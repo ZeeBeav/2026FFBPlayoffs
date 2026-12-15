@@ -60,10 +60,12 @@
   function icon(n, cls) { return '<svg class="zi' + (cls ? ' ' + cls : '') + '" aria-hidden="true" focusable="false"><use href="#i-' + n + '"/></svg>'; }
 
   var PAGES = [
-    { href: '', icon: 'odds', t: 'Live Playoff Odds', s: 'The board' },
+    { href: '', icon: 'trophy', t: '2026 Playoffs', s: 'Power rankings, odds, poll & trivia' },
     { href: 'what-if/', icon: 'sliders', t: 'Scoring What-Ifs', s: 'Tweak the rules, rescore the NFL' },
     { href: 'almanac/', icon: 'book', t: '20-Year League Almanac', s: '2007\u20132026 records and timeline' },
-    { href: 'scouting/', icon: 'target', t: 'Draft & FAB Scouting', s: 'How each owner drafts and bids' }
+    { href: 'scouting/', icon: 'target', t: 'Draft & FAB Scouting', s: 'How each owner drafts and bids' },
+    { sec: 'Archive' },
+    { href: 'archive/odds.html', icon: 'odds', t: 'Playoff Odds Race', s: 'Final board + last-spot poll (Week 14)' }
   ];
   function norm(p) { return p.replace(/index\.html$/, '').replace(/\/+$/, '') + '/'; }
   function buildMenu() {
@@ -71,6 +73,7 @@
     if (host.querySelector('.zm-row')) return;
     var here = norm(location.pathname), h = '';
     PAGES.forEach(function (p) {
+      if (p.sec) { h += '<div class="zm-sec" role="presentation">' + p.sec + '</div>'; return; }
       var url = new URL(BASE + p.href, location.href), cur = norm(url.pathname) === here;
       h += '<a class="zm-item" role="menuitem" href="' + BASE + p.href + '"' + (cur ? ' aria-current="page"' : '') + '>' + icon(p.icon) + '<span>' + p.t + '<small>' + p.s + '</small></span></a>';
     });
