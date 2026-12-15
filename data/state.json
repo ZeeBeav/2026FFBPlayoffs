@@ -1,7 +1,7 @@
 {
  "week": 14,
- "updated": "Mon Dec 14, 9:00 PM ET",
- "updated_iso": "2026-12-14T21:00:03-05:00",
+ "updated": "Mon Dec 14, 9:10 PM ET",
+ "updated_iso": "2026-12-14T21:10:05-05:00",
  "snapshot": "2026-12-14 8:17 PM ET (read from CBS by TheRig)",
  "games": {
   "total": 15,
@@ -680,8 +680,8 @@
    "cbs_proj": 180.03,
    "k": 0.949,
    "live": 182.0,
-   "proj_final": 193.0,
-   "r": 0.061156473921013164,
+   "proj_final": 192.2,
+   "r": 0.05693495528523024,
    "started": 9,
    "players": [
     {
@@ -849,12 +849,12 @@
       "fg_dist": 0
      },
      "proj_raw": 15.47,
-     "frac": 0.25,
+     "frac": 0.3016666666666667,
      "bye": false,
-     "game": "PIT @ JAX 15:00 - 2nd",
+     "game": "PIT @ JAX 11:54 - 2nd",
      "note": "",
      "proj": 14.68,
-     "remaining": 11.01
+     "remaining": 10.25
     },
     {
      "slot": "DST",
@@ -1304,8 +1304,8 @@
    "cbs_proj": 165.7,
    "k": 1.055,
    "live": 126.0,
-   "proj_final": 137.1,
-   "r": 0.06674310542514031,
+   "proj_final": 136.3,
+   "r": 0.062156779916721985,
    "started": 9,
    "players": [
     {
@@ -1371,12 +1371,12 @@
       "rec_yd_tier": 1
      },
      "proj_raw": 13.98,
-     "frac": 0.25,
+     "frac": 0.3016666666666667,
      "bye": false,
-     "game": "PIT @ JAX 15:00 - 2nd",
+     "game": "PIT @ JAX 11:54 - 2nd",
      "note": "",
      "proj": 14.75,
-     "remaining": 11.06
+     "remaining": 10.3
     },
     {
      "slot": "WR-TE",
@@ -1943,8 +1943,8 @@
    "cbs_proj": 157.39,
    "k": 0.973,
    "live": 160.0,
-   "proj_final": 170.5,
-   "r": 0.06658195679796697,
+   "proj_final": 169.8,
+   "r": 0.06200762388818297,
    "started": 9,
    "players": [
     {
@@ -2093,12 +2093,12 @@
       "rec": 2.0
      },
      "proj_raw": 14.36,
-     "frac": 0.25,
+     "frac": 0.3016666666666667,
      "bye": false,
-     "game": "PIT @ JAX 15:00 - 2nd",
+     "game": "PIT @ JAX 11:54 - 2nd",
      "note": "",
      "proj": 13.98,
-     "remaining": 10.48
+     "remaining": 9.76
     },
     {
      "slot": "K",
@@ -2356,9 +2356,9 @@
    "name": "Calmer Than You Are",
    "cbs_proj": 161.11,
    "k": 1.011,
-   "live": 157.0,
-   "proj_final": 164.1,
-   "r": 0.044317547017565635,
+   "live": 163.0,
+   "proj_final": 169.7,
+   "r": 0.04127614673204642,
    "started": 9,
    "players": [
     {
@@ -2500,15 +2500,18 @@
      "team": "PIT",
      "pid": "5846",
      "matched": "DK Metcalf",
-     "live": 0,
-     "parts": {},
+     "live": 6.0,
+     "parts": {
+      "rec": 2.0,
+      "rec_yd_tier": 4
+     },
      "proj_raw": 9.42,
-     "frac": 0.25,
+     "frac": 0.3016666666666667,
      "bye": false,
-     "game": "PIT @ JAX 15:00 - 2nd",
+     "game": "PIT @ JAX 11:54 - 2nd",
      "note": "",
      "proj": 9.52,
-     "remaining": 7.14
+     "remaining": 6.65
     },
     {
      "slot": "K",
@@ -2567,11 +2570,11 @@
    "Easy": 1.0,
    "EBris": 1.0,
    "Calmer": 1.0,
-   "Coolers": 0.64925,
+   "Coolers": 0.683,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
-   "Camp": 0.35075,
+   "Camp": 0.317,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -2595,11 +2598,11 @@
    "Easy": 0.0,
    "EBris": 0.0,
    "Calmer": 0.0,
-   "Coolers": 0.64925,
+   "Coolers": 0.683,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
-   "Camp": 0.35075,
+   "Camp": 0.317,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -2617,8 +2620,8 @@
    "Easy": [
     0.0,
     0.0,
-    0.9966,
-    0.0034,
+    0.99805,
+    0.00195,
     0.0,
     0.0,
     0.0
@@ -2626,8 +2629,8 @@
    "EBris": [
     0.0,
     0.0,
-    0.0034,
-    0.9966,
+    0.00195,
+    0.99805,
     0.0,
     0.0,
     0.0
@@ -2647,8 +2650,8 @@
     0.0,
     0.0,
     0.0,
-    0.01345,
-    0.6358
+    0.00925,
+    0.67375
    ],
    "Achane": [
     0.0,
@@ -2674,8 +2677,8 @@
     0.0,
     0.0,
     0.0,
-    0.98655,
-    0.01345
+    0.99075,
+    0.00925
    ],
    "Camp": [
     0.0,
@@ -2684,7 +2687,7 @@
     0.0,
     0.0,
     0.0,
-    0.35075
+    0.317
    ],
    "Twitchy": [
     0.0,
@@ -2715,21 +2718,21 @@
    ]
   },
   "win": {
-   "Whole": 0.9826,
+   "Whole": 0.9882,
    "Easy": 1.0,
-   "EBris": 0.0174,
-   "Calmer": 0.9668,
+   "EBris": 0.0118,
+   "Calmer": 0.9962,
    "Coolers": 0.0,
    "Achane": 1.0,
-   "Bijan": 0.60175,
-   "Kayvon": 0.0332,
+   "Bijan": 0.56145,
+   "Kayvon": 0.0038,
    "Camp": 1.0,
    "Twitchy": 0.0,
    "Franco": 0.0,
-   "Cajun": 0.39825
+   "Cajun": 0.43855
   },
   "coolers_in_if_win": 0.0,
-  "coolers_in_if_lose": 0.64925,
+  "coolers_in_if_lose": 0.683,
   "cond_matchup": {
    "Easy vs Coolers": {
     "Whole": {
@@ -2775,7 +2778,7 @@
     "Coolers": {
      "if_Easy": [
       20000,
-      0.64925
+      0.683
      ],
      "if_Coolers": [
       0,
@@ -2815,7 +2818,7 @@
     "Camp": {
      "if_Easy": [
       20000,
-      0.35075
+      0.317
      ],
      "if_Coolers": [
       0,
@@ -2856,121 +2859,121 @@
    "Whole vs EBris": {
     "Whole": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Easy": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "EBris": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Calmer": {
      "if_Whole": [
-      19652,
+      19764,
       1.0
      ],
      "if_EBris": [
-      348,
+      236,
       1.0
      ]
     },
     "Coolers": {
      "if_Whole": [
-      19652,
-      0.657337675554651
+      19764,
+      0.6891823517506578
      ],
      "if_EBris": [
-      348,
-      0.1925287356321839
+      236,
+      0.1652542372881356
      ]
     },
     "Achane": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Bijan": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Kayvon": {
      "if_Whole": [
-      19652,
+      19764,
       1.0
      ],
      "if_EBris": [
-      348,
+      236,
       1.0
      ]
     },
     "Camp": {
      "if_Whole": [
-      19652,
-      0.34266232444534905
+      19764,
+      0.3108176482493422
      ],
      "if_EBris": [
-      348,
-      0.8074712643678161
+      236,
+      0.8347457627118644
      ]
     },
     "Twitchy": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Franco": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Cajun": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     }
@@ -3019,7 +3022,7 @@
     "Coolers": {
      "if_Achane": [
       20000,
-      0.64925
+      0.683
      ],
      "if_Franco": [
       0,
@@ -3059,7 +3062,7 @@
     "Camp": {
      "if_Achane": [
       20000,
-      0.35075
+      0.317
      ],
      "if_Franco": [
       0,
@@ -3145,7 +3148,7 @@
      ],
      "if_Camp": [
       20000,
-      0.64925
+      0.683
      ]
     },
     "Achane": {
@@ -3185,7 +3188,7 @@
      ],
      "if_Camp": [
       20000,
-      0.35075
+      0.317
      ]
     },
     "Twitchy": {
@@ -3222,121 +3225,121 @@
    "Cajun vs Bijan": {
     "Whole": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Easy": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "EBris": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Calmer": {
      "if_Cajun": [
-      7965,
+      8771,
       1.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       1.0
      ]
     },
     "Coolers": {
      "if_Cajun": [
-      7965,
-      0.6480853735091023
+      8771,
+      0.6815642458100558
      ],
      "if_Bijan": [
-      12035,
-      0.650020772746157
+      11229,
+      0.684121471190667
      ]
     },
     "Achane": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Bijan": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Kayvon": {
      "if_Cajun": [
-      7965,
+      8771,
       1.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       1.0
      ]
     },
     "Camp": {
      "if_Cajun": [
-      7965,
-      0.35191462649089766
+      8771,
+      0.31843575418994413
      ],
      "if_Bijan": [
-      12035,
-      0.34997922725384295
+      11229,
+      0.315878528809333
      ]
     },
     "Twitchy": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Franco": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Cajun": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     }
@@ -3344,121 +3347,121 @@
    "Kayvon vs Calmer": {
     "Whole": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Easy": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "EBris": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Calmer": {
      "if_Kayvon": [
-      664,
+      76,
       1.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       1.0
      ]
     },
     "Coolers": {
      "if_Kayvon": [
-      664,
-      0.6490963855421686
+      76,
+      0.6973684210526315
      ],
      "if_Calmer": [
-      19336,
-      0.6492552751344642
+      19924,
+      0.6829451917285686
      ]
     },
     "Achane": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Bijan": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Kayvon": {
      "if_Kayvon": [
-      664,
+      76,
       1.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       1.0
      ]
     },
     "Camp": {
      "if_Kayvon": [
-      664,
-      0.3509036144578313
+      76,
+      0.3026315789473684
      ],
      "if_Calmer": [
-      19336,
-      0.35074472486553576
+      19924,
+      0.31705480827143145
      ]
     },
     "Twitchy": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Franco": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Cajun": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     }
@@ -3473,7 +3476,7 @@
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
-   "Camp": 0.35075,
+   "Camp": 0.317,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -3483,7 +3486,7 @@
    "Easy": 0.0,
    "EBris": 1.0,
    "Calmer": 1.0,
-   "Coolers": 0.64925,
+   "Coolers": 0.683,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
@@ -3501,11 +3504,11 @@
    "Easy": 1.0,
    "EBris": 1.0,
    "Calmer": 1.0,
-   "Coolers": 0.64925,
+   "Coolers": 0.683,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
-   "Camp": 0.35075,
+   "Camp": 0.317,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -3529,11 +3532,11 @@
    "Easy": 0.0,
    "EBris": 0.0,
    "Calmer": 0.0,
-   "Coolers": 0.64925,
+   "Coolers": 0.683,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
-   "Camp": 0.35075,
+   "Camp": 0.317,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -3551,8 +3554,8 @@
    "Easy": [
     0.0,
     0.0,
-    0.9826,
-    0.0174,
+    0.9882,
+    0.0118,
     0.0,
     0.0,
     0.0
@@ -3560,8 +3563,8 @@
    "EBris": [
     0.0,
     0.0,
-    0.0174,
-    0.9826,
+    0.0118,
+    0.9882,
     0.0,
     0.0,
     0.0
@@ -3581,8 +3584,8 @@
     0.0,
     0.0,
     0.0,
-    0.01345,
-    0.6358
+    0.00925,
+    0.67375
    ],
    "Achane": [
     0.0,
@@ -3608,8 +3611,8 @@
     0.0,
     0.0,
     0.0,
-    0.98655,
-    0.01345
+    0.99075,
+    0.00925
    ],
    "Camp": [
     0.0,
@@ -3618,7 +3621,7 @@
     0.0,
     0.0,
     0.0,
-    0.35075
+    0.317
    ],
    "Twitchy": [
     0.0,
@@ -3649,21 +3652,21 @@
    ]
   },
   "win": {
-   "Whole": 0.9826,
+   "Whole": 0.9882,
    "Easy": 1.0,
-   "EBris": 0.0174,
-   "Calmer": 0.9668,
+   "EBris": 0.0118,
+   "Calmer": 0.9962,
    "Coolers": 0.0,
    "Achane": 1.0,
-   "Bijan": 0.60175,
-   "Kayvon": 0.0332,
+   "Bijan": 0.56145,
+   "Kayvon": 0.0038,
    "Camp": 1.0,
    "Twitchy": 0.0,
    "Franco": 0.0,
-   "Cajun": 0.39825
+   "Cajun": 0.43855
   },
   "coolers_in_if_win": 0.0,
-  "coolers_in_if_lose": 0.64925,
+  "coolers_in_if_lose": 0.683,
   "cond_matchup": {
    "Easy vs Coolers": {
     "Whole": {
@@ -3709,7 +3712,7 @@
     "Coolers": {
      "if_Easy": [
       20000,
-      0.64925
+      0.683
      ],
      "if_Coolers": [
       0,
@@ -3749,7 +3752,7 @@
     "Camp": {
      "if_Easy": [
       20000,
-      0.35075
+      0.317
      ],
      "if_Coolers": [
       0,
@@ -3790,121 +3793,121 @@
    "Whole vs EBris": {
     "Whole": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Easy": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "EBris": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Calmer": {
      "if_Whole": [
-      19652,
+      19764,
       1.0
      ],
      "if_EBris": [
-      348,
+      236,
       1.0
      ]
     },
     "Coolers": {
      "if_Whole": [
-      19652,
-      0.657337675554651
+      19764,
+      0.6891823517506578
      ],
      "if_EBris": [
-      348,
-      0.1925287356321839
+      236,
+      0.1652542372881356
      ]
     },
     "Achane": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Bijan": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Kayvon": {
      "if_Whole": [
-      19652,
+      19764,
       1.0
      ],
      "if_EBris": [
-      348,
+      236,
       1.0
      ]
     },
     "Camp": {
      "if_Whole": [
-      19652,
-      0.34266232444534905
+      19764,
+      0.3108176482493422
      ],
      "if_EBris": [
-      348,
-      0.8074712643678161
+      236,
+      0.8347457627118644
      ]
     },
     "Twitchy": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Franco": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     },
     "Cajun": {
      "if_Whole": [
-      19652,
+      19764,
       0.0
      ],
      "if_EBris": [
-      348,
+      236,
       0.0
      ]
     }
@@ -3953,7 +3956,7 @@
     "Coolers": {
      "if_Achane": [
       20000,
-      0.64925
+      0.683
      ],
      "if_Franco": [
       0,
@@ -3993,7 +3996,7 @@
     "Camp": {
      "if_Achane": [
       20000,
-      0.35075
+      0.317
      ],
      "if_Franco": [
       0,
@@ -4079,7 +4082,7 @@
      ],
      "if_Camp": [
       20000,
-      0.64925
+      0.683
      ]
     },
     "Achane": {
@@ -4119,7 +4122,7 @@
      ],
      "if_Camp": [
       20000,
-      0.35075
+      0.317
      ]
     },
     "Twitchy": {
@@ -4156,121 +4159,121 @@
    "Cajun vs Bijan": {
     "Whole": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Easy": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "EBris": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Calmer": {
      "if_Cajun": [
-      7965,
+      8771,
       1.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       1.0
      ]
     },
     "Coolers": {
      "if_Cajun": [
-      7965,
-      0.6480853735091023
+      8771,
+      0.6815642458100558
      ],
      "if_Bijan": [
-      12035,
-      0.650020772746157
+      11229,
+      0.684121471190667
      ]
     },
     "Achane": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Bijan": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Kayvon": {
      "if_Cajun": [
-      7965,
+      8771,
       1.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       1.0
      ]
     },
     "Camp": {
      "if_Cajun": [
-      7965,
-      0.35191462649089766
+      8771,
+      0.31843575418994413
      ],
      "if_Bijan": [
-      12035,
-      0.34997922725384295
+      11229,
+      0.315878528809333
      ]
     },
     "Twitchy": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Franco": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     },
     "Cajun": {
      "if_Cajun": [
-      7965,
+      8771,
       0.0
      ],
      "if_Bijan": [
-      12035,
+      11229,
       0.0
      ]
     }
@@ -4278,121 +4281,121 @@
    "Kayvon vs Calmer": {
     "Whole": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Easy": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "EBris": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Calmer": {
      "if_Kayvon": [
-      664,
+      76,
       1.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       1.0
      ]
     },
     "Coolers": {
      "if_Kayvon": [
-      664,
-      0.6490963855421686
+      76,
+      0.6973684210526315
      ],
      "if_Calmer": [
-      19336,
-      0.6492552751344642
+      19924,
+      0.6829451917285686
      ]
     },
     "Achane": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Bijan": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Kayvon": {
      "if_Kayvon": [
-      664,
+      76,
       1.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       1.0
      ]
     },
     "Camp": {
      "if_Kayvon": [
-      664,
-      0.3509036144578313
+      76,
+      0.3026315789473684
      ],
      "if_Calmer": [
-      19336,
-      0.35074472486553576
+      19924,
+      0.31705480827143145
      ]
     },
     "Twitchy": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Franco": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     },
     "Cajun": {
      "if_Kayvon": [
-      664,
+      76,
       0.0
      ],
      "if_Calmer": [
-      19336,
+      19924,
       0.0
      ]
     }
@@ -4407,7 +4410,7 @@
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
-   "Camp": 0.35075,
+   "Camp": 0.317,
    "Twitchy": 0.0,
    "Franco": 0.0,
    "Cajun": 0.0
@@ -4417,7 +4420,7 @@
    "Easy": 0.0,
    "EBris": 1.0,
    "Calmer": 1.0,
-   "Coolers": 0.64925,
+   "Coolers": 0.683,
    "Achane": 0.0,
    "Bijan": 0.0,
    "Kayvon": 1.0,
@@ -4481,18 +4484,18 @@
   "Coolers": 197.0,
   "Easy": 203.0,
   "Whole": 215.0,
-  "EBris": 193.2,
+  "EBris": 192.4,
   "Achane": 144.0,
   "Franco": 132.0,
-  "Twitchy": 136.8,
+  "Twitchy": 136.1,
   "Camp": 221.0,
   "Cajun": 169.0,
-  "Bijan": 170.7,
+  "Bijan": 170.0,
   "Kayvon": 150.0,
-  "Calmer": 164.5
+  "Calmer": 170.0
  },
  "unmatched": [],
- "runtime_s": 2.5,
+ "runtime_s": 3.3,
  "race": {
   "rows": [
    {
@@ -4504,11 +4507,11 @@
     "rec": "8-5",
     "rec_proj": "9-4",
     "ap_season": 73.5,
-    "ap_live": 4,
-    "ap_proj": 4,
-    "ap_total": 77.5,
-    "live": 157.0,
-    "proj_final": 164.1,
+    "ap_live": 5,
+    "ap_proj": 5,
+    "ap_total": 78.5,
+    "live": 163.0,
+    "proj_final": 169.7,
     "left": 1,
     "started": true,
     "p4": 1.0,
@@ -4558,11 +4561,11 @@
     "left": 0,
     "started": true,
     "p4": 0.0,
-    "p56": 0.64925,
-    "pin": 0.64925,
+    "p56": 0.6829999999999999,
+    "pin": 0.683,
     "p4_B": 0.0,
-    "p56_B": 0.64925,
-    "pin_B": 0.64925
+    "p56_B": 0.6829999999999999,
+    "pin_B": 0.683
    },
    {
     "team": "Camp",
@@ -4581,11 +4584,11 @@
     "left": 0,
     "started": true,
     "p4": 0.0,
-    "p56": 0.35075,
-    "pin": 0.35075,
+    "p56": 0.317,
+    "pin": 0.317,
     "p4_B": 0.0,
-    "p56_B": 0.35075,
-    "pin_B": 0.35075
+    "p56_B": 0.317,
+    "pin_B": 0.317
    }
   ],
   "locked": [
@@ -4681,41 +4684,41 @@
     "team": "Coolers",
     "better": "Easy",
     "worse": "Coolers",
-    "hi": 0.64925,
+    "hi": 0.683,
     "lo": 0.0,
-    "swing": 0.64925
+    "swing": 0.683
    },
    {
     "matchup": "Achane vs Franco",
     "team": "Coolers",
     "better": "Achane",
     "worse": "Franco",
-    "hi": 0.64925,
+    "hi": 0.683,
     "lo": 0.0,
-    "swing": 0.64925
+    "swing": 0.683
    },
    {
     "matchup": "Twitchy vs Camp",
     "team": "Coolers",
     "better": "Camp",
     "worse": "Twitchy",
-    "hi": 0.64925,
+    "hi": 0.683,
     "lo": 0.0,
-    "swing": 0.64925
+    "swing": 0.683
    },
    {
     "matchup": "Whole vs EBris",
     "team": "Coolers",
     "better": "Whole",
     "worse": "EBris",
-    "hi": 0.657337675554651,
-    "lo": 0.1925287356321839,
-    "swing": 0.4648089399224671
+    "hi": 0.6891823517506578,
+    "lo": 0.1652542372881356,
+    "swing": 0.5239281144625222
    }
   ]
  },
  "breaking": {
-  "updated": "Mon Dec 14, 9:00 PM ET",
+  "updated": "Mon Dec 14, 9:10 PM ET",
   "status": "open",
   "headline": "CIVIL WAR: Coleman Coolers vs Camp Bad Decisions for the last playoff spot, decided Monday night",
   "lines": [
@@ -4728,12 +4731,12 @@
    "LAST TIME IT CAME DOWN TO THESE TWO: the archive shows no season in which they fought head-to-head for the very last spot, and no playoff meeting. The closest precedent is 2016, when both took the two all-play berths: Camp Bad Decisions (then Jacking my Johnson) and Coleman Coolers (then the Flying Dutchmen). The Coleman Coolers franchise's last playoff trip came the next year, 2017, by the same all-play route.",
    "THE RACE: Coleman Coolers hold seed 6 tonight. Coleman Coolers and Camp Bad Decisions are tied at 80.5 all-play wins, and Coleman Coolers win the points tiebreaker, 2,618.0 to 2,491.0.",
    "CAMP BAD DECISIONS ARE DONE: they finished at 221.0 points with no players left to play. Their fate is in other teams' hands.",
-   "THE ONLY PATH TO AN UPSET: EBrisingUP must reach 197.0 (they have 182.0), which needs 15.0+ from Cam Little (board projects 11.0). Then Coleman Coolers drop an all-play win (the tie goes to Camp Bad Decisions) and Camp Bad Decisions jump in.",
-   "LONG SHOTS: To Infinity and Bijan need 37.0+ from Meyers; Calmer Than You Are need 40.0+ from DK Metcalf; Twitchy need 71.0+ from Jaylen Warren.",
-   "Board odds: Coleman Coolers 65% to get in, Camp Bad Decisions 35%.",
+   "THE ONLY PATH TO AN UPSET: EBrisingUP must reach 197.0 (they have 182.0), which needs 15.0+ from Cam Little (board projects 10.2). Then Coleman Coolers drop an all-play win (the tie goes to Camp Bad Decisions) and Camp Bad Decisions jump in.",
+   "LONG SHOTS: Calmer Than You Are need 34.0+ from DK Metcalf; To Infinity and Bijan need 37.0+ from Meyers; Twitchy need 71.0+ from Jaylen Warren.",
+   "Board odds: Coleman Coolers 68% to get in, Camp Bad Decisions 32%.",
    "IF NOBODY GETS THERE: Coleman Coolers clinch seed 6 when Monday night ends."
   ],
-  "ticker": "CIVIL WAR: Coleman Coolers vs Camp Bad Decisions for seed 6 \u00b7 Coolers 64.9% / Camp 35.1% \u00b7 Cam Little has 3.0, needs 15.0 more for Camp"
+  "ticker": "CIVIL WAR: Coleman Coolers vs Camp Bad Decisions for seed 6 \u00b7 Coolers 68.3% / Camp 31.7% \u00b7 Cam Little has 3.0, needs 15.0 more for Camp"
  },
  "poll": {
   "closed": true,
