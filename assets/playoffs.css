@@ -110,3 +110,28 @@
  .po-st{grid-template-columns:repeat(2,minmax(0,1fr))}
  .cp-opts{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+
+/* Week 15 top-2 advancement odds strip */
+.po-top2{margin-top:16px;padding:14px;border-radius:16px;background:linear-gradient(135deg,#102646 0%,#0f1d33 75%);border:2px solid var(--blue)}
+.po-top2-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin-bottom:12px}
+.po-top2-h{display:flex;align-items:center;gap:8px;color:var(--blue);font-weight:900;text-transform:uppercase;letter-spacing:.04em;font-size:14px}
+.po-top2-h .zi{width:20px;height:20px;flex:none}
+.po-top2-sub{font-size:12.5px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.03em}
+.po-top2-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.po-top2-c{background:rgba(8,17,31,.78);border:1px solid var(--line);border-radius:12px;padding:10px;min-width:0;display:flex;flex-direction:column}
+.po-top2-tm{display:flex;align-items:center;gap:8px;min-width:0}
+.po-top2-tm .po-logo{width:30px;height:30px;border-width:1.5px}
+.po-top2-tm>div{min-width:0}
+.po-top2-nm{font-size:13.5px;font-weight:800;line-height:1.18;color:var(--text);overflow-wrap:anywhere}
+.po-top2-sd{font-size:11.5px;font-weight:700;color:var(--mute);margin-top:2px}
+.po-top2-pct{font-size:26px;font-weight:900;line-height:1.05;color:var(--gold);font-variant-numeric:tabular-nums;margin-top:auto;padding-top:10px}
+.po-top2-trk{height:6px;border-radius:999px;background:#1a2f4d;overflow:hidden;margin-top:8px}
+.po-top2-trk i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--blue),var(--gold))}
+.po-top2-foot{margin-top:10px;font-size:12px;color:var(--mute);font-weight:600}
+@media (min-width:700px){
+ .po-top2-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+ .po-top2-c{padding:12px}
+ .po-top2-tm .po-logo{width:34px;height:34px}
+ .po-top2-nm{font-size:14.5px}
+ .po-top2-pct{font-size:30px}
+}
