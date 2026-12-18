@@ -20,6 +20,7 @@
     var T = D.teams, S = D.seeds, P = D.pay, h = '';
     var rs = T[D.rs_winner];
     /* week 15 top-2 odds strip */
+    var LP = (D.w15_pts && D.w15_pts.points) || {};
     var w15 = (D.w15 || S.slice(2)).slice().sort(function (a, b) { return T[b].odds.r1 - T[a].odds.r1; });
     h += '<section class="po-top2" id="w15-odds" aria-labelledby="po-top2-h">' +
       '<div class="po-top2-head">' +
@@ -29,14 +30,16 @@
       '<div class="po-top2-grid">' +
       w15.map(function (k) {
         var t = T[k], p = t.odds.r1;
+        var pts = (LP && LP[k] != null && isFinite(Number(LP[k]))) ? Number(LP[k]) : 0;
         return '<div class="po-top2-c">' +
           '<div class="po-top2-tm">' + logo(t, 'po-logo') + '<div><div class="po-top2-nm">' + esc(t.name) + '</div><div class="po-top2-sd">Seed ' + t.seed + '</div></div></div>' +
           '<div class="po-top2-pct">' + pc(p) + '</div>' +
           '<div class="po-top2-trk"><i style="width:' + Math.min(100, Math.max(0, p)).toFixed(1) + '%"></i></div>' +
+          '<div class="po-top2-pts"><b>' + pts.toFixed(1) + '</b><span>pts so far</span></div>' +
         '</div>';
       }).join('') +
       '</div>' +
-      '<div class="po-top2-foot">Chance of finishing top 2 of 4 in Week 15 (odds sum to 200% &middot; 200,000-run sim).</div>' +
+      '<div class="po-top2-foot">Odds = chance of finishing top 2 of 4 in Week 15 (sum 200% &middot; 200,000-run sim). &ldquo;Pts so far&rdquo; = Week 15 fantasy points scored by each team&rsquo;s starters' + ((D.w15_pts && D.w15_pts.updated) ? ', as of ' + esc(D.w15_pts.updated) : '') + '.</div>' +
     '</section>';
     /* money */
     h += '<section class="po-money" aria-labelledby="po-money-h"><div class="po-money-h" id="po-money-h">' + icon('coin') + ' Big money at stake</div>' +
