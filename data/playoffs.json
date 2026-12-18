@@ -572,5 +572,15 @@
    "p": "$825 to the champ, $495 to the runner-up and $165 for 3rd. Only the $165 regular-season prize is settled."
   }
  ],
- "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15."
+ "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
+ "w15_pts": {
+  "week": 15,
+  "updated": "Fri Dec 18, 8:34 AM ET",
+  "points": {
+   "EBris": 0.0,
+   "Coolers": 0.0,
+   "Calmer": 18.0,
+   "Kayvon": 66.0
+  }
+ }
 }
