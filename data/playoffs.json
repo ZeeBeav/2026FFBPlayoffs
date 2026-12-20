@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 64.5,
-    "champ": 39.3,
+    "final": 64.4,
+    "champ": 39.2,
     "second": 25.2,
-    "third": 21.7,
-    "ev": 485,
+    "third": 21.8,
+    "ev": 484,
     "rs": 165,
-    "ev_total": 650
+    "ev_total": 649
    }
   },
   "Easy": {
@@ -183,12 +183,12 @@
    "odds": {
     "r1": 100.0,
     "final": 47.6,
-    "champ": 22.3,
+    "champ": 22.2,
     "second": 25.3,
     "third": 26.4,
-    "ev": 353,
+    "ev": 352,
     "rs": 0,
-    "ev_total": 353
+    "ev_total": 352
    }
   },
   "EBris": {
@@ -261,14 +261,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 72.5,
-    "final": 32.0,
-    "champ": 14.3,
-    "second": 17.7,
-    "third": 19.2,
-    "ev": 237,
+    "r1": 79.9,
+    "final": 35.3,
+    "champ": 15.8,
+    "second": 19.5,
+    "third": 21.1,
+    "ev": 262,
     "rs": 0,
-    "ev_total": 237
+    "ev_total": 262
    }
   },
   "Calmer": {
@@ -340,14 +340,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 29.1,
-    "final": 12.0,
-    "champ": 5.0,
-    "second": 7.0,
-    "third": 7.6,
-    "ev": 88,
+    "r1": 20.8,
+    "final": 8.6,
+    "champ": 3.6,
+    "second": 5.0,
+    "third": 5.4,
+    "ev": 63,
     "rs": 0,
-    "ev_total": 88
+    "ev_total": 63
    }
   },
   "Kayvon": {
@@ -505,14 +505,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 98.4,
-    "final": 43.8,
-    "champ": 19.1,
-    "second": 24.8,
-    "third": 25.1,
-    "ev": 321,
+    "r1": 99.3,
+    "final": 44.2,
+    "champ": 19.2,
+    "second": 25.0,
+    "third": 25.3,
+    "ev": 324,
     "rs": 0,
-    "ev_total": 321
+    "ev_total": 324
    }
   }
  },
@@ -575,27 +575,27 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sun Dec 20, 5:53 PM ET",
+  "updated": "Sun Dec 20, 6:00 PM ET",
   "points": {
    "EBris": 202.0,
-   "Coolers": 175.0,
-   "Calmer": 152.0,
+   "Coolers": 178.0,
+   "Calmer": 150.0,
    "Kayvon": 139.0
   }
  },
  "odds_live": {
-  "updated": "Sun Dec 20, 5:53 PM ET",
+  "updated": "Sun Dec 20, 6:00 PM ET",
   "remaining_share": {
    "EBris": 0.045,
-   "Coolers": 0.355,
-   "Calmer": 0.28,
-   "Kayvon": 0.111
+   "Coolers": 0.354,
+   "Calmer": 0.273,
+   "Kayvon": 0.102
   },
   "model": "Site model (smoothed bootstrap of each team's 14 regular-season scores, 200,000 runs); Week 15 = live points + share of projected starter points still to play x draw."
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Sun Dec 20, 5:53 PM ET",
+  "as_of": "Sun Dec 20, 6:00 PM ET",
   "nfl": {
    "total": 16,
    "final": 11,
@@ -666,7 +666,7 @@
     {
      "game": "NYJ 17, ARI 0",
      "when": "Sun 4:05 PM ET",
-     "status": "12:45 - 3rd"
+     "status": "12:16 - 3rd"
     },
     {
      "game": "DEN 17, LV 20",
@@ -676,7 +676,7 @@
     {
      "game": "DAL 13, LAR 7",
      "when": "Sun 4:25 PM ET",
-     "status": "Halftime"
+     "status": "11:49 - 3rd"
     }
    ]
   },
@@ -794,7 +794,7 @@
     "_left_proj": 8.97
    },
    "Coolers": {
-    "pts": 175.0,
+    "pts": 178.0,
     "starters": 9,
     "played": 5,
     "live": 1,
@@ -811,9 +811,9 @@
       "matchup": "NYJ 17 @ ARI 0",
       "when": "Sun 4:05 PM",
       "state": "live",
-      "pts": 17.0,
-      "stat": "13/16, 176 pass yds \u00b7 2 pass TD \u00b7 1 INT \u00b7 2 rush, -1 yds \u00b7 2 fumble lost",
-      "clock": "12:45 - 3rd"
+      "pts": 20.0,
+      "stat": "15/18, 225 pass yds \u00b7 2 pass TD \u00b7 1 INT \u00b7 2 rush, -1 yds \u00b7 2 fumble lost",
+      "clock": "12:16 - 3rd"
      },
      {
       "slot": "RB",
@@ -895,11 +895,11 @@
       "proj": 18.2
      }
     ],
-    "_rem": 0.3549325441951824,
-    "_left_proj": 68.66525
+    "_rem": 0.3539057169440711,
+    "_left_proj": 68.4666
    },
    "Calmer": {
-    "pts": 152.0,
+    "pts": 150.0,
     "starters": 9,
     "played": 4,
     "live": 4,
@@ -925,9 +925,9 @@
       "matchup": "ARI 0 vs NYJ 17",
       "when": "Sun 4:05 PM",
       "state": "live",
-      "pts": 7.0,
-      "stat": "9 rush, 36 yds \u00b7 1 rec, 1 tgt, 6 yds",
-      "clock": "12:45 - 3rd"
+      "pts": 5.0,
+      "stat": "10 rush, 39 yds \u00b7 1 rec, 1 tgt, 6 yds",
+      "clock": "12:16 - 3rd"
      },
      {
       "slot": "RB",
@@ -938,7 +938,7 @@
       "state": "live",
       "pts": 7.0,
       "stat": "8 rush, 31 yds \u00b7 2 rec, 2 tgt, 13 yds",
-      "clock": "Halftime"
+      "clock": "11:49 - 3rd"
      },
      {
       "slot": "WR-TE",
@@ -990,7 +990,7 @@
       "state": "live",
       "pts": 32.0,
       "stat": "2 sacks \u00b7 1 INT \u00b7 0 PA \u00b7 163 yds allowed",
-      "clock": "12:45 - 3rd"
+      "clock": "12:16 - 3rd"
      }
     ],
     "left_rows": [
@@ -1004,8 +1004,8 @@
       "proj": 16.1
      }
     ],
-    "_rem": 0.2801180227714524,
-    "_left_proj": 50.43525
+    "_rem": 0.2728491776975532,
+    "_left_proj": 49.12649444444445
    },
    "Kayvon": {
     "pts": 139.0,
@@ -1064,7 +1064,7 @@
       "state": "live",
       "pts": 3.0,
       "stat": "1 rec, 3 tgt, 12 yds",
-      "clock": "Halftime"
+      "clock": "11:49 - 3rd"
      },
      {
       "slot": "WR-TE",
@@ -1095,7 +1095,7 @@
       "state": "live",
       "pts": 5.0,
       "stat": "FG 1/1 \u00b7 (22 yd) \u00b7 XP 2/2",
-      "clock": "12:45 - 3rd"
+      "clock": "12:16 - 3rd"
      },
      {
       "slot": "DST",
@@ -1109,14 +1109,14 @@
      }
     ],
     "left_rows": [],
-    "_rem": 0.11094309727197577,
-    "_left_proj": 20.130625000000002
+    "_rem": 0.10221147546002878,
+    "_left_proj": 18.54627222222222
    }
   }
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Sun Dec 20, 5:53 PM ET",
+  "as_of": "Sun Dec 20, 6:00 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
@@ -1236,7 +1236,7 @@
       "proj": 15.0
      }
     ],
-    "win_pct": 42.3,
+    "win_pct": 42.7,
     "remaining_share": 0.358,
     "proj_w15": 206.4,
     "proj_total": 548.8,
@@ -1296,7 +1296,7 @@
       "state": "live",
       "pts": 3.0,
       "stat": "1 rec, 1 tgt, 14 yds",
-      "clock": "12:45 - 3rd"
+      "clock": "12:16 - 3rd"
      },
      {
       "slot": "RB-WR-TE",
@@ -1348,10 +1348,10 @@
       "proj": 31.8
      }
     ],
-    "win_pct": 32.9,
+    "win_pct": 33.1,
     "remaining_share": 0.437,
-    "proj_w15": 185.9,
-    "proj_total": 541.8,
+    "proj_w15": 185.8,
+    "proj_total": 541.7,
     "rank": 2
    },
    {
@@ -1404,7 +1404,7 @@
       "state": "live",
       "pts": 12.0,
       "stat": "5 rec, 5 tgt, 42 yds",
-      "clock": "Halftime"
+      "clock": "11:49 - 3rd"
      },
      {
       "slot": "WR-TE",
@@ -1415,7 +1415,7 @@
       "state": "live",
       "pts": 5.0,
       "stat": "2 rec, 4 tgt, 29 yds",
-      "clock": "Halftime"
+      "clock": "11:49 - 3rd"
      },
      {
       "slot": "WR-TE",
@@ -1459,10 +1459,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 16.2,
-    "remaining_share": 0.096,
-    "proj_w15": 161.5,
-    "proj_total": 515.4,
+    "win_pct": 15.6,
+    "remaining_share": 0.086,
+    "proj_w15": 159.9,
+    "proj_total": 513.8,
     "rank": 3
    },
    {
@@ -1571,7 +1571,7 @@
       "proj": 16.0
      }
     ],
-    "win_pct": 6.3,
+    "win_pct": 6.4,
     "remaining_share": 0.161,
     "proj_w15": 178.7,
     "proj_total": 481.8,
@@ -1683,7 +1683,7 @@
       "proj": 6.5
      }
     ],
-    "win_pct": 1.7,
+    "win_pct": 1.8,
     "remaining_share": 0.072,
     "proj_w15": 123.3,
     "proj_total": 466.0,
@@ -1693,7 +1693,7 @@
     "key": "Twitchy",
     "name": "Twitchy",
     "logo": "assets/logos/Twitchy.png",
-    "pts": 94.0,
+    "pts": 88.0,
     "starters": 9,
     "played": 5,
     "live": 2,
@@ -1752,7 +1752,7 @@
       "state": "live",
       "pts": 8.0,
       "stat": "2 rec, 4 tgt, 65 yds",
-      "clock": "12:45 - 3rd"
+      "clock": "12:16 - 3rd"
      },
      {
       "slot": "RB-WR-TE",
@@ -1761,9 +1761,9 @@
       "matchup": "NYJ 17 @ ARI 0",
       "when": "Sun 4:05 PM",
       "state": "live",
-      "pts": 12.0,
-      "stat": "11 rush, 54 yds \u00b7 1 rec, 2 tgt, 9 yds",
-      "clock": "12:45 - 3rd"
+      "pts": 6.0,
+      "stat": "12 rush, 45 yds \u00b7 1 rec, 2 tgt, 9 yds",
+      "clock": "12:16 - 3rd"
      },
      {
       "slot": "K",
@@ -1796,10 +1796,10 @@
       "proj": 22.1
      }
     ],
-    "win_pct": 0.6,
-    "remaining_share": 0.321,
-    "proj_w15": 144.8,
-    "proj_total": 450.2,
+    "win_pct": 0.4,
+    "remaining_share": 0.319,
+    "proj_w15": 138.6,
+    "proj_total": 444.0,
     "rank": 6
    }
   ]
