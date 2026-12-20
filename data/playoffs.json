@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 66.0,
-    "champ": 41.0,
-    "second": 25.0,
+    "final": 65.8,
+    "champ": 40.7,
+    "second": 25.1,
     "third": 21.4,
-    "ev": 497,
+    "ev": 495,
     "rs": 165,
-    "ev_total": 662
+    "ev_total": 660
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 48.7,
-    "champ": 22.8,
-    "second": 25.9,
+    "final": 48.4,
+    "champ": 22.6,
+    "second": 25.8,
     "third": 26.5,
-    "ev": 360,
+    "ev": 358,
     "rs": 0,
-    "ev_total": 360
+    "ev_total": 358
    }
   },
   "EBris": {
@@ -261,14 +261,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 53.0,
-    "final": 23.7,
-    "champ": 10.7,
-    "second": 13.0,
-    "third": 14.1,
-    "ev": 176,
+    "r1": 54.2,
+    "final": 24.1,
+    "champ": 10.8,
+    "second": 13.3,
+    "third": 14.3,
+    "ev": 179,
     "rs": 0,
-    "ev_total": 176
+    "ev_total": 179
    }
   },
   "Calmer": {
@@ -340,14 +340,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 49.6,
-    "final": 20.8,
-    "champ": 8.6,
-    "second": 12.2,
-    "third": 12.9,
-    "ev": 152,
+    "r1": 53.5,
+    "final": 22.3,
+    "champ": 9.2,
+    "second": 13.1,
+    "third": 13.9,
+    "ev": 164,
     "rs": 0,
-    "ev_total": 152
+    "ev_total": 164
    }
   },
   "Kayvon": {
@@ -426,14 +426,14 @@
     }
    ],
    "odds": {
-    "r1": 45.9,
-    "final": 17.6,
-    "champ": 6.8,
-    "second": 10.8,
-    "third": 11.9,
-    "ev": 130,
+    "r1": 30.6,
+    "final": 11.8,
+    "champ": 4.6,
+    "second": 7.2,
+    "third": 8.0,
+    "ev": 87,
     "rs": 0,
-    "ev_total": 130
+    "ev_total": 87
    }
   },
   "Coolers": {
@@ -505,14 +505,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 51.5,
-    "final": 23.2,
-    "champ": 10.2,
-    "second": 13.0,
-    "third": 13.2,
-    "ev": 170,
+    "r1": 61.7,
+    "final": 27.6,
+    "champ": 12.1,
+    "second": 15.5,
+    "third": 15.8,
+    "ev": 203,
     "rs": 0,
-    "ev_total": 170
+    "ev_total": 203
    }
   }
  },
@@ -575,12 +575,22 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sat Dec 19, 9:10 PM ET",
+  "updated": "Sat Dec 19, 9:14 PM ET",
   "points": {
    "EBris": 23.0,
    "Coolers": 23.0,
    "Calmer": 18.0,
    "Kayvon": 66.0
   }
+ },
+ "odds_live": {
+  "updated": "Sat Dec 19, 9:14 PM ET",
+  "remaining_share": {
+   "EBris": 0.842,
+   "Coolers": 0.9,
+   "Calmer": 0.882,
+   "Kayvon": 0.546
+  },
+  "model": "Site model (smoothed bootstrap of each team's 14 regular-season scores, 200,000 runs); Week 15 = live points + share of projected starter points still to play x draw."
  }
 }
