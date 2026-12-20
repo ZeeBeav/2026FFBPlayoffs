@@ -182,7 +182,7 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 48.1,
+    "final": 48.2,
     "champ": 22.6,
     "second": 25.6,
     "third": 26.6,
@@ -261,14 +261,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 5.7,
-    "final": 2.5,
-    "champ": 1.1,
-    "second": 1.4,
-    "third": 1.5,
-    "ev": 19,
+    "r1": 7.5,
+    "final": 3.4,
+    "champ": 1.5,
+    "second": 1.9,
+    "third": 2.0,
+    "ev": 25,
     "rs": 0,
-    "ev_total": 19
+    "ev_total": 25
    }
   },
   "Calmer": {
@@ -340,14 +340,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 95.8,
-    "final": 39.8,
-    "champ": 16.6,
+    "r1": 95.7,
+    "final": 39.7,
+    "champ": 16.5,
     "second": 23.2,
     "third": 25.0,
-    "ev": 293,
+    "ev": 292,
     "rs": 0,
-    "ev_total": 293
+    "ev_total": 292
    }
   },
   "Kayvon": {
@@ -505,14 +505,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 98.5,
-    "final": 44.3,
-    "champ": 19.5,
-    "second": 24.8,
-    "third": 25.3,
-    "ev": 325,
+    "r1": 96.8,
+    "final": 43.6,
+    "champ": 19.2,
+    "second": 24.4,
+    "third": 24.9,
+    "ev": 320,
     "rs": 0,
-    "ev_total": 325
+    "ev_total": 320
    }
   }
  },
@@ -575,27 +575,27 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sun Dec 20, 4:29 PM ET",
+  "updated": "Sun Dec 20, 4:36 PM ET",
   "points": {
-   "EBris": 183.0,
+   "EBris": 185.0,
    "Coolers": 162.0,
-   "Calmer": 148.0,
-   "Kayvon": 131.0
+   "Calmer": 152.0,
+   "Kayvon": 132.0
   }
  },
  "odds_live": {
-  "updated": "Sun Dec 20, 4:29 PM ET",
+  "updated": "Sun Dec 20, 4:36 PM ET",
   "remaining_share": {
-   "EBris": 0.07,
-   "Coolers": 0.402,
-   "Calmer": 0.429,
-   "Kayvon": 0.213
+   "EBris": 0.081,
+   "Coolers": 0.399,
+   "Calmer": 0.427,
+   "Kayvon": 0.201
   },
   "model": "Site model (smoothed bootstrap of each team's 14 regular-season scores, 200,000 runs); Week 15 = live points + share of projected starter points still to play x draw."
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Sun Dec 20, 4:29 PM ET",
+  "as_of": "Sun Dec 20, 4:36 PM ET",
   "nfl": {
    "total": 16,
    "final": 10,
@@ -626,12 +626,7 @@
     {
      "game": "BAL 13, PIT 13",
      "when": "Sun 1:00 PM ET",
-     "status": "1:20 - OT"
-    },
-    {
-     "game": "NO 32, TB 20",
-     "when": "Sun 1:00 PM ET",
-     "status": "Final"
+     "status": "0:18 - OT"
     },
     {
      "game": "MIA 7, GB 28",
@@ -645,6 +640,11 @@
     },
     {
      "game": "CLE 13, NYG 21",
+     "when": "Sun 1:00 PM ET",
+     "status": "Final"
+    },
+    {
+     "game": "NO 32, TB 20",
      "when": "Sun 1:00 PM ET",
      "status": "Final"
     },
@@ -664,19 +664,19 @@
      "status": "Final"
     },
     {
-     "game": "NYJ 6, ARI 0",
+     "game": "NYJ 7, ARI 0",
      "when": "Sun 4:05 PM ET",
-     "status": "4:58 - 1st"
+     "status": "3:31 - 1st"
     },
     {
-     "game": "DEN 0, LV 0",
+     "game": "DEN 3, LV 0",
      "when": "Sun 4:25 PM ET",
-     "status": "1:29 - 1st"
+     "status": "9:05 - 1st"
     },
     {
      "game": "DAL 0, LAR 0",
      "when": "Sun 4:25 PM ET",
-     "status": "12:44 - 1st"
+     "status": "8:42 - 1st"
     }
    ]
   },
@@ -690,7 +690,7 @@
   "scoring": "Points use league scoring on public stats (ESPN + Sleeper). Proj = league-scored Sleeper projection.",
   "teams": {
    "EBris": {
-    "pts": 183.0,
+    "pts": 185.0,
     "starters": 9,
     "played": 8,
     "live": 1,
@@ -761,12 +761,12 @@
       "slot": "RB-WR-TE",
       "name": "Pat Bryant",
       "nfl": "DEN",
-      "matchup": "DEN 0 @ LV 0",
+      "matchup": "DEN 3 @ LV 0",
       "when": "Sun 4:25 PM",
       "state": "live",
-      "pts": 3.0,
-      "stat": "1 rec, 1 tgt, 19 yds",
-      "clock": "1:29 - 1st"
+      "pts": 5.0,
+      "stat": "2 rec, 2 tgt, 26 yds",
+      "clock": "9:05 - 1st"
      },
      {
       "slot": "K",
@@ -790,8 +790,8 @@
      }
     ],
     "left_rows": [],
-    "_rem": 0.06957607462288079,
-    "_left_proj": 13.898516666666668
+    "_rem": 0.08095172540381791,
+    "_left_proj": 16.170916666666667
    },
    "Coolers": {
     "pts": 162.0,
@@ -808,12 +808,12 @@
       "slot": "QB",
       "name": "Geno Smith",
       "nfl": "NYJ",
-      "matchup": "NYJ 6 @ ARI 0",
+      "matchup": "NYJ 7 @ ARI 0",
       "when": "Sun 4:05 PM",
       "state": "live",
       "pts": 4.0,
       "stat": "3/4, 22 pass yds \u00b7 1 pass TD \u00b7 1 INT",
-      "clock": "4:58 - 1st"
+      "clock": "3:31 - 1st"
      },
      {
       "slot": "RB",
@@ -895,11 +895,11 @@
       "proj": 18.2
      }
     ],
-    "_rem": 0.40213118991005886,
-    "_left_proj": 77.7963
+    "_rem": 0.39905070815672483,
+    "_left_proj": 77.20035
    },
    "Calmer": {
-    "pts": 148.0,
+    "pts": 152.0,
     "starters": 9,
     "played": 4,
     "live": 4,
@@ -922,12 +922,12 @@
       "slot": "RB",
       "name": "Tyler Allgeier",
       "nfl": "ARI",
-      "matchup": "ARI 0 vs NYJ 6",
+      "matchup": "ARI 0 vs NYJ 7",
       "when": "Sun 4:05 PM",
       "state": "live",
-      "pts": 1,
-      "stat": "4 rush, 23 yds",
-      "clock": "4:58 - 1st"
+      "pts": 5,
+      "stat": "5 rush, 25 yds",
+      "clock": "3:31 - 1st"
      },
      {
       "slot": "RB",
@@ -938,7 +938,7 @@
       "state": "live",
       "pts": 0,
       "stat": "2 rush, 6 yds",
-      "clock": "12:44 - 1st"
+      "clock": "8:42 - 1st"
      },
      {
       "slot": "WR-TE",
@@ -974,23 +974,23 @@
       "slot": "RB-WR-TE",
       "name": "RJ Harvey",
       "nfl": "DEN",
-      "matchup": "DEN 0 @ LV 0",
+      "matchup": "DEN 3 @ LV 0",
       "when": "Sun 4:25 PM",
       "state": "live",
       "pts": 0,
-      "stat": "no stats recorded",
-      "clock": "1:29 - 1st"
+      "stat": "1 rush, 7 yds",
+      "clock": "9:05 - 1st"
      },
      {
       "slot": "DST",
       "name": "Jets",
       "nfl": "NYJ",
-      "matchup": "NYJ 6 @ ARI 0",
+      "matchup": "NYJ 7 @ ARI 0",
       "when": "Sun 4:05 PM",
       "state": "live",
       "pts": 45.0,
-      "stat": "1 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 19 yds allowed",
-      "clock": "4:58 - 1st"
+      "stat": "1 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 21 yds allowed",
+      "clock": "3:31 - 1st"
      }
     ],
     "left_rows": [
@@ -1004,11 +1004,11 @@
       "proj": 16.1
      }
     ],
-    "_rem": 0.4289205159060755,
-    "_left_proj": 77.22713888888889
+    "_rem": 0.4274292943318215,
+    "_left_proj": 76.95864444444445
    },
    "Kayvon": {
-    "pts": 131.0,
+    "pts": 132.0,
     "starters": 9,
     "played": 6,
     "live": 3,
@@ -1054,7 +1054,7 @@
       "state": "live",
       "pts": 14.0,
       "stat": "6 rec, 10 tgt, 44 yds",
-      "clock": "1:20 - OT"
+      "clock": "0:18 - OT"
      },
      {
       "slot": "WR-TE",
@@ -1065,7 +1065,7 @@
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "12:44 - 1st"
+      "clock": "8:42 - 1st"
      },
      {
       "slot": "WR-TE",
@@ -1091,12 +1091,12 @@
       "slot": "K",
       "name": "Jason Sanders",
       "nfl": "NYJ",
-      "matchup": "NYJ 6 @ ARI 0",
+      "matchup": "NYJ 7 @ ARI 0",
       "when": "Sun 4:05 PM",
       "state": "live",
-      "pts": 0,
-      "stat": "FG 0/0 \u00b7 XP 0/0",
-      "clock": "4:58 - 1st"
+      "pts": 1.0,
+      "stat": "FG 0/0 \u00b7 XP 1/1",
+      "clock": "3:31 - 1st"
      },
      {
       "slot": "DST",
@@ -1110,14 +1110,14 @@
      }
     ],
     "left_rows": [],
-    "_rem": 0.2133253421511895,
-    "_left_proj": 38.707883333333335
+    "_rem": 0.20122744251553842,
+    "_left_proj": 36.51271944444444
    }
   }
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Sun Dec 20, 4:29 PM ET",
+  "as_of": "Sun Dec 20, 4:36 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
@@ -1134,7 +1134,7 @@
     "key": "Achane",
     "name": "Achane Reaction",
     "logo": "assets/logos/Achane.png",
-    "pts": 145.0,
+    "pts": 147.0,
     "starters": 9,
     "played": 5,
     "live": 2,
@@ -1158,12 +1158,12 @@
       "slot": "RB",
       "name": "Ashton Jeanty",
       "nfl": "LV",
-      "matchup": "LV 0 vs DEN 0",
+      "matchup": "LV 0 vs DEN 3",
       "when": "Sun 4:25 PM",
       "state": "live",
       "pts": 0,
-      "stat": "no stats recorded",
-      "clock": "1:29 - 1st"
+      "stat": "2 rush, 8 yds",
+      "clock": "9:05 - 1st"
      },
      {
       "slot": "RB",
@@ -1209,12 +1209,12 @@
       "slot": "DST",
       "name": "Broncos",
       "nfl": "DEN",
-      "matchup": "DEN 0 @ LV 0",
+      "matchup": "DEN 3 @ LV 0",
       "when": "Sun 4:25 PM",
       "state": "live",
-      "pts": 43.0,
-      "stat": "0 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 0 yds allowed",
-      "clock": "1:29 - 1st"
+      "pts": 45.0,
+      "stat": "1 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 4 yds allowed",
+      "clock": "9:05 - 1st"
      }
     ],
     "left_rows": [
@@ -1237,10 +1237,10 @@
       "proj": 15.0
      }
     ],
-    "win_pct": 50.2,
-    "remaining_share": 0.413,
-    "proj_w15": 213.5,
-    "proj_total": 555.9,
+    "win_pct": 53.2,
+    "remaining_share": 0.439,
+    "proj_w15": 219.7,
+    "proj_total": 562.1,
     "rank": 1
    },
    {
@@ -1281,23 +1281,23 @@
       "slot": "WR-TE",
       "name": "Brock Bowers",
       "nfl": "LV",
-      "matchup": "LV 0 vs DEN 0",
+      "matchup": "LV 0 vs DEN 3",
       "when": "Sun 4:25 PM",
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "1:29 - 1st"
+      "clock": "9:05 - 1st"
      },
      {
       "slot": "WR-TE",
       "name": "Omar Cooper Jr.",
       "nfl": "NYJ",
-      "matchup": "NYJ 6 @ ARI 0",
+      "matchup": "NYJ 7 @ ARI 0",
       "when": "Sun 4:05 PM",
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "4:58 - 1st"
+      "clock": "3:31 - 1st"
      },
      {
       "slot": "RB-WR-TE",
@@ -1349,17 +1349,17 @@
       "proj": 31.8
      }
     ],
-    "win_pct": 23.5,
-    "remaining_share": 0.5,
-    "proj_w15": 171.6,
-    "proj_total": 527.5,
+    "win_pct": 22.9,
+    "remaining_share": 0.513,
+    "proj_w15": 174.1,
+    "proj_total": 530.0,
     "rank": 2
    },
    {
     "key": "Cajun",
     "name": "Cajun Coons",
     "logo": "assets/logos/Cajun.png",
-    "pts": 129.0,
+    "pts": 131.0,
     "starters": 9,
     "played": 7,
     "live": 2,
@@ -1403,9 +1403,9 @@
       "matchup": "LAR 0 vs DAL 0",
       "when": "Sun 4:25 PM",
       "state": "live",
-      "pts": 0,
-      "stat": "no stats recorded",
-      "clock": "12:44 - 1st"
+      "pts": 2.0,
+      "stat": "1 rec, 1 tgt, 4 yds",
+      "clock": "8:42 - 1st"
      },
      {
       "slot": "WR-TE",
@@ -1416,7 +1416,7 @@
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "12:44 - 1st"
+      "clock": "8:42 - 1st"
      },
      {
       "slot": "WR-TE",
@@ -1460,10 +1460,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 16.0,
-    "remaining_share": 0.184,
-    "proj_w15": 158.9,
-    "proj_total": 512.8,
+    "win_pct": 14.2,
+    "remaining_share": 0.171,
+    "proj_w15": 158.8,
+    "proj_total": 512.7,
     "rank": 3
    },
    {
@@ -1513,12 +1513,12 @@
       "slot": "WR-TE",
       "name": "Jaylen Waddle",
       "nfl": "DEN",
-      "matchup": "DEN 0 @ LV 0",
+      "matchup": "DEN 3 @ LV 0",
       "when": "Sun 4:25 PM",
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "1:29 - 1st"
+      "clock": "9:05 - 1st"
      },
      {
       "slot": "WR-TE",
@@ -1559,7 +1559,7 @@
       "state": "live",
       "pts": 25.0,
       "stat": "3 sacks \u00b7 1 INT \u00b7 13 PA \u00b7 235 yds allowed",
-      "clock": "1:20 - OT"
+      "clock": "0:18 - OT"
      }
     ],
     "left_rows": [
@@ -1573,10 +1573,10 @@
       "proj": 16.0
      }
     ],
-    "win_pct": 7.7,
-    "remaining_share": 0.196,
-    "proj_w15": 184.1,
-    "proj_total": 487.2,
+    "win_pct": 7.4,
+    "remaining_share": 0.21,
+    "proj_w15": 186.3,
+    "proj_total": 489.4,
     "rank": 4
    },
    {
@@ -1636,12 +1636,12 @@
       "slot": "WR-TE",
       "name": "Courtland Sutton",
       "nfl": "DEN",
-      "matchup": "DEN 0 @ LV 0",
+      "matchup": "DEN 3 @ LV 0",
       "when": "Sun 4:25 PM",
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "1:29 - 1st"
+      "clock": "9:05 - 1st"
      },
      {
       "slot": "RB-WR-TE",
@@ -1685,10 +1685,10 @@
       "proj": 6.5
      }
     ],
-    "win_pct": 2.0,
-    "remaining_share": 0.084,
-    "proj_w15": 124.9,
-    "proj_total": 467.6,
+    "win_pct": 1.8,
+    "remaining_share": 0.089,
+    "proj_w15": 125.6,
+    "proj_total": 468.3,
     "rank": 5
    },
    {
@@ -1724,7 +1724,7 @@
       "state": "live",
       "pts": 7.0,
       "stat": "13 rush, 19 yds \u00b7 2 rec, 2 tgt, 10 yds",
-      "clock": "1:20 - OT"
+      "clock": "0:18 - OT"
      },
      {
       "slot": "WR-TE",
@@ -1750,23 +1750,23 @@
       "slot": "WR-TE",
       "name": "Garrett Wilson",
       "nfl": "NYJ",
-      "matchup": "NYJ 6 @ ARI 0",
+      "matchup": "NYJ 7 @ ARI 0",
       "when": "Sun 4:05 PM",
       "state": "live",
       "pts": 0,
       "stat": "0 rec, 1 tgt, 0 yds",
-      "clock": "4:58 - 1st"
+      "clock": "3:31 - 1st"
      },
      {
       "slot": "RB-WR-TE",
       "name": "Breece Hall",
       "nfl": "NYJ",
-      "matchup": "NYJ 6 @ ARI 0",
+      "matchup": "NYJ 7 @ ARI 0",
       "when": "Sun 4:05 PM",
       "state": "live",
       "pts": 7,
       "stat": "8 rush, 40 yds",
-      "clock": "4:58 - 1st"
+      "clock": "3:31 - 1st"
      },
      {
       "slot": "K",
@@ -1799,10 +1799,10 @@
       "proj": 22.1
      }
     ],
-    "win_pct": 0.6,
-    "remaining_share": 0.4,
-    "proj_w15": 144.3,
-    "proj_total": 449.7,
+    "win_pct": 0.5,
+    "remaining_share": 0.395,
+    "proj_w15": 143.5,
+    "proj_total": 448.9,
     "rank": 6
    }
   ]
