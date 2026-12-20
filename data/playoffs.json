@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 65.2,
-    "champ": 40.0,
+    "final": 65.0,
+    "champ": 39.8,
     "second": 25.2,
     "third": 21.6,
-    "ev": 490,
+    "ev": 489,
     "rs": 165,
-    "ev_total": 655
+    "ev_total": 654
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 48.1,
-    "champ": 22.5,
+    "final": 47.9,
+    "champ": 22.3,
     "second": 25.6,
     "third": 26.4,
-    "ev": 356,
+    "ev": 354,
     "rs": 0,
-    "ev_total": 356
+    "ev_total": 354
    }
   },
   "EBris": {
@@ -261,14 +261,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 60.8,
-    "final": 26.9,
-    "champ": 12.0,
-    "second": 14.9,
-    "third": 16.1,
-    "ev": 199,
+    "r1": 69.5,
+    "final": 30.8,
+    "champ": 13.8,
+    "second": 17.0,
+    "third": 18.4,
+    "ev": 228,
     "rs": 0,
-    "ev_total": 199
+    "ev_total": 228
    }
   },
   "Calmer": {
@@ -340,14 +340,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 18.5,
-    "final": 7.6,
-    "champ": 3.2,
-    "second": 4.4,
-    "third": 4.8,
-    "ev": 56,
+    "r1": 15.1,
+    "final": 6.2,
+    "champ": 2.6,
+    "second": 3.6,
+    "third": 3.9,
+    "ev": 46,
     "rs": 0,
-    "ev_total": 56
+    "ev_total": 46
    }
   },
   "Kayvon": {
@@ -426,14 +426,14 @@
     }
    ],
    "odds": {
-    "r1": 26.0,
-    "final": 9.9,
-    "champ": 3.9,
-    "second": 6.0,
-    "third": 6.9,
-    "ev": 73,
+    "r1": 21.2,
+    "final": 8.1,
+    "champ": 3.2,
+    "second": 4.9,
+    "third": 5.6,
+    "ev": 60,
     "rs": 0,
-    "ev_total": 73
+    "ev_total": 60
    }
   },
   "Coolers": {
@@ -505,14 +505,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 94.6,
-    "final": 42.4,
-    "champ": 18.5,
-    "second": 23.9,
-    "third": 24.3,
-    "ev": 311,
+    "r1": 94.1,
+    "final": 42.0,
+    "champ": 18.3,
+    "second": 23.7,
+    "third": 24.1,
+    "ev": 308,
     "rs": 0,
-    "ev_total": 311
+    "ev_total": 308
    }
   }
  },
@@ -575,27 +575,27 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sun Dec 20, 1:41 PM ET",
+  "updated": "Sun Dec 20, 1:48 PM ET",
   "points": {
-   "EBris": 86.0,
-   "Coolers": 119.0,
+   "EBris": 98.0,
+   "Coolers": 120.0,
    "Calmer": 28.0,
-   "Kayvon": 100.0
+   "Kayvon": 102.0
   }
  },
  "odds_live": {
-  "updated": "Sun Dec 20, 1:41 PM ET",
+  "updated": "Sun Dec 20, 1:48 PM ET",
   "remaining_share": {
-   "EBris": 0.637,
-   "Coolers": 0.732,
-   "Calmer": 0.787,
-   "Kayvon": 0.486
+   "EBris": 0.604,
+   "Coolers": 0.715,
+   "Calmer": 0.776,
+   "Kayvon": 0.471
   },
   "model": "Site model (smoothed bootstrap of each team's 14 regular-season scores, 200,000 runs); Week 15 = live points + share of projected starter points still to play x draw."
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Sun Dec 20, 1:41 PM ET",
+  "as_of": "Sun Dec 20, 1:48 PM ET",
   "nfl": {
    "total": 16,
    "final": 3,
@@ -624,44 +624,44 @@
      "status": "Final"
     },
     {
-     "game": "MIA 0, GB 0",
+     "game": "MIA 0, GB 7",
      "when": "Sun 1:00 PM ET",
-     "status": "14:17 - 2nd"
+     "status": "11:27 - 2nd"
     },
     {
      "game": "IND 0, TEN 14",
      "when": "Sun 1:00 PM ET",
-     "status": "5:06 - 1st"
+     "status": "1:05 - 1st"
     },
     {
      "game": "CLE 3, NYG 0",
      "when": "Sun 1:00 PM ET",
-     "status": "15:00 - 2nd"
+     "status": "11:42 - 2nd"
     },
     {
      "game": "BAL 0, PIT 0",
      "when": "Sun 1:00 PM ET",
-     "status": "2:53 - 1st"
+     "status": "15:00 - 2nd"
     },
     {
-     "game": "NO 3, TB 0",
+     "game": "NO 3, TB 7",
      "when": "Sun 1:00 PM ET",
-     "status": "15:00 - 2nd"
+     "status": "13:34 - 2nd"
     },
     {
      "game": "ATL 0, WAS 0",
      "when": "Sun 1:00 PM ET",
-     "status": "14:28 - 2nd"
+     "status": "10:38 - 2nd"
     },
     {
-     "game": "CIN 7, CAR 14",
+     "game": "CIN 7, CAR 17",
      "when": "Sun 1:00 PM ET",
-     "status": "0:30 - 1st"
+     "status": "13:05 - 2nd"
     },
     {
      "game": "JAX 3, HOU 0",
      "when": "Sun 1:00 PM ET",
-     "status": "0:23 - 1st"
+     "status": "14:06 - 2nd"
     }
    ]
   },
@@ -675,7 +675,7 @@
   "scoring": "Points use league scoring on public stats (ESPN + Sleeper). Proj = league-scored Sleeper projection.",
   "teams": {
    "EBris": {
-    "pts": 86.0,
+    "pts": 98.0,
     "starters": 9,
     "played": 2,
     "live": 6,
@@ -692,8 +692,8 @@
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 0,
-      "stat": "1/3, 7 pass yds \u00b7 1 rush, 5 yds",
-      "clock": "5:06 - 1st"
+      "stat": "1/4, 7 pass yds \u00b7 1 rush, 5 yds",
+      "clock": "1:05 - 1st"
      },
      {
       "slot": "RB",
@@ -713,8 +713,8 @@
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 0,
-      "stat": "1 rush, 2 yds",
-      "clock": "5:06 - 1st"
+      "stat": "2 rush, 5 yds",
+      "clock": "1:05 - 1st"
      },
      {
       "slot": "WR-TE",
@@ -725,29 +725,29 @@
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "0:23 - 1st"
+      "clock": "14:06 - 2nd"
      },
      {
       "slot": "WR-TE",
       "name": "Tetairoa McMillan",
       "nfl": "CAR",
-      "matchup": "CAR 14 vs CIN 7",
+      "matchup": "CAR 17 vs CIN 7",
       "when": "Sun 1:00 PM",
       "state": "live",
-      "pts": 38.0,
-      "stat": "3 rec, 3 tgt, 111 yds, 2 TD",
-      "clock": "0:30 - 1st"
+      "pts": 50.0,
+      "stat": "4 rec, 4 tgt, 155 yds, 2 TD",
+      "clock": "13:05 - 2nd"
      },
      {
       "slot": "WR-TE",
       "name": "Christian Watson",
       "nfl": "GB",
-      "matchup": "GB 0 vs MIA 0",
+      "matchup": "GB 7 vs MIA 0",
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 3.0,
       "stat": "1 rec, 3 tgt, 11 yds",
-      "clock": "14:17 - 2nd"
+      "clock": "11:27 - 2nd"
      },
      {
       "slot": "K",
@@ -758,7 +758,7 @@
       "state": "live",
       "pts": 8.0,
       "stat": "FG 1/1 \u00b7 (47 yd) \u00b7 XP 0/0",
-      "clock": "0:23 - 1st"
+      "clock": "14:06 - 2nd"
      },
      {
       "slot": "DST",
@@ -782,11 +782,11 @@
       "proj": 17.9
      }
     ],
-    "_rem": 0.636967569374791,
-    "_left_proj": 127.01133333333334
+    "_rem": 0.6044112337011033,
+    "_left_proj": 120.5196
    },
    "Coolers": {
-    "pts": 119.0,
+    "pts": 120.0,
     "starters": 9,
     "played": 2,
     "live": 3,
@@ -801,23 +801,23 @@
       "slot": "RB",
       "name": "Chuba Hubbard",
       "nfl": "CAR",
-      "matchup": "CAR 14 vs CIN 7",
+      "matchup": "CAR 17 vs CIN 7",
       "when": "Sun 1:00 PM",
       "state": "live",
-      "pts": 0,
-      "stat": "4 rush, 9 yds",
-      "clock": "0:30 - 1st"
+      "pts": 1,
+      "stat": "5 rush, 15 yds",
+      "clock": "13:05 - 2nd"
      },
      {
       "slot": "WR-TE",
       "name": "Tee Higgins",
       "nfl": "CIN",
-      "matchup": "CIN 7 @ CAR 14",
+      "matchup": "CIN 7 @ CAR 17",
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 12.0,
       "stat": "2 rec, 2 tgt, 48 yds, 1 TD",
-      "clock": "0:30 - 1st"
+      "clock": "13:05 - 2nd"
      },
      {
       "slot": "RB-WR-TE",
@@ -843,12 +843,12 @@
       "slot": "DST",
       "name": "Packers",
       "nfl": "GB",
-      "matchup": "GB 0 vs MIA 0",
+      "matchup": "GB 7 vs MIA 0",
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 43.0,
       "stat": "0 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 44 yds allowed",
-      "clock": "14:17 - 2nd"
+      "clock": "11:27 - 2nd"
      }
     ],
     "left_rows": [
@@ -889,8 +889,8 @@
       "proj": 18.2
      }
     ],
-    "_rem": 0.7318862488521578,
-    "_left_proj": 141.69317777777778
+    "_rem": 0.7145297291092746,
+    "_left_proj": 138.33295555555557
    },
    "Calmer": {
     "pts": 28.0,
@@ -911,19 +911,19 @@
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 0,
-      "stat": "4/7, 21 pass yds",
-      "clock": "0:23 - 1st"
+      "stat": "5/8, 30 pass yds",
+      "clock": "14:06 - 2nd"
      },
      {
       "slot": "WR-TE",
       "name": "Ja'Marr Chase",
       "nfl": "CIN",
-      "matchup": "CIN 7 @ CAR 14",
+      "matchup": "CIN 7 @ CAR 17",
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 7.0,
       "stat": "3 rec, 5 tgt, 17 yds",
-      "clock": "0:30 - 1st"
+      "clock": "13:05 - 2nd"
      },
      {
       "slot": "WR-TE",
@@ -939,12 +939,12 @@
       "slot": "WR-TE",
       "name": "Chris Olave",
       "nfl": "NO",
-      "matchup": "NO 3 @ TB 0",
+      "matchup": "NO 3 @ TB 7",
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 3.0,
       "stat": "1 rec, 2 tgt, 21 yds",
-      "clock": "15:00 - 2nd"
+      "clock": "13:34 - 2nd"
      }
     ],
     "left_rows": [
@@ -994,11 +994,11 @@
       "proj": 16.1
      }
     ],
-    "_rem": 0.7871686863578755,
-    "_left_proj": 140.0924111111111
+    "_rem": 0.7755706330030656,
+    "_left_proj": 138.02830555555556
    },
    "Kayvon": {
-    "pts": 100.0,
+    "pts": 102.0,
     "starters": 9,
     "played": 4,
     "live": 3,
@@ -1021,12 +1021,12 @@
       "slot": "RB",
       "name": "Sean Tucker",
       "nfl": "TB",
-      "matchup": "TB 0 vs NO 3",
+      "matchup": "TB 7 vs NO 3",
       "when": "Sun 1:00 PM",
       "state": "live",
-      "pts": 11,
-      "stat": "7 rush, 39 yds \u00b7 0 rec, 1 tgt, 0 yds",
-      "clock": "15:00 - 2nd"
+      "pts": 13.0,
+      "stat": "8 rush, 40 yds, 1 TD \u00b7 0 rec, 1 tgt, 0 yds",
+      "clock": "13:34 - 2nd"
      },
      {
       "slot": "RB",
@@ -1046,8 +1046,8 @@
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 2.0,
-      "stat": "1 rec, 2 tgt, 2 yds",
-      "clock": "2:53 - 1st"
+      "stat": "1 rec, 3 tgt, 2 yds",
+      "clock": "15:00 - 2nd"
      },
      {
       "slot": "WR-TE",
@@ -1058,7 +1058,7 @@
       "state": "live",
       "pts": 0,
       "stat": "0 rec, 1 tgt, 0 yds",
-      "clock": "15:00 - 2nd"
+      "clock": "11:42 - 2nd"
      },
      {
       "slot": "RB-WR-TE",
@@ -1101,14 +1101,14 @@
       "proj": 13.4
      }
     ],
-    "_rem": 0.48574117949565637,
-    "_left_proj": 88.15716666666667
+    "_rem": 0.4712450027855836,
+    "_left_proj": 85.52625555555557
    }
   }
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Sun Dec 20, 1:41 PM ET",
+  "as_of": "Sun Dec 20, 1:48 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
@@ -1152,19 +1152,19 @@
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 0,
-      "stat": "2 rush, 2 yds",
-      "clock": "14:28 - 2nd"
+      "stat": "4 rush, 8 yds",
+      "clock": "10:38 - 2nd"
      },
      {
       "slot": "RB",
       "name": "Josh Jacobs",
       "nfl": "GB",
-      "matchup": "GB 0 vs MIA 0",
+      "matchup": "GB 7 vs MIA 0",
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 4.0,
-      "stat": "6 rush, 6 yds \u00b7 1 rec, 2 tgt, 23 yds",
-      "clock": "14:17 - 2nd"
+      "stat": "7 rush, 10 yds \u00b7 1 rec, 2 tgt, 23 yds",
+      "clock": "11:27 - 2nd"
      },
      {
       "slot": "WR-TE",
@@ -1175,7 +1175,7 @@
       "state": "live",
       "pts": 7.0,
       "stat": "3 rec, 3 tgt, 21 yds",
-      "clock": "5:06 - 1st"
+      "clock": "1:05 - 1st"
      },
      {
       "slot": "RB-WR-TE",
@@ -1185,8 +1185,8 @@
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 1,
-      "stat": "4 rush, 12 yds \u00b7 0 rec, 1 tgt, 0 yds",
-      "clock": "0:23 - 1st"
+      "stat": "5 rush, 18 yds \u00b7 0 rec, 1 tgt, 0 yds",
+      "clock": "14:06 - 2nd"
      },
      {
       "slot": "K",
@@ -1197,7 +1197,7 @@
       "state": "live",
       "pts": 0,
       "stat": "FG 0/0 \u00b7 XP 0/0",
-      "clock": "0:23 - 1st"
+      "clock": "14:06 - 2nd"
      },
      {
       "slot": "DST",
@@ -1208,7 +1208,7 @@
       "state": "live",
       "pts": 43.0,
       "stat": "0 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 8 yds allowed",
-      "clock": "15:00 - 2nd"
+      "clock": "11:42 - 2nd"
      }
     ],
     "left_rows": [
@@ -1231,17 +1231,17 @@
       "proj": 21.4
      }
     ],
-    "win_pct": 45.0,
-    "remaining_share": 0.691,
-    "proj_w15": 221.6,
-    "proj_total": 575.5,
+    "win_pct": 41.5,
+    "remaining_share": 0.66,
+    "proj_w15": 216.7,
+    "proj_total": 570.6,
     "rank": 1
    },
    {
     "key": "Camp",
     "name": "Camp Bad Decisions",
     "logo": "assets/logos/Camp.png",
-    "pts": 80.0,
+    "pts": 83.0,
     "starters": 9,
     "played": 1,
     "live": 3,
@@ -1259,9 +1259,9 @@
       "matchup": "TEN 14 vs IND 0",
       "when": "Sun 1:00 PM",
       "state": "live",
-      "pts": 20.0,
-      "stat": "12/16, 130 pass yds \u00b7 2 pass TD \u00b7 1 rush, 1 yds",
-      "clock": "5:06 - 1st"
+      "pts": 23.0,
+      "stat": "15/19, 166 pass yds \u00b7 2 pass TD \u00b7 1 rush, 1 yds",
+      "clock": "1:05 - 1st"
      },
      {
       "slot": "RB",
@@ -1277,23 +1277,23 @@
       "slot": "RB-WR-TE",
       "name": "Travis Etienne Jr",
       "nfl": "NO",
-      "matchup": "NO 3 @ TB 0",
+      "matchup": "NO 3 @ TB 7",
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 2.0,
       "stat": "2 rush, 5 yds \u00b7 1 rec, 1 tgt, 4 yds",
-      "clock": "15:00 - 2nd"
+      "clock": "13:34 - 2nd"
      },
      {
       "slot": "DST",
       "name": "Buccaneers",
       "nfl": "TB",
-      "matchup": "TB 0 vs NO 3",
+      "matchup": "TB 7 vs NO 3",
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 37.0,
       "stat": "1 sacks \u00b7 1 INT \u00b7 3 PA \u00b7 82 yds allowed",
-      "clock": "15:00 - 2nd"
+      "clock": "13:34 - 2nd"
      }
     ],
     "left_rows": [
@@ -1343,17 +1343,17 @@
       "proj": 31.8
      }
     ],
-    "win_pct": 36.2,
-    "remaining_share": 0.772,
-    "proj_w15": 224.4,
-    "proj_total": 580.3,
+    "win_pct": 38.1,
+    "remaining_share": 0.76,
+    "proj_w15": 225.1,
+    "proj_total": 581.0,
     "rank": 2
    },
    {
     "key": "Achane",
     "name": "Achane Reaction",
     "logo": "assets/logos/Achane.png",
-    "pts": 23.0,
+    "pts": 30.0,
     "starters": 9,
     "played": 0,
     "live": 5,
@@ -1368,12 +1368,12 @@
       "slot": "QB",
       "name": "Joe Burrow",
       "nfl": "CIN",
-      "matchup": "CIN 7 @ CAR 14",
+      "matchup": "CIN 7 @ CAR 17",
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 9.0,
       "stat": "7/12, 70 pass yds \u00b7 1 pass TD",
-      "clock": "0:30 - 1st"
+      "clock": "13:05 - 2nd"
      },
      {
       "slot": "RB",
@@ -1382,9 +1382,9 @@
       "matchup": "CLE 3 @ NYG 0",
       "when": "Sun 1:00 PM",
       "state": "live",
-      "pts": 6.0,
-      "stat": "5 rush, 17 yds \u00b7 2 rec, 3 tgt, 14 yds",
-      "clock": "15:00 - 2nd"
+      "pts": 11.0,
+      "stat": "7 rush, 35 yds \u00b7 2 rec, 3 tgt, 14 yds",
+      "clock": "11:42 - 2nd"
      },
      {
       "slot": "WR-TE",
@@ -1393,9 +1393,9 @@
       "matchup": "CLE 3 @ NYG 0",
       "when": "Sun 1:00 PM",
       "state": "live",
-      "pts": 6.0,
-      "stat": "1 rec, 1 tgt, 57 yds",
-      "clock": "15:00 - 2nd"
+      "pts": 8.0,
+      "stat": "2 rec, 2 tgt, 59 yds",
+      "clock": "11:42 - 2nd"
      },
      {
       "slot": "RB-WR-TE",
@@ -1406,7 +1406,7 @@
       "state": "live",
       "pts": 2.0,
       "stat": "1 rush, -4 yds \u00b7 1 rec, 1 tgt, 5 yds",
-      "clock": "15:00 - 2nd"
+      "clock": "11:42 - 2nd"
      },
      {
       "slot": "K",
@@ -1417,7 +1417,7 @@
       "state": "live",
       "pts": 0,
       "stat": "FG 0/0 \u00b7 XP 0/0",
-      "clock": "5:06 - 1st"
+      "clock": "1:05 - 1st"
      }
     ],
     "left_rows": [
@@ -1458,17 +1458,17 @@
       "proj": 15.0
      }
     ],
-    "win_pct": 9.3,
-    "remaining_share": 0.874,
-    "proj_w15": 167.7,
-    "proj_total": 510.1,
+    "win_pct": 10.1,
+    "remaining_share": 0.846,
+    "proj_w15": 170.1,
+    "proj_total": 512.5,
     "rank": 3
    },
    {
     "key": "Franco",
     "name": "Franco's Italian Army",
     "logo": "assets/logos/Franco.png",
-    "pts": 124.0,
+    "pts": 126.0,
     "starters": 9,
     "played": 3,
     "live": 4,
@@ -1482,12 +1482,12 @@
       "slot": "QB",
       "name": "Bryce Young",
       "nfl": "CAR",
-      "matchup": "CAR 14 vs CIN 7",
+      "matchup": "CAR 17 vs CIN 7",
       "when": "Sun 1:00 PM",
       "state": "live",
-      "pts": 15.0,
-      "stat": "6/6, 131 pass yds \u00b7 2 pass TD",
-      "clock": "0:30 - 1st"
+      "pts": 17.0,
+      "stat": "7/8, 175 pass yds \u00b7 2 pass TD",
+      "clock": "13:05 - 2nd"
      },
      {
       "slot": "RB",
@@ -1518,18 +1518,18 @@
       "state": "live",
       "pts": 0.0,
       "stat": "1 rec, 1 tgt, 7 yds \u00b7 1 fumble lost",
-      "clock": "5:06 - 1st"
+      "clock": "1:05 - 1st"
      },
      {
       "slot": "RB-WR-TE",
       "name": "Kaytron Allen",
       "nfl": "MIA",
-      "matchup": "MIA 0 @ GB 0",
+      "matchup": "MIA 0 @ GB 7",
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 0,
       "stat": "1 rush, 1 yds",
-      "clock": "14:17 - 2nd"
+      "clock": "11:27 - 2nd"
      },
      {
       "slot": "K",
@@ -1549,8 +1549,8 @@
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 45.0,
-      "stat": "1 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 25 yds allowed",
-      "clock": "2:53 - 1st"
+      "stat": "1 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 27 yds allowed",
+      "clock": "15:00 - 2nd"
      }
     ],
     "left_rows": [
@@ -1573,17 +1573,17 @@
       "proj": 16.0
      }
     ],
-    "win_pct": 6.6,
-    "remaining_share": 0.552,
-    "proj_w15": 208.9,
-    "proj_total": 512.0,
+    "win_pct": 6.7,
+    "remaining_share": 0.531,
+    "proj_w15": 207.7,
+    "proj_total": 510.8,
     "rank": 4
    },
    {
     "key": "Bijan",
     "name": "To Infinity and Bijan",
     "logo": "assets/logos/Bijan.png",
-    "pts": 85.0,
+    "pts": 92.8,
     "starters": 9,
     "played": 3,
     "live": 4,
@@ -1621,8 +1621,8 @@
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 7.0,
-      "stat": "7 rush, 20 yds \u00b7 2 rec, 2 tgt, 29 yds",
-      "clock": "14:28 - 2nd"
+      "stat": "10 rush, 25 yds \u00b7 2 rec, 2 tgt, 28 yds",
+      "clock": "10:38 - 2nd"
      },
      {
       "slot": "WR-TE",
@@ -1633,7 +1633,7 @@
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "15:00 - 2nd"
+      "clock": "11:42 - 2nd"
      },
      {
       "slot": "RB-WR-TE",
@@ -1644,18 +1644,18 @@
       "state": "live",
       "pts": 0,
       "stat": "0 rec, 1 tgt, 0 yds",
-      "clock": "0:23 - 1st"
+      "clock": "14:06 - 2nd"
      },
      {
       "slot": "K",
       "name": "Ryan Fitzgerald",
       "nfl": "CAR",
-      "matchup": "CAR 14 vs CIN 7",
+      "matchup": "CAR 17 vs CIN 7",
       "when": "Sun 1:00 PM",
       "state": "live",
-      "pts": 2.0,
-      "stat": "FG 0/0 \u00b7 XP 2/2",
-      "clock": "0:30 - 1st"
+      "pts": 9.8,
+      "stat": "FG 1/1 \u00b7 XP 2/2",
+      "clock": "13:05 - 2nd"
      },
      {
       "slot": "DST",
@@ -1688,17 +1688,17 @@
       "proj": 6.5
      }
     ],
-    "win_pct": 2.7,
-    "remaining_share": 0.454,
-    "proj_w15": 144.0,
-    "proj_total": 486.7,
+    "win_pct": 3.4,
+    "remaining_share": 0.429,
+    "proj_w15": 148.7,
+    "proj_total": 491.4,
     "rank": 5
    },
    {
     "key": "Twitchy",
     "name": "Twitchy",
     "logo": "assets/logos/Twitchy.png",
-    "pts": 40.0,
+    "pts": 42.0,
     "starters": 9,
     "played": 2,
     "live": 3,
@@ -1713,12 +1713,12 @@
       "slot": "RB",
       "name": "Chase Brown",
       "nfl": "CIN",
-      "matchup": "CIN 7 @ CAR 14",
+      "matchup": "CIN 7 @ CAR 17",
       "when": "Sun 1:00 PM",
       "state": "live",
       "pts": 14.0,
       "stat": "5 rush, 41 yds \u00b7 1 rec, 2 tgt, 4 yds",
-      "clock": "0:30 - 1st"
+      "clock": "13:05 - 2nd"
      },
      {
       "slot": "RB",
@@ -1727,9 +1727,9 @@
       "matchup": "PIT 0 vs BAL 0",
       "when": "Sun 1:00 PM",
       "state": "live",
-      "pts": 0,
-      "stat": "2 rush, 2 yds",
-      "clock": "2:53 - 1st"
+      "pts": 2.0,
+      "stat": "2 rush, 2 yds \u00b7 1 rec, 1 tgt, -3 yds",
+      "clock": "15:00 - 2nd"
      },
      {
       "slot": "WR-TE",
@@ -1740,7 +1740,7 @@
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "14:28 - 2nd"
+      "clock": "10:38 - 2nd"
      },
      {
       "slot": "WR-TE",
@@ -1802,9 +1802,9 @@
      }
     ],
     "win_pct": 0.2,
-    "remaining_share": 0.705,
-    "proj_w15": 150.2,
-    "proj_total": 455.6,
+    "remaining_share": 0.688,
+    "proj_w15": 149.5,
+    "proj_total": 454.9,
     "rank": 6
    }
   ]
