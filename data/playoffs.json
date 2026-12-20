@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 65.3,
-    "champ": 40.2,
+    "final": 65.8,
+    "champ": 40.7,
     "second": 25.1,
-    "third": 21.6,
-    "ev": 492,
+    "third": 21.5,
+    "ev": 496,
     "rs": 165,
-    "ev_total": 657
+    "ev_total": 661
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 48.2,
-    "champ": 22.5,
-    "second": 25.7,
-    "third": 26.4,
-    "ev": 356,
+    "final": 48.6,
+    "champ": 22.8,
+    "second": 25.9,
+    "third": 26.5,
+    "ev": 359,
     "rs": 0,
-    "ev_total": 356
+    "ev_total": 359
    }
   },
   "EBris": {
@@ -261,14 +261,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 51.7,
-    "final": 22.9,
-    "champ": 10.3,
-    "second": 12.6,
-    "third": 13.7,
-    "ev": 170,
+    "r1": 42.0,
+    "final": 18.7,
+    "champ": 8.4,
+    "second": 10.3,
+    "third": 11.1,
+    "ev": 139,
     "rs": 0,
-    "ev_total": 170
+    "ev_total": 139
    }
   },
   "Calmer": {
@@ -340,14 +340,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 45.6,
-    "final": 18.9,
-    "champ": 7.9,
-    "second": 11.1,
-    "third": 11.8,
-    "ev": 139,
+    "r1": 36.8,
+    "final": 15.3,
+    "champ": 6.4,
+    "second": 9.0,
+    "third": 9.5,
+    "ev": 113,
     "rs": 0,
-    "ev_total": 139
+    "ev_total": 113
    }
   },
   "Kayvon": {
@@ -426,14 +426,14 @@
     }
    ],
    "odds": {
-    "r1": 21.7,
-    "final": 8.3,
-    "champ": 3.2,
-    "second": 5.1,
-    "third": 5.7,
-    "ev": 61,
+    "r1": 46.2,
+    "final": 17.7,
+    "champ": 6.9,
+    "second": 10.8,
+    "third": 12.0,
+    "ev": 130,
     "rs": 0,
-    "ev_total": 61
+    "ev_total": 130
    }
   },
   "Coolers": {
@@ -505,14 +505,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 81.0,
-    "final": 36.3,
-    "champ": 15.9,
-    "second": 20.4,
-    "third": 20.9,
-    "ev": 266,
+    "r1": 75.1,
+    "final": 33.8,
+    "champ": 14.8,
+    "second": 19.0,
+    "third": 19.4,
+    "ev": 248,
     "rs": 0,
-    "ev_total": 266
+    "ev_total": 248
    }
   }
  },
@@ -575,27 +575,27 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sun Dec 20, 12:16 AM ET",
+  "updated": "Sun Dec 20, 12:36 PM ET",
   "points": {
    "EBris": 37.0,
    "Coolers": 64.0,
    "Calmer": 18.0,
-   "Kayvon": 66.0
+   "Kayvon": 87.0
   }
  },
  "odds_live": {
-  "updated": "Sun Dec 20, 12:16 AM ET",
+  "updated": "Sun Dec 20, 12:36 PM ET",
   "remaining_share": {
-   "EBris": 0.789,
+   "EBris": 0.79,
    "Coolers": 0.833,
-   "Calmer": 0.882,
-   "Kayvon": 0.546
+   "Calmer": 0.883,
+   "Kayvon": 0.563
   },
   "model": "Site model (smoothed bootstrap of each team's 14 regular-season scores, 200,000 runs); Week 15 = live points + share of projected starter points still to play x draw."
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Sun Dec 20, 12:16 AM ET",
+  "as_of": "Sun Dec 20, 12:36 PM ET",
   "nfl": {
    "total": 16,
    "final": 3,
@@ -627,9 +627,9 @@
   },
   "starters": {
    "total": 36,
-   "played": 8,
+   "played": 9,
    "live": 0,
-   "left": 28
+   "left": 27
   },
   "lineups": "Starters from the CBS Week 15 lineups saved Thu Dec 17, 12:06 PM ET.",
   "scoring": "Points use league scoring on public stats (ESPN + Sleeper). Proj = league-scored Sleeper projection.",
@@ -674,7 +674,7 @@
       "opp": "@ TEN",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 23.4
+      "proj": 23.9
      },
      {
       "slot": "RB",
@@ -683,7 +683,7 @@
       "opp": "@ TEN",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 25.8
+      "proj": 26.1
      },
      {
       "slot": "WR-TE",
@@ -710,7 +710,7 @@
       "opp": "vs MIA",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 28.0
+      "proj": 28.3
      },
      {
       "slot": "K",
@@ -728,7 +728,7 @@
       "opp": "@ LV",
       "window": "Sun 4p",
       "when": "Sun 4:25 PM ET",
-      "proj": 18.1
+      "proj": 17.9
      }
     ]
    },
@@ -774,7 +774,7 @@
       "opp": "vs CIN",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 29.7
+      "proj": 29.8
      },
      {
       "slot": "WR-TE",
@@ -783,7 +783,7 @@
       "opp": "@ CAR",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 26.5
+      "proj": 26.6
      },
      {
       "slot": "DST",
@@ -792,7 +792,7 @@
       "opp": "vs MIA",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 22.9
+      "proj": 23.1
      },
      {
       "slot": "QB",
@@ -801,7 +801,7 @@
       "opp": "@ ARI",
       "window": "Sun 4p",
       "when": "Sun 4:05 PM ET",
-      "proj": 24.9
+      "proj": 24.7
      },
      {
       "slot": "RB",
@@ -819,7 +819,7 @@
       "opp": "vs DET",
       "window": "SNF",
       "when": "Sun 8:20 PM ET",
-      "proj": 27.7
+      "proj": 27.8
      },
      {
       "slot": "WR-TE",
@@ -828,7 +828,7 @@
       "opp": "vs NE",
       "window": "MNF",
       "when": "Mon 8:15 PM ET",
-      "proj": 18.3
+      "proj": 18.2
      }
     ]
    },
@@ -839,8 +839,8 @@
     "live": 0,
     "left": 8,
     "left_by_window": {
-     "Sun 1p": 4,
-     "Sun 4p": 3,
+     "Sun 1p": 3,
+     "Sun 4p": 4,
      "SNF": 1
     },
     "played_rows": [
@@ -863,7 +863,7 @@
       "opp": "vs JAX",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 22.0
+      "proj": 22.2
      },
      {
       "slot": "WR-TE",
@@ -881,25 +881,16 @@
       "opp": "@ TB",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 19.0
-     },
-     {
-      "slot": "RB-WR-TE",
-      "name": "DK Metcalf",
-      "nfl": "PIT",
-      "opp": "vs BAL",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 18.8
+      "proj": 19.9
      },
      {
       "slot": "RB",
-      "name": "RJ Harvey",
-      "nfl": "DEN",
-      "opp": "@ LV",
+      "name": "Tyler Allgeier",
+      "nfl": "ARI",
+      "opp": "vs NYJ",
       "window": "Sun 4p",
-      "when": "Sun 4:25 PM ET",
-      "proj": 15.2
+      "when": "Sun 4:05 PM ET",
+      "proj": 19.1
      },
      {
       "slot": "RB",
@@ -911,13 +902,22 @@
       "proj": 18.7
      },
      {
+      "slot": "RB-WR-TE",
+      "name": "RJ Harvey",
+      "nfl": "DEN",
+      "opp": "@ LV",
+      "window": "Sun 4p",
+      "when": "Sun 4:25 PM ET",
+      "proj": 15.2
+     },
+     {
       "slot": "DST",
       "name": "Jets",
       "nfl": "NYJ",
       "opp": "@ ARI",
       "window": "Sun 4p",
       "when": "Sun 4:05 PM ET",
-      "proj": 18.5
+      "proj": 18.4
      },
      {
       "slot": "K",
@@ -926,19 +926,19 @@
       "opp": "vs DET",
       "window": "SNF",
       "when": "Sun 8:20 PM ET",
-      "proj": 16.2
+      "proj": 16.1
      }
     ]
    },
    "Kayvon": {
-    "pts": 66.0,
+    "pts": 87.0,
     "starters": 9,
-    "played": 3,
+    "played": 4,
     "live": 0,
-    "left": 6,
+    "left": 5,
     "left_by_window": {
-     "Sun 1p": 5,
-     "MNF": 1
+     "Sun 1p": 3,
+     "Sun 4p": 2
     },
     "played_rows": [
      {
@@ -952,7 +952,17 @@
       "stat": "24/33, 327 pass yds \u00b7 3 pass TD \u00b7 1 INT \u00b7 2 rush, 15 yds \u00b7 1 fumble lost"
      },
      {
-      "slot": "WR-TE",
+      "slot": "RB",
+      "name": "Emanuel Wilson",
+      "nfl": "SEA",
+      "matchup": "SEA 25 @ PHI 17",
+      "when": "Sat 5:00 PM",
+      "state": "final",
+      "pts": 21.0,
+      "stat": "9 rush, 49 yds \u00b7 3 rec, 4 tgt, 37 yds"
+     },
+     {
+      "slot": "RB-WR-TE",
       "name": "Ladd McConkey",
       "nfl": "LAC",
       "matchup": "LAC 21 vs SF 31",
@@ -975,12 +985,12 @@
     "left_rows": [
      {
       "slot": "RB",
-      "name": "Audric Estime",
-      "nfl": "NO",
-      "opp": "@ TB",
+      "name": "Sean Tucker",
+      "nfl": "TB",
+      "opp": "vs NO",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 6.5
+      "proj": 18.0
      },
      {
       "slot": "WR-TE",
@@ -989,7 +999,7 @@
       "opp": "@ PIT",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 24.7
+      "proj": 24.6
      },
      {
       "slot": "WR-TE",
@@ -998,34 +1008,25 @@
       "opp": "vs CLE",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 18.6
+      "proj": 18.5
      },
      {
-      "slot": "RB-WR-TE",
-      "name": "Caleb Douglas",
-      "nfl": "MIA",
-      "opp": "@ GB",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 18.2
+      "slot": "WR-TE",
+      "name": "CeeDee Lamb",
+      "nfl": "DAL",
+      "opp": "@ LAR",
+      "window": "Sun 4p",
+      "when": "Sun 4:25 PM ET",
+      "proj": 27.7
      },
      {
       "slot": "K",
-      "name": "Chase McLaughlin",
-      "nfl": "TB",
-      "opp": "vs NO",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 14.4
-     },
-     {
-      "slot": "RB",
-      "name": "Emmett Johnson",
-      "nfl": "KC",
-      "opp": "vs NE",
-      "window": "MNF",
-      "when": "Mon 8:15 PM ET",
-      "proj": 6.7
+      "name": "Jason Sanders",
+      "nfl": "NYJ",
+      "opp": "@ ARI",
+      "window": "Sun 4p",
+      "when": "Sun 4:05 PM ET",
+      "proj": 13.4
      }
     ]
    }
