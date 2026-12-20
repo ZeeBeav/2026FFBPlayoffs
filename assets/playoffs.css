@@ -295,3 +295,21 @@
 .po-tb-det[open] .po-tb-sumry::after{transform:rotate(180deg)}
 .po-tb-sumry:hover{border-color:var(--blue)}
 .po-tb-body{padding-top:2px}
+
+/* Toilet Bowl: golden toilet icon link on the main page (only Toilet Bowl presence there) */
+.po-tb-link{display:flex;justify-content:center;margin:14px 0 -8px}
+.po-tb-ico{width:42px;height:42px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 35%,#1a2f52 0%,#0b1730 72%);border:1px solid #b8860b;box-shadow:0 0 0 3px rgba(255,184,28,.08),0 0 14px rgba(255,184,28,.25);transition:transform .15s,box-shadow .15s,border-color .15s}
+.po-tb-ico:hover{transform:translateY(-1px);border-color:var(--gold);box-shadow:0 0 0 3px rgba(255,184,28,.16),0 0 18px rgba(255,184,28,.4)}
+.po-tb-ico:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.po-tb-svg{width:31px;height:31px;display:block;overflow:visible}
+/* Toilet Bowl page */
+.po-tb-back{display:inline-block;margin:2px 0 10px;color:var(--blue);font-weight:700;font-size:14px;text-decoration:none}
+.po-tb-back:hover{text-decoration:underline}
+.po-tb .po-trk-h .po-tb-svg{width:26px;height:26px;display:inline-block;vertical-align:-6px;margin-right:4px}
+.po-tb-nums{display:flex;align-items:flex-start;gap:12px;flex:none}
+.po-tb-win{text-align:right;min-width:62px;padding-left:12px;border-left:1px solid var(--line)}
+.po-tb-win b{display:block;font-size:22px;line-height:1.05;font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums}
+.po-tb-win span{display:block;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;color:var(--mute)}
+.po-tb-wbar{height:5px;border-radius:999px;background:#0b172c;margin:8px 0 0;overflow:hidden}
+.po-tb-wbar i{display:block;height:100%;background:linear-gradient(90deg,#c98a06,var(--gold))}
+@media (max-width:420px){.po-tb-win b{font-size:19px}.po-tb-nums{gap:8px}.po-tb-win{padding-left:8px;min-width:54px}}

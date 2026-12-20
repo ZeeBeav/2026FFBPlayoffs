@@ -1034,8 +1034,10 @@
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Sun Dec 20, 12:47 PM ET",
-  "format": "Points-based overall (all 6 non-playoff teams)",
+  "as_of": "Sun Dec 20, 12:57 PM ET",
+  "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
+  "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
+  "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
   "starters": {
    "total": 54,
    "played": 10,
@@ -1045,6 +1047,323 @@
   "lineups": "Starters from the CBS Week 15 lineups saved Sun Dec 20, 12:36 PM ET.",
   "scoring": "Points use league scoring on public stats (ESPN + Sleeper). Proj = league-scored Sleeper projection.",
   "standings": [
+   {
+    "key": "Cajun",
+    "name": "Cajun Coons",
+    "logo": "assets/logos/Cajun.png",
+    "pts": 56.0,
+    "starters": 9,
+    "played": 1,
+    "live": 0,
+    "left": 8,
+    "left_by_window": {
+     "Sun 1p": 6,
+     "Sun 4p": 2
+    },
+    "played_rows": [
+     {
+      "slot": "QB",
+      "name": "Caleb Williams",
+      "nfl": "CHI",
+      "matchup": "CHI 28 @ BUF 34",
+      "when": "Sat 8:20 PM",
+      "state": "final",
+      "pts": 56.0,
+      "stat": "26/36, 391 pass yds \u00b7 1 pass TD \u00b7 5 rush, 48 yds, 1 TD \u00b7 1 rec, 1 tgt, 11 yds"
+     }
+    ],
+    "left_rows": [
+     {
+      "slot": "RB",
+      "name": "Jacory Croskey-Merritt",
+      "nfl": "WAS",
+      "opp": "vs ATL",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 13.4
+     },
+     {
+      "slot": "RB",
+      "name": "Josh Jacobs",
+      "nfl": "GB",
+      "opp": "vs MIA",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 19.6
+     },
+     {
+      "slot": "WR-TE",
+      "name": "Carnell Tate",
+      "nfl": "TEN",
+      "opp": "vs IND",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 25.4
+     },
+     {
+      "slot": "RB-WR-TE",
+      "name": "Bhayshul Tuten",
+      "nfl": "JAX",
+      "opp": "@ HOU",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 15.3
+     },
+     {
+      "slot": "K",
+      "name": "Ka'imi Fairbairn",
+      "nfl": "HOU",
+      "opp": "vs JAX",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 16.0
+     },
+     {
+      "slot": "DST",
+      "name": "Browns",
+      "nfl": "CLE",
+      "opp": "@ NYG",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 13.8
+     },
+     {
+      "slot": "WR-TE",
+      "name": "Konata Mumpfield",
+      "nfl": "LAR",
+      "opp": "vs DAL",
+      "window": "Sun 4p",
+      "when": "Sun 4:25 PM ET",
+      "proj": 9.5
+     },
+     {
+      "slot": "WR-TE",
+      "name": "George Pickens",
+      "nfl": "DAL",
+      "opp": "@ LAR",
+      "window": "Sun 4p",
+      "when": "Sun 4:25 PM ET",
+      "proj": 21.4
+     }
+    ],
+    "win_pct": 42.6,
+    "remaining_share": 0.84,
+    "proj_w15": 190.4,
+    "proj_total": 544.3,
+    "rank": 1
+   },
+   {
+    "key": "Camp",
+    "name": "Camp Bad Decisions",
+    "logo": "assets/logos/Camp.png",
+    "pts": 21.0,
+    "starters": 9,
+    "played": 1,
+    "live": 0,
+    "left": 8,
+    "left_by_window": {
+     "Sun 1p": 3,
+     "Sun 4p": 2,
+     "SNF": 2,
+     "MNF": 1
+    },
+    "played_rows": [
+     {
+      "slot": "RB",
+      "name": "James Cook III",
+      "nfl": "BUF",
+      "matchup": "BUF 34 vs CHI 28",
+      "when": "Sat 8:20 PM",
+      "state": "final",
+      "pts": 21,
+      "stat": "20 rush, 115 yds"
+     }
+    ],
+    "left_rows": [
+     {
+      "slot": "QB",
+      "name": "Cam Ward",
+      "nfl": "TEN",
+      "opp": "vs IND",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 22.6
+     },
+     {
+      "slot": "RB-WR-TE",
+      "name": "Travis Etienne Jr",
+      "nfl": "NO",
+      "opp": "@ TB",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 13.6
+     },
+     {
+      "slot": "DST",
+      "name": "Buccaneers",
+      "nfl": "TB",
+      "opp": "vs NO",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 19.2
+     },
+     {
+      "slot": "WR-TE",
+      "name": "Brock Bowers",
+      "nfl": "LV",
+      "opp": "vs DEN",
+      "window": "Sun 4p",
+      "when": "Sun 4:25 PM ET",
+      "proj": 22.5
+     },
+     {
+      "slot": "WR-TE",
+      "name": "Omar Cooper Jr.",
+      "nfl": "NYJ",
+      "opp": "@ ARI",
+      "window": "Sun 4p",
+      "when": "Sun 4:05 PM ET",
+      "proj": 14.7
+     },
+     {
+      "slot": "WR-TE",
+      "name": "Jameson Williams",
+      "nfl": "DET",
+      "opp": "@ MIN",
+      "window": "SNF",
+      "when": "Sun 8:20 PM ET",
+      "proj": 19.4
+     },
+     {
+      "slot": "K",
+      "name": "Jake Bates",
+      "nfl": "DET",
+      "opp": "@ MIN",
+      "window": "SNF",
+      "when": "Sun 8:20 PM ET",
+      "proj": 12.7
+     },
+     {
+      "slot": "RB",
+      "name": "Kenneth Walker III",
+      "nfl": "KC",
+      "opp": "vs NE",
+      "window": "MNF",
+      "when": "Mon 8:15 PM ET",
+      "proj": 31.8
+     }
+    ],
+    "win_pct": 22.8,
+    "remaining_share": 0.836,
+    "proj_w15": 177.4,
+    "proj_total": 533.3,
+    "rank": 2
+   },
+   {
+    "key": "Achane",
+    "name": "Achane Reaction",
+    "logo": "assets/logos/Achane.png",
+    "pts": 0.0,
+    "starters": 9,
+    "played": 0,
+    "live": 0,
+    "left": 9,
+    "left_by_window": {
+     "Sun 1p": 5,
+     "Sun 4p": 2,
+     "SNF": 1,
+     "MNF": 1
+    },
+    "played_rows": [],
+    "left_rows": [
+     {
+      "slot": "QB",
+      "name": "Joe Burrow",
+      "nfl": "CIN",
+      "opp": "@ CAR",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 32.5
+     },
+     {
+      "slot": "RB",
+      "name": "Dylan Sampson",
+      "nfl": "CLE",
+      "opp": "@ NYG",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 12.6
+     },
+     {
+      "slot": "WR-TE",
+      "name": "Harold Fannin Jr.",
+      "nfl": "CLE",
+      "opp": "@ NYG",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 14.0
+     },
+     {
+      "slot": "RB-WR-TE",
+      "name": "Cam Skattebo",
+      "nfl": "NYG",
+      "opp": "vs CLE",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 14.9
+     },
+     {
+      "slot": "K",
+      "name": "Spencer Shrader",
+      "nfl": "IND",
+      "opp": "@ TEN",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 15.6
+     },
+     {
+      "slot": "RB",
+      "name": "Ashton Jeanty",
+      "nfl": "LV",
+      "opp": "vs DEN",
+      "window": "Sun 4p",
+      "when": "Sun 4:25 PM ET",
+      "proj": 14.4
+     },
+     {
+      "slot": "DST",
+      "name": "Broncos",
+      "nfl": "DEN",
+      "opp": "@ LV",
+      "window": "Sun 4p",
+      "when": "Sun 4:25 PM ET",
+      "proj": 18.8
+     },
+     {
+      "slot": "WR-TE",
+      "name": "Amon-Ra St. Brown",
+      "nfl": "DET",
+      "opp": "@ MIN",
+      "window": "SNF",
+      "when": "Sun 8:20 PM ET",
+      "proj": 27.7
+     },
+     {
+      "slot": "WR-TE",
+      "name": "Rashee Rice",
+      "nfl": "KC",
+      "opp": "vs NE",
+      "window": "MNF",
+      "when": "Mon 8:15 PM ET",
+      "proj": 15.0
+     }
+    ],
+    "win_pct": 17.9,
+    "remaining_share": 1.0,
+    "proj_w15": 165.5,
+    "proj_total": 507.9,
+    "rank": 3
+   },
    {
     "key": "Bijan",
     "name": "To Infinity and Bijan",
@@ -1147,7 +1466,11 @@
       "proj": 6.5
      }
     ],
-    "rank": 1
+    "win_pct": 12.4,
+    "remaining_share": 0.574,
+    "proj_w15": 150.7,
+    "proj_total": 493.4,
+    "rank": 4
    },
    {
     "key": "Franco",
@@ -1251,108 +1574,11 @@
       "proj": 16.0
      }
     ],
-    "rank": 2
-   },
-   {
-    "key": "Cajun",
-    "name": "Cajun Coons",
-    "logo": "assets/logos/Cajun.png",
-    "pts": 56.0,
-    "starters": 9,
-    "played": 1,
-    "live": 0,
-    "left": 8,
-    "left_by_window": {
-     "Sun 1p": 6,
-     "Sun 4p": 2
-    },
-    "played_rows": [
-     {
-      "slot": "QB",
-      "name": "Caleb Williams",
-      "nfl": "CHI",
-      "matchup": "CHI 28 @ BUF 34",
-      "when": "Sat 8:20 PM",
-      "state": "final",
-      "pts": 56.0,
-      "stat": "26/36, 391 pass yds \u00b7 1 pass TD \u00b7 5 rush, 48 yds, 1 TD \u00b7 1 rec, 1 tgt, 11 yds"
-     }
-    ],
-    "left_rows": [
-     {
-      "slot": "RB",
-      "name": "Jacory Croskey-Merritt",
-      "nfl": "WAS",
-      "opp": "vs ATL",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 13.4
-     },
-     {
-      "slot": "RB",
-      "name": "Josh Jacobs",
-      "nfl": "GB",
-      "opp": "vs MIA",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 19.6
-     },
-     {
-      "slot": "WR-TE",
-      "name": "Carnell Tate",
-      "nfl": "TEN",
-      "opp": "vs IND",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 25.4
-     },
-     {
-      "slot": "RB-WR-TE",
-      "name": "Bhayshul Tuten",
-      "nfl": "JAX",
-      "opp": "@ HOU",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 15.3
-     },
-     {
-      "slot": "K",
-      "name": "Ka'imi Fairbairn",
-      "nfl": "HOU",
-      "opp": "vs JAX",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 16.0
-     },
-     {
-      "slot": "DST",
-      "name": "Browns",
-      "nfl": "CLE",
-      "opp": "@ NYG",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 13.8
-     },
-     {
-      "slot": "WR-TE",
-      "name": "Konata Mumpfield",
-      "nfl": "LAR",
-      "opp": "vs DAL",
-      "window": "Sun 4p",
-      "when": "Sun 4:25 PM ET",
-      "proj": 9.5
-     },
-     {
-      "slot": "WR-TE",
-      "name": "George Pickens",
-      "nfl": "DAL",
-      "opp": "@ LAR",
-      "window": "Sun 4p",
-      "when": "Sun 4:25 PM ET",
-      "proj": 21.4
-     }
-    ],
-    "rank": 3
+    "win_pct": 3.6,
+    "remaining_share": 0.643,
+    "proj_w15": 162.9,
+    "proj_total": 466.0,
+    "rank": 5
    },
    {
     "key": "Twitchy",
@@ -1456,210 +1682,10 @@
       "proj": 22.1
      }
     ],
-    "rank": 4
-   },
-   {
-    "key": "Camp",
-    "name": "Camp Bad Decisions",
-    "logo": "assets/logos/Camp.png",
-    "pts": 21.0,
-    "starters": 9,
-    "played": 1,
-    "live": 0,
-    "left": 8,
-    "left_by_window": {
-     "Sun 1p": 3,
-     "Sun 4p": 2,
-     "SNF": 2,
-     "MNF": 1
-    },
-    "played_rows": [
-     {
-      "slot": "RB",
-      "name": "James Cook III",
-      "nfl": "BUF",
-      "matchup": "BUF 34 vs CHI 28",
-      "when": "Sat 8:20 PM",
-      "state": "final",
-      "pts": 21,
-      "stat": "20 rush, 115 yds"
-     }
-    ],
-    "left_rows": [
-     {
-      "slot": "QB",
-      "name": "Cam Ward",
-      "nfl": "TEN",
-      "opp": "vs IND",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 22.6
-     },
-     {
-      "slot": "RB-WR-TE",
-      "name": "Travis Etienne Jr",
-      "nfl": "NO",
-      "opp": "@ TB",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 13.6
-     },
-     {
-      "slot": "DST",
-      "name": "Buccaneers",
-      "nfl": "TB",
-      "opp": "vs NO",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 19.2
-     },
-     {
-      "slot": "WR-TE",
-      "name": "Brock Bowers",
-      "nfl": "LV",
-      "opp": "vs DEN",
-      "window": "Sun 4p",
-      "when": "Sun 4:25 PM ET",
-      "proj": 22.5
-     },
-     {
-      "slot": "WR-TE",
-      "name": "Omar Cooper Jr.",
-      "nfl": "NYJ",
-      "opp": "@ ARI",
-      "window": "Sun 4p",
-      "when": "Sun 4:05 PM ET",
-      "proj": 14.7
-     },
-     {
-      "slot": "WR-TE",
-      "name": "Jameson Williams",
-      "nfl": "DET",
-      "opp": "@ MIN",
-      "window": "SNF",
-      "when": "Sun 8:20 PM ET",
-      "proj": 19.4
-     },
-     {
-      "slot": "K",
-      "name": "Jake Bates",
-      "nfl": "DET",
-      "opp": "@ MIN",
-      "window": "SNF",
-      "when": "Sun 8:20 PM ET",
-      "proj": 12.7
-     },
-     {
-      "slot": "RB",
-      "name": "Kenneth Walker III",
-      "nfl": "KC",
-      "opp": "vs NE",
-      "window": "MNF",
-      "when": "Mon 8:15 PM ET",
-      "proj": 31.8
-     }
-    ],
-    "rank": 5
-   },
-   {
-    "key": "Achane",
-    "name": "Achane Reaction",
-    "logo": "assets/logos/Achane.png",
-    "pts": 0.0,
-    "starters": 9,
-    "played": 0,
-    "live": 0,
-    "left": 9,
-    "left_by_window": {
-     "Sun 1p": 5,
-     "Sun 4p": 2,
-     "SNF": 1,
-     "MNF": 1
-    },
-    "played_rows": [],
-    "left_rows": [
-     {
-      "slot": "QB",
-      "name": "Joe Burrow",
-      "nfl": "CIN",
-      "opp": "@ CAR",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 32.5
-     },
-     {
-      "slot": "RB",
-      "name": "Dylan Sampson",
-      "nfl": "CLE",
-      "opp": "@ NYG",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 12.6
-     },
-     {
-      "slot": "WR-TE",
-      "name": "Harold Fannin Jr.",
-      "nfl": "CLE",
-      "opp": "@ NYG",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 14.0
-     },
-     {
-      "slot": "RB-WR-TE",
-      "name": "Cam Skattebo",
-      "nfl": "NYG",
-      "opp": "vs CLE",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 14.9
-     },
-     {
-      "slot": "K",
-      "name": "Spencer Shrader",
-      "nfl": "IND",
-      "opp": "@ TEN",
-      "window": "Sun 1p",
-      "when": "Sun 1:00 PM ET",
-      "proj": 15.6
-     },
-     {
-      "slot": "RB",
-      "name": "Ashton Jeanty",
-      "nfl": "LV",
-      "opp": "vs DEN",
-      "window": "Sun 4p",
-      "when": "Sun 4:25 PM ET",
-      "proj": 14.4
-     },
-     {
-      "slot": "DST",
-      "name": "Broncos",
-      "nfl": "DEN",
-      "opp": "@ LV",
-      "window": "Sun 4p",
-      "when": "Sun 4:25 PM ET",
-      "proj": 18.8
-     },
-     {
-      "slot": "WR-TE",
-      "name": "Amon-Ra St. Brown",
-      "nfl": "DET",
-      "opp": "@ MIN",
-      "window": "SNF",
-      "when": "Sun 8:20 PM ET",
-      "proj": 27.7
-     },
-     {
-      "slot": "WR-TE",
-      "name": "Rashee Rice",
-      "nfl": "KC",
-      "opp": "vs NE",
-      "window": "MNF",
-      "when": "Mon 8:15 PM ET",
-      "proj": 15.0
-     }
-    ],
+    "win_pct": 0.7,
+    "remaining_share": 0.787,
+    "proj_w15": 149.1,
+    "proj_total": 454.5,
     "rank": 6
    }
   ]
