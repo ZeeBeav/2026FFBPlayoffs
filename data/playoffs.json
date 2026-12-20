@@ -98,7 +98,7 @@
     "r1": 100.0,
     "final": 65.7,
     "champ": 40.6,
-    "second": 25.1,
+    "second": 25.0,
     "third": 21.4,
     "ev": 495,
     "rs": 165,
@@ -183,7 +183,7 @@
    "odds": {
     "r1": 100.0,
     "final": 48.4,
-    "champ": 22.7,
+    "champ": 22.6,
     "second": 25.8,
     "third": 26.5,
     "ev": 358,
@@ -261,14 +261,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 57.2,
-    "final": 25.5,
+    "r1": 56.8,
+    "final": 25.3,
     "champ": 11.4,
-    "second": 14.1,
-    "third": 15.0,
-    "ev": 189,
+    "second": 13.9,
+    "third": 14.9,
+    "ev": 187,
     "rs": 0,
-    "ev_total": 189
+    "ev_total": 187
    }
   },
   "Calmer": {
@@ -340,14 +340,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 53.4,
-    "final": 22.2,
-    "champ": 9.2,
-    "second": 13.1,
-    "third": 13.9,
-    "ev": 163,
+    "r1": 52.9,
+    "final": 22.1,
+    "champ": 9.1,
+    "second": 13.0,
+    "third": 13.8,
+    "ev": 162,
     "rs": 0,
-    "ev_total": 163
+    "ev_total": 162
    }
   },
   "Kayvon": {
@@ -426,14 +426,14 @@
     }
    ],
    "odds": {
-    "r1": 30.3,
-    "final": 11.6,
+    "r1": 29.9,
+    "final": 11.5,
     "champ": 4.5,
-    "second": 7.1,
-    "third": 8.0,
-    "ev": 86,
+    "second": 7.0,
+    "third": 7.9,
+    "ev": 85,
     "rs": 0,
-    "ev_total": 86
+    "ev_total": 85
    }
   },
   "Coolers": {
@@ -505,14 +505,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 59.1,
-    "final": 26.5,
-    "champ": 11.6,
-    "second": 14.9,
-    "third": 15.1,
-    "ev": 194,
+    "r1": 60.4,
+    "final": 27.1,
+    "champ": 11.8,
+    "second": 15.2,
+    "third": 15.5,
+    "ev": 199,
     "rs": 0,
-    "ev_total": 194
+    "ev_total": 199
    }
   }
  },
@@ -575,19 +575,19 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sat Dec 19, 9:42 PM ET",
+  "updated": "Sat Dec 19, 9:49 PM ET",
   "points": {
    "EBris": 28.0,
-   "Coolers": 23.0,
+   "Coolers": 25.0,
    "Calmer": 18.0,
    "Kayvon": 66.0
   }
  },
  "odds_live": {
-  "updated": "Sat Dec 19, 9:42 PM ET",
+  "updated": "Sat Dec 19, 9:49 PM ET",
   "remaining_share": {
    "EBris": 0.829,
-   "Coolers": 0.883,
+   "Coolers": 0.882,
    "Calmer": 0.882,
    "Kayvon": 0.546
   },
