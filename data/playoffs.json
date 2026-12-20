@@ -575,7 +575,7 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sun Dec 20, 12:47 PM ET",
+  "updated": "Sun Dec 20, 12:58 PM ET",
   "points": {
    "EBris": 37.0,
    "Coolers": 64.0,
@@ -584,7 +584,7 @@
   }
  },
  "odds_live": {
-  "updated": "Sun Dec 20, 12:47 PM ET",
+  "updated": "Sun Dec 20, 12:58 PM ET",
   "remaining_share": {
    "EBris": 0.79,
    "Coolers": 0.833,
@@ -595,7 +595,7 @@
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Sun Dec 20, 12:47 PM ET",
+  "as_of": "Sun Dec 20, 12:58 PM ET",
   "nfl": {
    "total": 16,
    "final": 3,
@@ -631,7 +631,7 @@
    "live": 0,
    "left": 27
   },
-  "lineups": "Starters from the CBS Week 15 lineups saved Sun Dec 20, 12:35 PM ET.",
+  "lineups": "Starters from the CBS Week 15 lineups saved Sun Dec 20, 12:56 PM ET.",
   "scoring": "Points use league scoring on public stats (ESPN + Sleeper). Proj = league-scored Sleeper projection.",
   "teams": {
    "EBris": {
@@ -730,7 +730,9 @@
       "when": "Sun 4:25 PM ET",
       "proj": 17.9
      }
-    ]
+    ],
+    "_rem": 0.7901705115346038,
+    "_left_proj": 157.56
    },
    "Coolers": {
     "pts": 64.0,
@@ -830,7 +832,9 @@
       "when": "Mon 8:15 PM ET",
       "proj": 18.2
      }
-    ]
+    ],
+    "_rem": 0.8334710743801652,
+    "_left_proj": 161.36
    },
    "Calmer": {
     "pts": 18.0,
@@ -928,7 +932,9 @@
       "when": "Sun 8:20 PM ET",
       "proj": 16.1
      }
-    ]
+    ],
+    "_rem": 0.8830139911220994,
+    "_left_proj": 157.15
    },
    "Kayvon": {
     "pts": 87.0,
@@ -1028,13 +1034,15 @@
       "when": "Sun 4:05 PM ET",
       "proj": 13.4
      }
-    ]
+    ],
+    "_rem": 0.5633919224199682,
+    "_left_proj": 102.25000000000001
    }
   }
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Sun Dec 20, 12:57 PM ET",
+  "as_of": "Sun Dec 20, 12:58 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
@@ -1044,7 +1052,7 @@
    "live": 0,
    "left": 44
   },
-  "lineups": "Starters from the CBS Week 15 lineups saved Sun Dec 20, 12:36 PM ET.",
+  "lineups": "Starters from the CBS Week 15 lineups saved Sun Dec 20, 12:57 PM ET.",
   "scoring": "Points use league scoring on public stats (ESPN + Sleeper). Proj = league-scored Sleeper projection.",
   "standings": [
    {
