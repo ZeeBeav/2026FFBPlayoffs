@@ -366,6 +366,58 @@
         '<p class="po-trk-foot">' + esc(TR.lineups) + ' ' + esc(TR.scoring) + ' Kickoff times ET. Teams ordered by points so far.</p>' +
       '</section>';
     }
+    /* Toilet Bowl overall-points leaderboard */
+    var TB = D.toilet_bowl || null;
+    if (TB && Array.isArray(TB.standings) && TB.standings.length) {
+      var tbs = TB.starters || { total: 54, played: 0, live: 0, left: 54 };
+      function tbIsLive(p) { return p.state === 'live' || p.state === 'in_progress' || p.state === 'in'; }
+      function tbProw(p) {
+        var lv = tbIsLive(p);
+        return '<li class="po-trk-p' + (lv ? ' live' : '') + '"><span class="po-trk-sl">' + esc(p.slot) + '</span><div class="po-trk-m"><div class="po-trk-l1"><b>' + esc(p.name) + '</b><span class="po-trk-mu">' + esc(p.matchup) + '</span>' +
+          (lv ? '<span class="po-trk-live">LIVE' + (p.clock ? ' &middot; ' + esc(p.clock) : '') + '</span>' : '') + '</div>' +
+          '<div class="po-trk-st">' + esc(p.stat) + '</div></div><span class="po-trk-pt' + (lv ? ' live' : '') + '">' + Number(p.pts).toFixed(1) + '</span></li>';
+      }
+      h += '<section class="po-tb" id="toilet-bowl" aria-labelledby="po-tb-h">' +
+        '<div class="po-trk-head"><h2 class="po-trk-h" id="po-tb-h">' + icon('trophy') + ' Toilet Bowl &middot; Overall Points</h2>' +
+        '<div class="po-trk-sub">Week 15 &middot; 6 non-playoff teams &middot; points-based overall &middot; <span>as of ' + esc(TB.as_of) + '</span></div></div>' +
+        '<div class="po-tb-bar">' +
+          '<div class="po-tb-sum">Toilet Bowl starters: <b class="g">' + tbs.played + '</b> of ' + tbs.total + ' played' + (tbs.live ? ' &middot; <b>' + tbs.live + '</b> live' : '') + ' &middot; <b>' + tbs.left + '</b> left</div>' +
+          '<button type="button" class="po-tb-tog" id="po-tb-toggle" aria-expanded="false">Expand all lineups</button>' +
+        '</div>' +
+        '<div class="po-trk-grid">' + TB.standings.map(function (x, i) {
+          var lb = ['Sun 1p', 'Sun 4p', 'SNF', 'MNF'].filter(function (w) { return x.left_by_window && x.left_by_window[w]; }).map(function (w) { return x.left_by_window[w] + ' ' + w; }).join(' &middot; ');
+          var doneRows = (x.played_rows || []).filter(function (p) { return !tbIsLive(p); });
+          var liveRows = (x.played_rows || []).filter(tbIsLive);
+          var pr = doneRows.map(tbProw).join('');
+          var lvr = liveRows.map(tbProw).join('');
+          var lr = (x.left_rows || []).map(function (p) {
+            return '<li class="po-trk-p left"><span class="po-trk-sl">' + esc(p.slot) + '</span><div class="po-trk-m"><div class="po-trk-l1"><b>' + esc(p.name) + '</b><span class="po-trk-mu">' + esc(p.nfl) + ' ' + esc(p.opp) + '</span></div>' +
+              '<div class="po-trk-st">' + esc(p.when) + (p.proj != null ? ' &middot; proj ' + Number(p.proj).toFixed(1) : '') + '</div></div><span class="po-trk-pt proj">' + (p.proj != null ? Number(p.proj).toFixed(1) : '') + '</span></li>';
+          }).join('');
+          var rk = x.rank || (i + 1);
+          var sumTxt = x.played + '/' + x.starters + ' played' + (x.live ? ' \u00b7 ' + x.live + ' live' : '') + ' \u00b7 ' + (x.left ? x.left + ' left' : 'all done');
+          return '<article class="po-trk-c po-tb-c">' +
+            '<div class="po-trk-ch">' +
+              '<span class="po-tb-rk' + (rk === 1 ? ' lead' : '') + '">#' + rk + '</span>' +
+              logo(x, 'po-logo') +
+              '<div class="po-trk-cn"><h3>' + esc(x.name) + '</h3>' +
+                '<div class="po-trk-ct"><b>' + x.played + '/' + x.starters + '</b> played' + (x.live ? ' &middot; <b>' + x.live + '</b> live' : '') + ' &middot; <b>' + x.left + '</b> left' + (lb ? '<span class="po-trk-lb">Left: ' + lb + '</span>' : '') + '</div>' +
+              '</div>' +
+              '<div class="po-trk-tot"><b>' + Number(x.pts).toFixed(1) + '</b><span>pts</span></div>' +
+            '</div>' +
+            '<details class="po-tb-det">' +
+              '<summary class="po-tb-sumry"><span>Lineup breakdown</span><em>' + esc(sumTxt) + '</em></summary>' +
+              '<div class="po-tb-body">' +
+                (lvr ? '<div class="po-trk-sh live">In progress <span>' + liveRows.length + '</span></div><ul class="po-trk-l">' + lvr + '</ul>' : '') +
+                (pr ? '<div class="po-trk-sh done">Played <span>' + doneRows.length + '</span></div><ul class="po-trk-l">' + pr + '</ul>' : '') +
+                (lr ? '<div class="po-trk-sh">Still to play <span>' + (x.left_rows || []).length + '</span></div><ul class="po-trk-l">' + lr + '</ul>' : '') +
+              '</div>' +
+            '</details>' +
+          '</article>';
+        }).join('') + '</div>' +
+        '<p class="po-trk-foot">' + esc(TB.lineups) + ' ' + esc(TB.scoring) + ' Overall points format &mdash; teams ranked #1&ndash;#6 by total Week 15 points.</p>' +
+      '</section>';
+    }
     /* Hulking Up's Shit Talking Board */
     h += '<section class="po-tt" id="trash-talk" aria-labelledby="po-tt-h">' +
       '<div class="po-tt-head">' +
@@ -455,6 +507,18 @@
     host.innerHTML = h;
     window.PLAYOFFS = D;
     initTrashTalk();
+    var tbBtn = document.getElementById('po-tb-toggle');
+    if (tbBtn) {
+      tbBtn.addEventListener('click', function () {
+        var box = document.getElementById('toilet-bowl');
+        if (!box) return;
+        var dets = box.querySelectorAll('details.po-tb-det');
+        var openAll = tbBtn.getAttribute('aria-expanded') !== 'true';
+        dets.forEach(function (d) { d.open = openAll; });
+        tbBtn.setAttribute('aria-expanded', openAll ? 'true' : 'false');
+        tbBtn.textContent = openAll ? 'Collapse all lineups' : 'Expand all lineups';
+      });
+    }
     document.dispatchEvent(new Event('playoffs-ready'));
   }
   fetch(ROOT + 'data/playoffs.json?v=' + Date.now(), { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })

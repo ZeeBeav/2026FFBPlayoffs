@@ -275,3 +275,23 @@
 @media (max-width:420px){
  .po-tt-bd,.po-tt-reply .po-tt-bd{font-size:18px;line-height:1.38}
 }
+
+/* Toilet Bowl overall-points leaderboard */
+.po-tb{margin-top:24px}
+.po-tb-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-bottom:10px;padding:8px 12px;background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.po-tb-sum{font-size:13px;font-weight:700;color:var(--mute)}
+.po-tb-sum b{color:var(--text);font-weight:900}
+.po-tb-sum b.g{color:var(--green)}
+.po-tb-tog{padding:5px 12px;border-radius:999px;background:#132642;border:1px solid var(--line);color:var(--blue);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.po-tb-tog:hover{border-color:var(--blue);background:#183154}
+.po-tb-tog:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.po-tb-rk{flex:none;min-width:30px;height:30px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;background:#132642;border:1px solid var(--line);color:var(--mute);font-size:13px;font-weight:900;font-variant-numeric:tabular-nums}
+.po-tb-rk.lead{background:#3a2a05;border-color:var(--gold);color:var(--gold)}
+.po-tb-det{margin-top:8px}
+.po-tb-sumry{display:flex;align-items:center;justify-content:space-between;gap:8px;list-style:none;cursor:pointer;padding:6px 8px;border-radius:8px;background:#0b172c;border:1px solid #1b3154;font-size:12px;font-weight:800;color:var(--blue);text-transform:uppercase;letter-spacing:.03em;user-select:none}
+.po-tb-sumry::-webkit-details-marker{display:none}
+.po-tb-sumry em{font-style:normal;color:var(--mute);font-weight:700;text-transform:none;letter-spacing:0}
+.po-tb-sumry::after{content:'\25BE';font-size:13px;color:var(--mute);margin-left:4px;transition:transform .15s}
+.po-tb-det[open] .po-tb-sumry::after{transform:rotate(180deg)}
+.po-tb-sumry:hover{border-color:var(--blue)}
+.po-tb-body{padding-top:2px}
