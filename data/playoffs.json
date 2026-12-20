@@ -261,14 +261,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 52.1,
-    "final": 23.1,
-    "champ": 10.4,
-    "second": 12.7,
-    "third": 13.8,
-    "ev": 172,
+    "r1": 51.7,
+    "final": 22.9,
+    "champ": 10.3,
+    "second": 12.6,
+    "third": 13.7,
+    "ev": 170,
     "rs": 0,
-    "ev_total": 172
+    "ev_total": 170
    }
   },
   "Calmer": {
@@ -340,14 +340,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 45.4,
-    "final": 18.8,
-    "champ": 7.8,
-    "second": 11.0,
-    "third": 11.7,
-    "ev": 138,
+    "r1": 45.6,
+    "final": 18.9,
+    "champ": 7.9,
+    "second": 11.1,
+    "third": 11.8,
+    "ev": 139,
     "rs": 0,
-    "ev_total": 138
+    "ev_total": 139
    }
   },
   "Kayvon": {
@@ -426,7 +426,7 @@
     }
    ],
    "odds": {
-    "r1": 21.6,
+    "r1": 21.7,
     "final": 8.3,
     "champ": 3.2,
     "second": 5.1,
@@ -505,11 +505,11 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 80.9,
-    "final": 36.2,
-    "champ": 15.8,
+    "r1": 81.0,
+    "final": 36.3,
+    "champ": 15.9,
     "second": 20.4,
-    "third": 20.8,
+    "third": 20.9,
     "ev": 266,
     "rs": 0,
     "ev_total": 266
@@ -575,7 +575,7 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sun Dec 20, 12:09 AM ET",
+  "updated": "Sun Dec 20, 12:16 AM ET",
   "points": {
    "EBris": 37.0,
    "Coolers": 64.0,
@@ -584,9 +584,9 @@
   }
  },
  "odds_live": {
-  "updated": "Sun Dec 20, 12:09 AM ET",
+  "updated": "Sun Dec 20, 12:16 AM ET",
   "remaining_share": {
-   "EBris": 0.791,
+   "EBris": 0.789,
    "Coolers": 0.833,
    "Calmer": 0.882,
    "Kayvon": 0.546
@@ -595,7 +595,7 @@
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Sun Dec 20, 12:09 AM ET",
+  "as_of": "Sun Dec 20, 12:16 AM ET",
   "nfl": {
    "total": 16,
    "final": 3,
@@ -674,7 +674,7 @@
       "opp": "@ TEN",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 24.6
+      "proj": 23.4
      },
      {
       "slot": "RB",
@@ -683,7 +683,7 @@
       "opp": "@ TEN",
       "window": "Sun 1p",
       "when": "Sun 1:00 PM ET",
-      "proj": 26.8
+      "proj": 25.8
      },
      {
       "slot": "WR-TE",
@@ -801,7 +801,7 @@
       "opp": "@ ARI",
       "window": "Sun 4p",
       "when": "Sun 4:05 PM ET",
-      "proj": 24.8
+      "proj": 24.9
      },
      {
       "slot": "RB",
@@ -810,7 +810,7 @@
       "opp": "vs DET",
       "window": "SNF",
       "when": "Sun 8:20 PM ET",
-      "proj": 11.2
+      "proj": 11.3
      },
      {
       "slot": "WR-TE",
@@ -819,7 +819,7 @@
       "opp": "vs DET",
       "window": "SNF",
       "when": "Sun 8:20 PM ET",
-      "proj": 27.6
+      "proj": 27.7
      },
      {
       "slot": "WR-TE",
@@ -917,7 +917,7 @@
       "opp": "@ ARI",
       "window": "Sun 4p",
       "when": "Sun 4:05 PM ET",
-      "proj": 18.4
+      "proj": 18.5
      },
      {
       "slot": "K",
@@ -926,7 +926,7 @@
       "opp": "vs DET",
       "window": "SNF",
       "when": "Sun 8:20 PM ET",
-      "proj": 16.1
+      "proj": 16.2
      }
     ]
    },
