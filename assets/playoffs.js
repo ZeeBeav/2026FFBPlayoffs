@@ -16,6 +16,283 @@
   function logo(t, cls) { return '<img class="' + (cls || 'po-logo') + '" src="' + ROOT + esc(t.logo) + '" alt="" loading="lazy">'; }
   function inj(s) { return s ? '<span class="po-inj' + (/out|ir/i.test(s) ? ' out' : '') + '">' + esc(s) + '</span>' : ''; }
 
+
+  var TT_API = 'https://hulking-up-board.zeebeav.workers.dev/messages';
+  var TT_TEAMS = [
+    'Achane Reaction',
+    'Cajun Coons',
+    'Calmer Than You Are',
+    'Camp Bad Decisions',
+    'Coleman Coolers',
+    'Easy Drake Oven',
+    'EBrisingUP',
+    "Franco's Italian Army",
+    'Kayvon the Barbarian',
+    'To Infinity and Bijan',
+    'Twitchy',
+    'Whole lotta Love'
+  ];
+  var TT_LS_TEAM = 'ccfb_tt_team';
+  var TT_LS_PASS = 'ccfb_tt_pass';
+  var ttTimer = null;
+
+  function fmtET(iso) {
+    try {
+      var d = new Date(iso);
+      if (isNaN(d.getTime())) return '';
+      var s = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/New_York',
+        month: 'short',
+        day: 'numeric',
+        hour: 'numeric',
+        minute: '2-digit'
+      }).format(d);
+      return s + ' ET';
+    } catch (_) {
+      return '';
+    }
+  }
+
+  function initTrashTalk() {
+    var sec = document.getElementById('trash-talk');
+    if (!sec) return;
+    var form = document.getElementById('tt-form');
+    var sel = document.getElementById('tt-team');
+    var passEl = document.getElementById('tt-pass');
+    var savedBadge = document.getElementById('tt-saved');
+    var ta = document.getElementById('tt-text');
+    var charsEl = document.getElementById('tt-chars');
+    var stEl = document.getElementById('tt-status');
+    var btn = document.getElementById('tt-submit');
+    var refBtn = document.getElementById('tt-refresh');
+    var cntEl = document.getElementById('tt-count');
+    var feed = document.getElementById('tt-feed');
+
+    TT_TEAMS.forEach(function (name) {
+      var opt = document.createElement('option');
+      opt.value = name;
+      opt.textContent = name;
+      sel.appendChild(opt);
+    });
+
+    try {
+      var savedTeam = localStorage.getItem(TT_LS_TEAM);
+      if (savedTeam && TT_TEAMS.indexOf(savedTeam) !== -1) sel.value = savedTeam;
+      var savedPass = localStorage.getItem(TT_LS_PASS);
+      if (savedPass) {
+        passEl.value = savedPass;
+        savedBadge.hidden = false;
+      }
+    } catch (_) {}
+
+    function setStatus(msg, cls) {
+      stEl.textContent = msg || '';
+      stEl.className = 'po-tt-st' + (cls ? ' ' + cls : '');
+    }
+
+    function updateChars() {
+      var n = ta.value.length;
+      charsEl.textContent = n + ' / 280';
+      charsEl.className = 'po-tt-chars' + (n >= 250 ? ' warn' : '');
+    }
+    ta.addEventListener('input', updateChars);
+    sel.addEventListener('change', function () {
+      try { if (sel.value) localStorage.setItem(TT_LS_TEAM, sel.value); } catch (_) {}
+    });
+    passEl.addEventListener('input', function () {
+      savedBadge.hidden = true;
+    });
+    updateChars();
+
+    var replyTarget = null; // { root: root post id, team: team being replied to }
+    var replyingEl = document.getElementById('tt-replying');
+    var replyingTxt = document.getElementById('tt-replying-t');
+    var cancelBtn = document.getElementById('tt-reply-cancel');
+
+    function setReply(rootId, team) {
+      replyTarget = rootId ? { root: rootId, team: team } : null;
+      if (replyTarget) {
+        replyingTxt.textContent = 'Replying to ' + team;
+        replyingEl.hidden = false;
+        btn.textContent = 'Post reply';
+        ta.placeholder = 'Drop your reply\u2026';
+        try { ta.focus({ preventScroll: true }); } catch (_) { ta.focus(); }
+        replyingEl.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      } else {
+        replyingEl.hidden = true;
+        replyingTxt.textContent = '';
+        btn.textContent = 'Post';
+        ta.placeholder = 'Drop your Week 15 trash talk\u2026';
+      }
+    }
+    cancelBtn.addEventListener('click', function () { setReply(null); ta.focus(); });
+
+    function tsMs(m) { var t = Date.parse(m && m.ts); return isNaN(t) ? 0 : t; }
+
+    function makeCard(m, rootId, isReply) {
+      var card = document.createElement('article');
+      card.className = 'po-tt-msg' + (isReply ? ' po-tt-reply' : '');
+      var hd = document.createElement('div');
+      hd.className = 'po-tt-mh';
+      var tm = document.createElement('span');
+      tm.className = 'po-tt-tm';
+      tm.textContent = m && m.team ? String(m.team) : '';
+      var ts = document.createElement('time');
+      ts.className = 'po-tt-ts';
+      if (m && m.ts) ts.dateTime = String(m.ts);
+      ts.textContent = fmtET(m && m.ts);
+      hd.appendChild(tm);
+      hd.appendChild(ts);
+      var bd = document.createElement('div');
+      bd.className = 'po-tt-bd';
+      bd.textContent = m && m.text ? String(m.text) : '';
+      var ft = document.createElement('div');
+      ft.className = 'po-tt-mf';
+      var rb = document.createElement('button');
+      rb.type = 'button';
+      rb.className = 'po-tt-replybtn';
+      rb.textContent = 'Reply';
+      rb.setAttribute('aria-label', 'Reply to ' + (m && m.team ? String(m.team) : 'this post'));
+      rb.addEventListener('click', function () { setReply(rootId, m && m.team ? String(m.team) : ''); });
+      ft.appendChild(rb);
+      card.appendChild(hd);
+      card.appendChild(bd);
+      card.appendChild(ft);
+      return card;
+    }
+
+    function renderFeed(list) {
+      while (feed.firstChild) feed.removeChild(feed.firstChild);
+      var all = Array.isArray(list) ? list.filter(function (m) { return m && m.id; }) : [];
+      var n = all.length;
+      cntEl.textContent = n + (n === 1 ? ' post' : ' posts');
+      if (!n) {
+        var empty = document.createElement('div');
+        empty.className = 'po-tt-empty';
+        empty.textContent = 'The ring is quiet. Pick your team and drop the first promo.';
+        feed.appendChild(empty);
+        return;
+      }
+      var byId = {};
+      all.forEach(function (m) { byId[m.id] = m; });
+      function rootIdOf(m) {
+        var cur = m, hops = 0;
+        while (cur && cur.reply_to && byId[cur.reply_to] && hops < 20) { cur = byId[cur.reply_to]; hops++; }
+        return cur.id;
+      }
+      var tops = [], kids = {};
+      all.forEach(function (m) {
+        if (!m.reply_to) { tops.push(m); return; }
+        var r = rootIdOf(m);
+        if (r === m.id || !byId[r] || byId[r].reply_to) { tops.push(m); return; } // orphan -> show as its own post
+        (kids[r] = kids[r] || []).push(m);
+      });
+      tops.sort(function (a, b) { return tsMs(b) - tsMs(a); }); // newest threads first
+      tops.forEach(function (t) {
+        var thread = document.createElement('div');
+        thread.className = 'po-tt-thread';
+        thread.appendChild(makeCard(t, t.id, false));
+        var reps = (kids[t.id] || []).slice().sort(function (a, b) { return tsMs(a) - tsMs(b); }); // oldest reply first
+        if (reps.length) {
+          var box = document.createElement('div');
+          box.className = 'po-tt-replies';
+          reps.forEach(function (r) { box.appendChild(makeCard(r, t.id, true)); });
+          thread.appendChild(box);
+        }
+        feed.appendChild(thread);
+      });
+    }
+
+    function loadMessages(manual) {
+      if (manual) refBtn.disabled = true;
+      return fetch(TT_API, { method: 'GET', cache: 'no-store' })
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        })
+        .then(function (data) {
+          renderFeed(data && data.messages ? data.messages : []);
+          if (manual) setStatus('Board refreshed.', 'ok');
+        })
+        .catch(function () {
+          if (!feed.children.length || (feed.firstChild && feed.firstChild.textContent.indexOf('Loading') !== -1)) {
+            while (feed.firstChild) feed.removeChild(feed.firstChild);
+            var err = document.createElement('div');
+            err.className = 'po-tt-empty';
+            err.textContent = 'Could not load messages right now. Tap Refresh to try again.';
+            feed.appendChild(err);
+          }
+          if (manual) setStatus('Could not reach the board. Try again.', 'err');
+        })
+        .finally(function () {
+          if (manual) refBtn.disabled = false;
+        });
+    }
+
+    refBtn.addEventListener('click', function () { loadMessages(true); });
+
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var team = sel.value;
+      var passcode = passEl.value.trim();
+      var text = ta.value.trim();
+      if (!team) { setStatus('Pick your team first.', 'err'); sel.focus(); return; }
+      if (!passcode) { setStatus('Enter the league passcode.', 'err'); passEl.focus(); return; }
+      if (!text) { setStatus('Write a message before posting.', 'err'); ta.focus(); return; }
+
+      btn.disabled = true;
+      btn.textContent = 'Posting...';
+      setStatus('', '');
+
+      fetch(TT_API, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(replyTarget ? { team: team, text: text, passcode: passcode, reply_to: replyTarget.root } : { team: team, text: text, passcode: passcode })
+      })
+        .then(function (r) {
+          return r.json().catch(function () { return {}; }).then(function (data) {
+            return { ok: r.ok, status: r.status, data: data };
+          });
+        })
+        .then(function (res) {
+          if (!res.ok) {
+            if (res.status === 401) {
+              try { localStorage.removeItem(TT_LS_PASS); } catch (_) {}
+              savedBadge.hidden = true;
+            }
+            setStatus((res.data && res.data.error) || 'Could not post message.', 'err');
+            return;
+          }
+          try {
+            localStorage.setItem(TT_LS_TEAM, team);
+            localStorage.setItem(TT_LS_PASS, passcode);
+            savedBadge.hidden = false;
+          } catch (_) {}
+          ta.value = '';
+          updateChars();
+          setStatus(replyTarget ? 'Reply posted!' : 'Posted!', 'ok');
+          setReply(null);
+          return loadMessages(false);
+        })
+        .catch(function () {
+          setStatus('Network error. Try again.', 'err');
+        })
+        .finally(function () {
+          btn.disabled = false;
+          btn.textContent = 'Post';
+        });
+    });
+
+    loadMessages(false);
+    if (ttTimer) clearInterval(ttTimer);
+    ttTimer = setInterval(function () {
+      if (document.visibilityState === 'visible') loadMessages(false);
+    }, 30000);
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState === 'visible') loadMessages(false);
+    });
+  }
+
   function render(D) {
     var T = D.teams, S = D.seeds, P = D.pay, h = '';
     var rs = T[D.rs_winner];
@@ -89,6 +366,45 @@
         '<p class="po-trk-foot">' + esc(TR.lineups) + ' ' + esc(TR.scoring) + ' Kickoff times ET. Teams ordered by points so far.</p>' +
       '</section>';
     }
+    /* Hulking Up's Shit Talking Board */
+    h += '<section class="po-tt" id="trash-talk" aria-labelledby="po-tt-h">' +
+      '<div class="po-tt-head">' +
+        '<div class="po-tt-titles">' +
+          '<h2 class="po-tt-h" id="po-tt-h">Hulking Up&rsquo;s Shit Talking Board</h2>' +
+          '<div class="po-tt-sub">2026 Return of the RB &middot; Team names only &middot; Auto-refreshes every 30s</div>' +
+        '</div>' +
+        '<div class="po-tt-meta">' +
+          '<span class="po-tt-cnt" id="tt-count">0 posts</span>' +
+          '<button type="button" class="po-tt-ref" id="tt-refresh">Refresh</button>' +
+        '</div>' +
+      '</div>' +
+      '<form class="po-tt-form" id="tt-form" novalidate>' +
+        '<div class="po-tt-row">' +
+          '<div class="po-tt-fld">' +
+            '<label for="tt-team">Team</label>' +
+            '<select class="po-tt-in" id="tt-team" required><option value="">Pick your team&hellip;</option></select>' +
+          '</div>' +
+          '<div class="po-tt-fld">' +
+            '<label for="tt-pass">League passcode <span class="po-tt-saved" id="tt-saved" hidden>Saved</span></label>' +
+            '<input class="po-tt-in" id="tt-pass" type="password" placeholder="Enter league passcode" autocapitalize="none" autocorrect="off" autocomplete="off" spellcheck="false" required>' +
+            '<div class="po-tt-hint">Remembered on this device after your first post.</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="po-tt-fld">' +
+          '<div class="po-tt-replying" id="tt-replying" hidden><span class="po-tt-replying-t" id="tt-replying-t"></span><button type="button" class="po-tt-cancel" id="tt-reply-cancel">Cancel</button></div>' +
+          '<label for="tt-text">Message</label>' +
+          '<textarea class="po-tt-ta" id="tt-text" rows="2" maxlength="280" placeholder="Drop your Week 15 trash talk&hellip;" required></textarea>' +
+        '</div>' +
+        '<div class="po-tt-bar">' +
+          '<div class="po-tt-left">' +
+            '<span class="po-tt-chars" id="tt-chars">0 / 280</span>' +
+            '<span class="po-tt-st" id="tt-status" role="status" aria-live="polite"></span>' +
+          '</div>' +
+          '<button type="submit" class="po-tt-btn" id="tt-submit">Post</button>' +
+        '</div>' +
+      '</form>' +
+      '<div class="po-tt-feed" id="tt-feed"><div class="po-tt-empty">Loading board&hellip;</div></div>' +
+    '</section>';
     /* money */
     h += '<section class="po-money" aria-labelledby="po-money-h"><div class="po-money-h" id="po-money-h">' + icon('coin') + ' Big money at stake</div>' +
       '<div class="po-pot">' + money(P.pot) + ' pot<small>' + money(P.champ + P.second + P.third) + ' still on the line in Weeks 15&ndash;17</small></div><div class="po-tiles">' +
@@ -138,6 +454,7 @@
     h += '<section class="po-sec" id="storylines"><h2>' + icon('flame') + ' Storylines</h2><div class="po-st">' + D.story.map(function (s) { return '<article><h3>' + esc(s.h) + '</h3><p>' + esc(s.p) + '</p></article>'; }).join('') + '</div><p class="po-model">' + esc(D.verified) + '.</p></section>';
     host.innerHTML = h;
     window.PLAYOFFS = D;
+    initTrashTalk();
     document.dispatchEvent(new Event('playoffs-ready'));
   }
   fetch(ROOT + 'data/playoffs.json?v=' + Date.now(), { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
