@@ -209,3 +209,69 @@
 .po-trk-live{display:inline-block;padding:0 6px;border-radius:999px;background:var(--amber);color:#2a1d00;font-size:10.5px;font-weight:900;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap;line-height:1.5}
 .po-trk-pt.live{color:var(--amber)}
 .po-trk-p.live .po-trk-st{color:#ffe9b0}
+/* Hulking Up's Shit Talking Board */
+.po-tt{margin-top:24px;padding:16px 14px;border-radius:16px;background:linear-gradient(135deg,#281c04 0%,#12213b 55%,#0f1d33 100%);border:2px solid var(--gold);min-width:0}
+.po-tt-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:8px 12px;margin-bottom:12px}
+.po-tt-titles{min-width:0;flex:1}
+.po-tt-h{margin:0;font-size:clamp(18px,4.8vw,24px);font-weight:900;line-height:1.15;letter-spacing:.03em;text-transform:uppercase;color:var(--gold);overflow-wrap:anywhere}
+.po-tt-sub{margin-top:4px;font-size:12px;font-weight:700;color:var(--mute);letter-spacing:.02em;text-transform:uppercase}
+.po-tt-meta{display:flex;align-items:center;gap:8px;flex:none}
+.po-tt-cnt{display:inline-flex;align-items:center;padding:4px 9px;border-radius:999px;background:rgba(8,17,31,.82);border:1px solid #5a4410;font-size:12px;font-weight:800;color:#ffe9b0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.po-tt-ref{padding:5px 11px;border-radius:999px;background:#132642;border:1px solid var(--line);color:var(--blue);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap}
+.po-tt-ref:hover{border-color:var(--blue);background:#183154}
+.po-tt-ref:focus-visible,.po-tt-btn:focus-visible,.po-tt-in:focus-visible,.po-tt-ta:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.po-tt-form{background:rgba(8,17,31,.78);border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0}
+.po-tt-row{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:10px}
+.po-tt-fld{display:flex;flex-direction:column;gap:4px;min-width:0}
+.po-tt-fld label{font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--blue);display:flex;align-items:center;justify-content:space-between;gap:6px}
+.po-tt-saved{font-size:10.5px;font-weight:800;color:var(--green);letter-spacing:.03em}
+.po-tt-in,.po-tt-ta{width:100%;max-width:100%;background:#0b172c;color:var(--text);border:1px solid #2b466e;border-radius:10px;padding:9px 11px;font:inherit;font-size:14.5px;line-height:1.35}
+.po-tt-in{height:40px}
+.po-tt-ta{min-height:74px;resize:vertical}
+.po-tt-hint{font-size:11.5px;color:var(--mute);font-weight:600}
+.po-tt-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px;margin-top:10px}
+.po-tt-left{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;min-width:0;flex:1}
+.po-tt-chars{font-size:12px;font-weight:800;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.po-tt-chars.warn{color:var(--amber)}
+.po-tt-st{font-size:12.5px;font-weight:700;color:var(--mute);overflow-wrap:anywhere}
+.po-tt-st.err{color:var(--red)}
+.po-tt-st.ok{color:var(--green)}
+.po-tt-btn{padding:9px 18px;border-radius:10px;border:0;background:var(--gold);color:#1a1200;font-size:13.5px;font-weight:900;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;flex:none}
+.po-tt-btn:hover{background:#ffc94d}
+.po-tt-btn:disabled{opacity:.55;cursor:not-allowed}
+.po-tt-feed{margin-top:12px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.po-tt-msg{background:rgba(15,29,51,.92);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:10px;padding:10px 12px;min-width:0}
+.po-tt-mh{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 10px;margin-bottom:4px}
+.po-tt-tm{font-size:13.5px;font-weight:900;color:var(--gold);overflow-wrap:anywhere}
+.po-tt-ts{font-size:11.5px;font-weight:700;color:var(--mute);white-space:nowrap;font-variant-numeric:tabular-nums}
+.po-tt-bd{font-size:14.5px;line-height:1.4;color:var(--text);white-space:pre-wrap;overflow-wrap:anywhere}
+.po-tt-empty{background:rgba(8,17,31,.55);border:1px dashed #35527a;border-radius:10px;padding:16px 14px;text-align:center;color:var(--mute);font-size:13.5px;font-weight:600}
+@media (min-width:640px){
+ .po-tt{padding:18px}
+ .po-tt-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+}
+
+/* Direct replies on Hulking Up's Shit Talking Board */
+.po-tt-thread{display:flex;flex-direction:column;gap:6px;min-width:0}
+.po-tt-mf{display:flex;justify-content:flex-end;margin-top:6px}
+.po-tt-replybtn{padding:3px 12px;border-radius:999px;background:#132642;border:1px solid #2b466e;color:var(--blue);font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;line-height:1.5}
+.po-tt-replybtn:hover{border-color:var(--blue);background:#183154}
+.po-tt-replybtn:focus-visible,.po-tt-cancel:focus-visible{outline:3px solid var(--gold);outline-offset:1px}
+.po-tt-replies{display:flex;flex-direction:column;gap:6px;margin-left:14px;padding-left:10px;border-left:2px solid #3a5478;min-width:0}
+.po-tt-msg.po-tt-reply{border-left-color:var(--blue);background:rgba(11,23,44,.92);padding:8px 11px}
+.po-tt-reply .po-tt-tm{color:var(--blue);font-size:13px}
+.po-tt-reply .po-tt-bd{font-size:14px}
+.po-tt-replying{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px;padding:6px 8px 6px 10px;border-radius:8px;background:#1d2f14;border:1px solid #4f7a2a;min-width:0}
+.po-tt-replying[hidden]{display:none}
+.po-tt-replying-t{font-size:12.5px;font-weight:800;color:var(--green);overflow-wrap:anywhere;min-width:0}
+.po-tt-cancel{flex:none;padding:2px 10px;border-radius:999px;background:transparent;border:1px solid #6f9a45;color:#d8f5c4;font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+@media (max-width:420px){
+ .po-tt-replies{margin-left:8px;padding-left:8px}
+}
+
+/* ZBTBS (ZeeBeav Tag Bold Street) - ONLY the posted statements + replies on the Shit Talking Board */
+@font-face{font-family:'ZBTBS';src:url('./fonts/ZeeBeavTagBoldStreet-Regular.woff2') format('woff2'),url('./fonts/ZeeBeavTagBoldStreet-Regular.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
+.po-tt-bd,.po-tt-reply .po-tt-bd{font-family:'ZBTBS',sans-serif;font-size:19px;line-height:1.35;letter-spacing:.02em}
+@media (max-width:420px){
+ .po-tt-bd,.po-tt-reply .po-tt-bd{font-size:18px;line-height:1.38}
+}
