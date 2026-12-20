@@ -182,7 +182,7 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 48.4,
+    "final": 48.5,
     "champ": 22.7,
     "second": 25.8,
     "third": 26.5,
@@ -261,14 +261,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 55.7,
-    "final": 24.8,
+    "r1": 55.3,
+    "final": 24.6,
     "champ": 11.1,
-    "second": 13.7,
-    "third": 14.6,
-    "ev": 184,
+    "second": 13.6,
+    "third": 14.5,
+    "ev": 182,
     "rs": 0,
-    "ev_total": 184
+    "ev_total": 182
    }
   },
   "Calmer": {
@@ -340,14 +340,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 54.1,
-    "final": 22.5,
-    "champ": 9.3,
-    "second": 13.2,
-    "third": 14.1,
-    "ev": 165,
+    "r1": 54.4,
+    "final": 22.7,
+    "champ": 9.4,
+    "second": 13.3,
+    "third": 14.2,
+    "ev": 167,
     "rs": 0,
-    "ev_total": 165
+    "ev_total": 167
    }
   },
   "Kayvon": {
@@ -426,14 +426,14 @@
     }
    ],
    "odds": {
-    "r1": 31.1,
-    "final": 11.9,
-    "champ": 4.6,
-    "second": 7.3,
-    "third": 8.2,
-    "ev": 88,
+    "r1": 31.4,
+    "final": 12.1,
+    "champ": 4.7,
+    "second": 7.4,
+    "third": 8.3,
+    "ev": 89,
     "rs": 0,
-    "ev_total": 88
+    "ev_total": 89
    }
   },
   "Coolers": {
@@ -505,14 +505,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 59.2,
-    "final": 26.5,
-    "champ": 11.6,
-    "second": 15.0,
-    "third": 15.2,
-    "ev": 195,
+    "r1": 58.8,
+    "final": 26.4,
+    "champ": 11.5,
+    "second": 14.9,
+    "third": 15.1,
+    "ev": 194,
     "rs": 0,
-    "ev_total": 195
+    "ev_total": 194
    }
   }
  },
@@ -575,7 +575,7 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sat Dec 19, 10:17 PM ET",
+  "updated": "Sat Dec 19, 10:24 PM ET",
   "points": {
    "EBris": 28.0,
    "Coolers": 25.0,
@@ -584,10 +584,10 @@
   }
  },
  "odds_live": {
-  "updated": "Sat Dec 19, 10:17 PM ET",
+  "updated": "Sat Dec 19, 10:24 PM ET",
   "remaining_share": {
-   "EBris": 0.819,
-   "Coolers": 0.869,
+   "EBris": 0.816,
+   "Coolers": 0.865,
    "Calmer": 0.882,
    "Kayvon": 0.546
   },
