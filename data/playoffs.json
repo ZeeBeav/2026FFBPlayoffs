@@ -100,9 +100,9 @@
     "champ": 40.2,
     "second": 25.1,
     "third": 21.6,
-    "ev": 491,
+    "ev": 492,
     "rs": 165,
-    "ev_total": 656
+    "ev_total": 657
    }
   },
   "Easy": {
@@ -261,14 +261,14 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 52.8,
-    "final": 23.4,
-    "champ": 10.6,
-    "second": 12.9,
+    "r1": 52.5,
+    "final": 23.3,
+    "champ": 10.5,
+    "second": 12.8,
     "third": 13.9,
-    "ev": 174,
+    "ev": 173,
     "rs": 0,
-    "ev_total": 174
+    "ev_total": 173
    }
   },
   "Calmer": {
@@ -340,10 +340,10 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 44.8,
-    "final": 18.6,
-    "champ": 7.7,
-    "second": 10.9,
+    "r1": 45.0,
+    "final": 18.7,
+    "champ": 7.8,
+    "second": 11.0,
     "third": 11.6,
     "ev": 137,
     "rs": 0,
@@ -426,14 +426,14 @@
     }
    ],
    "odds": {
-    "r1": 21.1,
+    "r1": 21.3,
     "final": 8.1,
-    "champ": 3.1,
-    "second": 4.9,
+    "champ": 3.2,
+    "second": 5.0,
     "third": 5.6,
-    "ev": 59,
+    "ev": 60,
     "rs": 0,
-    "ev_total": 59
+    "ev_total": 60
    }
   },
   "Coolers": {
@@ -505,10 +505,10 @@
    ],
    "injured": [],
    "odds": {
-    "r1": 81.3,
-    "final": 36.4,
+    "r1": 81.2,
+    "final": 36.3,
     "champ": 15.9,
-    "second": 20.5,
+    "second": 20.4,
     "third": 20.9,
     "ev": 267,
     "rs": 0,
@@ -575,7 +575,7 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sat Dec 19, 11:13 PM ET",
+  "updated": "Sat Dec 19, 11:20 PM ET",
   "points": {
    "EBris": 37.0,
    "Coolers": 64.0,
@@ -584,10 +584,10 @@
   }
  },
  "odds_live": {
-  "updated": "Sat Dec 19, 11:13 PM ET",
+  "updated": "Sat Dec 19, 11:20 PM ET",
   "remaining_share": {
-   "EBris": 0.796,
-   "Coolers": 0.84,
+   "EBris": 0.795,
+   "Coolers": 0.837,
    "Calmer": 0.882,
    "Kayvon": 0.546
   },
