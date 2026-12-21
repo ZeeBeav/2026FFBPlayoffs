@@ -265,7 +265,7 @@
     "final": 44.2,
     "champ": 19.7,
     "second": 24.5,
-    "third": 26.4,
+    "third": 26.3,
     "ev": 327,
     "rs": 0,
     "ev_total": 327
@@ -506,7 +506,7 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 44.4,
+    "final": 44.3,
     "champ": 19.3,
     "second": 25.1,
     "third": 25.4,
@@ -575,27 +575,27 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sun Dec 20, 8:55 PM ET",
+  "updated": "Sun Dec 20, 9:02 PM ET",
   "points": {
    "EBris": 209.0,
-   "Coolers": 187.0,
+   "Coolers": 190.0,
    "Calmer": 155.0,
    "Kayvon": 145.0
   }
  },
  "odds_live": {
-  "updated": "Sun Dec 20, 8:55 PM ET",
+  "updated": "Sun Dec 20, 9:02 PM ET",
   "remaining_share": {
    "EBris": 0.0,
-   "Coolers": 0.244,
-   "Calmer": 0.067,
+   "Coolers": 0.238,
+   "Calmer": 0.064,
    "Kayvon": 0.0
   },
   "model": "Site model (smoothed bootstrap of each team's 14 regular-season scores, 200,000 runs); Week 15 = live points + share of projected starter points still to play x draw."
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Sun Dec 20, 8:55 PM ET",
+  "as_of": "Sun Dec 20, 9:02 PM ET",
   "nfl": {
    "total": 16,
    "final": 14,
@@ -679,9 +679,9 @@
      "status": "Final"
     },
     {
-     "game": "DET 3, MIN 7",
+     "game": "DET 10, MIN 7",
      "when": "Sun 8:20 PM ET",
-     "status": "14:25 - 2nd"
+     "status": "12:33 - 2nd"
     }
    ]
   },
@@ -798,7 +798,7 @@
     "_left_proj": 0.0
    },
    "Coolers": {
-    "pts": 187.0,
+    "pts": 190.0,
     "starters": 9,
     "played": 6,
     "live": 2,
@@ -831,12 +831,12 @@
       "slot": "RB",
       "name": "Aaron Jones",
       "nfl": "MIN",
-      "matchup": "MIN 7 vs DET 3",
+      "matchup": "MIN 7 vs DET 10",
       "when": "Sun 8:20 PM",
       "state": "live",
-      "pts": 0,
-      "stat": "2 rush, 9 yds",
-      "clock": "14:25 - 2nd"
+      "pts": 1,
+      "stat": "3 rush, 16 yds",
+      "clock": "12:33 - 2nd"
      },
      {
       "slot": "WR-TE",
@@ -852,12 +852,12 @@
       "slot": "WR-TE",
       "name": "Justin Jefferson",
       "nfl": "MIN",
-      "matchup": "MIN 7 vs DET 3",
+      "matchup": "MIN 7 vs DET 10",
       "when": "Sun 8:20 PM",
       "state": "live",
-      "pts": 5.0,
-      "stat": "2 rec, 2 tgt, 11 yds",
-      "clock": "14:25 - 2nd"
+      "pts": 7.0,
+      "stat": "3 rec, 3 tgt, 11 yds",
+      "clock": "12:33 - 2nd"
      },
      {
       "slot": "RB-WR-TE",
@@ -901,8 +901,8 @@
       "proj": 18.2
      }
     ],
-    "_rem": 0.24426032991488283,
-    "_left_proj": 47.31811111111111
+    "_rem": 0.2379520269805217,
+    "_left_proj": 46.09606666666667
    },
    "Calmer": {
     "pts": 155.0,
@@ -986,12 +986,12 @@
       "slot": "K",
       "name": "Will Reichard",
       "nfl": "MIN",
-      "matchup": "MIN 7 vs DET 3",
+      "matchup": "MIN 7 vs DET 10",
       "when": "Sun 8:20 PM",
       "state": "live",
       "pts": 1.0,
       "stat": "FG 0/0 \u00b7 XP 1/1",
-      "clock": "14:25 - 2nd"
+      "clock": "12:33 - 2nd"
      },
      {
       "slot": "DST",
@@ -1005,8 +1005,8 @@
      }
     ],
     "left_rows": [],
-    "_rem": 0.06684974992753757,
-    "_left_proj": 12.044319444444445
+    "_rem": 0.06404030452720579,
+    "_left_proj": 11.538141666666668
    },
    "Kayvon": {
     "pts": 145.0,
@@ -1115,7 +1115,7 @@
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Sun Dec 20, 8:55 PM ET",
+  "as_of": "Sun Dec 20, 9:02 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
@@ -1132,7 +1132,7 @@
     "key": "Camp",
     "name": "Camp Bad Decisions",
     "logo": "assets/logos/Camp.png",
-    "pts": 124.0,
+    "pts": 125.0,
     "starters": 9,
     "played": 6,
     "live": 2,
@@ -1185,12 +1185,12 @@
       "slot": "WR-TE",
       "name": "Jameson Williams",
       "nfl": "DET",
-      "matchup": "DET 3 @ MIN 7",
+      "matchup": "DET 10 @ MIN 7",
       "when": "Sun 8:20 PM",
       "state": "live",
       "pts": 7.0,
       "stat": "3 rec, 3 tgt, 17 yds",
-      "clock": "14:25 - 2nd"
+      "clock": "12:33 - 2nd"
      },
      {
       "slot": "RB-WR-TE",
@@ -1206,12 +1206,12 @@
       "slot": "K",
       "name": "Jake Bates",
       "nfl": "DET",
-      "matchup": "DET 3 @ MIN 7",
+      "matchup": "DET 10 @ MIN 7",
       "when": "Sun 8:20 PM",
       "state": "live",
-      "pts": 4.0,
-      "stat": "FG 1/1 \u00b7 (36 yd) \u00b7 XP 0/0",
-      "clock": "14:25 - 2nd"
+      "pts": 5.0,
+      "stat": "FG 1/1 \u00b7 (36 yd) \u00b7 XP 1/1",
+      "clock": "12:33 - 2nd"
      },
      {
       "slot": "DST",
@@ -1235,8 +1235,8 @@
       "proj": 31.8
      }
     ],
-    "win_pct": 31.7,
-    "remaining_share": 0.297,
+    "win_pct": 32.0,
+    "remaining_share": 0.291,
     "proj_w15": 179.6,
     "proj_total": 535.5,
     "rank": 1
@@ -1298,12 +1298,12 @@
       "slot": "WR-TE",
       "name": "Amon-Ra St. Brown",
       "nfl": "DET",
-      "matchup": "DET 3 @ MIN 7",
+      "matchup": "DET 10 @ MIN 7",
       "when": "Sun 8:20 PM",
       "state": "live",
       "pts": 5.0,
       "stat": "2 rec, 2 tgt, 25 yds",
-      "clock": "14:25 - 2nd"
+      "clock": "12:33 - 2nd"
      },
      {
       "slot": "RB-WR-TE",
@@ -1347,10 +1347,10 @@
       "proj": 15.0
      }
     ],
-    "win_pct": 31.4,
-    "remaining_share": 0.215,
-    "proj_w15": 190.6,
-    "proj_total": 533.0,
+    "win_pct": 31.0,
+    "remaining_share": 0.21,
+    "proj_w15": 189.8,
+    "proj_total": 532.2,
     "rank": 2
    },
    {
@@ -1456,7 +1456,7 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 23.3,
+    "win_pct": 23.4,
     "remaining_share": 0.0,
     "proj_w15": 172.0,
     "proj_total": 525.9,
@@ -1507,12 +1507,12 @@
       "slot": "WR-TE",
       "name": "Jordan Addison",
       "nfl": "MIN",
-      "matchup": "MIN 7 vs DET 3",
+      "matchup": "MIN 7 vs DET 10",
       "when": "Sun 8:20 PM",
       "state": "live",
       "pts": 9.0,
       "stat": "1 rec, 1 tgt, 28 yds, 1 TD",
-      "clock": "14:25 - 2nd"
+      "clock": "12:33 - 2nd"
      },
      {
       "slot": "WR-TE",
@@ -1567,9 +1567,9 @@
     ],
     "left_rows": [],
     "win_pct": 9.2,
-    "remaining_share": 0.077,
-    "proj_w15": 187.9,
-    "proj_total": 491.0,
+    "remaining_share": 0.074,
+    "proj_w15": 187.4,
+    "proj_total": 490.5,
     "rank": 4
    },
    {
@@ -1659,12 +1659,12 @@
       "slot": "DST",
       "name": "Lions",
       "nfl": "DET",
-      "matchup": "DET 3 @ MIN 7",
+      "matchup": "DET 10 @ MIN 7",
       "when": "Sun 8:20 PM",
       "state": "live",
       "pts": 33.0,
-      "stat": "0 sacks \u00b7 0 INT \u00b7 7 PA \u00b7 65 yds allowed",
-      "clock": "14:25 - 2nd"
+      "stat": "0 sacks \u00b7 0 INT \u00b7 7 PA \u00b7 72 yds allowed",
+      "clock": "12:33 - 2nd"
      }
     ],
     "left_rows": [
@@ -1679,9 +1679,9 @@
      }
     ],
     "win_pct": 2.6,
-    "remaining_share": 0.204,
-    "proj_w15": 172.4,
-    "proj_total": 477.8,
+    "remaining_share": 0.201,
+    "proj_w15": 171.9,
+    "proj_total": 477.3,
     "rank": 5
    },
    {
