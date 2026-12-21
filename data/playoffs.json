@@ -575,7 +575,7 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sun Dec 20, 9:44 PM ET",
+  "updated": "Sun Dec 20, 9:58 PM ET",
   "points": {
    "EBris": 209.0,
    "Coolers": 196.0,
@@ -584,7 +584,7 @@
   }
  },
  "odds_live": {
-  "updated": "Sun Dec 20, 9:44 PM ET",
+  "updated": "Sun Dec 20, 9:58 PM ET",
   "remaining_share": {
    "EBris": 0.0,
    "Coolers": 0.196,
@@ -595,7 +595,7 @@
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Sun Dec 20, 9:44 PM ET",
+  "as_of": "Sun Dec 20, 9:58 PM ET",
   "nfl": {
    "total": 16,
    "final": 14,
@@ -681,7 +681,7 @@
     {
      "game": "DET 10, MIN 10",
      "when": "Sun 8:20 PM ET",
-     "status": "Halftime"
+     "status": "14:56 - 3rd"
     }
    ]
   },
@@ -836,7 +836,7 @@
       "state": "live",
       "pts": 1,
       "stat": "5 rush, 19 yds",
-      "clock": "Halftime"
+      "clock": "14:56 - 3rd"
      },
      {
       "slot": "WR-TE",
@@ -857,7 +857,7 @@
       "state": "live",
       "pts": 13.0,
       "stat": "6 rec, 6 tgt, 34 yds",
-      "clock": "Halftime"
+      "clock": "14:56 - 3rd"
      },
      {
       "slot": "RB-WR-TE",
@@ -901,8 +901,8 @@
       "proj": 18.2
      }
     ],
-    "_rem": 0.19575982667904673,
-    "_left_proj": 37.95
+    "_rem": 0.19553389043639738,
+    "_left_proj": 37.9062
    },
    "Calmer": {
     "pts": 165.0,
@@ -991,7 +991,7 @@
       "state": "live",
       "pts": 11.0,
       "stat": "FG 1/1 \u00b7 (49 yd) \u00b7 XP 1/1",
-      "clock": "Halftime"
+      "clock": "14:56 - 3rd"
      },
      {
       "slot": "DST",
@@ -1005,8 +1005,8 @@
      }
     ],
     "left_rows": [],
-    "_rem": 0.04520228647538709,
-    "_left_proj": 8.145
+    "_rem": 0.04510183694988624,
+    "_left_proj": 8.126900000000001
    },
    "Kayvon": {
     "pts": 145.0,
@@ -1115,7 +1115,7 @@
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Sun Dec 20, 9:44 PM ET",
+  "as_of": "Sun Dec 20, 9:58 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
@@ -1190,7 +1190,7 @@
       "state": "live",
       "pts": 12.0,
       "stat": "5 rec, 5 tgt, 36 yds",
-      "clock": "Halftime"
+      "clock": "14:56 - 3rd"
      },
      {
       "slot": "RB-WR-TE",
@@ -1211,7 +1211,7 @@
       "state": "live",
       "pts": 5.0,
       "stat": "FG 1/1 \u00b7 (36 yd) \u00b7 XP 1/1",
-      "clock": "Halftime"
+      "clock": "14:56 - 3rd"
      },
      {
       "slot": "DST",
@@ -1236,7 +1236,7 @@
      }
     ],
     "win_pct": 31.4,
-    "remaining_share": 0.256,
+    "remaining_share": 0.255,
     "proj_w15": 177.9,
     "proj_total": 533.8,
     "rank": 1
@@ -1303,7 +1303,7 @@
       "state": "live",
       "pts": 9.0,
       "stat": "3 rec, 3 tgt, 34 yds",
-      "clock": "Halftime"
+      "clock": "14:56 - 3rd"
      },
      {
       "slot": "RB-WR-TE",
@@ -1348,9 +1348,9 @@
      }
     ],
     "win_pct": 29.9,
-    "remaining_share": 0.175,
-    "proj_w15": 188.0,
-    "proj_total": 530.4,
+    "remaining_share": 0.174,
+    "proj_w15": 187.9,
+    "proj_total": 530.3,
     "rank": 2
    },
    {
@@ -1512,7 +1512,7 @@
       "state": "live",
       "pts": 18.0,
       "stat": "4 rec, 5 tgt, 43 yds, 1 TD",
-      "clock": "Halftime"
+      "clock": "14:56 - 3rd"
      },
      {
       "slot": "WR-TE",
@@ -1775,7 +1775,7 @@
       "state": "live",
       "pts": 28.0,
       "stat": "2 sacks \u00b7 0 INT \u00b7 10 PA \u00b7 134 yds allowed",
-      "clock": "Halftime"
+      "clock": "14:56 - 3rd"
      }
     ],
     "left_rows": [
