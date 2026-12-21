@@ -265,7 +265,7 @@
     "final": 44.2,
     "champ": 19.7,
     "second": 24.5,
-    "third": 26.4,
+    "third": 26.3,
     "ev": 327,
     "rs": 0,
     "ev_total": 327
@@ -575,27 +575,27 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Sun Dec 20, 9:23 PM ET",
+  "updated": "Sun Dec 20, 9:30 PM ET",
   "points": {
    "EBris": 209.0,
-   "Coolers": 190.0,
+   "Coolers": 192.0,
    "Calmer": 155.0,
    "Kayvon": 145.0
   }
  },
  "odds_live": {
-  "updated": "Sun Dec 20, 9:23 PM ET",
+  "updated": "Sun Dec 20, 9:30 PM ET",
   "remaining_share": {
    "EBris": 0.0,
-   "Coolers": 0.215,
-   "Calmer": 0.054,
+   "Coolers": 0.206,
+   "Calmer": 0.05,
    "Kayvon": 0.0
   },
   "model": "Site model (smoothed bootstrap of each team's 14 regular-season scores, 200,000 runs); Week 15 = live points + share of projected starter points still to play x draw."
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Sun Dec 20, 9:23 PM ET",
+  "as_of": "Sun Dec 20, 9:30 PM ET",
   "nfl": {
    "total": 16,
    "final": 14,
@@ -681,7 +681,7 @@
     {
      "game": "DET 10, MIN 7",
      "when": "Sun 8:20 PM ET",
-     "status": "5:48 - 2nd"
+     "status": "3:07 - 2nd"
     }
    ]
   },
@@ -798,7 +798,7 @@
     "_left_proj": 0.0
    },
    "Coolers": {
-    "pts": 190.0,
+    "pts": 192.0,
     "starters": 9,
     "played": 6,
     "live": 2,
@@ -835,8 +835,8 @@
       "when": "Sun 8:20 PM",
       "state": "live",
       "pts": 1,
-      "stat": "3 rush, 16 yds",
-      "clock": "5:48 - 2nd"
+      "stat": "4 rush, 18 yds",
+      "clock": "3:07 - 2nd"
      },
      {
       "slot": "WR-TE",
@@ -855,9 +855,9 @@
       "matchup": "MIN 7 vs DET 10",
       "when": "Sun 8:20 PM",
       "state": "live",
-      "pts": 7.0,
-      "stat": "3 rec, 3 tgt, 11 yds",
-      "clock": "5:48 - 2nd"
+      "pts": 9.0,
+      "stat": "4 rec, 4 tgt, 23 yds",
+      "clock": "3:07 - 2nd"
      },
      {
       "slot": "RB-WR-TE",
@@ -901,8 +901,8 @@
       "proj": 18.2
      }
     ],
-    "_rem": 0.21514075297680496,
-    "_left_proj": 41.67706666666666
+    "_rem": 0.20632234602290309,
+    "_left_proj": 39.99764999999999
    },
    "Calmer": {
     "pts": 155.0,
@@ -991,7 +991,7 @@
       "state": "live",
       "pts": 1.0,
       "stat": "FG 0/0 \u00b7 XP 1/1",
-      "clock": "5:48 - 2nd"
+      "clock": "3:07 - 2nd"
      },
      {
       "slot": "DST",
@@ -1005,8 +1005,8 @@
      }
     ],
     "left_rows": [],
-    "_rem": 0.05388114928493459,
-    "_left_proj": 9.707766666666666
+    "_rem": 0.04989830179255231,
+    "_left_proj": 8.991175
    },
    "Kayvon": {
     "pts": 145.0,
@@ -1115,7 +1115,7 @@
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Sun Dec 20, 9:23 PM ET",
+  "as_of": "Sun Dec 20, 9:30 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
@@ -1128,6 +1128,119 @@
   "lineups": "Starters from the CBS Week 15 lineups saved Sun Dec 20, 12:57 PM ET.",
   "scoring": "Points use league scoring on public stats (ESPN + Sleeper). Proj = league-scored Sleeper projection.",
   "standings": [
+   {
+    "key": "Camp",
+    "name": "Camp Bad Decisions",
+    "logo": "assets/logos/Camp.png",
+    "pts": 130.0,
+    "starters": 9,
+    "played": 6,
+    "live": 2,
+    "left": 1,
+    "left_by_window": {
+     "MNF": 1
+    },
+    "played_rows": [
+     {
+      "slot": "QB",
+      "name": "Cam Ward",
+      "nfl": "TEN",
+      "matchup": "TEN 20 vs IND 14",
+      "when": "Sun 1:00 PM",
+      "state": "final",
+      "pts": 26.0,
+      "stat": "25/37, 249 pass yds \u00b7 2 pass TD \u00b7 4 rush, 8 yds"
+     },
+     {
+      "slot": "RB",
+      "name": "James Cook III",
+      "nfl": "BUF",
+      "matchup": "BUF 34 vs CHI 28",
+      "when": "Sat 8:20 PM",
+      "state": "final",
+      "pts": 21,
+      "stat": "20 rush, 115 yds"
+     },
+     {
+      "slot": "WR-TE",
+      "name": "Brock Bowers",
+      "nfl": "LV",
+      "matchup": "LV 30 vs DEN 31",
+      "when": "Sun 4:25 PM",
+      "state": "final",
+      "pts": 32.0,
+      "stat": "9 rec, 10 tgt, 110 yds"
+     },
+     {
+      "slot": "WR-TE",
+      "name": "Omar Cooper Jr.",
+      "nfl": "NYJ",
+      "matchup": "NYJ 35 @ ARI 14",
+      "when": "Sun 4:05 PM",
+      "state": "final",
+      "pts": 3.0,
+      "stat": "1 rec, 1 tgt, 14 yds"
+     },
+     {
+      "slot": "WR-TE",
+      "name": "Jameson Williams",
+      "nfl": "DET",
+      "matchup": "DET 10 @ MIN 7",
+      "when": "Sun 8:20 PM",
+      "state": "live",
+      "pts": 12.0,
+      "stat": "5 rec, 5 tgt, 36 yds",
+      "clock": "3:07 - 2nd"
+     },
+     {
+      "slot": "RB-WR-TE",
+      "name": "Travis Etienne Jr",
+      "nfl": "NO",
+      "matchup": "NO 32 @ TB 20",
+      "when": "Sun 1:00 PM",
+      "state": "final",
+      "pts": 16.0,
+      "stat": "13 rush, 46 yds, 1 TD \u00b7 3 rec, 4 tgt, 8 yds"
+     },
+     {
+      "slot": "K",
+      "name": "Jake Bates",
+      "nfl": "DET",
+      "matchup": "DET 10 @ MIN 7",
+      "when": "Sun 8:20 PM",
+      "state": "live",
+      "pts": 5.0,
+      "stat": "FG 1/1 \u00b7 (36 yd) \u00b7 XP 1/1",
+      "clock": "3:07 - 2nd"
+     },
+     {
+      "slot": "DST",
+      "name": "Buccaneers",
+      "nfl": "TB",
+      "matchup": "TB 20 vs NO 32",
+      "when": "Sun 1:00 PM",
+      "state": "final",
+      "pts": 15.0,
+      "stat": "4 sacks \u00b7 1 INT \u00b7 32 PA \u00b7 346 yds allowed"
+     }
+    ],
+    "left_rows": [
+     {
+      "slot": "RB",
+      "name": "Kenneth Walker III",
+      "nfl": "KC",
+      "opp": "vs NE",
+      "window": "MNF",
+      "when": "Mon 8:15 PM ET",
+      "proj": 31.8
+     }
+    ],
+    "win_pct": 32.2,
+    "remaining_share": 0.265,
+    "proj_w15": 179.6,
+    "proj_total": 535.5,
+    "rank": 1
+   },
    {
     "key": "Achane",
     "name": "Achane Reaction",
@@ -1190,7 +1303,7 @@
       "state": "live",
       "pts": 9.0,
       "stat": "3 rec, 3 tgt, 34 yds",
-      "clock": "5:48 - 2nd"
+      "clock": "3:07 - 2nd"
      },
      {
       "slot": "RB-WR-TE",
@@ -1234,123 +1347,10 @@
       "proj": 15.0
      }
     ],
-    "win_pct": 31.6,
-    "remaining_share": 0.191,
-    "proj_w15": 190.7,
-    "proj_total": 533.1,
-    "rank": 1
-   },
-   {
-    "key": "Camp",
-    "name": "Camp Bad Decisions",
-    "logo": "assets/logos/Camp.png",
-    "pts": 127.0,
-    "starters": 9,
-    "played": 6,
-    "live": 2,
-    "left": 1,
-    "left_by_window": {
-     "MNF": 1
-    },
-    "played_rows": [
-     {
-      "slot": "QB",
-      "name": "Cam Ward",
-      "nfl": "TEN",
-      "matchup": "TEN 20 vs IND 14",
-      "when": "Sun 1:00 PM",
-      "state": "final",
-      "pts": 26.0,
-      "stat": "25/37, 249 pass yds \u00b7 2 pass TD \u00b7 4 rush, 8 yds"
-     },
-     {
-      "slot": "RB",
-      "name": "James Cook III",
-      "nfl": "BUF",
-      "matchup": "BUF 34 vs CHI 28",
-      "when": "Sat 8:20 PM",
-      "state": "final",
-      "pts": 21,
-      "stat": "20 rush, 115 yds"
-     },
-     {
-      "slot": "WR-TE",
-      "name": "Brock Bowers",
-      "nfl": "LV",
-      "matchup": "LV 30 vs DEN 31",
-      "when": "Sun 4:25 PM",
-      "state": "final",
-      "pts": 32.0,
-      "stat": "9 rec, 10 tgt, 110 yds"
-     },
-     {
-      "slot": "WR-TE",
-      "name": "Omar Cooper Jr.",
-      "nfl": "NYJ",
-      "matchup": "NYJ 35 @ ARI 14",
-      "when": "Sun 4:05 PM",
-      "state": "final",
-      "pts": 3.0,
-      "stat": "1 rec, 1 tgt, 14 yds"
-     },
-     {
-      "slot": "WR-TE",
-      "name": "Jameson Williams",
-      "nfl": "DET",
-      "matchup": "DET 10 @ MIN 7",
-      "when": "Sun 8:20 PM",
-      "state": "live",
-      "pts": 9.0,
-      "stat": "4 rec, 4 tgt, 28 yds",
-      "clock": "5:48 - 2nd"
-     },
-     {
-      "slot": "RB-WR-TE",
-      "name": "Travis Etienne Jr",
-      "nfl": "NO",
-      "matchup": "NO 32 @ TB 20",
-      "when": "Sun 1:00 PM",
-      "state": "final",
-      "pts": 16.0,
-      "stat": "13 rush, 46 yds, 1 TD \u00b7 3 rec, 4 tgt, 8 yds"
-     },
-     {
-      "slot": "K",
-      "name": "Jake Bates",
-      "nfl": "DET",
-      "matchup": "DET 10 @ MIN 7",
-      "when": "Sun 8:20 PM",
-      "state": "live",
-      "pts": 5.0,
-      "stat": "FG 1/1 \u00b7 (36 yd) \u00b7 XP 1/1",
-      "clock": "5:48 - 2nd"
-     },
-     {
-      "slot": "DST",
-      "name": "Buccaneers",
-      "nfl": "TB",
-      "matchup": "TB 20 vs NO 32",
-      "when": "Sun 1:00 PM",
-      "state": "final",
-      "pts": 15.0,
-      "stat": "4 sacks \u00b7 1 INT \u00b7 32 PA \u00b7 346 yds allowed"
-     }
-    ],
-    "left_rows": [
-     {
-      "slot": "RB",
-      "name": "Kenneth Walker III",
-      "nfl": "KC",
-      "opp": "vs NE",
-      "window": "MNF",
-      "when": "Mon 8:15 PM ET",
-      "proj": 31.8
-     }
-    ],
-    "win_pct": 30.9,
-    "remaining_share": 0.272,
-    "proj_w15": 178.0,
-    "proj_total": 533.9,
+    "win_pct": 30.6,
+    "remaining_share": 0.183,
+    "proj_w15": 189.4,
+    "proj_total": 531.8,
     "rank": 2
    },
    {
@@ -1511,8 +1511,8 @@
       "when": "Sun 8:20 PM",
       "state": "live",
       "pts": 12.0,
-      "stat": "2 rec, 2 tgt, 36 yds, 1 TD",
-      "clock": "5:48 - 2nd"
+      "stat": "2 rec, 2 tgt, 37 yds, 1 TD",
+      "clock": "3:07 - 2nd"
      },
      {
       "slot": "WR-TE",
@@ -1566,10 +1566,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 9.6,
-    "remaining_share": 0.062,
-    "proj_w15": 188.6,
-    "proj_total": 491.7,
+    "win_pct": 9.3,
+    "remaining_share": 0.058,
+    "proj_w15": 187.9,
+    "proj_total": 491.0,
     "rank": 4
    },
    {
@@ -1663,8 +1663,8 @@
       "when": "Sun 8:20 PM",
       "state": "live",
       "pts": 35.0,
-      "stat": "1 sacks \u00b7 0 INT \u00b7 7 PA \u00b7 75 yds allowed",
-      "clock": "5:48 - 2nd"
+      "stat": "1 sacks \u00b7 0 INT \u00b7 7 PA \u00b7 90 yds allowed",
+      "clock": "3:07 - 2nd"
      }
     ],
     "left_rows": [
@@ -1679,9 +1679,9 @@
      }
     ],
     "win_pct": 2.6,
-    "remaining_share": 0.191,
-    "proj_w15": 172.4,
-    "proj_total": 477.8,
+    "remaining_share": 0.188,
+    "proj_w15": 171.7,
+    "proj_total": 477.1,
     "rank": 5
    },
    {
