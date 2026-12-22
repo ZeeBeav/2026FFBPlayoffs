@@ -575,7 +575,7 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Mon Dec 21, 11:17 PM ET",
+  "updated": "Mon Dec 21, 11:24 PM ET",
   "points": {
    "EBris": 209.0,
    "Coolers": 239.0,
@@ -584,10 +584,10 @@
   }
  },
  "odds_live": {
-  "updated": "Mon Dec 21, 11:17 PM ET",
+  "updated": "Mon Dec 21, 11:24 PM ET",
   "remaining_share": {
    "EBris": 0.0,
-   "Coolers": 0.001,
+   "Coolers": 0.0,
    "Calmer": 0.0,
    "Kayvon": 0.0
   },
@@ -595,11 +595,11 @@
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Mon Dec 21, 11:17 PM ET",
+  "as_of": "Mon Dec 21, 11:24 PM ET",
   "nfl": {
    "total": 16,
-   "final": 15,
-   "live": 1,
+   "final": 16,
+   "live": 0,
    "left": 0,
    "left_by_window": {
     "Sun 1p": 0,
@@ -684,16 +684,16 @@
      "status": "Final"
     },
     {
-     "game": "NE 16, KC 20",
+     "game": "NE 23, KC 20",
      "when": "Mon 8:15 PM ET",
-     "status": "0:23 - 4th"
+     "status": "Final"
     }
    ]
   },
   "starters": {
    "total": 36,
-   "played": 35,
-   "live": 1,
+   "played": 36,
+   "live": 0,
    "left": 0
   },
   "lineups": "Starters from the CBS Week 15 lineups saved Sun Dec 20, 12:56 PM ET.",
@@ -805,8 +805,8 @@
    "Coolers": {
     "pts": 239.0,
     "starters": 9,
-    "played": 8,
-    "live": 1,
+    "played": 9,
+    "live": 0,
     "left": 0,
     "left_by_window": {},
     "played_rows": [
@@ -864,12 +864,11 @@
       "slot": "WR-TE",
       "name": "Travis Kelce",
       "nfl": "KC",
-      "matchup": "KC 20 vs NE 16",
+      "matchup": "KC 20 vs NE 23",
       "when": "Mon 8:15 PM",
-      "state": "live",
+      "state": "final",
       "pts": 18.0,
-      "stat": "5 rec, 8 tgt, 62 yds",
-      "clock": "0:23 - 4th"
+      "stat": "5 rec, 8 tgt, 62 yds"
      },
      {
       "slot": "RB-WR-TE",
@@ -903,8 +902,8 @@
      }
     ],
     "left_rows": [],
-    "_rem": 0.0009174596607364508,
-    "_left_proj": 0.17740000000000014
+    "_rem": 0.0,
+    "_left_proj": 0.0
    },
    "Calmer": {
     "pts": 167.0,
@@ -1116,14 +1115,14 @@
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Mon Dec 21, 11:17 PM ET",
+  "as_of": "Mon Dec 21, 11:24 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
   "starters": {
    "total": 54,
-   "played": 50,
-   "live": 4,
+   "played": 54,
+   "live": 0,
    "left": 0
   },
   "lineups": "Starters from the CBS Week 15 lineups saved Sun Dec 20, 12:57 PM ET.",
@@ -1135,8 +1134,8 @@
     "logo": "assets/logos/Camp.png",
     "pts": 187.0,
     "starters": 9,
-    "played": 8,
-    "live": 1,
+    "played": 9,
+    "live": 0,
     "left": 0,
     "left_by_window": {},
     "played_rows": [
@@ -1164,12 +1163,11 @@
       "slot": "RB",
       "name": "Kenneth Walker III",
       "nfl": "KC",
-      "matchup": "KC 20 vs NE 16",
+      "matchup": "KC 20 vs NE 23",
       "when": "Mon 8:15 PM",
-      "state": "live",
+      "state": "final",
       "pts": 32.0,
-      "stat": "25 rush, 113 yds, 2 TD \u00b7 1 rec, 3 tgt, 5 yds",
-      "clock": "0:23 - 4th"
+      "stat": "25 rush, 113 yds, 2 TD \u00b7 1 rec, 3 tgt, 5 yds"
      },
      {
       "slot": "WR-TE",
@@ -1233,10 +1231,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 42.7,
-    "remaining_share": 0.002,
-    "proj_w15": 187.3,
-    "proj_total": 543.2,
+    "win_pct": 42.5,
+    "remaining_share": 0.0,
+    "proj_w15": 187.0,
+    "proj_total": 542.9,
     "rank": 1
    },
    {
@@ -1342,7 +1340,7 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 25.0,
+    "win_pct": 25.1,
     "remaining_share": 0.0,
     "proj_w15": 172.0,
     "proj_total": 525.9,
@@ -1354,8 +1352,8 @@
     "logo": "assets/logos/Achane.png",
     "pts": 163.0,
     "starters": 9,
-    "played": 8,
-    "live": 1,
+    "played": 9,
+    "live": 0,
     "left": 0,
     "left_by_window": {},
     "played_rows": [
@@ -1403,12 +1401,11 @@
       "slot": "WR-TE",
       "name": "Rashee Rice",
       "nfl": "KC",
-      "matchup": "KC 20 vs NE 16",
+      "matchup": "KC 20 vs NE 23",
       "when": "Mon 8:15 PM",
-      "state": "live",
+      "state": "final",
       "pts": 4.0,
-      "stat": "2 rec, 4 tgt, 7 yds",
-      "clock": "0:23 - 4th"
+      "stat": "2 rec, 4 tgt, 7 yds"
      },
      {
       "slot": "WR-TE",
@@ -1453,9 +1450,9 @@
     ],
     "left_rows": [],
     "win_pct": 15.8,
-    "remaining_share": 0.001,
-    "proj_w15": 163.1,
-    "proj_total": 505.5,
+    "remaining_share": 0.0,
+    "proj_w15": 163.0,
+    "proj_total": 505.4,
     "rank": 3
    },
    {
@@ -1561,7 +1558,7 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 13.9,
+    "win_pct": 14.0,
     "remaining_share": 0.0,
     "proj_w15": 199.0,
     "proj_total": 502.1,
@@ -1573,8 +1570,8 @@
     "logo": "assets/logos/Bijan.png",
     "pts": 122.0,
     "starters": 9,
-    "played": 8,
-    "live": 1,
+    "played": 9,
+    "live": 0,
     "left": 0,
     "left_by_window": {},
     "played_rows": [
@@ -1622,12 +1619,11 @@
       "slot": "WR-TE",
       "name": "Demario Douglas",
       "nfl": "NE",
-      "matchup": "NE 16 @ KC 20",
+      "matchup": "NE 23 @ KC 20",
       "when": "Mon 8:15 PM",
-      "state": "live",
+      "state": "final",
       "pts": 5.0,
-      "stat": "2 rec, 2 tgt, 25 yds",
-      "clock": "0:23 - 4th"
+      "stat": "2 rec, 2 tgt, 25 yds"
      },
      {
       "slot": "WR-TE",
@@ -1673,8 +1669,8 @@
     "left_rows": [],
     "win_pct": 1.8,
     "remaining_share": 0.0,
-    "proj_w15": 122.1,
-    "proj_total": 464.8,
+    "proj_w15": 122.0,
+    "proj_total": 464.7,
     "rank": 5
    },
    {
@@ -1683,8 +1679,8 @@
     "logo": "assets/logos/Twitchy.png",
     "pts": 146.0,
     "starters": 9,
-    "played": 8,
-    "live": 1,
+    "played": 9,
+    "live": 0,
     "left": 0,
     "left_by_window": {},
     "played_rows": [
@@ -1692,12 +1688,11 @@
       "slot": "QB",
       "name": "Patrick Mahomes",
       "nfl": "KC",
-      "matchup": "KC 20 vs NE 16",
+      "matchup": "KC 20 vs NE 23",
       "when": "Mon 8:15 PM",
-      "state": "live",
+      "state": "final",
       "pts": 5,
-      "stat": "13/26, 109 pass yds \u00b7 3 rush, 21 yds",
-      "clock": "0:23 - 4th"
+      "stat": "13/27, 109 pass yds \u00b7 3 rush, 21 yds"
      },
      {
       "slot": "RB",
@@ -1782,9 +1777,9 @@
     ],
     "left_rows": [],
     "win_pct": 0.8,
-    "remaining_share": 0.001,
-    "proj_w15": 146.2,
-    "proj_total": 451.6,
+    "remaining_share": 0.0,
+    "proj_w15": 146.0,
+    "proj_total": 451.4,
     "rank": 6
    }
   ]
