@@ -575,7 +575,7 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Mon Dec 21, 8:36 PM ET",
+  "updated": "Mon Dec 21, 8:43 PM ET",
   "points": {
    "EBris": 209.0,
    "Coolers": 226.0,
@@ -584,10 +584,10 @@
   }
  },
  "odds_live": {
-  "updated": "Mon Dec 21, 8:36 PM ET",
+  "updated": "Mon Dec 21, 8:43 PM ET",
   "remaining_share": {
    "EBris": 0.0,
-   "Coolers": 0.078,
+   "Coolers": 0.075,
    "Calmer": 0.0,
    "Kayvon": 0.0
   },
@@ -595,7 +595,7 @@
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Mon Dec 21, 8:36 PM ET",
+  "as_of": "Mon Dec 21, 8:43 PM ET",
   "nfl": {
    "total": 16,
    "final": 15,
@@ -684,9 +684,9 @@
      "status": "Final"
     },
     {
-     "game": "NE 7, KC 0",
+     "game": "NE 7, KC 7",
      "when": "Mon 8:15 PM ET",
-     "status": "6:02 - 1st"
+     "status": "4:08 - 1st"
     }
    ]
   },
@@ -864,12 +864,12 @@
       "slot": "WR-TE",
       "name": "Travis Kelce",
       "nfl": "KC",
-      "matchup": "KC 0 vs NE 7",
+      "matchup": "KC 7 vs NE 7",
       "when": "Mon 8:15 PM",
       "state": "live",
       "pts": 5.0,
-      "stat": "2 rec, 3 tgt, 19 yds",
-      "clock": "6:02 - 1st"
+      "stat": "2 rec, 4 tgt, 19 yds",
+      "clock": "4:08 - 1st"
      },
      {
       "slot": "RB-WR-TE",
@@ -903,8 +903,8 @@
      }
     ],
     "left_rows": [],
-    "_rem": 0.07803504114375028,
-    "_left_proj": 15.088855555555554
+    "_rem": 0.07512975221808485,
+    "_left_proj": 14.527088888888887
    },
    "Calmer": {
     "pts": 167.0,
@@ -1116,7 +1116,7 @@
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Mon Dec 21, 8:36 PM ET",
+  "as_of": "Mon Dec 21, 8:43 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
@@ -1133,7 +1133,7 @@
     "key": "Camp",
     "name": "Camp Bad Decisions",
     "logo": "assets/logos/Camp.png",
-    "pts": 155.0,
+    "pts": 163.0,
     "starters": 9,
     "played": 8,
     "live": 1,
@@ -1164,12 +1164,12 @@
       "slot": "RB",
       "name": "Kenneth Walker III",
       "nfl": "KC",
-      "matchup": "KC 0 vs NE 7",
+      "matchup": "KC 7 vs NE 7",
       "when": "Mon 8:15 PM",
       "state": "live",
-      "pts": 0,
-      "stat": "4 rush, 7 yds",
-      "clock": "6:02 - 1st"
+      "pts": 8.0,
+      "stat": "7 rush, 18 yds, 1 TD",
+      "clock": "4:08 - 1st"
      },
      {
       "slot": "WR-TE",
@@ -1233,10 +1233,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 37.0,
-    "remaining_share": 0.144,
-    "proj_w15": 181.9,
-    "proj_total": 537.8,
+    "win_pct": 41.2,
+    "remaining_share": 0.139,
+    "proj_w15": 188.9,
+    "proj_total": 544.8,
     "rank": 1
    },
    {
@@ -1342,7 +1342,7 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 25.2,
+    "win_pct": 23.7,
     "remaining_share": 0.0,
     "proj_w15": 172.0,
     "proj_total": 525.9,
@@ -1403,12 +1403,12 @@
       "slot": "WR-TE",
       "name": "Rashee Rice",
       "nfl": "KC",
-      "matchup": "KC 0 vs NE 7",
+      "matchup": "KC 7 vs NE 7",
       "when": "Mon 8:15 PM",
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "6:02 - 1st"
+      "clock": "4:08 - 1st"
      },
      {
       "slot": "WR-TE",
@@ -1452,10 +1452,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 20.2,
-    "remaining_share": 0.075,
-    "proj_w15": 171.4,
-    "proj_total": 513.8,
+    "win_pct": 18.8,
+    "remaining_share": 0.072,
+    "proj_w15": 170.9,
+    "proj_total": 513.3,
     "rank": 3
    },
    {
@@ -1561,7 +1561,7 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 14.1,
+    "win_pct": 13.2,
     "remaining_share": 0.0,
     "proj_w15": 199.0,
     "proj_total": 502.1,
@@ -1622,12 +1622,12 @@
       "slot": "WR-TE",
       "name": "Demario Douglas",
       "nfl": "NE",
-      "matchup": "NE 7 @ KC 0",
+      "matchup": "NE 7 @ KC 7",
       "when": "Mon 8:15 PM",
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "6:02 - 1st"
+      "clock": "4:08 - 1st"
      },
      {
       "slot": "WR-TE",
@@ -1671,10 +1671,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 1.9,
-    "remaining_share": 0.041,
-    "proj_w15": 122.3,
-    "proj_total": 465.0,
+    "win_pct": 1.7,
+    "remaining_share": 0.039,
+    "proj_w15": 122.1,
+    "proj_total": 464.8,
     "rank": 5
    },
    {
@@ -1692,12 +1692,12 @@
       "slot": "QB",
       "name": "Patrick Mahomes",
       "nfl": "KC",
-      "matchup": "KC 0 vs NE 7",
+      "matchup": "KC 7 vs NE 7",
       "when": "Mon 8:15 PM",
       "state": "live",
       "pts": 0,
-      "stat": "2/5, 19 pass yds \u00b7 1 rush, 3 yds",
-      "clock": "6:02 - 1st"
+      "stat": "2/6, 19 pass yds \u00b7 1 rush, 3 yds",
+      "clock": "4:08 - 1st"
      },
      {
       "slot": "RB",
@@ -1781,10 +1781,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 1.6,
-    "remaining_share": 0.118,
-    "proj_w15": 159.6,
-    "proj_total": 465.0,
+    "win_pct": 1.4,
+    "remaining_share": 0.113,
+    "proj_w15": 158.9,
+    "proj_total": 464.3,
     "rank": 6
    }
   ]
