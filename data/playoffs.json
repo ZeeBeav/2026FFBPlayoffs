@@ -575,7 +575,7 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Mon Dec 21, 10:14 PM ET",
+  "updated": "Mon Dec 21, 10:21 PM ET",
   "points": {
    "EBris": 209.0,
    "Coolers": 233.0,
@@ -584,10 +584,10 @@
   }
  },
  "odds_live": {
-  "updated": "Mon Dec 21, 10:14 PM ET",
+  "updated": "Mon Dec 21, 10:21 PM ET",
   "remaining_share": {
    "EBris": 0.0,
-   "Coolers": 0.032,
+   "Coolers": 0.03,
    "Calmer": 0.0,
    "Kayvon": 0.0
   },
@@ -595,7 +595,7 @@
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Mon Dec 21, 10:14 PM ET",
+  "as_of": "Mon Dec 21, 10:21 PM ET",
   "nfl": {
    "total": 16,
    "final": 15,
@@ -686,7 +686,7 @@
     {
      "game": "NE 13, KC 17",
      "when": "Mon 8:15 PM ET",
-     "status": "6:09 - 3rd"
+     "status": "4:33 - 3rd"
     }
    ]
   },
@@ -869,7 +869,7 @@
       "state": "live",
       "pts": 12.0,
       "stat": "3 rec, 5 tgt, 38 yds",
-      "clock": "6:09 - 3rd"
+      "clock": "4:33 - 3rd"
      },
      {
       "slot": "RB-WR-TE",
@@ -903,8 +903,8 @@
      }
     ],
     "left_rows": [],
-    "_rem": 0.032340453040959866,
-    "_left_proj": 6.25335
+    "_rem": 0.02989389394566266,
+    "_left_proj": 5.780283333333332
    },
    "Calmer": {
     "pts": 167.0,
@@ -1116,7 +1116,7 @@
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Mon Dec 21, 10:14 PM ET",
+  "as_of": "Mon Dec 21, 10:21 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
@@ -1169,7 +1169,7 @@
       "state": "live",
       "pts": 32.0,
       "stat": "21 rush, 109 yds, 2 TD \u00b7 0 rec, 1 tgt, 0 yds",
-      "clock": "6:09 - 3rd"
+      "clock": "4:33 - 3rd"
      },
      {
       "slot": "WR-TE",
@@ -1233,10 +1233,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 47.9,
-    "remaining_share": 0.06,
-    "proj_w15": 198.2,
-    "proj_total": 554.1,
+    "win_pct": 47.5,
+    "remaining_share": 0.055,
+    "proj_w15": 197.3,
+    "proj_total": 553.2,
     "rank": 1
    },
    {
@@ -1342,7 +1342,7 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 21.9,
+    "win_pct": 22.1,
     "remaining_share": 0.0,
     "proj_w15": 172.0,
     "proj_total": 525.9,
@@ -1408,7 +1408,7 @@
       "state": "live",
       "pts": 4.0,
       "stat": "2 rec, 3 tgt, 7 yds",
-      "clock": "6:09 - 3rd"
+      "clock": "4:33 - 3rd"
      },
      {
       "slot": "WR-TE",
@@ -1453,9 +1453,9 @@
     ],
     "left_rows": [],
     "win_pct": 16.0,
-    "remaining_share": 0.031,
-    "proj_w15": 168.1,
-    "proj_total": 510.5,
+    "remaining_share": 0.029,
+    "proj_w15": 167.8,
+    "proj_total": 510.2,
     "rank": 3
    },
    {
@@ -1561,7 +1561,7 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 12.2,
+    "win_pct": 12.3,
     "remaining_share": 0.0,
     "proj_w15": 199.0,
     "proj_total": 502.1,
@@ -1627,7 +1627,7 @@
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "6:09 - 3rd"
+      "clock": "4:33 - 3rd"
      },
      {
       "slot": "WR-TE",
@@ -1671,10 +1671,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 1.2,
-    "remaining_share": 0.017,
-    "proj_w15": 119.2,
-    "proj_total": 461.9,
+    "win_pct": 1.3,
+    "remaining_share": 0.016,
+    "proj_w15": 119.0,
+    "proj_total": 461.7,
     "rank": 5
    },
    {
@@ -1697,7 +1697,7 @@
       "state": "live",
       "pts": 2,
       "stat": "8/17, 70 pass yds \u00b7 2 rush, 7 yds",
-      "clock": "6:09 - 3rd"
+      "clock": "4:33 - 3rd"
      },
      {
       "slot": "RB",
@@ -1782,9 +1782,9 @@
     ],
     "left_rows": [],
     "win_pct": 0.8,
-    "remaining_share": 0.049,
-    "proj_w15": 150.7,
-    "proj_total": 456.1,
+    "remaining_share": 0.045,
+    "proj_w15": 150.1,
+    "proj_total": 455.5,
     "rank": 6
    }
   ]
