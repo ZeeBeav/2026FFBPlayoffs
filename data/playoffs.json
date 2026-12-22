@@ -575,7 +575,7 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Mon Dec 21, 11:10 PM ET",
+  "updated": "Mon Dec 21, 11:17 PM ET",
   "points": {
    "EBris": 209.0,
    "Coolers": 239.0,
@@ -584,10 +584,10 @@
   }
  },
  "odds_live": {
-  "updated": "Mon Dec 21, 11:10 PM ET",
+  "updated": "Mon Dec 21, 11:17 PM ET",
   "remaining_share": {
    "EBris": 0.0,
-   "Coolers": 0.002,
+   "Coolers": 0.001,
    "Calmer": 0.0,
    "Kayvon": 0.0
   },
@@ -595,7 +595,7 @@
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Mon Dec 21, 11:10 PM ET",
+  "as_of": "Mon Dec 21, 11:17 PM ET",
   "nfl": {
    "total": 16,
    "final": 15,
@@ -686,7 +686,7 @@
     {
      "game": "NE 16, KC 20",
      "when": "Mon 8:15 PM ET",
-     "status": "1:30 - 4th"
+     "status": "0:23 - 4th"
     }
    ]
   },
@@ -869,7 +869,7 @@
       "state": "live",
       "pts": 18.0,
       "stat": "5 rec, 8 tgt, 62 yds",
-      "clock": "1:30 - 4th"
+      "clock": "0:23 - 4th"
      },
      {
       "slot": "RB-WR-TE",
@@ -903,8 +903,8 @@
      }
     ],
     "left_rows": [],
-    "_rem": 0.002293649151841127,
-    "_left_proj": 0.44350000000000034
+    "_rem": 0.0009174596607364508,
+    "_left_proj": 0.17740000000000014
    },
    "Calmer": {
     "pts": 167.0,
@@ -1116,7 +1116,7 @@
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Mon Dec 21, 11:10 PM ET",
+  "as_of": "Mon Dec 21, 11:17 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
@@ -1169,7 +1169,7 @@
       "state": "live",
       "pts": 32.0,
       "stat": "25 rush, 113 yds, 2 TD \u00b7 1 rec, 3 tgt, 5 yds",
-      "clock": "1:30 - 4th"
+      "clock": "0:23 - 4th"
      },
      {
       "slot": "WR-TE",
@@ -1233,10 +1233,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 43.0,
-    "remaining_share": 0.004,
-    "proj_w15": 187.8,
-    "proj_total": 543.7,
+    "win_pct": 42.7,
+    "remaining_share": 0.002,
+    "proj_w15": 187.3,
+    "proj_total": 543.2,
     "rank": 1
    },
    {
@@ -1408,7 +1408,7 @@
       "state": "live",
       "pts": 4.0,
       "stat": "2 rec, 4 tgt, 7 yds",
-      "clock": "1:30 - 4th"
+      "clock": "0:23 - 4th"
      },
      {
       "slot": "WR-TE",
@@ -1452,10 +1452,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 15.9,
-    "remaining_share": 0.002,
-    "proj_w15": 163.4,
-    "proj_total": 505.8,
+    "win_pct": 15.8,
+    "remaining_share": 0.001,
+    "proj_w15": 163.1,
+    "proj_total": 505.5,
     "rank": 3
    },
    {
@@ -1571,7 +1571,7 @@
     "key": "Bijan",
     "name": "To Infinity and Bijan",
     "logo": "assets/logos/Bijan.png",
-    "pts": 117.0,
+    "pts": 122.0,
     "starters": 9,
     "played": 8,
     "live": 1,
@@ -1625,9 +1625,9 @@
       "matchup": "NE 16 @ KC 20",
       "when": "Mon 8:15 PM",
       "state": "live",
-      "pts": 0,
-      "stat": "no stats recorded",
-      "clock": "1:30 - 4th"
+      "pts": 5.0,
+      "stat": "2 rec, 2 tgt, 25 yds",
+      "clock": "0:23 - 4th"
      },
      {
       "slot": "WR-TE",
@@ -1671,10 +1671,10 @@
      }
     ],
     "left_rows": [],
-    "win_pct": 1.4,
-    "remaining_share": 0.001,
-    "proj_w15": 117.2,
-    "proj_total": 459.9,
+    "win_pct": 1.8,
+    "remaining_share": 0.0,
+    "proj_w15": 122.1,
+    "proj_total": 464.8,
     "rank": 5
    },
    {
@@ -1697,7 +1697,7 @@
       "state": "live",
       "pts": 5,
       "stat": "13/26, 109 pass yds \u00b7 3 rush, 21 yds",
-      "clock": "1:30 - 4th"
+      "clock": "0:23 - 4th"
      },
      {
       "slot": "RB",
@@ -1782,9 +1782,9 @@
     ],
     "left_rows": [],
     "win_pct": 0.8,
-    "remaining_share": 0.003,
-    "proj_w15": 146.5,
-    "proj_total": 451.9,
+    "remaining_share": 0.001,
+    "proj_w15": 146.2,
+    "proj_total": 451.6,
     "rank": 6
    }
   ]
