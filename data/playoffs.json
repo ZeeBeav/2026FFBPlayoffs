@@ -575,7 +575,7 @@
  "lineup_note": "Key players come from Week 14 CBS lineups (rosters can change before Week 15). Points per game use league scoring on public stats; injury tags are from Sleeper as of Dec 15.",
  "w15_pts": {
   "week": 15,
-  "updated": "Mon Dec 21, 9:39 PM ET",
+  "updated": "Mon Dec 21, 9:46 PM ET",
   "points": {
    "EBris": 209.0,
    "Coolers": 233.0,
@@ -584,7 +584,7 @@
   }
  },
  "odds_live": {
-  "updated": "Mon Dec 21, 9:39 PM ET",
+  "updated": "Mon Dec 21, 9:46 PM ET",
   "remaining_share": {
    "EBris": 0.0,
    "Coolers": 0.046,
@@ -595,7 +595,7 @@
  },
  "w15_tracker": {
   "week": 15,
-  "as_of": "Mon Dec 21, 9:39 PM ET",
+  "as_of": "Mon Dec 21, 9:46 PM ET",
   "nfl": {
    "total": 16,
    "final": 15,
@@ -684,9 +684,9 @@
      "status": "Final"
     },
     {
-     "game": "NE 10, KC 14",
+     "game": "NE 13, KC 14",
      "when": "Mon 8:15 PM ET",
-     "status": "0:05 - 2nd"
+     "status": "Halftime"
     }
    ]
   },
@@ -864,12 +864,12 @@
       "slot": "WR-TE",
       "name": "Travis Kelce",
       "nfl": "KC",
-      "matchup": "KC 14 vs NE 10",
+      "matchup": "KC 14 vs NE 13",
       "when": "Mon 8:15 PM",
       "state": "live",
       "pts": 12.0,
       "stat": "3 rec, 5 tgt, 38 yds",
-      "clock": "0:05 - 2nd"
+      "clock": "Halftime"
      },
      {
       "slot": "RB-WR-TE",
@@ -903,8 +903,8 @@
      }
     ],
     "left_rows": [],
-    "_rem": 0.04600040798970256,
-    "_left_proj": 8.894638888888888
+    "_rem": 0.0458729830368225,
+    "_left_proj": 8.87
    },
    "Calmer": {
     "pts": 167.0,
@@ -1116,7 +1116,7 @@
  },
  "toilet_bowl": {
   "week": 15,
-  "as_of": "Mon Dec 21, 9:39 PM ET",
+  "as_of": "Mon Dec 21, 9:46 PM ET",
   "format": "Points-based overall (all 6 non-playoff teams), Weeks 15-17",
   "ranked_by": "win_pct (odds of winning the Toilet Bowl)",
   "odds_model": "Win odds = chance of the highest overall points across Weeks 15-17 (200,000-run sim, same model as the playoff odds): Week 15 = live points + share of projected starter points still to play x a draw from the team's season scores; Weeks 16-17 = draws from the team's season scores.",
@@ -1164,12 +1164,12 @@
       "slot": "RB",
       "name": "Kenneth Walker III",
       "nfl": "KC",
-      "matchup": "KC 14 vs NE 10",
+      "matchup": "KC 14 vs NE 13",
       "when": "Mon 8:15 PM",
       "state": "live",
       "pts": 24.0,
       "stat": "14 rush, 74 yds, 2 TD",
-      "clock": "0:05 - 2nd"
+      "clock": "Halftime"
      },
      {
       "slot": "WR-TE",
@@ -1235,8 +1235,8 @@
     "left_rows": [],
     "win_pct": 45.7,
     "remaining_share": 0.085,
-    "proj_w15": 194.9,
-    "proj_total": 550.8,
+    "proj_w15": 194.8,
+    "proj_total": 550.7,
     "rank": 1
    },
    {
@@ -1403,12 +1403,12 @@
       "slot": "WR-TE",
       "name": "Rashee Rice",
       "nfl": "KC",
-      "matchup": "KC 14 vs NE 10",
+      "matchup": "KC 14 vs NE 13",
       "when": "Mon 8:15 PM",
       "state": "live",
       "pts": 2.0,
       "stat": "1 rec, 2 tgt, 3 yds",
-      "clock": "0:05 - 2nd"
+      "clock": "Halftime"
      },
      {
       "slot": "WR-TE",
@@ -1622,12 +1622,12 @@
       "slot": "WR-TE",
       "name": "Demario Douglas",
       "nfl": "NE",
-      "matchup": "NE 10 @ KC 14",
+      "matchup": "NE 13 @ KC 14",
       "when": "Mon 8:15 PM",
       "state": "live",
       "pts": 0,
       "stat": "no stats recorded",
-      "clock": "0:05 - 2nd"
+      "clock": "Halftime"
      },
      {
       "slot": "WR-TE",
@@ -1692,12 +1692,12 @@
       "slot": "QB",
       "name": "Patrick Mahomes",
       "nfl": "KC",
-      "matchup": "KC 14 vs NE 10",
+      "matchup": "KC 14 vs NE 13",
       "when": "Mon 8:15 PM",
       "state": "live",
       "pts": 0,
       "stat": "5/13, 47 pass yds \u00b7 2 rush, 7 yds",
-      "clock": "0:05 - 2nd"
+      "clock": "Halftime"
      },
      {
       "slot": "RB",
@@ -1783,8 +1783,8 @@
     "left_rows": [],
     "win_pct": 0.9,
     "remaining_share": 0.069,
-    "proj_w15": 152.0,
-    "proj_total": 457.4,
+    "proj_w15": 151.9,
+    "proj_total": 457.3,
     "rank": 6
    }
   ]
