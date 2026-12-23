@@ -343,3 +343,16 @@
 .po-slot b{overflow-wrap:normal;word-break:normal}
 .po-slot i{grid-column:3;margin-left:0;text-align:left;font-size:12px}
 @media (max-width: 520px){ .po-top2-cnt{white-space:normal} .po-w15f-out{white-space:normal} }
+
+/* ===== Compact Week 15 final strip (auto-hidden at Thu Dec 24 8:15 PM ET) ===== */
+.po-w15s{margin-top:12px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding:7px 14px;min-height:44px;background:var(--panel);border:1px solid var(--line);border-radius:12px;font-size:14px;line-height:1.3}
+.po-w15s-lbl{font-weight:900;text-transform:uppercase;letter-spacing:.04em;color:var(--gold);font-size:13px;white-space:nowrap}
+.po-w15s-g{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:2px 7px;min-width:0}
+.po-w15s-tag{font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:1px 7px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+.po-w15s-g.adv{color:var(--green)}
+.po-w15s-g.adv .po-w15s-tag{border-color:#2f8f5b;background:#0f2f22}
+.po-w15s-g.out{color:var(--mute)}
+.po-w15s-t{font-weight:700;white-space:nowrap}
+.po-w15s-t b{font-weight:900;font-variant-numeric:tabular-nums}
+.po-w15s-dot{opacity:.7;font-weight:900}
+@media (max-width:760px){.po-w15s{gap:3px 10px;padding:7px 10px;font-size:13px}.po-w15s-lbl{font-size:12px}.po-w15s-g{gap:2px 6px}}

@@ -382,18 +382,24 @@
     var rs = T[D.rs_winner];
     var fin = W.slate.final > 0 || W.slate.live > 0;
     var four = W.teams.slice().sort(function (a, b) { return W.odds[b].final - W.odds[a].final; });
-    /* Week 15 final results */
-    h += '<section class="po-w15f" id="w15-final" aria-labelledby="po-w15f-h">' +
-      '<div class="po-w15f-head"><div class="po-w15f-h" id="po-w15f-h">' + icon('cal') + ' Week 15 &middot; Round 1 &middot; Final</div><div class="po-w15f-sub">Seeds 3&ndash;6 all-play &middot; ' + esc(F.nfl_final) + '</div></div>' +
-      '<div class="po-w15f-grid">' + F.results.map(function (r) {
-        var t = T[r.key], adv = r.outcome === 'advanced';
-        return '<div class="po-w15f-c ' + (adv ? 'adv' : 'out') + '">' +
-          '<div class="po-top2-tm">' + logo(t, 'po-logo') + '<div><div class="po-top2-nm">' + esc(t.name) + '</div><div class="po-top2-sd">Seed ' + t.seed + ' &middot; #' + r.rank + ' in Round 1</div></div></div>' +
-          '<div class="po-w15f-pts"><b>' + Number(r.pts).toFixed(1) + '</b><span>final pts</span></div>' +
-          '<div class="po-w15f-out">' + (adv ? 'Advanced to Week 16' : 'Eliminated in Round 1') + '</div></div>';
-      }).join('') + '</div>' +
-      '<div class="po-w15f-bye">Byes: ' + F.byes.map(function (b) { return esc(b.name) + ' (seed ' + b.seed + ')'; }).join(' and ') + ' went straight to Week 16.</div>' +
-      '</section>';
+    /* Week 15 final results: compact strip, auto-hidden at Thu Dec 24, 2026 8:15 PM ET kickoff (or once any Week 16 NFL game is live/final) */
+    var W15_HIDE_AT = Date.parse('2026-12-24T20:15:00-05:00');
+    var SL0 = W.slate || {};
+    var w16Underway = !!((SL0.live > 0 || SL0.final > 0) || (TR && TR.nfl && (TR.nfl.live > 0 || TR.nfl.final > 0)));
+    var showW15 = Date.now() < W15_HIDE_AT && !w16Underway;
+    if (showW15) {
+      var grp = function (outcome, cls, tag) {
+        return '<span class="po-w15s-g ' + cls + '"><span class="po-w15s-tag">' + tag + '</span>' + F.results.filter(function (r) { return (r.outcome === 'advanced') === (outcome === 'advanced'); }).map(function (r) {
+          return '<span class="po-w15s-t">' + esc(T[r.key].name) + ' <b>' + Number(r.pts).toFixed(1) + '</b></span>';
+        }).join('<span class="po-w15s-dot" aria-hidden="true">&middot;</span>') + '</span>';
+      };
+      h += '<section class="po-w15s" id="w15-final" aria-label="Week 15 Round 1 final">' +
+        '<span class="po-w15s-lbl" id="po-w15f-h">WK 15 FINAL</span>' +
+        grp('advanced', 'adv', 'Advanced') + grp('out', 'out', 'Out') +
+        '</section>';
+      var msLeft = W15_HIDE_AT - Date.now();
+      if (msLeft > 0 && msLeft < 2147483647 && !window.__w15HideTimer) window.__w15HideTimer = setTimeout(function () { var e = document.getElementById('w15-final'); if (e && e.parentNode) e.parentNode.removeChild(e); }, msLeft + 1000);
+    }
     /* Week 16 odds bubble */
     var SL = W.slate;
     var wl = SL.windows.filter(function (w) { return SL.by_window[w]; }).map(function (w) { return '<span><b>' + SL.by_window[w] + '</b> ' + w + '</span>'; }).join('');
