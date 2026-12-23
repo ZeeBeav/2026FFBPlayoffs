@@ -313,3 +313,33 @@
 .po-tb-wbar{height:5px;border-radius:999px;background:#0b172c;margin:8px 0 0;overflow:hidden}
 .po-tb-wbar i{display:block;height:100%;background:linear-gradient(90deg,#c98a06,var(--gold))}
 @media (max-width:420px){.po-tb-win b{font-size:19px}.po-tb-nums{gap:8px}.po-tb-win{padding-left:8px;min-width:54px}}
+
+/* Week 16 mockup additions */
+.po-w15f{margin-top:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px}
+.po-w15f-head{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;justify-content:space-between;margin-bottom:10px}
+.po-w15f-h{font-weight:900;text-transform:uppercase;color:var(--gold);font-size:16px;letter-spacing:.02em}
+.po-w15f-sub{color:var(--mute);font-size:13px;font-weight:600}
+.po-w15f-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.po-w15f-c{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.po-w15f-c.adv{border-color:#2f8f5b}
+.po-w15f-c.out{opacity:.92}
+.po-w15f-pts{display:flex;align-items:baseline;gap:6px}
+.po-w15f-pts b{font-size:24px;font-weight:900;line-height:1}
+.po-w15f-pts span{color:var(--mute);font-size:12px;font-weight:600}
+.po-w15f-out{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.03em}
+.po-w15f-c.adv .po-w15f-out{color:var(--green)}
+.po-w15f-c.out .po-w15f-out{color:var(--mute)}
+.po-w15f-bye{margin-top:8px;color:var(--mute);font-size:13px;font-weight:600}
+.w16-games{display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:8px}
+.w16-g{font-size:12px;color:var(--mute);background:#0b1730;border:1px solid var(--line);border-radius:8px;padding:2px 7px;white-space:nowrap}
+.w16-g b{color:var(--text)}
+@media (max-width:760px){.po-w15f-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Week 16 mockup: bracket slots wrap the note under the team name instead of squeezing it letter by letter */
+.po-slot{flex-wrap:wrap}
+.po-slot b{overflow-wrap:normal;word-break:normal}
+.po-slot i{margin-left:auto;text-align:right}
+.po-slot{display:grid;grid-template-columns:auto auto minmax(0,1fr);align-items:center;column-gap:10px;row-gap:2px}
+.po-slot b{overflow-wrap:normal;word-break:normal}
+.po-slot i{grid-column:3;margin-left:0;text-align:left;font-size:12px}
+@media (max-width: 520px){ .po-top2-cnt{white-space:normal} .po-w15f-out{white-space:normal} }
