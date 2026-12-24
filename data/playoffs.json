@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Tue Dec 22, 7:48 PM ET",
+  "as_of": "Thu Dec 24, 3:30 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1904,8 +1904,8 @@
   "points": {
    "Whole": 0.0,
    "Easy": 0.0,
-   "EBris": 0.0,
-   "Coolers": 0.0
+   "Coolers": 0.0,
+   "EBris": 0.0
   },
   "kickoff": {
    "et": "Thu Dec 24, 8:15 PM ET",
@@ -2057,18 +2057,18 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Tue Dec 22, 7:48 PM ET",
+   "as_of": "Thu Dec 24, 3:30 PM ET",
    "teams": {
     "Whole": {
      "pts": 0.0,
-     "proj": 198.3,
+     "proj": 198.6,
      "starters": 9,
      "played": 0,
      "live": 0,
      "left": 9,
      "left_by_window": {
-      "Fri": 6,
-      "Sun 4p": 1,
+      "Fri": 5,
+      "Sun 1p": 2,
       "SNF": 1,
       "Sat": 1
      },
@@ -2081,16 +2081,7 @@
        "opp": "@ CHI",
        "window": "Fri",
        "when": "Fri 1:00 PM ET",
-       "proj": 25.8
-      },
-      {
-       "slot": "RB",
-       "name": "Zach Charbonnet",
-       "nfl": "SEA",
-       "opp": "vs LAR",
-       "window": "Fri",
-       "when": "Fri 8:15 PM ET",
-       "proj": 14.1
+       "proj": 25.6
       },
       {
        "slot": "RB",
@@ -2099,7 +2090,7 @@
        "opp": "vs BUF",
        "window": "Fri",
        "when": "Fri 4:30 PM ET",
-       "proj": 18.5
+       "proj": 17.9
       },
       {
        "slot": "WR-TE",
@@ -2117,7 +2108,7 @@
        "opp": "@ CHI",
        "window": "Fri",
        "when": "Fri 1:00 PM ET",
-       "proj": 26.3
+       "proj": 26.2
       },
       {
        "slot": "WR-TE",
@@ -2126,25 +2117,34 @@
        "opp": "vs LAR",
        "window": "Fri",
        "when": "Fri 8:15 PM ET",
-       "proj": 34.4
+       "proj": 34.1
       },
       {
        "slot": "DST",
        "name": "Vikings",
        "nfl": "MIN",
-       "opp": "vs WSH",
+       "opp": "vs WAS",
        "window": "Sat",
        "when": "Sat 8:00 PM ET",
        "proj": 18.5
       },
       {
+       "slot": "RB",
+       "name": "Justice Hill",
+       "nfl": "BAL",
+       "opp": "vs CLE",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 20.5
+      },
+      {
        "slot": "RB-WR-TE",
-       "name": "Mike Evans",
-       "nfl": "SF",
-       "opp": "@ KC",
-       "window": "Sun 4p",
-       "when": "Sun 4:25 PM ET",
-       "proj": 23.5
+       "name": "Harrison Wallace III",
+       "nfl": "ARI",
+       "opp": "@ NO",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 18.5
       },
       {
        "slot": "K",
@@ -2159,29 +2159,20 @@
     },
     "Easy": {
      "pts": 0.0,
-     "proj": 204.1,
+     "proj": 202.3,
      "starters": 9,
      "played": 0,
      "live": 0,
      "left": 9,
      "left_by_window": {
-      "Sun 1p": 3,
-      "Fri": 2,
+      "Sun 1p": 4,
       "MNF": 2,
+      "Fri": 1,
       "Sun 4p": 1,
       "Sat": 1
      },
      "played_rows": [],
      "left_rows": [
-      {
-       "slot": "RB",
-       "name": "Blake Corum",
-       "nfl": "LAR",
-       "opp": "@ SEA",
-       "window": "Fri",
-       "when": "Fri 8:15 PM ET",
-       "proj": 20.4
-      },
       {
        "slot": "WR-TE",
        "name": "DJ Moore",
@@ -2198,7 +2189,7 @@
        "opp": "@ IND",
        "window": "Sat",
        "when": "Sat 4:30 PM ET",
-       "proj": 16.9
+       "proj": 17.0
       },
       {
        "slot": "QB",
@@ -2207,7 +2198,16 @@
        "opp": "vs CLE",
        "window": "Sun 1p",
        "when": "Sun 1:00 PM ET",
-       "proj": 13.8
+       "proj": 14.0
+      },
+      {
+       "slot": "RB",
+       "name": "Rhamondre Stevenson",
+       "nfl": "NE",
+       "opp": "@ NYJ",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 18.3
       },
       {
        "slot": "WR-TE",
@@ -2243,7 +2243,7 @@
        "opp": "vs NYG",
        "window": "MNF",
        "when": "Mon 8:15 PM ET",
-       "proj": 40.1
+       "proj": 40.2
       },
       {
        "slot": "WR-TE",
@@ -2252,20 +2252,119 @@
        "opp": "@ DET",
        "window": "MNF",
        "when": "Mon 8:15 PM ET",
-       "proj": 25.7
+       "proj": 25.6
       }
      ]
     },
-    "EBris": {
+    "Coolers": {
      "pts": 0.0,
-     "proj": 187.6,
+     "proj": 179.8,
      "starters": 9,
      "played": 0,
      "live": 0,
      "left": 9,
      "left_by_window": {
-      "Sat": 2,
+      "Sun 1p": 3,
+      "Sat": 3,
+      "Sun 4p": 1,
+      "Fri": 2
+     },
+     "played_rows": [],
+     "left_rows": [
+      {
+       "slot": "RB-WR-TE",
+       "name": "Khalil Shakir",
+       "nfl": "BUF",
+       "opp": "@ DEN",
+       "window": "Fri",
+       "when": "Fri 4:30 PM ET",
+       "proj": 17.4
+      },
+      {
+       "slot": "K",
+       "name": "Jason Myers",
+       "nfl": "SEA",
+       "opp": "vs LAR",
+       "window": "Fri",
+       "when": "Fri 8:15 PM ET",
+       "proj": 13.8
+      },
+      {
+       "slot": "RB",
+       "name": "Aaron Jones",
+       "nfl": "MIN",
+       "opp": "vs WAS",
+       "window": "Sat",
+       "when": "Sat 8:00 PM ET",
+       "proj": 12.1
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Tee Higgins",
+       "nfl": "CIN",
+       "opp": "@ IND",
+       "window": "Sat",
+       "when": "Sat 4:30 PM ET",
+       "proj": 26.2
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Justin Jefferson",
+       "nfl": "MIN",
+       "opp": "vs WAS",
+       "window": "Sat",
+       "when": "Sat 8:00 PM ET",
+       "proj": 26.6
+      },
+      {
+       "slot": "QB",
+       "name": "Geno Smith",
+       "nfl": "NYJ",
+       "opp": "vs NE",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 20.9
+      },
+      {
+       "slot": "RB",
+       "name": "Chuba Hubbard",
+       "nfl": "CAR",
+       "opp": "@ PIT",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 25.7
+      },
+      {
+       "slot": "DST",
+       "name": "Ravens",
+       "nfl": "BAL",
+       "opp": "vs CLE",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 18.0
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Travis Kelce",
+       "nfl": "KC",
+       "opp": "vs SF",
+       "window": "Sun 4p",
+       "when": "Sun 4:25 PM ET",
+       "proj": 19.1
+      }
+     ]
+    },
+    "EBris": {
+     "pts": 0.0,
+     "proj": 189.1,
+     "starters": 9,
+     "played": 0,
+     "live": 0,
+     "left": 9,
+     "left_by_window": {
+      "MNF": 1,
       "Fri": 4,
+      "Sat": 1,
       "Thu": 1,
       "Sun 1p": 1,
       "SNF": 1
@@ -2279,7 +2378,7 @@
        "opp": "@ PHI",
        "window": "Thu",
        "when": "Thu 8:15 PM ET",
-       "proj": 19.3
+       "proj": 18.3
       },
       {
        "slot": "RB",
@@ -2297,7 +2396,7 @@
        "opp": "@ CHI",
        "window": "Fri",
        "when": "Fri 1:00 PM ET",
-       "proj": 25.2
+       "proj": 25.4
       },
       {
        "slot": "RB-WR-TE",
@@ -2315,16 +2414,7 @@
        "opp": "vs LAR",
        "window": "Fri",
        "when": "Fri 8:15 PM ET",
-       "proj": 17.8
-      },
-      {
-       "slot": "QB",
-       "name": "Anthony Richardson",
-       "nfl": "IND",
-       "opp": "vs CIN",
-       "window": "Sat",
-       "when": "Sat 4:30 PM ET",
-       "proj": 24.7
+       "proj": 17.4
       },
       {
        "slot": "RB",
@@ -2333,7 +2423,7 @@
        "opp": "vs CIN",
        "window": "Sat",
        "when": "Sat 4:30 PM ET",
-       "proj": 20.2
+       "proj": 20.1
       },
       {
        "slot": "WR-TE",
@@ -2342,7 +2432,7 @@
        "opp": "@ PIT",
        "window": "Sun 1p",
        "when": "Sun 1:00 PM ET",
-       "proj": 25.4
+       "proj": 25.5
       },
       {
        "slot": "K",
@@ -2352,111 +2442,28 @@
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
        "proj": 18.8
-      }
-     ]
-    },
-    "Coolers": {
-     "pts": 0.0,
-     "proj": 173.6,
-     "starters": 9,
-     "played": 0,
-     "live": 0,
-     "left": 9,
-     "left_by_window": {
-      "Sun 1p": 2,
-      "Sat": 3,
-      "Sun 4p": 1,
-      "Fri": 3
-     },
-     "played_rows": [],
-     "left_rows": [
-      {
-       "slot": "RB-WR-TE",
-       "name": "Khalil Shakir",
-       "nfl": "BUF",
-       "opp": "@ DEN",
-       "window": "Fri",
-       "when": "Fri 4:30 PM ET",
-       "proj": 17.3
-      },
-      {
-       "slot": "K",
-       "name": "Jason Myers",
-       "nfl": "SEA",
-       "opp": "vs LAR",
-       "window": "Fri",
-       "when": "Fri 8:15 PM ET",
-       "proj": 14.0
-      },
-      {
-       "slot": "DST",
-       "name": "Packers",
-       "nfl": "GB",
-       "opp": "@ CHI",
-       "window": "Fri",
-       "when": "Fri 1:00 PM ET",
-       "proj": 12.8
-      },
-      {
-       "slot": "RB",
-       "name": "Aaron Jones",
-       "nfl": "MIN",
-       "opp": "vs WSH",
-       "window": "Sat",
-       "when": "Sat 8:00 PM ET",
-       "proj": 12.1
-      },
-      {
-       "slot": "WR-TE",
-       "name": "Tee Higgins",
-       "nfl": "CIN",
-       "opp": "@ IND",
-       "window": "Sat",
-       "when": "Sat 4:30 PM ET",
-       "proj": 25.9
-      },
-      {
-       "slot": "WR-TE",
-       "name": "Justin Jefferson",
-       "nfl": "MIN",
-       "opp": "vs WSH",
-       "window": "Sat",
-       "when": "Sat 8:00 PM ET",
-       "proj": 26.6
       },
       {
        "slot": "QB",
-       "name": "Geno Smith",
-       "nfl": "NYJ",
-       "opp": "vs NE",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 20.6
-      },
-      {
-       "slot": "RB",
-       "name": "Chuba Hubbard",
-       "nfl": "CAR",
-       "opp": "@ PIT",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 25.3
-      },
-      {
-       "slot": "WR-TE",
-       "name": "Travis Kelce",
-       "nfl": "KC",
-       "opp": "vs SF",
-       "window": "Sun 4p",
-       "when": "Sun 4:25 PM ET",
-       "proj": 19.0
+       "name": "Jared Goff",
+       "nfl": "DET",
+       "opp": "vs NYG",
+       "window": "MNF",
+       "when": "Mon 8:15 PM ET",
+       "proj": 27.5
       }
      ]
     }
    },
-   "lineups": "Starters from the CBS Week 16 lineups read on CBS Tue Dec 22, 7:46 PM ET (lineups can still change before each kickoff).",
+   "lineups": "Starters from the CBS Week 16 lineups saved Thu Dec 24, 3:28 PM ET (lineups can still change before each kickoff).",
    "scoring": "Proj = league-scored Sleeper projection. Kickoff times ET."
   },
-  "problems": []
+  "problems": [],
+  "remaining_share": {
+   "Whole": 1.0,
+   "Easy": 1.0,
+   "Coolers": 1.0,
+   "EBris": 1.0
+  }
  }
 }
