@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 1:51 PM ET",
+ "as_of": "Fri Dec 25, 1:58 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -38,8 +38,8 @@
   "Calmer",
   "Cajun",
   "Camp",
-  "Bijan",
   "Achane",
+  "Bijan",
   "Twitchy",
   "Kayvon"
  ],
@@ -329,7 +329,7 @@
     "left": 16
    },
    "w16_roster_players": 17,
-   "rank": 6
+   "rank": 5
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -686,7 +686,7 @@
      "window": "Fri",
      "matchup": "CHI 7 vs GB 0",
      "stat": "1 rec, 1 tgt, 1 yds, 1 TD",
-     "clock": "12:08 - 2nd",
+     "clock": "8:37 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1180,10 +1180,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 9.0,
+    "16": 10.0,
     "17": null
    },
-   "total": 230.0,
+   "total": 231.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1200,8 +1200,26 @@
      "window": "Fri",
      "matchup": "CHI 7 vs GB 0",
      "stat": "6/9, 42 pass yds · 1 pass TD · 1 rush, 5 yds",
-     "clock": "12:08 - 2nd",
+     "clock": "8:37 - 2nd",
      "slot": "QB"
+    },
+    {
+     "name": "Josh Jacobs",
+     "cbs_name": "Josh Jacobs",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "GB",
+     "state": "live",
+     "pts": 1,
+     "proj": 18.0,
+     "roster_section": "starter",
+     "opp": "@ CHI",
+     "when": "Fri 1:00 PM ET",
+     "window": "Fri",
+     "matchup": "GB 0 @ CHI 7",
+     "stat": "6 rush, 10 yds",
+     "clock": "8:37 - 2nd",
+     "slot": "RB"
     },
     {
      "name": "Bhayshul Tuten",
@@ -1216,24 +1234,6 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "slot": "RB"
-    },
-    {
-     "name": "Josh Jacobs",
-     "cbs_name": "Josh Jacobs",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "GB",
-     "state": "live",
-     "pts": 0,
-     "proj": 18.0,
-     "roster_section": "starter",
-     "opp": "@ CHI",
-     "when": "Fri 1:00 PM ET",
-     "window": "Fri",
-     "matchup": "GB 0 @ CHI 7",
-     "stat": "5 rush, 7 yds",
-     "clock": "12:08 - 2nd",
      "slot": "RB"
     },
     {
@@ -1489,10 +1489,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 46.0,
+    "16": 45.0,
     "17": null
    },
-   "total": 210.0,
+   "total": 209.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1516,15 +1516,15 @@
      "grp": "RB",
      "nfl": "CHI",
      "state": "live",
-     "pts": 6,
+     "pts": 5,
      "proj": 8.9,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "CHI 7 vs GB 0",
-     "stat": "7 rush, 32 yds",
-     "clock": "12:08 - 2nd",
+     "stat": "8 rush, 36 yds",
+     "clock": "8:37 - 2nd",
      "slot": "RB"
     },
     {
@@ -1631,8 +1631,8 @@
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "CHI 7 vs GB 0",
-     "stat": "0 sacks · 1 INT · 0 PA · 67 yds allowed",
-     "clock": "12:08 - 2nd",
+     "stat": "0 sacks · 1 INT · 0 PA · 87 yds allowed",
+     "clock": "8:37 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -1777,7 +1777,7 @@
     "left": 16
    },
    "w16_roster_players": 18,
-   "rank": 5
+   "rank": 6
   },
   "Calmer": {
    "name": "Calmer Than You Are",
