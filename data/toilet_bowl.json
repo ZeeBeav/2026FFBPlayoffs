@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 24, 8:28 PM ET",
+ "as_of": "Thu Dec 24, 8:35 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -36,9 +36,9 @@
  "order": [
   "Franco",
   "Cajun",
+  "Calmer",
   "Camp",
   "Achane",
-  "Calmer",
   "Twitchy",
   "Bijan",
   "Kayvon"
@@ -214,9 +214,9 @@
      "opp": "vs HOU",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "PHI 0 vs HOU 0",
+     "matchup": "PHI 0 vs HOU 7",
      "stat": "0/0, 0 pass yds",
-     "clock": "9:02 - 1st"
+     "clock": "4:14 - 1st"
     },
     {
      "name": "Dylan Sampson",
@@ -330,7 +330,7 @@
     "left": 16
    },
    "w16_roster_players": 17,
-   "rank": 4
+   "rank": 5
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -410,9 +410,9 @@
      "opp": "vs HOU",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "PHI 0 vs HOU 0",
+     "matchup": "PHI 0 vs HOU 7",
      "stat": "no stats recorded",
-     "clock": "9:02 - 1st",
+     "clock": "4:14 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -488,9 +488,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 0 @ PHI 0",
-     "stat": "0 sacks · 0 INT · 0 PA · 0 yds allowed",
-     "clock": "9:02 - 1st",
+     "matchup": "HOU 7 @ PHI 0",
+     "stat": "0 sacks · 0 INT · 0 PA · 1 yds allowed",
+     "clock": "4:14 - 1st",
      "slot": "DEF"
     }
    ],
@@ -1163,7 +1163,7 @@
     "left": 17
    },
    "w16_roster_players": 17,
-   "rank": 3
+   "rank": 4
   },
   "Cajun": {
    "name": "Cajun Coons",
@@ -1303,9 +1303,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 0 @ PHI 0",
+     "matchup": "HOU 7 @ PHI 0",
      "stat": "FG 0/0 · XP 0/0",
-     "clock": "9:02 - 1st",
+     "clock": "4:14 - 1st",
      "slot": "K"
     },
     {
@@ -1380,9 +1380,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 0 @ PHI 0",
+     "matchup": "HOU 7 @ PHI 0",
      "stat": "no stats recorded",
-     "clock": "9:02 - 1st"
+     "clock": "4:14 - 1st"
     },
     {
      "name": "Emeka Egbuka",
@@ -1784,24 +1784,27 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 4.0,
+    "16": 20.0,
     "17": null
    },
-   "total": 198.0,
+   "total": 214.0,
    "optimal": [
     {
-     "name": "Malik Willis",
-     "cbs_name": "Malik Willis",
+     "name": "C.J. Stroud",
+     "cbs_name": "C.J. Stroud",
      "pos": "QB",
      "grp": "QB",
-     "nfl": "MIA",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 25.4,
-     "roster_section": "bench",
-     "opp": "vs LAC",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
+     "nfl": "HOU",
+     "state": "live",
+     "pts": 6.0,
+     "proj": 23.7,
+     "roster_section": "starter",
+     "opp": "@ PHI",
+     "when": "Thu 8:15 PM ET",
+     "window": "Thu",
+     "matchup": "HOU 7 @ PHI 0",
+     "stat": "4/5, 35 pass yds · 1 pass TD · 1 rush, 2 yds",
+     "clock": "4:14 - 1st",
      "slot": "QB"
     },
     {
@@ -1811,15 +1814,15 @@
      "grp": "RB",
      "nfl": "HOU",
      "state": "live",
-     "pts": 1,
+     "pts": 11,
      "proj": 13.1,
      "roster_section": "bench",
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 0 @ PHI 0",
-     "stat": "3 rush, 18 yds",
-     "clock": "9:02 - 1st",
+     "matchup": "HOU 7 @ PHI 0",
+     "stat": "5 rush, 34 yds",
+     "clock": "4:14 - 1st",
      "slot": "RB"
     },
     {
@@ -1850,9 +1853,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 0 @ PHI 0",
+     "matchup": "HOU 7 @ PHI 0",
      "stat": "1 rec, 2 tgt, 11 yds",
-     "clock": "9:02 - 1st",
+     "clock": "4:14 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -1933,21 +1936,18 @@
    ],
    "not_counting": [
     {
-     "name": "C.J. Stroud",
-     "cbs_name": "C.J. Stroud",
+     "name": "Malik Willis",
+     "cbs_name": "Malik Willis",
      "pos": "QB",
      "grp": "QB",
-     "nfl": "HOU",
-     "state": "live",
-     "pts": 0,
-     "proj": 23.7,
-     "roster_section": "starter",
-     "opp": "@ PHI",
-     "when": "Thu 8:15 PM ET",
-     "window": "Thu",
-     "matchup": "HOU 0 @ PHI 0",
-     "stat": "2/3, 14 pass yds",
-     "clock": "9:02 - 1st"
+     "nfl": "MIA",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 25.4,
+     "roster_section": "bench",
+     "opp": "vs LAC",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
     },
     {
      "name": "Lamar Jackson",
@@ -2079,8 +2079,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 0,
-    "live": 2,
-    "left": 7
+    "live": 3,
+    "left": 6
    },
    "roster_counts": {
     "total": 19,
@@ -2089,7 +2089,7 @@
     "left": 16
    },
    "w16_roster_players": 19,
-   "rank": 5
+   "rank": 3
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
