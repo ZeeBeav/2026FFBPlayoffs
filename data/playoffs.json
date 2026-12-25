@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Thu Dec 24, 8:49 PM ET",
+  "as_of": "Thu Dec 24, 8:56 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 64.9,
-    "champ": 39.6,
-    "second": 25.3,
-    "third": 21.3,
-    "ev": 487,
+    "final": 65.1,
+    "champ": 39.7,
+    "second": 25.4,
+    "third": 21.2,
+    "ev": 488,
     "rs": 165,
-    "ev_total": 652
+    "ev_total": 653
    },
    "Easy": {
-    "final": 48.0,
-    "champ": 22.2,
-    "second": 25.8,
-    "third": 26.2,
-    "ev": 354,
+    "final": 48.2,
+    "champ": 22.3,
+    "second": 25.9,
+    "third": 26.1,
+    "ev": 355,
     "rs": 0,
-    "ev_total": 354
+    "ev_total": 355
    },
    "Coolers": {
-    "final": 44.9,
+    "final": 45.0,
     "champ": 19.5,
     "second": 25.4,
-    "third": 25.2,
+    "third": 25.1,
     "ev": 328,
     "rs": 0,
     "ev_total": 328
    },
    "EBris": {
-    "final": 42.2,
-    "champ": 18.7,
-    "second": 23.5,
-    "third": 27.3,
-    "ev": 316,
+    "final": 41.7,
+    "champ": 18.5,
+    "second": 23.3,
+    "third": 27.5,
+    "ev": 313,
     "rs": 0,
-    "ev_total": 316
+    "ev_total": 313
    }
   },
   "odds_note": "Fresh 200,000-run sim with the site model (smoothed bootstrap of each team's 14 regular-season scores), Week 15 results locked in. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -2057,7 +2057,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Thu Dec 24, 8:49 PM ET",
+   "as_of": "Thu Dec 24, 8:56 PM ET",
    "teams": {
     "Whole": {
      "pts": 0.0,
@@ -2378,7 +2378,7 @@
        "state": "live",
        "pts": 2.0,
        "stat": "1 rush, 5 yds \u00b7 1 rec, 1 tgt, 3 yds",
-       "clock": "15:00 - 2nd"
+       "clock": "12:50 - 2nd"
       }
      ],
      "left_rows": [
@@ -2465,7 +2465,7 @@
    "Whole": 1.0,
    "Easy": 1.0,
    "Coolers": 1.0,
-   "EBris": 0.975
+   "EBris": 0.972
   }
  }
 }
