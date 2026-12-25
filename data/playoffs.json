@@ -262,7 +262,7 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 35.4,
+    "final": 35.3,
     "champ": 11.6,
     "second": 23.7,
     "third": 22.9,
@@ -506,7 +506,7 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 47.4,
+    "final": 47.5,
     "champ": 19.2,
     "second": 28.2,
     "third": 24.8,
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 5:14 PM ET",
+  "as_of": "Fri Dec 25, 5:21 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1882,7 +1882,7 @@
     "ev_total": 483
    },
    "EBris": {
-    "final": 35.4,
+    "final": 35.3,
     "champ": 11.6,
     "second": 23.7,
     "third": 22.9,
@@ -1891,7 +1891,7 @@
     "ev_total": 251
    },
    "Coolers": {
-    "final": 47.4,
+    "final": 47.5,
     "champ": 19.2,
     "second": 28.2,
     "third": 24.8,
@@ -2059,7 +2059,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 5:14 PM ET",
+   "as_of": "Fri Dec 25, 5:21 PM ET",
    "teams": {
     "Whole": {
      "pts": 36.0,
@@ -2084,7 +2084,7 @@
        "state": "live",
        "pts": 5.0,
        "stat": "3 rush, 9 yds \u00b7 2 rec, 2 tgt, 13 yds",
-       "clock": "14:45 - 2nd"
+       "clock": "13:31 - 2nd"
       },
       {
        "slot": "WR-TE",
@@ -2187,7 +2187,7 @@
        "state": "live",
        "pts": 0,
        "stat": "no stats recorded",
-       "clock": "14:45 - 2nd"
+       "clock": "13:31 - 2nd"
       }
      ],
      "left_rows": [
@@ -2287,8 +2287,8 @@
        "when": "Fri 4:30 PM",
        "state": "live",
        "pts": 0,
-       "stat": "no stats recorded",
-       "clock": "14:45 - 2nd"
+       "stat": "0 rec, 1 tgt, 0 yds",
+       "clock": "13:31 - 2nd"
       }
      ],
      "left_rows": [
@@ -2420,7 +2420,7 @@
        "state": "live",
        "pts": 3.0,
        "stat": "1 rec, 1 tgt, 14 yds",
-       "clock": "14:45 - 2nd"
+       "clock": "13:31 - 2nd"
       }
      ],
      "left_rows": [
@@ -2477,10 +2477,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.75,
-   "Easy": 0.969,
-   "Coolers": 0.976,
-   "EBris": 0.66
+   "Whole": 0.748,
+   "Easy": 0.966,
+   "Coolers": 0.974,
+   "EBris": 0.658
   },
   "odds_model": "v2"
  }
