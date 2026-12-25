@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Thu Dec 24, 3:30 PM ET",
+  "as_of": "Thu Dec 24, 8:21 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 64.1,
-    "champ": 39.1,
-    "second": 25.0,
-    "third": 21.8,
-    "ev": 483,
+    "final": 64.4,
+    "champ": 39.3,
+    "second": 25.1,
+    "third": 21.7,
+    "ev": 484,
     "rs": 165,
-    "ev_total": 648
+    "ev_total": 649
    },
    "Easy": {
-    "final": 47.3,
-    "champ": 22.0,
-    "second": 25.3,
-    "third": 26.5,
-    "ev": 350,
+    "final": 47.5,
+    "champ": 22.1,
+    "second": 25.5,
+    "third": 26.4,
+    "ev": 352,
     "rs": 0,
-    "ev_total": 350
+    "ev_total": 352
    },
    "Coolers": {
-    "final": 44.4,
-    "champ": 19.3,
-    "second": 25.0,
+    "final": 44.5,
+    "champ": 19.4,
+    "second": 25.1,
     "third": 25.3,
-    "ev": 325,
+    "ev": 326,
     "rs": 0,
-    "ev_total": 325
+    "ev_total": 326
    },
    "EBris": {
-    "final": 44.2,
-    "champ": 19.6,
-    "second": 24.6,
-    "third": 26.4,
-    "ev": 327,
+    "final": 43.5,
+    "champ": 19.3,
+    "second": 24.3,
+    "third": 26.7,
+    "ev": 323,
     "rs": 0,
-    "ev_total": 327
+    "ev_total": 323
    }
   },
   "odds_note": "Fresh 200,000-run sim with the site model (smoothed bootstrap of each team's 14 regular-season scores), Week 15 results locked in. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1914,10 +1914,9 @@
   "slate": {
    "total": 16,
    "final": 0,
-   "live": 0,
-   "left": 16,
+   "live": 1,
+   "left": 15,
    "by_window": {
-    "Thu": 1,
     "Fri": 3,
     "Sat": 2,
     "Sun 1p": 6,
@@ -1940,7 +1939,8 @@
      "when": "Thu 8:15 PM ET",
      "day": "Thu Dec 24",
      "window": "Thu",
-     "state": "pre"
+     "state": "in",
+     "score": "HOU 0, PHI 0"
     },
     {
      "game": "GB @ CHI",
@@ -2052,16 +2052,16 @@
   "starters": {
    "total": 36,
    "played": 0,
-   "live": 0,
-   "left": 36
+   "live": 1,
+   "left": 35
   },
   "tracker": {
    "week": 16,
-   "as_of": "Thu Dec 24, 3:30 PM ET",
+   "as_of": "Thu Dec 24, 8:21 PM ET",
    "teams": {
     "Whole": {
      "pts": 0.0,
-     "proj": 198.6,
+     "proj": 198.9,
      "starters": 9,
      "played": 0,
      "live": 0,
@@ -2117,7 +2117,7 @@
        "opp": "vs LAR",
        "window": "Fri",
        "when": "Fri 8:15 PM ET",
-       "proj": 34.1
+       "proj": 34.3
       },
       {
        "slot": "DST",
@@ -2153,7 +2153,7 @@
        "opp": "vs JAX",
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
-       "proj": 17.2
+       "proj": 17.3
       }
      ]
     },
@@ -2356,30 +2356,32 @@
     },
     "EBris": {
      "pts": 0.0,
-     "proj": 189.1,
+     "proj": 189.6,
      "starters": 9,
      "played": 0,
-     "live": 0,
-     "left": 9,
+     "live": 1,
+     "left": 8,
      "left_by_window": {
       "MNF": 1,
       "Fri": 4,
       "Sat": 1,
-      "Thu": 1,
       "Sun 1p": 1,
       "SNF": 1
      },
-     "played_rows": [],
-     "left_rows": [
+     "played_rows": [
       {
        "slot": "WR-TE",
        "name": "Nico Collins",
        "nfl": "HOU",
-       "opp": "@ PHI",
-       "window": "Thu",
-       "when": "Thu 8:15 PM ET",
-       "proj": 18.3
-      },
+       "matchup": "HOU 0 @ PHI 0",
+       "when": "Thu 8:15 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "12:00 - 1st"
+      }
+     ],
+     "left_rows": [
       {
        "slot": "RB",
        "name": "D'Andre Swift",
@@ -2463,7 +2465,7 @@
    "Whole": 1.0,
    "Easy": 1.0,
    "Coolers": 1.0,
-   "EBris": 1.0
+   "EBris": 0.995
   }
  }
 }
