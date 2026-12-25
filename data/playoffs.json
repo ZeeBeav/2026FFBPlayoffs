@@ -96,10 +96,10 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 49.9,
+    "final": 50.1,
     "champ": 27.2,
     "second": 22.8,
-    "third": 30.8,
+    "third": 30.7,
     "ev": 388,
     "rs": 165,
     "ev_total": 553
@@ -182,10 +182,10 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 65.5,
+    "final": 65.4,
     "champ": 41.4,
     "second": 24.1,
-    "third": 22.6,
+    "third": 22.7,
     "ev": 498,
     "rs": 0,
     "ev_total": 498
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 34.8,
-    "champ": 11.4,
-    "second": 23.4,
-    "third": 22.9,
-    "ev": 248,
+    "final": 34.5,
+    "champ": 11.3,
+    "second": 23.2,
+    "third": 23.0,
+    "ev": 246,
     "rs": 0,
-    "ev_total": 248
+    "ev_total": 246
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 49.8,
-    "champ": 20.0,
-    "second": 29.7,
-    "third": 23.7,
-    "ev": 351,
+    "final": 50.0,
+    "champ": 20.1,
+    "second": 29.9,
+    "third": 23.6,
+    "ev": 353,
     "rs": 0,
-    "ev_total": 351
+    "ev_total": 353
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 4:53 PM ET",
+  "as_of": "Fri Dec 25, 5:00 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 49.9,
+    "final": 50.1,
     "champ": 27.2,
     "second": 22.8,
-    "third": 30.8,
+    "third": 30.7,
     "ev": 388,
     "rs": 165,
     "ev_total": 553
    },
    "Easy": {
-    "final": 65.5,
+    "final": 65.4,
     "champ": 41.4,
     "second": 24.1,
-    "third": 22.6,
+    "third": 22.7,
     "ev": 498,
     "rs": 0,
     "ev_total": 498
    },
    "EBris": {
-    "final": 34.8,
-    "champ": 11.4,
-    "second": 23.4,
-    "third": 22.9,
-    "ev": 248,
+    "final": 34.5,
+    "champ": 11.3,
+    "second": 23.2,
+    "third": 23.0,
+    "ev": 246,
     "rs": 0,
-    "ev_total": 248
+    "ev_total": 246
    },
    "Coolers": {
-    "final": 49.8,
-    "champ": 20.0,
-    "second": 29.7,
-    "third": 23.7,
-    "ev": 351,
+    "final": 50.0,
+    "champ": 20.1,
+    "second": 29.9,
+    "third": 23.6,
+    "ev": 353,
     "rs": 0,
-    "ev_total": 351
+    "ev_total": 353
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1956,7 +1956,7 @@
      "day": "Fri Dec 25",
      "window": "Fri",
      "state": "in",
-     "score": "BUF 0, DEN 3"
+     "score": "BUF 3, DEN 3"
     },
     {
      "game": "LAR @ SEA",
@@ -2059,7 +2059,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 4:53 PM ET",
+   "as_of": "Fri Dec 25, 5:00 PM ET",
    "teams": {
     "Whole": {
      "pts": 31.0,
@@ -2084,7 +2084,7 @@
        "state": "live",
        "pts": 0,
        "stat": "2 rush, 4 yds",
-       "clock": "8:50 - 1st"
+       "clock": "3:54 - 1st"
       },
       {
        "slot": "WR-TE",
@@ -2182,12 +2182,12 @@
        "slot": "WR-TE",
        "name": "DJ Moore",
        "nfl": "BUF",
-       "matchup": "BUF 0 @ DEN 3",
+       "matchup": "BUF 3 @ DEN 3",
        "when": "Fri 4:30 PM",
        "state": "live",
        "pts": 0,
        "stat": "no stats recorded",
-       "clock": "8:50 - 1st"
+       "clock": "3:54 - 1st"
       }
      ],
      "left_rows": [
@@ -2283,12 +2283,12 @@
        "slot": "RB-WR-TE",
        "name": "Khalil Shakir",
        "nfl": "BUF",
-       "matchup": "BUF 0 @ DEN 3",
+       "matchup": "BUF 3 @ DEN 3",
        "when": "Fri 4:30 PM",
        "state": "live",
        "pts": 0,
        "stat": "no stats recorded",
-       "clock": "8:50 - 1st"
+       "clock": "3:54 - 1st"
       }
      ],
      "left_rows": [
@@ -2420,7 +2420,7 @@
        "state": "live",
        "pts": 0,
        "stat": "no stats recorded",
-       "clock": "8:50 - 1st"
+       "clock": "3:54 - 1st"
       }
      ],
      "left_rows": [
@@ -2477,10 +2477,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.764,
-   "Easy": 0.987,
-   "Coolers": 0.99,
-   "EBris": 0.678
+   "Whole": 0.756,
+   "Easy": 0.977,
+   "Coolers": 0.983,
+   "EBris": 0.668
   },
   "odds_model": "v2"
  }
