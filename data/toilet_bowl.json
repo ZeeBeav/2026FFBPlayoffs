@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 1:44 PM ET",
+ "as_of": "Fri Dec 25, 1:51 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -38,8 +38,8 @@
   "Calmer",
   "Cajun",
   "Camp",
-  "Achane",
   "Bijan",
+  "Achane",
   "Twitchy",
   "Kayvon"
  ],
@@ -329,7 +329,7 @@
     "left": 16
    },
    "w16_roster_players": 17,
-   "rank": 5
+   "rank": 6
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -686,7 +686,7 @@
      "window": "Fri",
      "matchup": "CHI 7 vs GB 0",
      "stat": "1 rec, 1 tgt, 1 yds, 1 TD",
-     "clock": "15:00 - 2nd",
+     "clock": "12:08 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1180,10 +1180,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 8.0,
+    "16": 9.0,
     "17": null
    },
-   "total": 229.0,
+   "total": 230.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1192,15 +1192,15 @@
      "grp": "QB",
      "nfl": "CHI",
      "state": "live",
-     "pts": 6.0,
+     "pts": 7.0,
      "proj": 27.9,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "CHI 7 vs GB 0",
-     "stat": "5/8, 40 pass yds · 1 pass TD · 1 rush, 5 yds",
-     "clock": "15:00 - 2nd",
+     "stat": "6/9, 42 pass yds · 1 pass TD · 1 rush, 5 yds",
+     "clock": "12:08 - 2nd",
      "slot": "QB"
     },
     {
@@ -1233,7 +1233,7 @@
      "window": "Fri",
      "matchup": "GB 0 @ CHI 7",
      "stat": "5 rush, 7 yds",
-     "clock": "15:00 - 2nd",
+     "clock": "12:08 - 2nd",
      "slot": "RB"
     },
     {
@@ -1489,10 +1489,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 38.0,
+    "16": 46.0,
     "17": null
    },
-   "total": 202.0,
+   "total": 210.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1510,6 +1510,24 @@
      "slot": "QB"
     },
     {
+     "name": "Kyle Monangai",
+     "cbs_name": "Kyle Monangai",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "CHI",
+     "state": "live",
+     "pts": 6,
+     "proj": 8.9,
+     "roster_section": "starter",
+     "opp": "vs GB",
+     "when": "Fri 1:00 PM ET",
+     "window": "Fri",
+     "matchup": "CHI 7 vs GB 0",
+     "stat": "7 rush, 32 yds",
+     "clock": "12:08 - 2nd",
+     "slot": "RB"
+    },
+    {
      "name": "Bijan Robinson",
      "cbs_name": "Bijan Robinson",
      "pos": "RB",
@@ -1522,24 +1540,6 @@
      "opp": "vs TB",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "slot": "RB"
-    },
-    {
-     "name": "Kyle Monangai",
-     "cbs_name": "Kyle Monangai",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "CHI",
-     "state": "live",
-     "pts": 0,
-     "proj": 8.9,
-     "roster_section": "starter",
-     "opp": "vs GB",
-     "when": "Fri 1:00 PM ET",
-     "window": "Fri",
-     "matchup": "CHI 7 vs GB 0",
-     "stat": "3 rush, 10 yds",
-     "clock": "15:00 - 2nd",
      "slot": "RB"
     },
     {
@@ -1624,15 +1624,15 @@
      "grp": "DEF",
      "nfl": "CHI",
      "state": "live",
-     "pts": 38.0,
+     "pts": 40.0,
      "proj": 13.5,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "CHI 7 vs GB 0",
-     "stat": "0 sacks · 0 INT · 0 PA · 67 yds allowed",
-     "clock": "15:00 - 2nd",
+     "stat": "0 sacks · 1 INT · 0 PA · 67 yds allowed",
+     "clock": "12:08 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -1777,7 +1777,7 @@
     "left": 16
    },
    "w16_roster_players": 18,
-   "rank": 6
+   "rank": 5
   },
   "Calmer": {
    "name": "Calmer Than You Are",
