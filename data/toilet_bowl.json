@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 1:02 PM ET",
+ "as_of": "Fri Dec 25, 1:09 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -30,8 +30,8 @@
  "nfl_w16": {
   "total": 16,
   "final": 1,
-  "live": 0,
-  "left": 15
+  "live": 1,
+  "left": 14
  },
  "order": [
   "Franco",
@@ -39,8 +39,8 @@
   "Cajun",
   "Camp",
   "Achane",
-  "Twitchy",
   "Bijan",
+  "Twitchy",
   "Kayvon"
  ],
  "teams": {
@@ -677,13 +677,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "CHI",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 20.6,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
+     "matchup": "CHI 0 vs GB 0",
+     "stat": "no stats recorded",
+     "clock": "12:10 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -865,17 +868,17 @@
    "optimal_counts": {
     "total": 9,
     "played": 0,
-    "live": 0,
-    "left": 9
+    "live": 1,
+    "left": 8
    },
    "roster_counts": {
     "total": 16,
     "played": 0,
-    "live": 0,
-    "left": 16
+    "live": 1,
+    "left": 15
    },
    "w16_roster_players": 16,
-   "rank": 6
+   "rank": 7
   },
   "Camp": {
    "name": "Camp Bad Decisions",
@@ -1188,13 +1191,16 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "CHI",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 27.9,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
+     "matchup": "CHI 0 vs GB 0",
+     "stat": "0/0, 0 pass yds",
+     "clock": "12:10 - 1st",
      "slot": "QB"
     },
     {
@@ -1218,13 +1224,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "GB",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 18.0,
      "roster_section": "starter",
      "opp": "@ CHI",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
+     "matchup": "GB 0 @ CHI 0",
+     "stat": "2 rush, 7 yds",
+     "clock": "12:10 - 1st",
      "slot": "RB"
     },
     {
@@ -1453,14 +1462,14 @@
    "optimal_counts": {
     "total": 9,
     "played": 1,
-    "live": 0,
-    "left": 8
+    "live": 2,
+    "left": 6
    },
    "roster_counts": {
     "total": 18,
     "played": 2,
-    "live": 0,
-    "left": 16
+    "live": 2,
+    "left": 14
    },
    "w16_roster_players": 18,
    "rank": 3
@@ -1480,10 +1489,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 0.0,
+    "16": 43.0,
     "17": null
    },
-   "total": 164.0,
+   "total": 207.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1521,13 +1530,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "CHI",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 8.9,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
+     "matchup": "CHI 0 vs GB 0",
+     "stat": "no stats recorded",
+     "clock": "12:10 - 1st",
      "slot": "RB"
     },
     {
@@ -1611,13 +1623,16 @@
      "pos": "DEF",
      "grp": "DEF",
      "nfl": "CHI",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 43.0,
      "proj": 13.5,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
+     "matchup": "CHI 0 vs GB 0",
+     "stat": "0 sacks · 0 INT · 0 PA · 17 yds allowed",
+     "clock": "12:10 - 1st",
      "slot": "DEF"
     }
    ],
@@ -1752,17 +1767,17 @@
    "optimal_counts": {
     "total": 9,
     "played": 0,
-    "live": 0,
-    "left": 9
+    "live": 2,
+    "left": 7
    },
    "roster_counts": {
     "total": 18,
     "played": 0,
-    "live": 0,
-    "left": 18
+    "live": 2,
+    "left": 16
    },
    "w16_roster_players": 18,
-   "rank": 7
+   "rank": 6
   },
   "Calmer": {
    "name": "Calmer Than You Are",
