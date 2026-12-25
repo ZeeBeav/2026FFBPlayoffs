@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 24, 9:03 PM ET",
+ "as_of": "Thu Dec 24, 9:10 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -214,9 +214,9 @@
      "opp": "vs HOU",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "PHI 0 vs HOU 7",
+     "matchup": "PHI 7 vs HOU 7",
      "stat": "0/0, 0 pass yds",
-     "clock": "9:20 - 2nd"
+     "clock": "7:12 - 2nd"
     },
     {
      "name": "Dylan Sampson",
@@ -347,10 +347,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 47.0,
+    "16": 37.0,
     "17": null
    },
-   "total": 277.0,
+   "total": 267.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -410,9 +410,9 @@
      "opp": "vs HOU",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "PHI 0 vs HOU 7",
+     "matchup": "PHI 7 vs HOU 7",
      "stat": "1 rec, 2 tgt, 9 yds",
-     "clock": "9:20 - 2nd",
+     "clock": "7:12 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -482,15 +482,15 @@
      "grp": "DEF",
      "nfl": "HOU",
      "state": "live",
-     "pts": 45.0,
+     "pts": 35.0,
      "proj": 23.2,
      "roster_section": "bench",
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 0",
-     "stat": "1 sacks · 0 INT · 0 PA · 29 yds allowed",
-     "clock": "9:20 - 2nd",
+     "matchup": "HOU 7 @ PHI 7",
+     "stat": "1 sacks · 0 INT · 7 PA · 62 yds allowed",
+     "clock": "7:12 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -1303,9 +1303,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 0",
+     "matchup": "HOU 7 @ PHI 7",
      "stat": "FG 0/0 · XP 1/1",
-     "clock": "9:20 - 2nd",
+     "clock": "7:12 - 2nd",
      "slot": "K"
     },
     {
@@ -1380,9 +1380,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 0",
+     "matchup": "HOU 7 @ PHI 7",
      "stat": "no stats recorded",
-     "clock": "9:20 - 2nd"
+     "clock": "7:12 - 2nd"
     },
     {
      "name": "Emeka Egbuka",
@@ -1802,9 +1802,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 0",
-     "stat": "4/6, 33 pass yds · 1 pass TD · 2 rush, 5 yds",
-     "clock": "9:20 - 2nd",
+     "matchup": "HOU 7 @ PHI 7",
+     "stat": "5/8, 34 pass yds · 1 pass TD · 2 rush, 5 yds",
+     "clock": "7:12 - 2nd",
      "slot": "QB"
     },
     {
@@ -1820,9 +1820,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 0",
+     "matchup": "HOU 7 @ PHI 7",
      "stat": "7 rush, 41 yds",
-     "clock": "9:20 - 2nd",
+     "clock": "7:12 - 2nd",
      "slot": "RB"
     },
     {
@@ -1853,9 +1853,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 0",
-     "stat": "1 rec, 2 tgt, 11 yds",
-     "clock": "9:20 - 2nd",
+     "matchup": "HOU 7 @ PHI 7",
+     "stat": "1 rec, 3 tgt, 11 yds",
+     "clock": "7:12 - 2nd",
      "slot": "WR/TE"
     },
     {
