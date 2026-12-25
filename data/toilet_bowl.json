@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 24, 8:21 PM ET",
+ "as_of": "Thu Dec 24, 8:28 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -216,7 +216,7 @@
      "window": "Thu",
      "matchup": "PHI 0 vs HOU 0",
      "stat": "0/0, 0 pass yds",
-     "clock": "12:00 - 1st"
+     "clock": "9:02 - 1st"
     },
     {
      "name": "Dylan Sampson",
@@ -347,10 +347,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 13.0,
+    "16": 43.0,
     "17": null
    },
-   "total": 243.0,
+   "total": 273.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -412,7 +412,7 @@
      "window": "Thu",
      "matchup": "PHI 0 vs HOU 0",
      "stat": "no stats recorded",
-     "clock": "12:00 - 1st",
+     "clock": "9:02 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -482,15 +482,15 @@
      "grp": "DEF",
      "nfl": "HOU",
      "state": "live",
-     "pts": 13.0,
+     "pts": 43.0,
      "proj": 23.2,
      "roster_section": "bench",
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 0 @ PHI 0",
-     "stat": "0 sacks · 0 INT · 0 PA · -4 yds allowed",
-     "clock": "12:00 - 1st",
+     "stat": "0 sacks · 0 INT · 0 PA · 0 yds allowed",
+     "clock": "9:02 - 1st",
      "slot": "DEF"
     }
    ],
@@ -1305,7 +1305,7 @@
      "window": "Thu",
      "matchup": "HOU 0 @ PHI 0",
      "stat": "FG 0/0 · XP 0/0",
-     "clock": "12:00 - 1st",
+     "clock": "9:02 - 1st",
      "slot": "K"
     },
     {
@@ -1382,7 +1382,7 @@
      "window": "Thu",
      "matchup": "HOU 0 @ PHI 0",
      "stat": "no stats recorded",
-     "clock": "12:00 - 1st"
+     "clock": "9:02 - 1st"
     },
     {
      "name": "Emeka Egbuka",
@@ -1784,10 +1784,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 0.0,
+    "16": 4.0,
     "17": null
    },
-   "total": 194.0,
+   "total": 198.0,
    "optimal": [
     {
      "name": "Malik Willis",
@@ -1805,6 +1805,24 @@
      "slot": "QB"
     },
     {
+     "name": "Woody Marks",
+     "cbs_name": "Woody Marks",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "HOU",
+     "state": "live",
+     "pts": 1,
+     "proj": 13.1,
+     "roster_section": "bench",
+     "opp": "@ PHI",
+     "when": "Thu 8:15 PM ET",
+     "window": "Thu",
+     "matchup": "HOU 0 @ PHI 0",
+     "stat": "3 rush, 18 yds",
+     "clock": "9:02 - 1st",
+     "slot": "RB"
+    },
+    {
      "name": "Javonte Williams",
      "cbs_name": "Javonte Williams",
      "pos": "RB",
@@ -1820,19 +1838,22 @@
      "slot": "RB"
     },
     {
-     "name": "Tyler Allgeier",
-     "cbs_name": "Tyler Allgeier",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "ARI",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 14.7,
+     "name": "Marvin Harrison Jr.",
+     "cbs_name": "Marvin Harrison Jr.",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "HOU",
+     "state": "live",
+     "pts": 3.0,
+     "proj": 6.1,
      "roster_section": "bench",
-     "opp": "@ NO",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
-     "slot": "RB"
+     "opp": "@ PHI",
+     "when": "Thu 8:15 PM ET",
+     "window": "Thu",
+     "matchup": "HOU 0 @ PHI 0",
+     "stat": "1 rec, 2 tgt, 11 yds",
+     "clock": "9:02 - 1st",
+     "slot": "WR/TE"
     },
     {
      "name": "Ja'Marr Chase",
@@ -1877,21 +1898,6 @@
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "DK Metcalf",
-     "cbs_name": "DK Metcalf",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "PIT",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 13.4,
-     "roster_section": "starter",
-     "opp": "vs CAR",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
      "slot": "FLEX"
     },
     {
@@ -1940,8 +1946,8 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 0 @ PHI 0",
-     "stat": "0/0, 0 pass yds",
-     "clock": "12:00 - 1st"
+     "stat": "2/3, 14 pass yds",
+     "clock": "9:02 - 1st"
     },
     {
      "name": "Lamar Jackson",
@@ -1972,21 +1978,18 @@
      "window": "Sun 1p"
     },
     {
-     "name": "Woody Marks",
-     "cbs_name": "Woody Marks",
+     "name": "Tyler Allgeier",
+     "cbs_name": "Tyler Allgeier",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "HOU",
-     "state": "live",
-     "pts": 0,
-     "proj": 13.1,
+     "nfl": "ARI",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 14.7,
      "roster_section": "bench",
-     "opp": "@ PHI",
-     "when": "Thu 8:15 PM ET",
-     "window": "Thu",
-     "matchup": "HOU 0 @ PHI 0",
-     "stat": "2 rush, 9 yds",
-     "clock": "12:00 - 1st"
+     "opp": "@ NO",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
     },
     {
      "name": "RJ Harvey",
@@ -2017,21 +2020,18 @@
      "window": "Sun 1p"
     },
     {
-     "name": "Marvin Harrison Jr.",
-     "cbs_name": "Marvin Harrison Jr.",
+     "name": "DK Metcalf",
+     "cbs_name": "DK Metcalf",
      "pos": "WR",
      "grp": "WRTE",
-     "nfl": "HOU",
-     "state": "live",
-     "pts": 0,
-     "proj": 6.1,
-     "roster_section": "bench",
-     "opp": "@ PHI",
-     "when": "Thu 8:15 PM ET",
-     "window": "Thu",
-     "matchup": "HOU 0 @ PHI 0",
-     "stat": "no stats recorded",
-     "clock": "12:00 - 1st"
+     "nfl": "PIT",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 13.4,
+     "roster_section": "starter",
+     "opp": "vs CAR",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
     },
     {
      "name": "Brandon Aiyuk",
@@ -2079,8 +2079,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 0,
-    "live": 0,
-    "left": 9
+    "live": 2,
+    "left": 7
    },
    "roster_counts": {
     "total": 19,
