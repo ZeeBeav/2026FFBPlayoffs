@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 60.0,
-    "champ": 32.2,
-    "second": 27.8,
-    "third": 25.0,
-    "ev": 444,
+    "final": 59.8,
+    "champ": 32.1,
+    "second": 27.7,
+    "third": 25.1,
+    "ev": 443,
     "rs": 165,
-    "ev_total": 609
+    "ev_total": 608
    }
   },
   "Easy": {
@@ -182,8 +182,8 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 66.3,
-    "champ": 41.3,
+    "final": 66.2,
+    "champ": 41.2,
     "second": 25.0,
     "third": 22.9,
     "ev": 502,
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 30.8,
-    "champ": 9.7,
-    "second": 21.0,
-    "third": 24.3,
-    "ev": 224,
+    "final": 31.1,
+    "champ": 9.9,
+    "second": 21.2,
+    "third": 24.2,
+    "ev": 226,
     "rs": 0,
-    "ev_total": 224
+    "ev_total": 226
    }
   },
   "Calmer": {
@@ -508,11 +508,11 @@
     "r1": 100.0,
     "final": 42.9,
     "champ": 16.8,
-    "second": 26.2,
+    "second": 26.1,
     "third": 27.8,
-    "ev": 314,
+    "ev": 313,
     "rs": 0,
-    "ev_total": 314
+    "ev_total": 313
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 12:52 PM ET",
+  "as_of": "Fri Dec 25, 1:02 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,17 +1864,17 @@
   },
   "odds": {
    "Whole": {
-    "final": 60.0,
-    "champ": 32.2,
-    "second": 27.8,
-    "third": 25.0,
-    "ev": 444,
+    "final": 59.8,
+    "champ": 32.1,
+    "second": 27.7,
+    "third": 25.1,
+    "ev": 443,
     "rs": 165,
-    "ev_total": 609
+    "ev_total": 608
    },
    "Easy": {
-    "final": 66.3,
-    "champ": 41.3,
+    "final": 66.2,
+    "champ": 41.2,
     "second": 25.0,
     "third": 22.9,
     "ev": 502,
@@ -1882,22 +1882,22 @@
     "ev_total": 502
    },
    "EBris": {
-    "final": 30.8,
-    "champ": 9.7,
-    "second": 21.0,
-    "third": 24.3,
-    "ev": 224,
+    "final": 31.1,
+    "champ": 9.9,
+    "second": 21.2,
+    "third": 24.2,
+    "ev": 226,
     "rs": 0,
-    "ev_total": 224
+    "ev_total": 226
    },
    "Coolers": {
     "final": 42.9,
     "champ": 16.8,
-    "second": 26.2,
+    "second": 26.1,
     "third": 27.8,
-    "ev": 314,
+    "ev": 313,
     "rs": 0,
-    "ev_total": 314
+    "ev_total": 313
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -2057,7 +2057,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 12:52 PM ET",
+   "as_of": "Fri Dec 25, 1:02 PM ET",
    "teams": {
     "Whole": {
      "pts": 0.0,
@@ -2081,7 +2081,7 @@
        "opp": "vs BUF",
        "window": "Fri",
        "when": "Fri 4:30 PM ET",
-       "proj": 17.9
+       "proj": 18.0
       },
       {
        "slot": "WR-TE",
@@ -2090,7 +2090,7 @@
        "opp": "vs GB",
        "window": "Fri",
        "when": "Fri 1:00 PM ET",
-       "proj": 20.0
+       "proj": 19.9
       },
       {
        "slot": "WR-TE",
@@ -2108,7 +2108,7 @@
        "opp": "vs LAR",
        "window": "Fri",
        "when": "Fri 8:15 PM ET",
-       "proj": 34.1
+       "proj": 34.2
       },
       {
        "slot": "DST",
@@ -2159,7 +2159,7 @@
     },
     "Easy": {
      "pts": 0.0,
-     "proj": 202.5,
+     "proj": 202.6,
      "starters": 9,
      "played": 0,
      "live": 0,
@@ -2180,7 +2180,7 @@
        "opp": "@ DEN",
        "window": "Fri",
        "when": "Fri 4:30 PM ET",
-       "proj": 21.4
+       "proj": 21.5
       },
       {
        "slot": "K",
@@ -2189,7 +2189,7 @@
        "opp": "@ IND",
        "window": "Sat",
        "when": "Sat 4:30 PM ET",
-       "proj": 17.1
+       "proj": 17.2
       },
       {
        "slot": "QB",
@@ -2258,7 +2258,7 @@
     },
     "Coolers": {
      "pts": 0.0,
-     "proj": 186.3,
+     "proj": 186.4,
      "starters": 9,
      "played": 0,
      "live": 0,
@@ -2278,7 +2278,7 @@
        "opp": "@ DEN",
        "window": "Fri",
        "when": "Fri 4:30 PM ET",
-       "proj": 17.4
+       "proj": 17.5
       },
       {
        "slot": "K",
@@ -2305,7 +2305,7 @@
        "opp": "@ IND",
        "window": "Sat",
        "when": "Sat 4:30 PM ET",
-       "proj": 26.2
+       "proj": 26.3
       },
       {
        "slot": "WR-TE",
@@ -2323,7 +2323,7 @@
        "opp": "@ PIT",
        "window": "Sun 1p",
        "when": "Sun 1:00 PM ET",
-       "proj": 25.7
+       "proj": 25.8
       },
       {
        "slot": "DST",
@@ -2356,7 +2356,7 @@
     },
     "EBris": {
      "pts": 6.0,
-     "proj": 189.6,
+     "proj": 190.1,
      "starters": 9,
      "played": 1,
      "live": 0,
@@ -2388,7 +2388,7 @@
        "opp": "vs GB",
        "window": "Fri",
        "when": "Fri 1:00 PM ET",
-       "proj": 14.4
+       "proj": 14.9
       },
       {
        "slot": "WR-TE",
@@ -2397,7 +2397,7 @@
        "opp": "@ CHI",
        "window": "Fri",
        "when": "Fri 1:00 PM ET",
-       "proj": 25.4
+       "proj": 25.3
       },
       {
        "slot": "RB-WR-TE",
