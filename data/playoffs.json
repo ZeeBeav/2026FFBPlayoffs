@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 58.0,
-    "champ": 32.0,
-    "second": 26.0,
-    "third": 26.4,
-    "ev": 436,
+    "final": 58.2,
+    "champ": 32.1,
+    "second": 26.1,
+    "third": 26.3,
+    "ev": 437,
     "rs": 165,
-    "ev_total": 601
+    "ev_total": 602
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 67.5,
-    "champ": 41.5,
-    "second": 26.0,
-    "third": 21.3,
-    "ev": 506,
+    "final": 67.7,
+    "champ": 41.6,
+    "second": 26.1,
+    "third": 21.2,
+    "ev": 507,
     "rs": 0,
-    "ev_total": 506
+    "ev_total": 507
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 37.9,
-    "champ": 13.4,
-    "second": 24.6,
-    "third": 25.7,
-    "ev": 274,
+    "final": 37.4,
+    "champ": 13.2,
+    "second": 24.2,
+    "third": 25.9,
+    "ev": 271,
     "rs": 0,
-    "ev_total": 274
+    "ev_total": 271
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 36.6,
+    "final": 36.7,
     "champ": 13.1,
-    "second": 23.4,
+    "second": 23.6,
     "third": 26.6,
-    "ev": 268,
+    "ev": 269,
     "rs": 0,
-    "ev_total": 268
+    "ev_total": 269
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Thu Dec 24, 10:34 PM ET",
+  "as_of": "Thu Dec 24, 10:41 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 58.0,
-    "champ": 32.0,
-    "second": 26.0,
-    "third": 26.4,
-    "ev": 436,
+    "final": 58.2,
+    "champ": 32.1,
+    "second": 26.1,
+    "third": 26.3,
+    "ev": 437,
     "rs": 165,
-    "ev_total": 601
+    "ev_total": 602
    },
    "Easy": {
-    "final": 67.5,
-    "champ": 41.5,
-    "second": 26.0,
-    "third": 21.3,
-    "ev": 506,
+    "final": 67.7,
+    "champ": 41.6,
+    "second": 26.1,
+    "third": 21.2,
+    "ev": 507,
     "rs": 0,
-    "ev_total": 506
+    "ev_total": 507
    },
    "EBris": {
-    "final": 37.9,
-    "champ": 13.4,
-    "second": 24.6,
-    "third": 25.7,
-    "ev": 274,
+    "final": 37.4,
+    "champ": 13.2,
+    "second": 24.2,
+    "third": 25.9,
+    "ev": 271,
     "rs": 0,
-    "ev_total": 274
+    "ev_total": 271
    },
    "Coolers": {
-    "final": 36.6,
+    "final": 36.7,
     "champ": 13.1,
-    "second": 23.4,
+    "second": 23.6,
     "third": 26.6,
-    "ev": 268,
+    "ev": 269,
     "rs": 0,
-    "ev_total": 268
+    "ev_total": 269
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -2057,7 +2057,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Thu Dec 24, 10:34 PM ET",
+   "as_of": "Thu Dec 24, 10:41 PM ET",
    "teams": {
     "Whole": {
      "pts": 0.0,
@@ -2378,7 +2378,7 @@
        "state": "live",
        "pts": 6.0,
        "stat": "1 rush, 5 yds \u00b7 3 rec, 5 tgt, 8 yds",
-       "clock": "15:00 - 4th"
+       "clock": "12:48 - 4th"
       }
      ],
      "left_rows": [
@@ -2465,7 +2465,7 @@
    "Whole": 1.0,
    "Easy": 1.0,
    "Coolers": 1.0,
-   "EBris": 0.926
+   "EBris": 0.922
   },
   "odds_model": "v2"
  }
