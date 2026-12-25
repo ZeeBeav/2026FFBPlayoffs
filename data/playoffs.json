@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 59.0,
-    "champ": 32.4,
-    "second": 26.6,
-    "third": 25.9,
-    "ev": 442,
+    "final": 59.3,
+    "champ": 32.5,
+    "second": 26.8,
+    "third": 25.7,
+    "ev": 443,
     "rs": 165,
-    "ev_total": 607
+    "ev_total": 608
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 68.4,
-    "champ": 41.9,
-    "second": 26.5,
-    "third": 20.8,
-    "ev": 511,
+    "final": 68.6,
+    "champ": 42.0,
+    "second": 26.6,
+    "third": 20.6,
+    "ev": 512,
     "rs": 0,
-    "ev_total": 511
+    "ev_total": 512
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 35.3,
-    "champ": 12.4,
-    "second": 22.9,
-    "third": 26.7,
-    "ev": 260,
+    "final": 34.5,
+    "champ": 12.2,
+    "second": 22.3,
+    "third": 27.1,
+    "ev": 255,
     "rs": 0,
-    "ev_total": 260
+    "ev_total": 255
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 37.3,
+    "final": 37.6,
     "champ": 13.3,
-    "second": 24.0,
+    "second": 24.3,
     "third": 26.6,
-    "ev": 272,
+    "ev": 274,
     "rs": 0,
-    "ev_total": 272
+    "ev_total": 274
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Thu Dec 24, 10:55 PM ET",
+  "as_of": "Thu Dec 24, 11:02 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 59.0,
-    "champ": 32.4,
-    "second": 26.6,
-    "third": 25.9,
-    "ev": 442,
+    "final": 59.3,
+    "champ": 32.5,
+    "second": 26.8,
+    "third": 25.7,
+    "ev": 443,
     "rs": 165,
-    "ev_total": 607
+    "ev_total": 608
    },
    "Easy": {
-    "final": 68.4,
-    "champ": 41.9,
-    "second": 26.5,
-    "third": 20.8,
-    "ev": 511,
+    "final": 68.6,
+    "champ": 42.0,
+    "second": 26.6,
+    "third": 20.6,
+    "ev": 512,
     "rs": 0,
-    "ev_total": 511
+    "ev_total": 512
    },
    "EBris": {
-    "final": 35.3,
-    "champ": 12.4,
-    "second": 22.9,
-    "third": 26.7,
-    "ev": 260,
+    "final": 34.5,
+    "champ": 12.2,
+    "second": 22.3,
+    "third": 27.1,
+    "ev": 255,
     "rs": 0,
-    "ev_total": 260
+    "ev_total": 255
    },
    "Coolers": {
-    "final": 37.3,
+    "final": 37.6,
     "champ": 13.3,
-    "second": 24.0,
+    "second": 24.3,
     "third": 26.6,
-    "ev": 272,
+    "ev": 274,
     "rs": 0,
-    "ev_total": 272
+    "ev_total": 274
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1940,7 +1940,7 @@
      "day": "Thu Dec 24",
      "window": "Thu",
      "state": "in",
-     "score": "HOU 10, PHI 10"
+     "score": "HOU 10, PHI 13"
     },
     {
      "game": "GB @ CHI",
@@ -2057,7 +2057,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Thu Dec 24, 10:55 PM ET",
+   "as_of": "Thu Dec 24, 11:02 PM ET",
    "teams": {
     "Whole": {
      "pts": 0.0,
@@ -2373,12 +2373,12 @@
        "slot": "WR-TE",
        "name": "Nico Collins",
        "nfl": "HOU",
-       "matchup": "HOU 10 @ PHI 10",
+       "matchup": "HOU 10 @ PHI 13",
        "when": "Thu 8:15 PM",
        "state": "live",
        "pts": 6.0,
        "stat": "1 rush, 5 yds \u00b7 3 rec, 5 tgt, 8 yds",
-       "clock": "4:59 - 4th"
+       "clock": "2:00 - 4th"
       }
      ],
      "left_rows": [
@@ -2465,7 +2465,7 @@
    "Whole": 1.0,
    "Easy": 1.0,
    "Coolers": 1.0,
-   "EBris": 0.909
+   "EBris": 0.904
   },
   "odds_model": "v2"
  }
