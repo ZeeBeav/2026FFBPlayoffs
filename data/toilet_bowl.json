@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 24, 8:35 PM ET",
+ "as_of": "Thu Dec 24, 8:42 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -216,7 +216,7 @@
      "window": "Thu",
      "matchup": "PHI 0 vs HOU 7",
      "stat": "0/0, 0 pass yds",
-     "clock": "4:14 - 1st"
+     "clock": "2:45 - 1st"
     },
     {
      "name": "Dylan Sampson",
@@ -411,8 +411,8 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "PHI 0 vs HOU 7",
-     "stat": "no stats recorded",
-     "clock": "4:14 - 1st",
+     "stat": "0 rec, 1 tgt, 0 yds",
+     "clock": "2:45 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -489,8 +489,8 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
-     "stat": "0 sacks · 0 INT · 0 PA · 1 yds allowed",
-     "clock": "4:14 - 1st",
+     "stat": "0 sacks · 0 INT · 0 PA · 8 yds allowed",
+     "clock": "2:45 - 1st",
      "slot": "DEF"
     }
    ],
@@ -1180,10 +1180,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 0.0,
+    "16": 1.0,
     "17": null
    },
-   "total": 221.0,
+   "total": 222.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1297,15 +1297,15 @@
      "grp": "K",
      "nfl": "HOU",
      "state": "live",
-     "pts": 0,
+     "pts": 1.0,
      "proj": 14.5,
      "roster_section": "starter",
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
-     "stat": "FG 0/0 · XP 0/0",
-     "clock": "4:14 - 1st",
+     "stat": "FG 0/0 · XP 1/1",
+     "clock": "2:45 - 1st",
      "slot": "K"
     },
     {
@@ -1382,7 +1382,7 @@
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
      "stat": "no stats recorded",
-     "clock": "4:14 - 1st"
+     "clock": "2:45 - 1st"
     },
     {
      "name": "Emeka Egbuka",
@@ -1803,8 +1803,8 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
-     "stat": "4/5, 35 pass yds · 1 pass TD · 1 rush, 2 yds",
-     "clock": "4:14 - 1st",
+     "stat": "3/4, 30 pass yds · 1 pass TD · 1 rush, 3 yds",
+     "clock": "2:45 - 1st",
      "slot": "QB"
     },
     {
@@ -1821,8 +1821,8 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
-     "stat": "5 rush, 34 yds",
-     "clock": "4:14 - 1st",
+     "stat": "5 rush, 33 yds",
+     "clock": "2:45 - 1st",
      "slot": "RB"
     },
     {
@@ -1855,7 +1855,7 @@
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
      "stat": "1 rec, 2 tgt, 11 yds",
-     "clock": "4:14 - 1st",
+     "clock": "2:45 - 1st",
      "slot": "WR/TE"
     },
     {
