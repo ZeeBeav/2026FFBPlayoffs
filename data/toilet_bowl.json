@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 4:16 PM ET",
+ "as_of": "Fri Dec 25, 4:46 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -30,15 +30,15 @@
  "nfl_w16": {
   "total": 16,
   "final": 2,
-  "live": 0,
-  "left": 14
+  "live": 1,
+  "left": 13
  },
  "order": [
   "Franco",
+  "Achane",
   "Calmer",
   "Cajun",
   "Camp",
-  "Achane",
   "Bijan",
   "Twitchy",
   "Kayvon"
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 0.0,
+    "16": 43.0,
     "17": null
    },
-   "total": 209.0,
+   "total": 252.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -190,13 +190,16 @@
      "pos": "DEF",
      "grp": "DEF",
      "nfl": "BUF",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 43.0,
      "proj": 15.5,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
+     "matchup": "BUF 0 @ DEN 0",
+     "stat": "0 sacks · 0 INT · 0 PA · 22 yds allowed",
+     "clock": "12:25 - 1st",
      "slot": "DEF"
     }
    ],
@@ -293,13 +296,16 @@
      "pos": "K",
      "grp": "K",
      "nfl": "DEN",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 12.8,
      "roster_section": "starter",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
-     "window": "Fri"
+     "window": "Fri",
+     "matchup": "DEN 0 vs BUF 0",
+     "stat": "FG 0/0 · XP 0/0",
+     "clock": "12:25 - 1st"
     },
     {
      "name": "Broncos",
@@ -307,29 +313,32 @@
      "pos": "DEF",
      "grp": "DEF",
      "nfl": "DEN",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 43.0,
      "proj": 13.0,
      "roster_section": "bench",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
-     "window": "Fri"
+     "window": "Fri",
+     "matchup": "DEN 0 vs BUF 0",
+     "stat": "0 sacks · 0 INT · 0 PA · 0 yds allowed",
+     "clock": "12:25 - 1st"
     }
    ],
    "optimal_counts": {
     "total": 9,
     "played": 0,
-    "live": 0,
-    "left": 9
+    "live": 1,
+    "left": 8
    },
    "roster_counts": {
     "total": 17,
     "played": 1,
-    "live": 0,
-    "left": 16
+    "live": 3,
+    "left": 13
    },
    "w16_roster_players": 17,
-   "rank": 5
+   "rank": 2
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -346,10 +355,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 37.0,
+    "16": 42.0,
     "17": null
    },
-   "total": 267.0,
+   "total": 272.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -414,6 +423,24 @@
      "slot": "WR/TE"
     },
     {
+     "name": "Jaylen Waddle",
+     "cbs_name": "Jaylen Waddle",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "DEN",
+     "state": "live",
+     "pts": 5.0,
+     "proj": 14.2,
+     "roster_section": "starter",
+     "opp": "vs BUF",
+     "when": "Fri 4:30 PM ET",
+     "window": "Fri",
+     "matchup": "DEN 0 vs BUF 0",
+     "stat": "2 rec, 3 tgt, 13 yds",
+     "clock": "12:25 - 1st",
+     "slot": "WR/TE"
+    },
+    {
      "name": "Jordan Addison",
      "cbs_name": "Jordan Addison",
      "pos": "WR",
@@ -441,21 +468,6 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Jaylen Waddle",
-     "cbs_name": "Jaylen Waddle",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "DEN",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 14.2,
-     "roster_section": "starter",
-     "opp": "vs BUF",
-     "when": "Fri 4:30 PM ET",
-     "window": "Fri",
      "slot": "FLEX"
     },
     {
@@ -464,13 +476,16 @@
      "pos": "K",
      "grp": "K",
      "nfl": "BUF",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 14.4,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
+     "matchup": "BUF 0 @ DEN 0",
+     "stat": "FG 0/0 · XP 0/0",
+     "clock": "12:25 - 1st",
      "slot": "K"
     },
     {
@@ -594,14 +609,14 @@
    "optimal_counts": {
     "total": 9,
     "played": 2,
-    "live": 0,
-    "left": 7
+    "live": 2,
+    "left": 5
    },
    "roster_counts": {
     "total": 16,
     "played": 2,
-    "live": 0,
-    "left": 14
+    "live": 2,
+    "left": 12
    },
    "w16_roster_players": 16,
    "rank": 1
@@ -920,13 +935,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "BUF",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 23.4,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
+     "matchup": "BUF 0 @ DEN 0",
+     "stat": "no stats recorded",
+     "clock": "12:25 - 1st",
      "slot": "RB"
     },
     {
@@ -1070,13 +1088,16 @@
      "pos": "TE",
      "grp": "WRTE",
      "nfl": "BUF",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 13.2,
      "roster_section": "bench",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
-     "window": "Fri"
+     "window": "Fri",
+     "matchup": "BUF 0 @ DEN 0",
+     "stat": "no stats recorded",
+     "clock": "12:25 - 1st"
     },
     {
      "name": "Antonio Williams",
@@ -1152,17 +1173,17 @@
    "optimal_counts": {
     "total": 9,
     "played": 0,
-    "live": 0,
-    "left": 9
+    "live": 1,
+    "left": 8
    },
    "roster_counts": {
     "total": 17,
     "played": 0,
-    "live": 0,
-    "left": 17
+    "live": 2,
+    "left": 15
    },
    "w16_roster_players": 17,
-   "rank": 4
+   "rank": 5
   },
   "Cajun": {
    "name": "Cajun Coons",
@@ -1469,7 +1490,7 @@
     "left": 14
    },
    "w16_roster_players": 18,
-   "rank": 3
+   "rank": 4
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
@@ -1497,13 +1518,16 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "BUF",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 32.9,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
+     "matchup": "BUF 0 @ DEN 0",
+     "stat": "0/0, 0 pass yds",
+     "clock": "12:25 - 1st",
      "slot": "QB"
     },
     {
@@ -1736,13 +1760,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "DEN",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 4.4,
      "roster_section": "starter",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
-     "window": "Fri"
+     "window": "Fri",
+     "matchup": "DEN 0 vs BUF 0",
+     "stat": "no stats recorded",
+     "clock": "12:25 - 1st"
     },
     {
      "name": "Davante Adams",
@@ -1762,14 +1789,14 @@
    "optimal_counts": {
     "total": 9,
     "played": 2,
-    "live": 0,
-    "left": 7
+    "live": 1,
+    "left": 6
    },
    "roster_counts": {
     "total": 18,
     "played": 2,
-    "live": 0,
-    "left": 16
+    "live": 2,
+    "left": 14
    },
    "w16_roster_players": 18,
    "rank": 6
@@ -1999,13 +2026,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "DEN",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 12.4,
      "roster_section": "starter",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
-     "window": "Fri"
+     "window": "Fri",
+     "matchup": "DEN 0 vs BUF 0",
+     "stat": "1 rush, 7 yds",
+     "clock": "12:25 - 1st"
     },
     {
      "name": "Ollie Gordon II",
@@ -2087,11 +2117,11 @@
    "roster_counts": {
     "total": 19,
     "played": 3,
-    "live": 0,
-    "left": 16
+    "live": 1,
+    "left": 15
    },
    "w16_roster_players": 19,
-   "rank": 2
+   "rank": 3
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
