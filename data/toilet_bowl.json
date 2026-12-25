@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 5:07 PM ET",
+ "as_of": "Fri Dec 25, 5:14 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -184,7 +184,7 @@
      "window": "Fri",
      "matchup": "DEN 3 vs BUF 3",
      "stat": "FG 1/1 · (23 yd) · XP 0/0",
-     "clock": "1:06 - 1st",
+     "clock": "14:45 - 2nd",
      "slot": "K"
     },
     {
@@ -202,7 +202,7 @@
      "window": "Fri",
      "matchup": "DEN 3 vs BUF 3",
      "stat": "1 sacks · 0 INT · 3 PA · 48 yds allowed",
-     "clock": "1:06 - 1st",
+     "clock": "14:45 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -321,8 +321,8 @@
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 3 @ DEN 3",
-     "stat": "0 sacks · 0 INT · 3 PA · 92 yds allowed",
-     "clock": "1:06 - 1st"
+     "stat": "0 sacks · 0 INT · 3 PA · 100 yds allowed",
+     "clock": "14:45 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -436,8 +436,8 @@
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "DEN 3 vs BUF 3",
-     "stat": "2 rec, 3 tgt, 13 yds",
-     "clock": "1:06 - 1st",
+     "stat": "2 rec, 4 tgt, 13 yds",
+     "clock": "14:45 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -485,7 +485,7 @@
      "window": "Fri",
      "matchup": "BUF 3 @ DEN 3",
      "stat": "FG 1/1 · (43 yd) · XP 0/0",
-     "clock": "1:06 - 1st",
+     "clock": "14:45 - 2nd",
      "slot": "K"
     },
     {
@@ -944,7 +944,7 @@
      "window": "Fri",
      "matchup": "BUF 3 @ DEN 3",
      "stat": "1 rush, 4 yds · 1 rec, 1 tgt, 13 yds",
-     "clock": "1:06 - 1st",
+     "clock": "14:45 - 2nd",
      "slot": "RB"
     },
     {
@@ -977,7 +977,7 @@
      "window": "Fri",
      "matchup": "BUF 3 @ DEN 3",
      "stat": "1 rec, 1 tgt, 13 yds",
-     "clock": "1:06 - 1st",
+     "clock": "14:45 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1507,10 +1507,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 33.0,
+    "16": 35.0,
     "17": null
    },
-   "total": 197.0,
+   "total": 199.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1527,7 +1527,7 @@
      "window": "Fri",
      "matchup": "BUF 3 @ DEN 3",
      "stat": "4/4, 27 pass yds · 1 rush, 17 yds",
-     "clock": "1:06 - 1st",
+     "clock": "14:45 - 2nd",
      "slot": "QB"
     },
     {
@@ -1561,6 +1561,24 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "slot": "RB"
+    },
+    {
+     "name": "Courtland Sutton",
+     "cbs_name": "Courtland Sutton",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "DEN",
+     "state": "live",
+     "pts": 2.0,
+     "proj": 4.4,
+     "roster_section": "starter",
+     "opp": "vs BUF",
+     "when": "Fri 4:30 PM ET",
+     "window": "Fri",
+     "matchup": "DEN 3 vs BUF 3",
+     "stat": "1 rec, 2 tgt, 8 yds",
+     "clock": "14:45 - 2nd",
+     "slot": "WR/TE"
     },
     {
      "name": "Trey McBride",
@@ -1605,21 +1623,6 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Tre Tucker",
-     "cbs_name": "Tre Tucker",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "LV",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 9.7,
-     "roster_section": "bench",
-     "opp": "vs TEN",
-     "when": "Sun 4:05 PM ET",
-     "window": "Sun 4p",
      "slot": "FLEX"
     },
     {
@@ -1727,6 +1730,20 @@
      "window": "Sun 1p"
     },
     {
+     "name": "Tre Tucker",
+     "cbs_name": "Tre Tucker",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "LV",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 9.7,
+     "roster_section": "bench",
+     "opp": "vs TEN",
+     "when": "Sun 4:05 PM ET",
+     "window": "Sun 4p"
+    },
+    {
      "name": "DeMario Douglas",
      "cbs_name": "Demario Douglas",
      "pos": "WR",
@@ -1755,23 +1772,6 @@
      "window": "Sun 1p"
     },
     {
-     "name": "Courtland Sutton",
-     "cbs_name": "Courtland Sutton",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "DEN",
-     "state": "live",
-     "pts": 0,
-     "proj": 4.4,
-     "roster_section": "starter",
-     "opp": "vs BUF",
-     "when": "Fri 4:30 PM ET",
-     "window": "Fri",
-     "matchup": "DEN 3 vs BUF 3",
-     "stat": "0 rec, 1 tgt, 0 yds",
-     "clock": "1:06 - 1st"
-    },
-    {
      "name": "Davante Adams",
      "cbs_name": "Davante Adams",
      "pos": "WR",
@@ -1789,8 +1789,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 2,
-    "live": 1,
-    "left": 6
+    "live": 2,
+    "left": 5
    },
    "roster_counts": {
     "total": 18,
@@ -1870,7 +1870,7 @@
      "window": "Fri",
      "matchup": "DEN 3 vs BUF 3",
      "stat": "2 rush, 6 yds · 2 rec, 2 tgt, 34 yds",
-     "clock": "1:06 - 1st",
+     "clock": "14:45 - 2nd",
      "slot": "RB"
     },
     {
