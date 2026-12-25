@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 24, 10:20 PM ET",
+ "as_of": "Thu Dec 24, 10:27 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -216,7 +216,7 @@
      "window": "Thu",
      "matchup": "PHI 10 vs HOU 10",
      "stat": "0/0, 0 pass yds",
-     "clock": "3:30 - 3rd"
+     "clock": "2:05 - 3rd"
     },
     {
      "name": "Dylan Sampson",
@@ -347,10 +347,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 30.0,
+    "16": 32.0,
     "17": null
    },
-   "total": 260.0,
+   "total": 262.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -412,7 +412,7 @@
      "window": "Thu",
      "matchup": "PHI 10 vs HOU 10",
      "stat": "1 rec, 3 tgt, 9 yds",
-     "clock": "3:30 - 3rd",
+     "clock": "2:05 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -482,15 +482,15 @@
      "grp": "DEF",
      "nfl": "HOU",
      "state": "live",
-     "pts": 28.0,
+     "pts": 30.0,
      "proj": 23.2,
      "roster_section": "bench",
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 10 @ PHI 10",
-     "stat": "1 sacks · 0 INT · 1 FF · 10 PA · 140 yds allowed",
-     "clock": "3:30 - 3rd",
+     "stat": "2 sacks · 0 INT · 1 FF · 10 PA · 139 yds allowed",
+     "clock": "2:05 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -1305,7 +1305,7 @@
      "window": "Thu",
      "matchup": "HOU 10 @ PHI 10",
      "stat": "FG 1/2 · (42 yd) · XP 1/1",
-     "clock": "3:30 - 3rd",
+     "clock": "2:05 - 3rd",
      "slot": "K"
     },
     {
@@ -1382,7 +1382,7 @@
      "window": "Thu",
      "matchup": "HOU 10 @ PHI 10",
      "stat": "no stats recorded",
-     "clock": "3:30 - 3rd"
+     "clock": "2:05 - 3rd"
     },
     {
      "name": "Emeka Egbuka",
@@ -1804,7 +1804,7 @@
      "window": "Thu",
      "matchup": "HOU 10 @ PHI 10",
      "stat": "11/20, 60 pass yds · 1 pass TD · 4 rush, 13 yds",
-     "clock": "3:30 - 3rd",
+     "clock": "2:05 - 3rd",
      "slot": "QB"
     },
     {
@@ -1822,7 +1822,7 @@
      "window": "Thu",
      "matchup": "HOU 10 @ PHI 10",
      "stat": "11 rush, 49 yds · 2 rec, 2 tgt, 11 yds",
-     "clock": "3:30 - 3rd",
+     "clock": "2:05 - 3rd",
      "slot": "RB"
     },
     {
@@ -1855,7 +1855,7 @@
      "window": "Thu",
      "matchup": "HOU 10 @ PHI 10",
      "stat": "3 rec, 5 tgt, 18 yds",
-     "clock": "3:30 - 3rd",
+     "clock": "2:05 - 3rd",
      "slot": "WR/TE"
     },
     {
