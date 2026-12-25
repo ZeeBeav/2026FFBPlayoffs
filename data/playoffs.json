@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 59.8,
-    "champ": 32.1,
-    "second": 27.7,
-    "third": 25.1,
-    "ev": 443,
+    "final": 58.5,
+    "champ": 31.4,
+    "second": 27.2,
+    "third": 26.0,
+    "ev": 436,
     "rs": 165,
-    "ev_total": 608
+    "ev_total": 601
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 66.2,
-    "champ": 41.2,
-    "second": 25.0,
-    "third": 22.9,
-    "ev": 502,
+    "final": 67.2,
+    "champ": 41.9,
+    "second": 25.3,
+    "third": 22.2,
+    "ev": 508,
     "rs": 0,
-    "ev_total": 502
+    "ev_total": 508
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 31.1,
-    "champ": 9.9,
-    "second": 21.2,
-    "third": 24.2,
-    "ev": 226,
+    "final": 30.2,
+    "champ": 9.6,
+    "second": 20.6,
+    "third": 24.5,
+    "ev": 221,
     "rs": 0,
-    "ev_total": 226
+    "ev_total": 221
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 42.9,
-    "champ": 16.8,
-    "second": 26.1,
-    "third": 27.8,
-    "ev": 313,
+    "final": 44.1,
+    "champ": 17.1,
+    "second": 26.9,
+    "third": 27.3,
+    "ev": 320,
     "rs": 0,
-    "ev_total": 313
+    "ev_total": 320
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 1:02 PM ET",
+  "as_of": "Fri Dec 25, 1:09 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 59.8,
-    "champ": 32.1,
-    "second": 27.7,
-    "third": 25.1,
-    "ev": 443,
+    "final": 58.5,
+    "champ": 31.4,
+    "second": 27.2,
+    "third": 26.0,
+    "ev": 436,
     "rs": 165,
-    "ev_total": 608
+    "ev_total": 601
    },
    "Easy": {
-    "final": 66.2,
-    "champ": 41.2,
-    "second": 25.0,
-    "third": 22.9,
-    "ev": 502,
+    "final": 67.2,
+    "champ": 41.9,
+    "second": 25.3,
+    "third": 22.2,
+    "ev": 508,
     "rs": 0,
-    "ev_total": 502
+    "ev_total": 508
    },
    "EBris": {
-    "final": 31.1,
-    "champ": 9.9,
-    "second": 21.2,
-    "third": 24.2,
-    "ev": 226,
+    "final": 30.2,
+    "champ": 9.6,
+    "second": 20.6,
+    "third": 24.5,
+    "ev": 221,
     "rs": 0,
-    "ev_total": 226
+    "ev_total": 221
    },
    "Coolers": {
-    "final": 42.9,
-    "champ": 16.8,
-    "second": 26.1,
-    "third": 27.8,
-    "ev": 313,
+    "final": 44.1,
+    "champ": 17.1,
+    "second": 26.9,
+    "third": 27.3,
+    "ev": 320,
     "rs": 0,
-    "ev_total": 313
+    "ev_total": 320
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1914,10 +1914,10 @@
   "slate": {
    "total": 16,
    "final": 1,
-   "live": 0,
-   "left": 15,
+   "live": 1,
+   "left": 14,
    "by_window": {
-    "Fri": 3,
+    "Fri": 2,
     "Sat": 2,
     "Sun 1p": 6,
     "Sun 4p": 2,
@@ -1947,7 +1947,8 @@
      "when": "Fri 1:00 PM ET",
      "day": "Fri Dec 25",
      "window": "Fri",
-     "state": "pre"
+     "state": "in",
+     "score": "GB 0, CHI 0"
     },
     {
      "game": "BUF @ DEN",
@@ -2052,27 +2053,50 @@
   "starters": {
    "total": 36,
    "played": 1,
-   "live": 0,
-   "left": 35
+   "live": 4,
+   "left": 31
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 1:02 PM ET",
+   "as_of": "Fri Dec 25, 1:09 PM ET",
    "teams": {
     "Whole": {
      "pts": 0.0,
      "proj": 203.0,
      "starters": 9,
      "played": 0,
-     "live": 0,
-     "left": 9,
+     "live": 2,
+     "left": 7,
      "left_by_window": {
       "SNF": 2,
-      "Fri": 4,
+      "Fri": 2,
       "Sun 1p": 2,
       "Sat": 1
      },
-     "played_rows": [],
+     "played_rows": [
+      {
+       "slot": "WR-TE",
+       "name": "Luther Burden III",
+       "nfl": "CHI",
+       "matchup": "CHI 0 vs GB 0",
+       "when": "Fri 1:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "12:10 - 1st"
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Matthew Golden",
+       "nfl": "GB",
+       "matchup": "GB 0 @ CHI 0",
+       "when": "Fri 1:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "12:10 - 1st"
+      }
+     ],
      "left_rows": [
       {
        "slot": "RB",
@@ -2082,24 +2106,6 @@
        "window": "Fri",
        "when": "Fri 4:30 PM ET",
        "proj": 18.0
-      },
-      {
-       "slot": "WR-TE",
-       "name": "Luther Burden III",
-       "nfl": "CHI",
-       "opp": "vs GB",
-       "window": "Fri",
-       "when": "Fri 1:00 PM ET",
-       "proj": 19.9
-      },
-      {
-       "slot": "WR-TE",
-       "name": "Matthew Golden",
-       "nfl": "GB",
-       "opp": "@ CHI",
-       "window": "Fri",
-       "when": "Fri 1:00 PM ET",
-       "proj": 26.2
       },
       {
        "slot": "WR-TE",
@@ -2359,16 +2365,27 @@
      "proj": 190.1,
      "starters": 9,
      "played": 1,
-     "live": 0,
-     "left": 8,
+     "live": 2,
+     "left": 6,
      "left_by_window": {
       "MNF": 1,
-      "Fri": 4,
       "Sat": 1,
       "Sun 1p": 1,
+      "Fri": 2,
       "SNF": 1
      },
      "played_rows": [
+      {
+       "slot": "RB",
+       "name": "D'Andre Swift",
+       "nfl": "CHI",
+       "matchup": "CHI 0 vs GB 0",
+       "when": "Fri 1:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "12:10 - 1st"
+      },
       {
        "slot": "WR-TE",
        "name": "Nico Collins",
@@ -2378,27 +2395,20 @@
        "state": "final",
        "pts": 6.0,
        "stat": "1 rush, 5 yds \u00b7 3 rec, 5 tgt, 8 yds"
-      }
-     ],
-     "left_rows": [
-      {
-       "slot": "RB",
-       "name": "D'Andre Swift",
-       "nfl": "CHI",
-       "opp": "vs GB",
-       "window": "Fri",
-       "when": "Fri 1:00 PM ET",
-       "proj": 14.9
       },
       {
        "slot": "WR-TE",
        "name": "Christian Watson",
        "nfl": "GB",
-       "opp": "@ CHI",
-       "window": "Fri",
-       "when": "Fri 1:00 PM ET",
-       "proj": 25.3
-      },
+       "matchup": "GB 0 @ CHI 0",
+       "when": "Fri 1:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "12:10 - 1st"
+      }
+     ],
+     "left_rows": [
       {
        "slot": "RB-WR-TE",
        "name": "Pat Bryant",
@@ -2461,10 +2471,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 1.0,
+   "Whole": 0.989,
    "Easy": 1.0,
    "Coolers": 1.0,
-   "EBris": 0.901
+   "EBris": 0.891
   },
   "odds_model": "v2"
  }
