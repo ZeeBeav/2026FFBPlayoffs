@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 6:31 PM ET",
+ "as_of": "Fri Dec 25, 6:38 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -184,7 +184,7 @@
      "window": "Fri",
      "matchup": "DEN 6 vs BUF 10",
      "stat": "FG 2/2 · (23, 27 yd) · XP 0/0",
-     "clock": "11:20 - 3rd",
+     "clock": "5:38 - 3rd",
      "slot": "K"
     },
     {
@@ -202,7 +202,7 @@
      "window": "Fri",
      "matchup": "DEN 6 vs BUF 10",
      "stat": "2 sacks · 0 INT · 1 FF · 10 PA · 206 yds allowed",
-     "clock": "11:20 - 3rd",
+     "clock": "5:38 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -321,8 +321,8 @@
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 6",
-     "stat": "0 sacks · 0 INT · 6 PA · 213 yds allowed",
-     "clock": "11:20 - 3rd"
+     "stat": "0 sacks · 0 INT · 6 PA · 247 yds allowed",
+     "clock": "5:38 - 3rd"
     }
    ],
    "optimal_counts": {
@@ -437,7 +437,7 @@
      "window": "Fri",
      "matchup": "DEN 6 vs BUF 10",
      "stat": "4 rec, 7 tgt, 38 yds",
-     "clock": "11:20 - 3rd",
+     "clock": "5:38 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -485,7 +485,7 @@
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 6",
      "stat": "FG 1/1 · (43 yd) · XP 1/1",
-     "clock": "11:20 - 3rd",
+     "clock": "5:38 - 3rd",
      "slot": "K"
     },
     {
@@ -944,7 +944,7 @@
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 6",
      "stat": "9 rush, 41 yds · 1 rec, 1 tgt, 13 yds",
-     "clock": "11:20 - 3rd",
+     "clock": "5:38 - 3rd",
      "slot": "RB"
     },
     {
@@ -977,7 +977,7 @@
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 6",
      "stat": "6 rec, 7 tgt, 43 yds, 1 TD",
-     "clock": "11:20 - 3rd",
+     "clock": "5:38 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1527,7 +1527,7 @@
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 6",
      "stat": "15/24, 139 pass yds · 1 pass TD · 3 rush, 26 yds",
-     "clock": "11:20 - 3rd",
+     "clock": "5:38 - 3rd",
      "slot": "QB"
     },
     {
@@ -1577,7 +1577,7 @@
      "window": "Fri",
      "matchup": "DEN 6 vs BUF 10",
      "stat": "1 rec, 3 tgt, 8 yds",
-     "clock": "11:20 - 3rd",
+     "clock": "5:38 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1816,10 +1816,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 63.0,
+    "16": 70.0,
     "17": null
    },
-   "total": 257.0,
+   "total": 264.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1862,15 +1862,15 @@
      "grp": "RB",
      "nfl": "DEN",
      "state": "live",
-     "pts": 6.0,
+     "pts": 13.0,
      "proj": 12.4,
      "roster_section": "starter",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "DEN 6 vs BUF 10",
-     "stat": "4 rush, 18 yds · 2 rec, 3 tgt, 34 yds",
-     "clock": "11:20 - 3rd",
+     "stat": "6 rush, 24 yds · 3 rec, 4 tgt, 31 yds",
+     "clock": "5:38 - 3rd",
      "slot": "RB"
     },
     {
