@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 24, 9:38 PM ET",
+ "as_of": "Thu Dec 24, 9:45 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -35,8 +35,8 @@
  },
  "order": [
   "Franco",
-  "Calmer",
   "Cajun",
+  "Calmer",
   "Camp",
   "Achane",
   "Twitchy",
@@ -214,9 +214,9 @@
      "opp": "vs HOU",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "PHI 7 vs HOU 7",
+     "matchup": "PHI 7 vs HOU 10",
      "stat": "0/0, 0 pass yds",
-     "clock": "0:02 - 2nd"
+     "clock": "Halftime"
     },
     {
      "name": "Dylan Sampson",
@@ -410,9 +410,9 @@
      "opp": "vs HOU",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "PHI 7 vs HOU 7",
+     "matchup": "PHI 7 vs HOU 10",
      "stat": "1 rec, 3 tgt, 9 yds",
-     "clock": "0:02 - 2nd",
+     "clock": "Halftime",
      "slot": "WR/TE"
     },
     {
@@ -488,9 +488,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 7",
+     "matchup": "HOU 10 @ PHI 7",
      "stat": "1 sacks · 0 INT · 1 FF · 7 PA · 78 yds allowed",
-     "clock": "0:02 - 2nd",
+     "clock": "Halftime",
      "slot": "DEF"
     }
    ],
@@ -1180,10 +1180,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": -2.0,
+    "16": 4.0,
     "17": null
    },
-   "total": 219.0,
+   "total": 225.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1297,15 +1297,15 @@
      "grp": "K",
      "nfl": "HOU",
      "state": "live",
-     "pts": -2.0,
+     "pts": 4.0,
      "proj": 14.5,
      "roster_section": "starter",
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 7",
-     "stat": "FG 0/1 · XP 1/1",
-     "clock": "0:02 - 2nd",
+     "matchup": "HOU 10 @ PHI 7",
+     "stat": "FG 1/2 · (42 yd) · XP 1/1",
+     "clock": "Halftime",
      "slot": "K"
     },
     {
@@ -1380,9 +1380,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 7",
+     "matchup": "HOU 10 @ PHI 7",
      "stat": "no stats recorded",
-     "clock": "0:02 - 2nd"
+     "clock": "Halftime"
     },
     {
      "name": "Emeka Egbuka",
@@ -1468,7 +1468,7 @@
     "left": 16
    },
    "w16_roster_players": 18,
-   "rank": 3
+   "rank": 2
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
@@ -1802,9 +1802,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 7",
+     "matchup": "HOU 10 @ PHI 7",
      "stat": "9/15, 52 pass yds · 1 pass TD · 4 rush, 13 yds",
-     "clock": "0:02 - 2nd",
+     "clock": "Halftime",
      "slot": "QB"
     },
     {
@@ -1820,9 +1820,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 7",
+     "matchup": "HOU 10 @ PHI 7",
      "stat": "9 rush, 41 yds · 2 rec, 2 tgt, 11 yds",
-     "clock": "0:02 - 2nd",
+     "clock": "Halftime",
      "slot": "RB"
     },
     {
@@ -1853,9 +1853,9 @@
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "HOU 7 @ PHI 7",
+     "matchup": "HOU 10 @ PHI 7",
      "stat": "2 rec, 4 tgt, 14 yds",
-     "clock": "0:02 - 2nd",
+     "clock": "Halftime",
      "slot": "WR/TE"
     },
     {
@@ -2089,7 +2089,7 @@
     "left": 16
    },
    "w16_roster_players": 19,
-   "rank": 2
+   "rank": 3
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
