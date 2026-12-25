@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Thu Dec 24, 8:56 PM ET",
+  "as_of": "Thu Dec 24, 9:03 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 65.1,
-    "champ": 39.7,
-    "second": 25.4,
-    "third": 21.2,
-    "ev": 488,
+    "final": 64.9,
+    "champ": 39.6,
+    "second": 25.3,
+    "third": 21.4,
+    "ev": 487,
     "rs": 165,
-    "ev_total": 653
+    "ev_total": 652
    },
    "Easy": {
-    "final": 48.2,
-    "champ": 22.3,
-    "second": 25.9,
-    "third": 26.1,
-    "ev": 355,
+    "final": 47.9,
+    "champ": 22.2,
+    "second": 25.7,
+    "third": 26.2,
+    "ev": 354,
     "rs": 0,
-    "ev_total": 355
+    "ev_total": 354
    },
    "Coolers": {
-    "final": 45.0,
+    "final": 44.8,
     "champ": 19.5,
-    "second": 25.4,
-    "third": 25.1,
+    "second": 25.3,
+    "third": 25.2,
     "ev": 328,
     "rs": 0,
     "ev_total": 328
    },
    "EBris": {
-    "final": 41.7,
-    "champ": 18.5,
-    "second": 23.3,
-    "third": 27.5,
-    "ev": 313,
+    "final": 42.4,
+    "champ": 18.8,
+    "second": 23.6,
+    "third": 27.2,
+    "ev": 317,
     "rs": 0,
-    "ev_total": 313
+    "ev_total": 317
    }
   },
   "odds_note": "Fresh 200,000-run sim with the site model (smoothed bootstrap of each team's 14 regular-season scores), Week 15 results locked in. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1905,7 +1905,7 @@
    "Whole": 0.0,
    "Easy": 0.0,
    "Coolers": 0.0,
-   "EBris": 2.0
+   "EBris": 4.0
   },
   "kickoff": {
    "et": "Thu Dec 24, 8:15 PM ET",
@@ -2057,7 +2057,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Thu Dec 24, 8:56 PM ET",
+   "as_of": "Thu Dec 24, 9:03 PM ET",
    "teams": {
     "Whole": {
      "pts": 0.0,
@@ -2355,7 +2355,7 @@
      ]
     },
     "EBris": {
-     "pts": 2.0,
+     "pts": 4.0,
      "proj": 189.6,
      "starters": 9,
      "played": 0,
@@ -2376,9 +2376,9 @@
        "matchup": "HOU 7 @ PHI 0",
        "when": "Thu 8:15 PM",
        "state": "live",
-       "pts": 2.0,
-       "stat": "1 rush, 5 yds \u00b7 1 rec, 1 tgt, 3 yds",
-       "clock": "12:50 - 2nd"
+       "pts": 4.0,
+       "stat": "1 rush, 5 yds \u00b7 2 rec, 2 tgt, 6 yds",
+       "clock": "9:20 - 2nd"
       }
      ],
      "left_rows": [
@@ -2465,7 +2465,7 @@
    "Whole": 1.0,
    "Easy": 1.0,
    "Coolers": 1.0,
-   "EBris": 0.972
+   "EBris": 0.966
   }
  }
 }
