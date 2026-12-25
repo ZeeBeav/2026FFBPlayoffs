@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 2:05 PM ET",
+ "as_of": "Fri Dec 25, 2:12 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -684,9 +684,9 @@
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 7 vs GB 0",
+     "matchup": "CHI 7 vs GB 7",
      "stat": "1 rec, 1 tgt, 1 yds, 1 TD",
-     "clock": "6:55 - 2nd",
+     "clock": "5:00 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1180,10 +1180,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 13.0,
+    "16": 10.0,
     "17": null
    },
-   "total": 234.0,
+   "total": 231.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1192,15 +1192,15 @@
      "grp": "QB",
      "nfl": "CHI",
      "state": "live",
-     "pts": 10.0,
+     "pts": 7.0,
      "proj": 27.9,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 7 vs GB 0",
-     "stat": "7/10, 49 pass yds · 1 pass TD · 1 rush, 5 yds",
-     "clock": "6:55 - 2nd",
+     "matchup": "CHI 7 vs GB 7",
+     "stat": "7/11, 49 pass yds · 1 pass TD · 2 rush, 6 yds · 1 fumble lost",
+     "clock": "5:00 - 2nd",
      "slot": "QB"
     },
     {
@@ -1216,9 +1216,9 @@
      "opp": "@ CHI",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "GB 0 @ CHI 7",
+     "matchup": "GB 7 @ CHI 7",
      "stat": "6 rush, 10 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "6:55 - 2nd",
+     "clock": "5:00 - 2nd",
      "slot": "RB"
     },
     {
@@ -1489,10 +1489,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 45.0,
+    "16": 33.0,
     "17": null
    },
-   "total": 209.0,
+   "total": 197.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1522,9 +1522,9 @@
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 7 vs GB 0",
+     "matchup": "CHI 7 vs GB 7",
      "stat": "8 rush, 36 yds",
-     "clock": "6:55 - 2nd",
+     "clock": "5:00 - 2nd",
      "slot": "RB"
     },
     {
@@ -1624,15 +1624,15 @@
      "grp": "DEF",
      "nfl": "CHI",
      "state": "live",
-     "pts": 40.0,
+     "pts": 28.0,
      "proj": 13.5,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 7 vs GB 0",
-     "stat": "0 sacks · 1 INT · 0 PA · 88 yds allowed",
-     "clock": "6:55 - 2nd",
+     "matchup": "CHI 7 vs GB 7",
+     "stat": "0 sacks · 1 INT · 7 PA · 110 yds allowed",
+     "clock": "5:00 - 2nd",
      "slot": "DEF"
     }
    ],
