@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 59.7,
-    "champ": 32.9,
-    "second": 26.8,
-    "third": 26.2,
-    "ev": 447,
+    "final": 60.0,
+    "champ": 32.2,
+    "second": 27.8,
+    "third": 25.0,
+    "ev": 444,
     "rs": 165,
-    "ev_total": 612
+    "ev_total": 609
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 68.9,
-    "champ": 43.4,
-    "second": 25.5,
-    "third": 21.2,
-    "ev": 520,
+    "final": 66.3,
+    "champ": 41.3,
+    "second": 25.0,
+    "third": 22.9,
+    "ev": 502,
     "rs": 0,
-    "ev_total": 520
+    "ev_total": 502
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 33.5,
-    "champ": 10.7,
-    "second": 22.8,
-    "third": 25.7,
-    "ev": 243,
+    "final": 30.8,
+    "champ": 9.7,
+    "second": 21.0,
+    "third": 24.3,
+    "ev": 224,
     "rs": 0,
-    "ev_total": 243
+    "ev_total": 224
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 37.9,
-    "champ": 13.0,
-    "second": 24.9,
-    "third": 26.9,
-    "ev": 275,
+    "final": 42.9,
+    "champ": 16.8,
+    "second": 26.2,
+    "third": 27.8,
+    "ev": 314,
     "rs": 0,
-    "ev_total": 275
+    "ev_total": 314
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Thu Dec 24, 11:51 PM ET",
+  "as_of": "Fri Dec 25, 9:53 AM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 59.7,
-    "champ": 32.9,
-    "second": 26.8,
-    "third": 26.2,
-    "ev": 447,
+    "final": 60.0,
+    "champ": 32.2,
+    "second": 27.8,
+    "third": 25.0,
+    "ev": 444,
     "rs": 165,
-    "ev_total": 612
+    "ev_total": 609
    },
    "Easy": {
-    "final": 68.9,
-    "champ": 43.4,
-    "second": 25.5,
-    "third": 21.2,
-    "ev": 520,
+    "final": 66.3,
+    "champ": 41.3,
+    "second": 25.0,
+    "third": 22.9,
+    "ev": 502,
     "rs": 0,
-    "ev_total": 520
+    "ev_total": 502
    },
    "EBris": {
-    "final": 33.5,
-    "champ": 10.7,
-    "second": 22.8,
-    "third": 25.7,
-    "ev": 243,
+    "final": 30.8,
+    "champ": 9.7,
+    "second": 21.0,
+    "third": 24.3,
+    "ev": 224,
     "rs": 0,
-    "ev_total": 243
+    "ev_total": 224
    },
    "Coolers": {
-    "final": 37.9,
-    "champ": 13.0,
-    "second": 24.9,
-    "third": 26.9,
-    "ev": 275,
+    "final": 42.9,
+    "champ": 16.8,
+    "second": 26.2,
+    "third": 27.8,
+    "ev": 314,
     "rs": 0,
-    "ev_total": 275
+    "ev_total": 314
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -2057,32 +2057,23 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Thu Dec 24, 11:51 PM ET",
+   "as_of": "Fri Dec 25, 9:53 AM ET",
    "teams": {
     "Whole": {
      "pts": 0.0,
-     "proj": 198.9,
+     "proj": 203.0,
      "starters": 9,
      "played": 0,
      "live": 0,
      "left": 9,
      "left_by_window": {
-      "Fri": 5,
+      "SNF": 2,
+      "Fri": 4,
       "Sun 1p": 2,
-      "SNF": 1,
       "Sat": 1
      },
      "played_rows": [],
      "left_rows": [
-      {
-       "slot": "QB",
-       "name": "Jordan Love",
-       "nfl": "GB",
-       "opp": "@ CHI",
-       "window": "Fri",
-       "when": "Fri 1:00 PM ET",
-       "proj": 25.6
-      },
       {
        "slot": "RB",
        "name": "Jonah Coleman",
@@ -2117,7 +2108,7 @@
        "opp": "vs LAR",
        "window": "Fri",
        "when": "Fri 8:15 PM ET",
-       "proj": 34.3
+       "proj": 34.1
       },
       {
        "slot": "DST",
@@ -2147,19 +2138,28 @@
        "proj": 18.5
       },
       {
+       "slot": "QB",
+       "name": "Trevor Lawrence",
+       "nfl": "JAX",
+       "opp": "@ DAL",
+       "window": "SNF",
+       "when": "Sun 8:20 PM ET",
+       "proj": 30.0
+      },
+      {
        "slot": "K",
        "name": "Brandon Aubrey",
        "nfl": "DAL",
        "opp": "vs JAX",
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
-       "proj": 17.3
+       "proj": 17.2
       }
      ]
     },
     "Easy": {
      "pts": 0.0,
-     "proj": 202.3,
+     "proj": 202.5,
      "starters": 9,
      "played": 0,
      "live": 0,
@@ -2189,7 +2189,7 @@
        "opp": "@ IND",
        "window": "Sat",
        "when": "Sat 4:30 PM ET",
-       "proj": 17.0
+       "proj": 17.1
       },
       {
        "slot": "QB",
@@ -2258,15 +2258,15 @@
     },
     "Coolers": {
      "pts": 0.0,
-     "proj": 179.8,
+     "proj": 186.3,
      "starters": 9,
      "played": 0,
      "live": 0,
      "left": 9,
      "left_by_window": {
-      "Sun 1p": 3,
+      "Sun 4p": 2,
+      "Sun 1p": 2,
       "Sat": 3,
-      "Sun 4p": 1,
       "Fri": 2
      },
      "played_rows": [],
@@ -2287,7 +2287,7 @@
        "opp": "vs LAR",
        "window": "Fri",
        "when": "Fri 8:15 PM ET",
-       "proj": 13.8
+       "proj": 13.7
       },
       {
        "slot": "RB",
@@ -2317,15 +2317,6 @@
        "proj": 26.6
       },
       {
-       "slot": "QB",
-       "name": "Geno Smith",
-       "nfl": "NYJ",
-       "opp": "vs NE",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 20.9
-      },
-      {
        "slot": "RB",
        "name": "Chuba Hubbard",
        "nfl": "CAR",
@@ -2344,13 +2335,22 @@
        "proj": 18.0
       },
       {
+       "slot": "QB",
+       "name": "Fernando Mendoza",
+       "nfl": "LV",
+       "opp": "vs TEN",
+       "window": "Sun 4p",
+       "when": "Sun 4:05 PM ET",
+       "proj": 27.3
+      },
+      {
        "slot": "WR-TE",
        "name": "Travis Kelce",
        "nfl": "KC",
        "opp": "vs SF",
        "window": "Sun 4p",
        "when": "Sun 4:25 PM ET",
-       "proj": 19.1
+       "proj": 19.2
       }
      ]
     },
@@ -2424,7 +2424,7 @@
        "opp": "vs CIN",
        "window": "Sat",
        "when": "Sat 4:30 PM ET",
-       "proj": 20.1
+       "proj": 20.0
       },
       {
        "slot": "WR-TE",
@@ -2442,7 +2442,7 @@
        "opp": "@ DAL",
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
-       "proj": 18.8
+       "proj": 18.9
       },
       {
        "slot": "QB",
@@ -2456,7 +2456,7 @@
      ]
     }
    },
-   "lineups": "Starters from the CBS Week 16 lineups saved Thu Dec 24, 3:28 PM ET (lineups can still change before each kickoff).",
+   "lineups": "Starters from the CBS Week 16 lineups saved Fri Dec 25, 9:52 AM ET (lineups can still change before each kickoff).",
    "scoring": "Proj = league-scored Sleeper projection. Kickoff times ET."
   },
   "problems": [],
