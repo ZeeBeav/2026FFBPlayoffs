@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 6:52 PM ET",
+ "as_of": "Fri Dec 25, 6:59 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 39.0,
+    "16": 41.0,
     "17": null
    },
-   "total": 248.0,
+   "total": 250.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -184,7 +184,7 @@
      "window": "Fri",
      "matchup": "DEN 9 vs BUF 10",
      "stat": "FG 3/3 · (23, 27, 44 yd) · XP 0/0",
-     "clock": "End of 3rd",
+     "clock": "12:10 - 4th",
      "slot": "K"
     },
     {
@@ -194,15 +194,15 @@
      "grp": "DEF",
      "nfl": "DEN",
      "state": "live",
-     "pts": 25.0,
+     "pts": 27.0,
      "proj": 13.0,
      "roster_section": "bench",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "DEN 9 vs BUF 10",
-     "stat": "3 sacks · 0 INT · 1 FF · 10 PA · 242 yds allowed",
-     "clock": "End of 3rd",
+     "stat": "4 sacks · 0 INT · 1 FF · 10 PA · 234 yds allowed",
+     "clock": "12:10 - 4th",
      "slot": "DEF"
     }
    ],
@@ -321,8 +321,8 @@
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 9",
-     "stat": "0 sacks · 0 INT · 9 PA · 266 yds allowed",
-     "clock": "End of 3rd"
+     "stat": "0 sacks · 0 INT · 9 PA · 289 yds allowed",
+     "clock": "12:10 - 4th"
     }
    ],
    "optimal_counts": {
@@ -355,10 +355,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 60.0,
+    "16": 57.0,
     "17": null
    },
-   "total": 290.0,
+   "total": 287.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -420,7 +420,7 @@
      "window": "Fri",
      "matchup": "DEN 9 vs BUF 10",
      "stat": "5 rec, 8 tgt, 49 yds",
-     "clock": "End of 3rd",
+     "clock": "12:10 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -477,15 +477,15 @@
      "grp": "K",
      "nfl": "BUF",
      "state": "live",
-     "pts": 9.0,
+     "pts": 6.0,
      "proj": 14.4,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 9",
-     "stat": "FG 1/1 · (43 yd) · XP 1/1",
-     "clock": "End of 3rd",
+     "stat": "FG 1/2 · (43 yd) · XP 1/1",
+     "clock": "12:10 - 4th",
      "slot": "K"
     },
     {
@@ -909,10 +909,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 33.0,
+    "16": 36.0,
     "17": null
    },
-   "total": 245.0,
+   "total": 248.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -936,15 +936,15 @@
      "grp": "RB",
      "nfl": "BUF",
      "state": "live",
-     "pts": 13.0,
+     "pts": 16.0,
      "proj": 23.4,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 9",
-     "stat": "11 rush, 43 yds · 3 rec, 3 tgt, 35 yds",
-     "clock": "End of 3rd",
+     "stat": "11 rush, 43 yds · 4 rec, 4 tgt, 40 yds",
+     "clock": "12:10 - 4th",
      "slot": "RB"
     },
     {
@@ -977,7 +977,7 @@
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 9",
      "stat": "6 rec, 7 tgt, 43 yds, 1 TD",
-     "clock": "End of 3rd",
+     "clock": "12:10 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1526,8 +1526,8 @@
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 9",
-     "stat": "18/27, 173 pass yds · 1 pass TD · 3 rush, 26 yds",
-     "clock": "End of 3rd",
+     "stat": "19/28, 178 pass yds · 1 pass TD · 3 rush, 26 yds",
+     "clock": "12:10 - 4th",
      "slot": "QB"
     },
     {
@@ -1577,7 +1577,7 @@
      "window": "Fri",
      "matchup": "DEN 9 vs BUF 10",
      "stat": "1 rec, 3 tgt, 8 yds",
-     "clock": "End of 3rd",
+     "clock": "12:10 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1870,7 +1870,7 @@
      "window": "Fri",
      "matchup": "DEN 9 vs BUF 10",
      "stat": "6 rush, 24 yds · 3 rec, 4 tgt, 31 yds",
-     "clock": "End of 3rd",
+     "clock": "12:10 - 4th",
      "slot": "RB"
     },
     {
