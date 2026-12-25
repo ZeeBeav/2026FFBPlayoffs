@@ -183,12 +183,12 @@
    "odds": {
     "r1": 100.0,
     "final": 65.5,
-    "champ": 41.5,
+    "champ": 41.4,
     "second": 24.1,
     "third": 22.6,
-    "ev": 499,
+    "ev": 498,
     "rs": 0,
-    "ev_total": 499
+    "ev_total": 498
    }
   },
   "EBris": {
@@ -262,9 +262,9 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 35.1,
+    "final": 35.0,
     "champ": 11.5,
-    "second": 23.6,
+    "second": 23.5,
     "third": 22.8,
     "ev": 249,
     "rs": 0,
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 49.5,
-    "champ": 19.9,
-    "second": 29.5,
+    "final": 49.6,
+    "champ": 20.0,
+    "second": 29.6,
     "third": 23.8,
-    "ev": 350,
+    "ev": 351,
     "rs": 0,
-    "ev_total": 350
+    "ev_total": 351
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 4:16 PM ET",
+  "as_of": "Fri Dec 25, 4:46 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1874,30 +1874,30 @@
    },
    "Easy": {
     "final": 65.5,
-    "champ": 41.5,
+    "champ": 41.4,
     "second": 24.1,
     "third": 22.6,
-    "ev": 499,
+    "ev": 498,
     "rs": 0,
-    "ev_total": 499
+    "ev_total": 498
    },
    "EBris": {
-    "final": 35.1,
+    "final": 35.0,
     "champ": 11.5,
-    "second": 23.6,
+    "second": 23.5,
     "third": 22.8,
     "ev": 249,
     "rs": 0,
     "ev_total": 249
    },
    "Coolers": {
-    "final": 49.5,
-    "champ": 19.9,
-    "second": 29.5,
+    "final": 49.6,
+    "champ": 20.0,
+    "second": 29.6,
     "third": 23.8,
-    "ev": 350,
+    "ev": 351,
     "rs": 0,
-    "ev_total": 350
+    "ev_total": 351
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1914,10 +1914,10 @@
   "slate": {
    "total": 16,
    "final": 2,
-   "live": 0,
-   "left": 14,
+   "live": 1,
+   "left": 13,
    "by_window": {
-    "Fri": 2,
+    "Fri": 1,
     "Sat": 2,
     "Sun 1p": 6,
     "Sun 4p": 2,
@@ -1955,7 +1955,8 @@
      "when": "Fri 4:30 PM ET",
      "day": "Fri Dec 25",
      "window": "Fri",
-     "state": "pre"
+     "state": "in",
+     "score": "BUF 0, DEN 0"
     },
     {
      "game": "LAR @ SEA",
@@ -2053,27 +2054,38 @@
   "starters": {
    "total": 36,
    "played": 5,
-   "live": 0,
-   "left": 31
+   "live": 4,
+   "left": 27
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 4:16 PM ET",
+   "as_of": "Fri Dec 25, 4:46 PM ET",
    "teams": {
     "Whole": {
      "pts": 31.0,
      "proj": 202.9,
      "starters": 9,
      "played": 2,
-     "live": 0,
-     "left": 7,
+     "live": 1,
+     "left": 6,
      "left_by_window": {
       "SNF": 2,
-      "Fri": 2,
       "Sun 1p": 2,
+      "Fri": 1,
       "Sat": 1
      },
      "played_rows": [
+      {
+       "slot": "RB",
+       "name": "Jonah Coleman",
+       "nfl": "DEN",
+       "matchup": "DEN 0 vs BUF 0",
+       "when": "Fri 4:30 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "1 rush, 2 yds",
+       "clock": "12:25 - 1st"
+      },
       {
        "slot": "WR-TE",
        "name": "Luther Burden III",
@@ -2096,15 +2108,6 @@
       }
      ],
      "left_rows": [
-      {
-       "slot": "RB",
-       "name": "Jonah Coleman",
-       "nfl": "DEN",
-       "opp": "vs BUF",
-       "window": "Fri",
-       "when": "Fri 4:30 PM ET",
-       "proj": 18.0
-      },
       {
        "slot": "WR-TE",
        "name": "Jaxon Smith-Njigba",
@@ -2166,26 +2169,28 @@
      "proj": 176.0,
      "starters": 9,
      "played": 0,
-     "live": 0,
-     "left": 9,
+     "live": 1,
+     "left": 8,
      "left_by_window": {
       "Sun 1p": 4,
       "MNF": 2,
-      "Fri": 1,
       "Sun 4p": 1,
       "Sat": 1
      },
-     "played_rows": [],
-     "left_rows": [
+     "played_rows": [
       {
        "slot": "WR-TE",
        "name": "DJ Moore",
        "nfl": "BUF",
-       "opp": "@ DEN",
-       "window": "Fri",
-       "when": "Fri 4:30 PM ET",
-       "proj": 21.5
-      },
+       "matchup": "BUF 0 @ DEN 0",
+       "when": "Fri 4:30 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "12:25 - 1st"
+      }
+     ],
+     "left_rows": [
       {
        "slot": "K",
        "name": "Evan McPherson",
@@ -2265,25 +2270,28 @@
      "proj": 186.4,
      "starters": 9,
      "played": 0,
-     "live": 0,
-     "left": 9,
+     "live": 1,
+     "left": 8,
      "left_by_window": {
       "Sun 4p": 2,
       "Sun 1p": 2,
       "Sat": 3,
-      "Fri": 2
+      "Fri": 1
      },
-     "played_rows": [],
-     "left_rows": [
+     "played_rows": [
       {
        "slot": "RB-WR-TE",
        "name": "Khalil Shakir",
        "nfl": "BUF",
-       "opp": "@ DEN",
-       "window": "Fri",
-       "when": "Fri 4:30 PM ET",
-       "proj": 17.5
-      },
+       "matchup": "BUF 0 @ DEN 0",
+       "when": "Fri 4:30 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "12:25 - 1st"
+      }
+     ],
+     "left_rows": [
       {
        "slot": "K",
        "name": "Jason Myers",
@@ -2363,14 +2371,14 @@
      "proj": 190.1,
      "starters": 9,
      "played": 3,
-     "live": 0,
-     "left": 6,
+     "live": 1,
+     "left": 5,
      "left_by_window": {
       "MNF": 1,
       "Sat": 1,
       "Sun 1p": 1,
-      "Fri": 2,
-      "SNF": 1
+      "SNF": 1,
+      "Fri": 1
      },
      "played_rows": [
       {
@@ -2402,18 +2410,20 @@
        "state": "final",
        "pts": 16.0,
        "stat": "1/1, 9 pass yds \u00b7 4 rec, 8 tgt, 57 yds"
-      }
-     ],
-     "left_rows": [
+      },
       {
        "slot": "RB-WR-TE",
        "name": "Pat Bryant",
        "nfl": "DEN",
-       "opp": "vs BUF",
-       "window": "Fri",
-       "when": "Fri 4:30 PM ET",
-       "proj": 21.8
-      },
+       "matchup": "DEN 0 vs BUF 0",
+       "when": "Fri 4:30 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "12:25 - 1st"
+      }
+     ],
+     "left_rows": [
       {
        "slot": "DST",
        "name": "Seahawks",
@@ -2467,10 +2477,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.773,
-   "Easy": 1.0,
-   "Coolers": 1.0,
-   "EBris": 0.689
+   "Whole": 0.769,
+   "Easy": 0.995,
+   "Coolers": 0.996,
+   "EBris": 0.685
   },
   "odds_model": "v2"
  }
