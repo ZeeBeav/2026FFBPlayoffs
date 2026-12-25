@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 4:46 PM ET",
+ "as_of": "Fri Dec 25, 4:53 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -35,8 +35,8 @@
  },
  "order": [
   "Franco",
-  "Achane",
   "Calmer",
+  "Achane",
   "Cajun",
   "Camp",
   "Bijan",
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 43.0,
+    "16": 46.0,
     "17": null
    },
-   "total": 252.0,
+   "total": 255.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -170,36 +170,39 @@
      "slot": "FLEX"
     },
     {
-     "name": "Spencer Shrader",
-     "cbs_name": "Spencer Shrader",
+     "name": "Wil Lutz",
+     "cbs_name": "Wil Lutz",
      "pos": "K",
      "grp": "K",
-     "nfl": "IND",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 15.2,
-     "roster_section": "bench",
-     "opp": "vs CIN",
-     "when": "Sat 4:30 PM ET",
-     "window": "Sat",
+     "nfl": "DEN",
+     "state": "live",
+     "pts": 3.0,
+     "proj": 12.8,
+     "roster_section": "starter",
+     "opp": "vs BUF",
+     "when": "Fri 4:30 PM ET",
+     "window": "Fri",
+     "matchup": "DEN 3 vs BUF 0",
+     "stat": "FG 1/1 · (23 yd) · XP 0/0",
+     "clock": "8:50 - 1st",
      "slot": "K"
     },
     {
-     "name": "Bills",
-     "cbs_name": "Bills",
+     "name": "Broncos",
+     "cbs_name": "Broncos",
      "pos": "DEF",
      "grp": "DEF",
-     "nfl": "BUF",
+     "nfl": "DEN",
      "state": "live",
      "pts": 43.0,
-     "proj": 15.5,
-     "roster_section": "starter",
-     "opp": "@ DEN",
+     "proj": 13.0,
+     "roster_section": "bench",
+     "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 0 @ DEN 0",
-     "stat": "0 sacks · 0 INT · 0 PA · 22 yds allowed",
-     "clock": "12:25 - 1st",
+     "matchup": "DEN 3 vs BUF 0",
+     "stat": "0 sacks · 0 INT · 0 PA · 0 yds allowed",
+     "clock": "8:50 - 1st",
      "slot": "DEF"
     }
    ],
@@ -291,45 +294,42 @@
      "window": "Sun 4p"
     },
     {
-     "name": "Wil Lutz",
-     "cbs_name": "Wil Lutz",
+     "name": "Spencer Shrader",
+     "cbs_name": "Spencer Shrader",
      "pos": "K",
      "grp": "K",
-     "nfl": "DEN",
-     "state": "live",
-     "pts": 0,
-     "proj": 12.8,
-     "roster_section": "starter",
-     "opp": "vs BUF",
-     "when": "Fri 4:30 PM ET",
-     "window": "Fri",
-     "matchup": "DEN 0 vs BUF 0",
-     "stat": "FG 0/0 · XP 0/0",
-     "clock": "12:25 - 1st"
+     "nfl": "IND",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 15.2,
+     "roster_section": "bench",
+     "opp": "vs CIN",
+     "when": "Sat 4:30 PM ET",
+     "window": "Sat"
     },
     {
-     "name": "Broncos",
-     "cbs_name": "Broncos",
+     "name": "Bills",
+     "cbs_name": "Bills",
      "pos": "DEF",
      "grp": "DEF",
-     "nfl": "DEN",
+     "nfl": "BUF",
      "state": "live",
-     "pts": 43.0,
-     "proj": 13.0,
-     "roster_section": "bench",
-     "opp": "vs BUF",
+     "pts": 33.0,
+     "proj": 15.5,
+     "roster_section": "starter",
+     "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 0 vs BUF 0",
-     "stat": "0 sacks · 0 INT · 0 PA · 0 yds allowed",
-     "clock": "12:25 - 1st"
+     "matchup": "BUF 0 @ DEN 3",
+     "stat": "0 sacks · 0 INT · 3 PA · 60 yds allowed",
+     "clock": "8:50 - 1st"
     }
    ],
    "optimal_counts": {
     "total": 9,
     "played": 0,
-    "live": 1,
-    "left": 8
+    "live": 2,
+    "left": 7
    },
    "roster_counts": {
     "total": 17,
@@ -338,7 +338,7 @@
     "left": 13
    },
    "w16_roster_players": 17,
-   "rank": 2
+   "rank": 3
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -435,9 +435,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 0 vs BUF 0",
+     "matchup": "DEN 3 vs BUF 0",
      "stat": "2 rec, 3 tgt, 13 yds",
-     "clock": "12:25 - 1st",
+     "clock": "8:50 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -483,9 +483,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 0 @ DEN 0",
+     "matchup": "BUF 0 @ DEN 3",
      "stat": "FG 0/0 · XP 0/0",
-     "clock": "12:25 - 1st",
+     "clock": "8:50 - 1st",
      "slot": "K"
     },
     {
@@ -942,9 +942,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 0 @ DEN 0",
+     "matchup": "BUF 0 @ DEN 3",
      "stat": "no stats recorded",
-     "clock": "12:25 - 1st",
+     "clock": "8:50 - 1st",
      "slot": "RB"
     },
     {
@@ -1095,9 +1095,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 0 @ DEN 0",
+     "matchup": "BUF 0 @ DEN 3",
      "stat": "no stats recorded",
-     "clock": "12:25 - 1st"
+     "clock": "8:50 - 1st"
     },
     {
      "name": "Antonio Williams",
@@ -1525,9 +1525,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 0 @ DEN 0",
+     "matchup": "BUF 0 @ DEN 3",
      "stat": "0/0, 0 pass yds",
-     "clock": "12:25 - 1st",
+     "clock": "8:50 - 1st",
      "slot": "QB"
     },
     {
@@ -1767,9 +1767,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 0 vs BUF 0",
-     "stat": "no stats recorded",
-     "clock": "12:25 - 1st"
+     "matchup": "DEN 3 vs BUF 0",
+     "stat": "0 rec, 1 tgt, 0 yds",
+     "clock": "8:50 - 1st"
     },
     {
      "name": "Davante Adams",
@@ -1816,10 +1816,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 57.0,
+    "16": 62.0,
     "17": null
    },
-   "total": 251.0,
+   "total": 256.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1856,18 +1856,21 @@
      "slot": "RB"
     },
     {
-     "name": "Javonte Williams",
-     "cbs_name": "Javonte Williams",
+     "name": "RJ Harvey",
+     "cbs_name": "RJ Harvey",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "DAL",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 17.6,
+     "nfl": "DEN",
+     "state": "live",
+     "pts": 5.0,
+     "proj": 12.4,
      "roster_section": "starter",
-     "opp": "vs JAX",
-     "when": "Sun 8:20 PM ET",
-     "window": "SNF",
+     "opp": "vs BUF",
+     "when": "Fri 4:30 PM ET",
+     "window": "Fri",
+     "matchup": "DEN 3 vs BUF 0",
+     "stat": "2 rush, 6 yds · 2 rec, 2 tgt, 34 yds",
+     "clock": "8:50 - 1st",
      "slot": "RB"
     },
     {
@@ -2007,6 +2010,20 @@
      "window": "Sun 1p"
     },
     {
+     "name": "Javonte Williams",
+     "cbs_name": "Javonte Williams",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "DAL",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 17.6,
+     "roster_section": "starter",
+     "opp": "vs JAX",
+     "when": "Sun 8:20 PM ET",
+     "window": "SNF"
+    },
+    {
      "name": "Tyler Allgeier",
      "cbs_name": "Tyler Allgeier",
      "pos": "RB",
@@ -2019,23 +2036,6 @@
      "opp": "@ NO",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p"
-    },
-    {
-     "name": "RJ Harvey",
-     "cbs_name": "RJ Harvey",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "DEN",
-     "state": "live",
-     "pts": 0,
-     "proj": 12.4,
-     "roster_section": "starter",
-     "opp": "vs BUF",
-     "when": "Fri 4:30 PM ET",
-     "window": "Fri",
-     "matchup": "DEN 0 vs BUF 0",
-     "stat": "1 rush, 7 yds",
-     "clock": "12:25 - 1st"
     },
     {
      "name": "Ollie Gordon II",
@@ -2111,8 +2111,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 3,
-    "live": 0,
-    "left": 6
+    "live": 1,
+    "left": 5
    },
    "roster_counts": {
     "total": 19,
@@ -2121,7 +2121,7 @@
     "left": 15
    },
    "w16_roster_players": 19,
-   "rank": 3
+   "rank": 2
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
