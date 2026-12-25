@@ -262,8 +262,8 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 35.3,
-    "champ": 11.8,
+    "final": 35.2,
+    "champ": 11.7,
     "second": 23.5,
     "third": 22.7,
     "ev": 251,
@@ -506,8 +506,8 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 49.9,
-    "champ": 20.2,
+    "final": 50.0,
+    "champ": 20.3,
     "second": 29.7,
     "third": 23.5,
     "ev": 353,
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 5:49 PM ET",
+  "as_of": "Fri Dec 25, 5:56 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1882,8 +1882,8 @@
     "ev_total": 471
    },
    "EBris": {
-    "final": 35.3,
-    "champ": 11.8,
+    "final": 35.2,
+    "champ": 11.7,
     "second": 23.5,
     "third": 22.7,
     "ev": 251,
@@ -1891,8 +1891,8 @@
     "ev_total": 251
    },
    "Coolers": {
-    "final": 49.9,
-    "champ": 20.2,
+    "final": 50.0,
+    "champ": 20.3,
     "second": 29.7,
     "third": 23.5,
     "ev": 353,
@@ -2059,7 +2059,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 5:49 PM ET",
+   "as_of": "Fri Dec 25, 5:56 PM ET",
    "teams": {
     "Whole": {
      "pts": 37.0,
@@ -2083,8 +2083,8 @@
        "when": "Fri 4:30 PM",
        "state": "live",
        "pts": 6.0,
-       "stat": "4 rush, 12 yds \u00b7 2 rec, 2 tgt, 13 yds",
-       "clock": "2:00 - 2nd"
+       "stat": "5 rush, 18 yds \u00b7 2 rec, 2 tgt, 13 yds",
+       "clock": "1:17 - 2nd"
       },
       {
        "slot": "WR-TE",
@@ -2187,7 +2187,7 @@
        "state": "live",
        "pts": 0,
        "stat": "no stats recorded",
-       "clock": "2:00 - 2nd"
+       "clock": "1:17 - 2nd"
       }
      ],
      "left_rows": [
@@ -2288,7 +2288,7 @@
        "state": "live",
        "pts": 3.0,
        "stat": "1 rec, 2 tgt, 19 yds",
-       "clock": "2:00 - 2nd"
+       "clock": "1:17 - 2nd"
       }
      ],
      "left_rows": [
@@ -2420,7 +2420,7 @@
        "state": "live",
        "pts": 5.0,
        "stat": "2 rec, 3 tgt, 35 yds",
-       "clock": "2:00 - 2nd"
+       "clock": "1:17 - 2nd"
       }
      ],
      "left_rows": [
@@ -2477,10 +2477,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.731,
-   "Easy": 0.943,
-   "Coolers": 0.956,
-   "EBris": 0.636
+   "Whole": 0.73,
+   "Easy": 0.941,
+   "Coolers": 0.955,
+   "EBris": 0.634
   },
   "odds_model": "v2"
  }
