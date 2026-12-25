@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Thu Dec 24, 8:28 PM ET",
+  "as_of": "Thu Dec 24, 8:35 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 64.1,
-    "champ": 39.1,
+    "final": 64.0,
+    "champ": 39.0,
     "second": 25.0,
-    "third": 21.8,
-    "ev": 482,
+    "third": 21.9,
+    "ev": 481,
     "rs": 165,
-    "ev_total": 647
+    "ev_total": 646
    },
    "Easy": {
-    "final": 47.2,
-    "champ": 22.0,
-    "second": 25.3,
+    "final": 47.1,
+    "champ": 21.9,
+    "second": 25.2,
     "third": 26.5,
-    "ev": 350,
+    "ev": 349,
     "rs": 0,
-    "ev_total": 350
+    "ev_total": 349
    },
    "Coolers": {
-    "final": 44.4,
+    "final": 44.3,
     "champ": 19.3,
     "second": 25.0,
-    "third": 25.3,
+    "third": 25.4,
     "ev": 325,
     "rs": 0,
     "ev_total": 325
    },
    "EBris": {
-    "final": 44.3,
-    "champ": 19.6,
-    "second": 24.7,
-    "third": 26.3,
-    "ev": 327,
+    "final": 44.7,
+    "champ": 19.8,
+    "second": 24.9,
+    "third": 26.2,
+    "ev": 330,
     "rs": 0,
-    "ev_total": 327
+    "ev_total": 330
    }
   },
   "odds_note": "Fresh 200,000-run sim with the site model (smoothed bootstrap of each team's 14 regular-season scores), Week 15 results locked in. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1905,7 +1905,7 @@
    "Whole": 0.0,
    "Easy": 0.0,
    "Coolers": 0.0,
-   "EBris": 2.0
+   "EBris": 4.0
   },
   "kickoff": {
    "et": "Thu Dec 24, 8:15 PM ET",
@@ -1940,7 +1940,7 @@
      "day": "Thu Dec 24",
      "window": "Thu",
      "state": "in",
-     "score": "HOU 0, PHI 0"
+     "score": "HOU 7, PHI 0"
     },
     {
      "game": "GB @ CHI",
@@ -2057,7 +2057,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Thu Dec 24, 8:28 PM ET",
+   "as_of": "Thu Dec 24, 8:35 PM ET",
    "teams": {
     "Whole": {
      "pts": 0.0,
@@ -2355,7 +2355,7 @@
      ]
     },
     "EBris": {
-     "pts": 2.0,
+     "pts": 4.0,
      "proj": 189.6,
      "starters": 9,
      "played": 0,
@@ -2373,12 +2373,12 @@
        "slot": "WR-TE",
        "name": "Nico Collins",
        "nfl": "HOU",
-       "matchup": "HOU 0 @ PHI 0",
+       "matchup": "HOU 7 @ PHI 0",
        "when": "Thu 8:15 PM",
        "state": "live",
-       "pts": 2.0,
-       "stat": "1 rec, 1 tgt, 3 yds",
-       "clock": "9:02 - 1st"
+       "pts": 4.0,
+       "stat": "2 rec, 2 tgt, 8 yds",
+       "clock": "4:14 - 1st"
       }
      ],
      "left_rows": [
@@ -2465,7 +2465,7 @@
    "Whole": 1.0,
    "Easy": 1.0,
    "Coolers": 1.0,
-   "EBris": 0.99
+   "EBris": 0.982
   }
  }
 }
