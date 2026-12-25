@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 2:47 PM ET",
+ "as_of": "Fri Dec 25, 2:54 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -621,10 +621,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 8.0,
+    "16": 11.0,
     "17": null
    },
-   "total": 188.0,
+   "total": 191.0,
    "optimal": [
     {
      "name": "Patrick Mahomes",
@@ -678,15 +678,15 @@
      "grp": "WRTE",
      "nfl": "CHI",
      "state": "live",
-     "pts": 8.0,
+     "pts": 11.0,
      "proj": 20.6,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "CHI 7 vs GB 10",
-     "stat": "1 rec, 1 tgt, 1 yds, 1 TD",
-     "clock": "11:37 - 3rd",
+     "stat": "2 rec, 2 tgt, 16 yds, 1 TD",
+     "clock": "8:18 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1180,10 +1180,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 12.0,
+    "16": 16.0,
     "17": null
    },
-   "total": 233.0,
+   "total": 237.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1192,15 +1192,15 @@
      "grp": "QB",
      "nfl": "CHI",
      "state": "live",
-     "pts": 7.0,
+     "pts": 11.0,
      "proj": 27.9,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "CHI 7 vs GB 10",
-     "stat": "7/12, 49 pass yds · 1 pass TD · 2 rush, 11 yds · 1 fumble lost",
-     "clock": "11:37 - 3rd",
+     "stat": "11/16, 85 pass yds · 1 pass TD · 2 rush, 11 yds · 1 fumble lost",
+     "clock": "8:18 - 3rd",
      "slot": "QB"
     },
     {
@@ -1218,7 +1218,7 @@
      "window": "Fri",
      "matchup": "GB 10 @ CHI 7",
      "stat": "12 rush, 20 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "11:37 - 3rd",
+     "clock": "8:18 - 3rd",
      "slot": "RB"
     },
     {
@@ -1489,10 +1489,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 26.0,
+    "16": 30.0,
     "17": null
    },
-   "total": 190.0,
+   "total": 194.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1516,15 +1516,15 @@
      "grp": "RB",
      "nfl": "CHI",
      "state": "live",
-     "pts": 5,
+     "pts": 7.0,
      "proj": 8.9,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "CHI 7 vs GB 10",
-     "stat": "8 rush, 36 yds",
-     "clock": "11:37 - 3rd",
+     "stat": "8 rush, 36 yds · 1 rec, 1 tgt, 8 yds",
+     "clock": "8:18 - 3rd",
      "slot": "RB"
     },
     {
@@ -1624,15 +1624,15 @@
      "grp": "DEF",
      "nfl": "CHI",
      "state": "live",
-     "pts": 21.0,
+     "pts": 23.0,
      "proj": 13.5,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "CHI 7 vs GB 10",
-     "stat": "0 sacks · 1 INT · 10 PA · 174 yds allowed",
-     "clock": "11:37 - 3rd",
+     "stat": "0 sacks · 2 INT · 10 PA · 174 yds allowed",
+     "clock": "8:18 - 3rd",
      "slot": "DEF"
     }
    ],
