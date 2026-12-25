@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 4:04 PM ET",
+ "as_of": "Fri Dec 25, 4:11 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -684,9 +684,9 @@
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 21 vs GB 13",
+     "matchup": "CHI 21 vs GB 19",
      "stat": "2 rec, 2 tgt, 16 yds, 1 TD",
-     "clock": "1:21 - 4th",
+     "clock": "0:32 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1198,9 +1198,9 @@
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 21 vs GB 13",
-     "stat": "17/28, 120 pass yds · 1 pass TD · 3 rush, 8 yds · 1 fumble lost",
-     "clock": "1:21 - 4th",
+     "matchup": "CHI 21 vs GB 19",
+     "stat": "17/28, 120 pass yds · 1 pass TD · 5 rush, 6 yds · 1 fumble lost",
+     "clock": "0:32 - 4th",
      "slot": "QB"
     },
     {
@@ -1216,9 +1216,9 @@
      "opp": "@ CHI",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "GB 13 @ CHI 21",
+     "matchup": "GB 19 @ CHI 21",
      "stat": "16 rush, 29 yds · 2 rec, 4 tgt, 7 yds",
-     "clock": "1:21 - 4th",
+     "clock": "0:32 - 4th",
      "slot": "RB"
     },
     {
@@ -1489,10 +1489,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 34.0,
+    "16": 32.0,
     "17": null
    },
-   "total": 198.0,
+   "total": 196.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1522,9 +1522,9 @@
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 21 vs GB 13",
+     "matchup": "CHI 21 vs GB 19",
      "stat": "13 rush, 54 yds · 2 rec, 2 tgt, 9 yds",
-     "clock": "1:21 - 4th",
+     "clock": "0:32 - 4th",
      "slot": "RB"
     },
     {
@@ -1624,15 +1624,15 @@
      "grp": "DEF",
      "nfl": "CHI",
      "state": "live",
-     "pts": 22.0,
+     "pts": 20.0,
      "proj": 13.5,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 21 vs GB 13",
-     "stat": "2 sacks · 2 INT · 13 PA · 283 yds allowed",
-     "clock": "1:21 - 4th",
+     "matchup": "CHI 21 vs GB 19",
+     "stat": "2 sacks · 2 INT · 19 PA · 297 yds allowed",
+     "clock": "0:32 - 4th",
      "slot": "DEF"
     }
    ],
