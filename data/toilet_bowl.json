@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 3:17 PM ET",
+ "as_of": "Fri Dec 25, 3:22 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -686,7 +686,7 @@
      "window": "Fri",
      "matchup": "CHI 14 vs GB 10",
      "stat": "2 rec, 2 tgt, 16 yds, 1 TD",
-     "clock": "15:00 - 4th",
+     "clock": "13:41 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1180,10 +1180,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 16.0,
+    "16": 17.0,
     "17": null
    },
-   "total": 237.0,
+   "total": 238.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1192,15 +1192,15 @@
      "grp": "QB",
      "nfl": "CHI",
      "state": "live",
-     "pts": 9.0,
+     "pts": 10.0,
      "proj": 27.9,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "CHI 14 vs GB 10",
-     "stat": "13/20, 97 pass yds · 1 pass TD · 3 rush, 8 yds · 1 fumble lost",
-     "clock": "15:00 - 4th",
+     "stat": "14/22, 111 pass yds · 1 pass TD · 3 rush, 8 yds · 1 fumble lost",
+     "clock": "13:41 - 4th",
      "slot": "QB"
     },
     {
@@ -1218,7 +1218,7 @@
      "window": "Fri",
      "matchup": "GB 10 @ CHI 14",
      "stat": "13 rush, 22 yds · 1 rec, 3 tgt, 9 yds",
-     "clock": "15:00 - 4th",
+     "clock": "13:41 - 4th",
      "slot": "RB"
     },
     {
@@ -1524,7 +1524,7 @@
      "window": "Fri",
      "matchup": "CHI 14 vs GB 10",
      "stat": "12 rush, 49 yds · 1 rec, 1 tgt, 8 yds",
-     "clock": "15:00 - 4th",
+     "clock": "13:41 - 4th",
      "slot": "RB"
     },
     {
@@ -1632,7 +1632,7 @@
      "window": "Fri",
      "matchup": "CHI 14 vs GB 10",
      "stat": "0 sacks · 2 INT · 10 PA · 202 yds allowed",
-     "clock": "15:00 - 4th",
+     "clock": "13:41 - 4th",
      "slot": "DEF"
     }
    ],
