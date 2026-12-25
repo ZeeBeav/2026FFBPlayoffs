@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 1:37 PM ET",
+ "as_of": "Fri Dec 25, 1:44 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -686,7 +686,7 @@
      "window": "Fri",
      "matchup": "CHI 7 vs GB 0",
      "stat": "1 rec, 1 tgt, 1 yds, 1 TD",
-     "clock": "2:06 - 1st",
+     "clock": "15:00 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1199,8 +1199,8 @@
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "CHI 7 vs GB 0",
-     "stat": "5/8, 35 pass yds · 1 pass TD · 1 rush, 5 yds",
-     "clock": "2:06 - 1st",
+     "stat": "5/8, 40 pass yds · 1 pass TD · 1 rush, 5 yds",
+     "clock": "15:00 - 2nd",
      "slot": "QB"
     },
     {
@@ -1232,8 +1232,8 @@
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "GB 0 @ CHI 7",
-     "stat": "4 rush, 5 yds",
-     "clock": "2:06 - 1st",
+     "stat": "5 rush, 7 yds",
+     "clock": "15:00 - 2nd",
      "slot": "RB"
     },
     {
@@ -1489,10 +1489,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 43.0,
+    "16": 38.0,
     "17": null
    },
-   "total": 207.0,
+   "total": 202.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1539,7 +1539,7 @@
      "window": "Fri",
      "matchup": "CHI 7 vs GB 0",
      "stat": "3 rush, 10 yds",
-     "clock": "2:06 - 1st",
+     "clock": "15:00 - 2nd",
      "slot": "RB"
     },
     {
@@ -1624,15 +1624,15 @@
      "grp": "DEF",
      "nfl": "CHI",
      "state": "live",
-     "pts": 43.0,
+     "pts": 38.0,
      "proj": 13.5,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
      "matchup": "CHI 7 vs GB 0",
-     "stat": "0 sacks · 0 INT · 0 PA · 28 yds allowed",
-     "clock": "2:06 - 1st",
+     "stat": "0 sacks · 0 INT · 0 PA · 67 yds allowed",
+     "clock": "15:00 - 2nd",
      "slot": "DEF"
     }
    ],
