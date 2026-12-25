@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Thu Dec 24, 8:21 PM ET",
+  "as_of": "Thu Dec 24, 8:28 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 64.4,
-    "champ": 39.3,
-    "second": 25.1,
-    "third": 21.7,
-    "ev": 484,
+    "final": 64.1,
+    "champ": 39.1,
+    "second": 25.0,
+    "third": 21.8,
+    "ev": 482,
     "rs": 165,
-    "ev_total": 649
+    "ev_total": 647
    },
    "Easy": {
-    "final": 47.5,
-    "champ": 22.1,
-    "second": 25.5,
-    "third": 26.4,
-    "ev": 352,
+    "final": 47.2,
+    "champ": 22.0,
+    "second": 25.3,
+    "third": 26.5,
+    "ev": 350,
     "rs": 0,
-    "ev_total": 352
+    "ev_total": 350
    },
    "Coolers": {
-    "final": 44.5,
-    "champ": 19.4,
-    "second": 25.1,
+    "final": 44.4,
+    "champ": 19.3,
+    "second": 25.0,
     "third": 25.3,
-    "ev": 326,
+    "ev": 325,
     "rs": 0,
-    "ev_total": 326
+    "ev_total": 325
    },
    "EBris": {
-    "final": 43.5,
-    "champ": 19.3,
-    "second": 24.3,
-    "third": 26.7,
-    "ev": 323,
+    "final": 44.3,
+    "champ": 19.6,
+    "second": 24.7,
+    "third": 26.3,
+    "ev": 327,
     "rs": 0,
-    "ev_total": 323
+    "ev_total": 327
    }
   },
   "odds_note": "Fresh 200,000-run sim with the site model (smoothed bootstrap of each team's 14 regular-season scores), Week 15 results locked in. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1905,7 +1905,7 @@
    "Whole": 0.0,
    "Easy": 0.0,
    "Coolers": 0.0,
-   "EBris": 0.0
+   "EBris": 2.0
   },
   "kickoff": {
    "et": "Thu Dec 24, 8:15 PM ET",
@@ -2057,7 +2057,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Thu Dec 24, 8:21 PM ET",
+   "as_of": "Thu Dec 24, 8:28 PM ET",
    "teams": {
     "Whole": {
      "pts": 0.0,
@@ -2355,7 +2355,7 @@
      ]
     },
     "EBris": {
-     "pts": 0.0,
+     "pts": 2.0,
      "proj": 189.6,
      "starters": 9,
      "played": 0,
@@ -2376,9 +2376,9 @@
        "matchup": "HOU 0 @ PHI 0",
        "when": "Thu 8:15 PM",
        "state": "live",
-       "pts": 0,
-       "stat": "no stats recorded",
-       "clock": "12:00 - 1st"
+       "pts": 2.0,
+       "stat": "1 rec, 1 tgt, 3 yds",
+       "clock": "9:02 - 1st"
       }
      ],
      "left_rows": [
@@ -2465,7 +2465,7 @@
    "Whole": 1.0,
    "Easy": 1.0,
    "Coolers": 1.0,
-   "EBris": 0.995
+   "EBris": 0.99
   }
  }
 }
