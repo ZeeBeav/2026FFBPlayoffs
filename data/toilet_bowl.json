@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 24, 11:16 PM ET",
+ "as_of": "Thu Dec 24, 11:23 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -29,8 +29,8 @@
  },
  "nfl_w16": {
   "total": 16,
-  "final": 0,
-  "live": 1,
+  "final": 1,
+  "live": 0,
   "left": 15
  },
  "order": [
@@ -207,7 +207,7 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "PHI",
-     "state": "live",
+     "state": "final",
      "pts": 0,
      "proj": 0,
      "roster_section": "bench",
@@ -215,8 +215,7 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "PHI 13 vs HOU 17",
-     "stat": "0/0, 0 pass yds",
-     "clock": "0:09 - 4th"
+     "stat": "0/0, 0 pass yds"
     },
     {
      "name": "Dylan Sampson",
@@ -325,8 +324,8 @@
    },
    "roster_counts": {
     "total": 17,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 16
    },
    "w16_roster_players": 17,
@@ -347,10 +346,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 31.0,
+    "16": 37.0,
     "17": null
    },
-   "total": 261.0,
+   "total": 267.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -403,16 +402,15 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "PHI",
-     "state": "live",
-     "pts": 6.0,
+     "state": "final",
+     "pts": 12.0,
      "proj": 20.4,
      "roster_section": "bench",
      "opp": "vs HOU",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "PHI 13 vs HOU 17",
-     "stat": "2 rec, 5 tgt, 40 yds",
-     "clock": "0:09 - 4th",
+     "stat": "3 rec, 7 tgt, 44 yds",
      "slot": "WR/TE"
     },
     {
@@ -481,7 +479,7 @@
      "pos": "DEF",
      "grp": "DEF",
      "nfl": "HOU",
-     "state": "live",
+     "state": "final",
      "pts": 25.0,
      "proj": 23.2,
      "roster_section": "bench",
@@ -489,8 +487,7 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 17 @ PHI 13",
-     "stat": "3 sacks · 0 INT · 1 FF · 13 PA · 214 yds allowed",
-     "clock": "0:09 - 4th",
+     "stat": "3 sacks · 0 INT · 1 FF · 13 PA · 217 yds allowed",
      "slot": "DEF"
     }
    ],
@@ -596,14 +593,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 7
    },
    "roster_counts": {
     "total": 16,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 14
    },
    "w16_roster_players": 16,
@@ -1296,7 +1293,7 @@
      "pos": "K",
      "grp": "K",
      "nfl": "HOU",
-     "state": "live",
+     "state": "final",
      "pts": 2.0,
      "proj": 14.5,
      "roster_section": "starter",
@@ -1305,7 +1302,6 @@
      "window": "Thu",
      "matchup": "HOU 17 @ PHI 13",
      "stat": "FG 1/3 · (42 yd) · XP 2/2",
-     "clock": "0:09 - 4th",
      "slot": "K"
     },
     {
@@ -1373,7 +1369,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "HOU",
-     "state": "live",
+     "state": "final",
      "pts": 0,
      "proj": 0,
      "roster_section": "bench",
@@ -1381,8 +1377,7 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 17 @ PHI 13",
-     "stat": "no stats recorded",
-     "clock": "0:09 - 4th"
+     "stat": "no stats recorded"
     },
     {
      "name": "Emeka Egbuka",
@@ -1457,14 +1452,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 8
    },
    "roster_counts": {
     "total": 18,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 16
    },
    "w16_roster_players": 18,
@@ -1795,7 +1790,7 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "HOU",
-     "state": "live",
+     "state": "final",
      "pts": 19.0,
      "proj": 23.7,
      "roster_section": "starter",
@@ -1804,7 +1799,6 @@
      "window": "Thu",
      "matchup": "HOU 17 @ PHI 13",
      "stat": "16/28, 114 pass yds · 2 pass TD · 5 rush, 15 yds",
-     "clock": "0:09 - 4th",
      "slot": "QB"
     },
     {
@@ -1813,7 +1807,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "HOU",
-     "state": "live",
+     "state": "final",
      "pts": 14.0,
      "proj": 13.1,
      "roster_section": "bench",
@@ -1822,7 +1816,6 @@
      "window": "Thu",
      "matchup": "HOU 17 @ PHI 13",
      "stat": "17 rush, 68 yds · 2 rec, 2 tgt, 11 yds",
-     "clock": "0:09 - 4th",
      "slot": "RB"
     },
     {
@@ -1846,7 +1839,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "HOU",
-     "state": "live",
+     "state": "final",
      "pts": 24.0,
      "proj": 6.1,
      "roster_section": "bench",
@@ -1855,7 +1848,6 @@
      "window": "Thu",
      "matchup": "HOU 17 @ PHI 13",
      "stat": "6 rec, 8 tgt, 66 yds, 1 TD",
-     "clock": "0:09 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2078,14 +2070,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 3,
+    "played": 3,
+    "live": 0,
     "left": 6
    },
    "roster_counts": {
     "total": 19,
-    "played": 0,
-    "live": 3,
+    "played": 3,
+    "live": 0,
     "left": 16
    },
    "w16_roster_players": 19,
@@ -2209,7 +2201,7 @@
      "nfl": "LAC",
      "state": "pre",
      "pts": 0.0,
-     "proj": 22.0,
+     "proj": 22.1,
      "roster_section": "starter",
      "opp": "@ MIA",
      "when": "Sun 1:00 PM ET",
