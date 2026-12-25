@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 24, 9:31 PM ET",
+ "as_of": "Thu Dec 24, 9:38 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -35,8 +35,8 @@
  },
  "order": [
   "Franco",
-  "Cajun",
   "Calmer",
+  "Cajun",
   "Camp",
   "Achane",
   "Twitchy",
@@ -216,7 +216,7 @@
      "window": "Thu",
      "matchup": "PHI 7 vs HOU 7",
      "stat": "0/0, 0 pass yds",
-     "clock": "1:26 - 2nd"
+     "clock": "0:02 - 2nd"
     },
     {
      "name": "Dylan Sampson",
@@ -411,8 +411,8 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "PHI 7 vs HOU 7",
-     "stat": "1 rec, 2 tgt, 9 yds",
-     "clock": "1:26 - 2nd",
+     "stat": "1 rec, 3 tgt, 9 yds",
+     "clock": "0:02 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -489,8 +489,8 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 7",
-     "stat": "1 sacks · 0 INT · 1 FF · 7 PA · 75 yds allowed",
-     "clock": "1:26 - 2nd",
+     "stat": "1 sacks · 0 INT · 1 FF · 7 PA · 78 yds allowed",
+     "clock": "0:02 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -1305,7 +1305,7 @@
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 7",
      "stat": "FG 0/1 · XP 1/1",
-     "clock": "1:26 - 2nd",
+     "clock": "0:02 - 2nd",
      "slot": "K"
     },
     {
@@ -1382,7 +1382,7 @@
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 7",
      "stat": "no stats recorded",
-     "clock": "1:26 - 2nd"
+     "clock": "0:02 - 2nd"
     },
     {
      "name": "Emeka Egbuka",
@@ -1468,7 +1468,7 @@
     "left": 16
    },
    "w16_roster_players": 18,
-   "rank": 2
+   "rank": 3
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
@@ -1784,10 +1784,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 21.0,
+    "16": 27.0,
     "17": null
    },
-   "total": 215.0,
+   "total": 221.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1796,15 +1796,15 @@
      "grp": "QB",
      "nfl": "HOU",
      "state": "live",
-     "pts": 9.0,
+     "pts": 10.0,
      "proj": 23.7,
      "roster_section": "starter",
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 7",
-     "stat": "7/11, 41 pass yds · 1 pass TD · 3 rush, 7 yds",
-     "clock": "1:26 - 2nd",
+     "stat": "9/15, 52 pass yds · 1 pass TD · 4 rush, 13 yds",
+     "clock": "0:02 - 2nd",
      "slot": "QB"
     },
     {
@@ -1814,15 +1814,15 @@
      "grp": "RB",
      "nfl": "HOU",
      "state": "live",
-     "pts": 7,
+     "pts": 12.0,
      "proj": 13.1,
      "roster_section": "bench",
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 7",
-     "stat": "9 rush, 41 yds",
-     "clock": "1:26 - 2nd",
+     "stat": "9 rush, 41 yds · 2 rec, 2 tgt, 11 yds",
+     "clock": "0:02 - 2nd",
      "slot": "RB"
     },
     {
@@ -1855,7 +1855,7 @@
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 7",
      "stat": "2 rec, 4 tgt, 14 yds",
-     "clock": "1:26 - 2nd",
+     "clock": "0:02 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -2089,7 +2089,7 @@
     "left": 16
    },
    "w16_roster_players": 19,
-   "rank": 3
+   "rank": 2
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
