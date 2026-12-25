@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 4:11 PM ET",
+ "as_of": "Fri Dec 25, 4:16 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -29,8 +29,8 @@
  },
  "nfl_w16": {
   "total": 16,
-  "final": 1,
-  "live": 1,
+  "final": 2,
+  "live": 0,
   "left": 14
  },
  "order": [
@@ -677,7 +677,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "CHI",
-     "state": "live",
+     "state": "final",
      "pts": 11.0,
      "proj": 20.6,
      "roster_section": "starter",
@@ -686,7 +686,6 @@
      "window": "Fri",
      "matchup": "CHI 21 vs GB 19",
      "stat": "2 rec, 2 tgt, 16 yds, 1 TD",
-     "clock": "0:32 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -867,14 +866,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 8
    },
    "roster_counts": {
     "total": 16,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 15
    },
    "w16_roster_players": 16,
@@ -1191,7 +1190,7 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "CHI",
-     "state": "live",
+     "state": "final",
      "pts": 11.0,
      "proj": 27.9,
      "roster_section": "starter",
@@ -1200,7 +1199,6 @@
      "window": "Fri",
      "matchup": "CHI 21 vs GB 19",
      "stat": "17/28, 120 pass yds · 1 pass TD · 5 rush, 6 yds · 1 fumble lost",
-     "clock": "0:32 - 4th",
      "slot": "QB"
     },
     {
@@ -1209,7 +1207,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "GB",
-     "state": "live",
+     "state": "final",
      "pts": 8.0,
      "proj": 18.0,
      "roster_section": "starter",
@@ -1218,7 +1216,6 @@
      "window": "Fri",
      "matchup": "GB 19 @ CHI 21",
      "stat": "16 rush, 29 yds · 2 rec, 4 tgt, 7 yds",
-     "clock": "0:32 - 4th",
      "slot": "RB"
     },
     {
@@ -1461,14 +1458,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 1,
-    "live": 2,
+    "played": 3,
+    "live": 0,
     "left": 6
    },
    "roster_counts": {
     "total": 18,
-    "played": 2,
-    "live": 2,
+    "played": 4,
+    "live": 0,
     "left": 14
    },
    "w16_roster_players": 18,
@@ -1515,7 +1512,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "CHI",
-     "state": "live",
+     "state": "final",
      "pts": 12.0,
      "proj": 8.9,
      "roster_section": "starter",
@@ -1524,7 +1521,6 @@
      "window": "Fri",
      "matchup": "CHI 21 vs GB 19",
      "stat": "13 rush, 54 yds · 2 rec, 2 tgt, 9 yds",
-     "clock": "0:32 - 4th",
      "slot": "RB"
     },
     {
@@ -1623,7 +1619,7 @@
      "pos": "DEF",
      "grp": "DEF",
      "nfl": "CHI",
-     "state": "live",
+     "state": "final",
      "pts": 20.0,
      "proj": 13.5,
      "roster_section": "starter",
@@ -1632,7 +1628,6 @@
      "window": "Fri",
      "matchup": "CHI 21 vs GB 19",
      "stat": "2 sacks · 2 INT · 19 PA · 297 yds allowed",
-     "clock": "0:32 - 4th",
      "slot": "DEF"
     }
    ],
@@ -1766,14 +1761,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 7
    },
    "roster_counts": {
     "total": 18,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 16
    },
    "w16_roster_players": 18,
