@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 5:56 PM ET",
+ "as_of": "Fri Dec 25, 6:03 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 29.0,
+    "16": 32.0,
     "17": null
    },
-   "total": 238.0,
+   "total": 241.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -176,15 +176,15 @@
      "grp": "K",
      "nfl": "DEN",
      "state": "live",
-     "pts": 3.0,
+     "pts": 6.0,
      "proj": 12.8,
      "roster_section": "starter",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 3 vs BUF 10",
-     "stat": "FG 1/1 · (23 yd) · XP 0/0",
-     "clock": "1:17 - 2nd",
+     "matchup": "DEN 6 vs BUF 10",
+     "stat": "FG 2/2 · (23, 27 yd) · XP 0/0",
+     "clock": "0:27 - 2nd",
      "slot": "K"
     },
     {
@@ -200,9 +200,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 3 vs BUF 10",
-     "stat": "1 sacks · 0 INT · 10 PA · 125 yds allowed",
-     "clock": "1:17 - 2nd",
+     "matchup": "DEN 6 vs BUF 10",
+     "stat": "1 sacks · 0 INT · 10 PA · 131 yds allowed",
+     "clock": "0:27 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -314,15 +314,15 @@
      "grp": "DEF",
      "nfl": "BUF",
      "state": "live",
-     "pts": 21.0,
+     "pts": 19.0,
      "proj": 15.5,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 3",
-     "stat": "0 sacks · 0 INT · 3 PA · 160 yds allowed",
-     "clock": "1:17 - 2nd"
+     "matchup": "BUF 10 @ DEN 6",
+     "stat": "0 sacks · 0 INT · 6 PA · 214 yds allowed",
+     "clock": "0:27 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -355,10 +355,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 53.0,
+    "16": 58.0,
     "17": null
    },
-   "total": 283.0,
+   "total": 288.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -429,15 +429,15 @@
      "grp": "WRTE",
      "nfl": "DEN",
      "state": "live",
-     "pts": 7.0,
+     "pts": 12.0,
      "proj": 14.2,
      "roster_section": "starter",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 3 vs BUF 10",
-     "stat": "3 rec, 6 tgt, 16 yds",
-     "clock": "1:17 - 2nd",
+     "matchup": "DEN 6 vs BUF 10",
+     "stat": "4 rec, 8 tgt, 38 yds",
+     "clock": "0:27 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -483,9 +483,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 3",
+     "matchup": "BUF 10 @ DEN 6",
      "stat": "FG 1/1 · (43 yd) · XP 1/1",
-     "clock": "1:17 - 2nd",
+     "clock": "0:27 - 2nd",
      "slot": "K"
     },
     {
@@ -942,9 +942,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 3",
+     "matchup": "BUF 10 @ DEN 6",
      "stat": "8 rush, 37 yds · 1 rec, 1 tgt, 13 yds",
-     "clock": "1:17 - 2nd",
+     "clock": "0:27 - 2nd",
      "slot": "RB"
     },
     {
@@ -975,9 +975,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 3",
+     "matchup": "BUF 10 @ DEN 6",
      "stat": "4 rec, 5 tgt, 32 yds, 1 TD",
-     "clock": "1:17 - 2nd",
+     "clock": "0:27 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1525,9 +1525,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 3",
-     "stat": "8/15, 65 pass yds · 1 pass TD · 2 rush, 23 yds",
-     "clock": "1:17 - 2nd",
+     "matchup": "BUF 10 @ DEN 6",
+     "stat": "9/17, 71 pass yds · 1 pass TD · 2 rush, 23 yds",
+     "clock": "0:27 - 2nd",
      "slot": "QB"
     },
     {
@@ -1575,9 +1575,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 3 vs BUF 10",
+     "matchup": "DEN 6 vs BUF 10",
      "stat": "1 rec, 3 tgt, 8 yds",
-     "clock": "1:17 - 2nd",
+     "clock": "0:27 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1868,9 +1868,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 3 vs BUF 10",
+     "matchup": "DEN 6 vs BUF 10",
      "stat": "4 rush, 18 yds · 2 rec, 2 tgt, 34 yds",
-     "clock": "1:17 - 2nd",
+     "clock": "0:27 - 2nd",
      "slot": "RB"
     },
     {
