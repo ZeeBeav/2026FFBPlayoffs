@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 3:01 PM ET",
+ "as_of": "Fri Dec 25, 3:08 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -684,9 +684,9 @@
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 7 vs GB 10",
+     "matchup": "CHI 14 vs GB 10",
      "stat": "2 rec, 2 tgt, 16 yds, 1 TD",
-     "clock": "4:43 - 3rd",
+     "clock": "3:12 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1198,9 +1198,9 @@
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 7 vs GB 10",
+     "matchup": "CHI 14 vs GB 10",
      "stat": "12/18, 89 pass yds · 1 pass TD · 3 rush, 8 yds · 1 fumble lost",
-     "clock": "4:43 - 3rd",
+     "clock": "3:12 - 3rd",
      "slot": "QB"
     },
     {
@@ -1216,9 +1216,9 @@
      "opp": "@ CHI",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "GB 10 @ CHI 7",
-     "stat": "12 rush, 20 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "4:43 - 3rd",
+     "matchup": "GB 10 @ CHI 14",
+     "stat": "13 rush, 22 yds · 0 rec, 2 tgt, 0 yds",
+     "clock": "3:12 - 3rd",
      "slot": "RB"
     },
     {
@@ -1489,10 +1489,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 28.0,
+    "16": 29.0,
     "17": null
    },
-   "total": 192.0,
+   "total": 193.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1516,15 +1516,15 @@
      "grp": "RB",
      "nfl": "CHI",
      "state": "live",
-     "pts": 5.0,
+     "pts": 6.0,
      "proj": 8.9,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 7 vs GB 10",
-     "stat": "10 rush, 38 yds · 1 rec, 1 tgt, 8 yds",
-     "clock": "4:43 - 3rd",
+     "matchup": "CHI 14 vs GB 10",
+     "stat": "11 rush, 40 yds · 1 rec, 1 tgt, 8 yds",
+     "clock": "3:12 - 3rd",
      "slot": "RB"
     },
     {
@@ -1630,9 +1630,9 @@
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 7 vs GB 10",
-     "stat": "0 sacks · 2 INT · 10 PA · 174 yds allowed",
-     "clock": "4:43 - 3rd",
+     "matchup": "CHI 14 vs GB 10",
+     "stat": "0 sacks · 2 INT · 10 PA · 193 yds allowed",
+     "clock": "3:12 - 3rd",
      "slot": "DEF"
     }
    ],
