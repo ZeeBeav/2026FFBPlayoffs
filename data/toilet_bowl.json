@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 5:14 PM ET",
+ "as_of": "Fri Dec 25, 5:21 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 43.0,
+    "16": 38.0,
     "17": null
    },
-   "total": 252.0,
+   "total": 247.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -184,7 +184,7 @@
      "window": "Fri",
      "matchup": "DEN 3 vs BUF 3",
      "stat": "FG 1/1 · (23 yd) · XP 0/0",
-     "clock": "14:45 - 2nd",
+     "clock": "13:31 - 2nd",
      "slot": "K"
     },
     {
@@ -194,15 +194,15 @@
      "grp": "DEF",
      "nfl": "DEN",
      "state": "live",
-     "pts": 40.0,
+     "pts": 35.0,
      "proj": 13.0,
      "roster_section": "bench",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "DEN 3 vs BUF 3",
-     "stat": "1 sacks · 0 INT · 3 PA · 48 yds allowed",
-     "clock": "14:45 - 2nd",
+     "stat": "1 sacks · 0 INT · 3 PA · 58 yds allowed",
+     "clock": "13:31 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -322,7 +322,7 @@
      "window": "Fri",
      "matchup": "BUF 3 @ DEN 3",
      "stat": "0 sacks · 0 INT · 3 PA · 100 yds allowed",
-     "clock": "14:45 - 2nd"
+     "clock": "13:31 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -437,7 +437,7 @@
      "window": "Fri",
      "matchup": "DEN 3 vs BUF 3",
      "stat": "2 rec, 4 tgt, 13 yds",
-     "clock": "14:45 - 2nd",
+     "clock": "13:31 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -485,7 +485,7 @@
      "window": "Fri",
      "matchup": "BUF 3 @ DEN 3",
      "stat": "FG 1/1 · (43 yd) · XP 0/0",
-     "clock": "14:45 - 2nd",
+     "clock": "13:31 - 2nd",
      "slot": "K"
     },
     {
@@ -909,10 +909,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 6.0,
+    "16": 7.0,
     "17": null
    },
-   "total": 218.0,
+   "total": 219.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -936,15 +936,15 @@
      "grp": "RB",
      "nfl": "BUF",
      "state": "live",
-     "pts": 3.0,
+     "pts": 4.0,
      "proj": 23.4,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 3 @ DEN 3",
-     "stat": "1 rush, 4 yds · 1 rec, 1 tgt, 13 yds",
-     "clock": "14:45 - 2nd",
+     "stat": "2 rush, 14 yds · 1 rec, 1 tgt, 13 yds",
+     "clock": "13:31 - 2nd",
      "slot": "RB"
     },
     {
@@ -977,7 +977,7 @@
      "window": "Fri",
      "matchup": "BUF 3 @ DEN 3",
      "stat": "1 rec, 1 tgt, 13 yds",
-     "clock": "14:45 - 2nd",
+     "clock": "13:31 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1526,8 +1526,8 @@
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 3 @ DEN 3",
-     "stat": "4/4, 27 pass yds · 1 rush, 17 yds",
-     "clock": "14:45 - 2nd",
+     "stat": "4/7, 27 pass yds · 1 rush, 17 yds",
+     "clock": "13:31 - 2nd",
      "slot": "QB"
     },
     {
@@ -1577,7 +1577,7 @@
      "window": "Fri",
      "matchup": "DEN 3 vs BUF 3",
      "stat": "1 rec, 2 tgt, 8 yds",
-     "clock": "14:45 - 2nd",
+     "clock": "13:31 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1870,7 +1870,7 @@
      "window": "Fri",
      "matchup": "DEN 3 vs BUF 3",
      "stat": "2 rush, 6 yds · 2 rec, 2 tgt, 34 yds",
-     "clock": "14:45 - 2nd",
+     "clock": "13:31 - 2nd",
      "slot": "RB"
     },
     {
