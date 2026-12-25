@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 6:38 PM ET",
+ "as_of": "Fri Dec 25, 6:45 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -36,9 +36,9 @@
  "order": [
   "Franco",
   "Calmer",
+  "Achane",
   "Cajun",
   "Camp",
-  "Achane",
   "Bijan",
   "Twitchy",
   "Kayvon"
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 29.0,
+    "16": 37.0,
     "17": null
    },
-   "total": 238.0,
+   "total": 246.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -176,15 +176,15 @@
      "grp": "K",
      "nfl": "DEN",
      "state": "live",
-     "pts": 6.0,
+     "pts": 14.0,
      "proj": 12.8,
      "roster_section": "starter",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 6 vs BUF 10",
-     "stat": "FG 2/2 · (23, 27 yd) · XP 0/0",
-     "clock": "5:38 - 3rd",
+     "matchup": "DEN 9 vs BUF 10",
+     "stat": "FG 3/3 · (23, 27, 44 yd) · XP 0/0",
+     "clock": "3:18 - 3rd",
      "slot": "K"
     },
     {
@@ -200,9 +200,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 6 vs BUF 10",
+     "matchup": "DEN 9 vs BUF 10",
      "stat": "2 sacks · 0 INT · 1 FF · 10 PA · 206 yds allowed",
-     "clock": "5:38 - 3rd",
+     "clock": "3:18 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -314,15 +314,15 @@
      "grp": "DEF",
      "nfl": "BUF",
      "state": "live",
-     "pts": 19.0,
+     "pts": 14.0,
      "proj": 15.5,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 6",
-     "stat": "0 sacks · 0 INT · 6 PA · 247 yds allowed",
-     "clock": "5:38 - 3rd"
+     "matchup": "BUF 10 @ DEN 9",
+     "stat": "0 sacks · 0 INT · 9 PA · 266 yds allowed",
+     "clock": "3:18 - 3rd"
     }
    ],
    "optimal_counts": {
@@ -338,7 +338,7 @@
     "left": 13
    },
    "w16_roster_players": 17,
-   "rank": 5
+   "rank": 3
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -355,10 +355,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 58.0,
+    "16": 60.0,
     "17": null
    },
-   "total": 288.0,
+   "total": 290.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -406,6 +406,24 @@
      "slot": "RB"
     },
     {
+     "name": "Jaylen Waddle",
+     "cbs_name": "Jaylen Waddle",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "DEN",
+     "state": "live",
+     "pts": 14.0,
+     "proj": 14.2,
+     "roster_section": "starter",
+     "opp": "vs BUF",
+     "when": "Fri 4:30 PM ET",
+     "window": "Fri",
+     "matchup": "DEN 9 vs BUF 10",
+     "stat": "5 rec, 8 tgt, 49 yds",
+     "clock": "3:18 - 3rd",
+     "slot": "WR/TE"
+    },
+    {
      "name": "DeVonta Smith",
      "cbs_name": "DeVonta Smith",
      "pos": "WR",
@@ -420,24 +438,6 @@
      "window": "Thu",
      "matchup": "PHI 13 vs HOU 17",
      "stat": "3 rec, 7 tgt, 44 yds",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Jaylen Waddle",
-     "cbs_name": "Jaylen Waddle",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "DEN",
-     "state": "live",
-     "pts": 12.0,
-     "proj": 14.2,
-     "roster_section": "starter",
-     "opp": "vs BUF",
-     "when": "Fri 4:30 PM ET",
-     "window": "Fri",
-     "matchup": "DEN 6 vs BUF 10",
-     "stat": "4 rec, 7 tgt, 38 yds",
-     "clock": "5:38 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -483,9 +483,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 6",
+     "matchup": "BUF 10 @ DEN 9",
      "stat": "FG 1/1 · (43 yd) · XP 1/1",
-     "clock": "5:38 - 3rd",
+     "clock": "3:18 - 3rd",
      "slot": "K"
     },
     {
@@ -942,9 +942,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 6",
+     "matchup": "BUF 10 @ DEN 9",
      "stat": "9 rush, 41 yds · 1 rec, 1 tgt, 13 yds",
-     "clock": "5:38 - 3rd",
+     "clock": "3:18 - 3rd",
      "slot": "RB"
     },
     {
@@ -975,9 +975,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 6",
+     "matchup": "BUF 10 @ DEN 9",
      "stat": "6 rec, 7 tgt, 43 yds, 1 TD",
-     "clock": "5:38 - 3rd",
+     "clock": "3:18 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1183,7 +1183,7 @@
     "left": 15
    },
    "w16_roster_players": 17,
-   "rank": 4
+   "rank": 5
   },
   "Cajun": {
    "name": "Cajun Coons",
@@ -1490,7 +1490,7 @@
     "left": 14
    },
    "w16_roster_players": 18,
-   "rank": 3
+   "rank": 4
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
@@ -1525,9 +1525,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 6",
+     "matchup": "BUF 10 @ DEN 9",
      "stat": "15/24, 139 pass yds · 1 pass TD · 3 rush, 26 yds",
-     "clock": "5:38 - 3rd",
+     "clock": "3:18 - 3rd",
      "slot": "QB"
     },
     {
@@ -1575,9 +1575,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 6 vs BUF 10",
+     "matchup": "DEN 9 vs BUF 10",
      "stat": "1 rec, 3 tgt, 8 yds",
-     "clock": "5:38 - 3rd",
+     "clock": "3:18 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1868,9 +1868,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 6 vs BUF 10",
+     "matchup": "DEN 9 vs BUF 10",
      "stat": "6 rush, 24 yds · 3 rec, 4 tgt, 31 yds",
-     "clock": "5:38 - 3rd",
+     "clock": "3:18 - 3rd",
      "slot": "RB"
     },
     {
