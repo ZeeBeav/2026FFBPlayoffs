@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 55.1,
-    "champ": 31.6,
-    "second": 23.5,
-    "third": 26.9,
-    "ev": 422,
+    "final": 49.9,
+    "champ": 27.1,
+    "second": 22.8,
+    "third": 30.8,
+    "ev": 387,
     "rs": 165,
-    "ev_total": 587
+    "ev_total": 552
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 52.3,
-    "champ": 33.3,
-    "second": 19.0,
-    "third": 31.7,
-    "ev": 421,
+    "final": 65.5,
+    "champ": 41.5,
+    "second": 24.1,
+    "third": 22.6,
+    "ev": 499,
     "rs": 0,
-    "ev_total": 421
+    "ev_total": 499
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 40.0,
-    "champ": 13.4,
-    "second": 26.6,
-    "third": 19.9,
-    "ev": 275,
+    "final": 35.1,
+    "champ": 11.5,
+    "second": 23.6,
+    "third": 22.8,
+    "ev": 249,
     "rs": 0,
-    "ev_total": 275
+    "ev_total": 249
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 52.6,
-    "champ": 21.7,
-    "second": 30.9,
-    "third": 21.5,
-    "ev": 367,
+    "final": 49.5,
+    "champ": 19.9,
+    "second": 29.5,
+    "third": 23.8,
+    "ev": 350,
     "rs": 0,
-    "ev_total": 367
+    "ev_total": 350
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 4:11 PM ET",
+  "as_of": "Fri Dec 25, 4:16 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 55.1,
-    "champ": 31.6,
-    "second": 23.5,
-    "third": 26.9,
-    "ev": 422,
+    "final": 49.9,
+    "champ": 27.1,
+    "second": 22.8,
+    "third": 30.8,
+    "ev": 387,
     "rs": 165,
-    "ev_total": 587
+    "ev_total": 552
    },
    "Easy": {
-    "final": 52.3,
-    "champ": 33.3,
-    "second": 19.0,
-    "third": 31.7,
-    "ev": 421,
+    "final": 65.5,
+    "champ": 41.5,
+    "second": 24.1,
+    "third": 22.6,
+    "ev": 499,
     "rs": 0,
-    "ev_total": 421
+    "ev_total": 499
    },
    "EBris": {
-    "final": 40.0,
-    "champ": 13.4,
-    "second": 26.6,
-    "third": 19.9,
-    "ev": 275,
+    "final": 35.1,
+    "champ": 11.5,
+    "second": 23.6,
+    "third": 22.8,
+    "ev": 249,
     "rs": 0,
-    "ev_total": 275
+    "ev_total": 249
    },
    "Coolers": {
-    "final": 52.6,
-    "champ": 21.7,
-    "second": 30.9,
-    "third": 21.5,
-    "ev": 367,
+    "final": 49.5,
+    "champ": 19.9,
+    "second": 29.5,
+    "third": 23.8,
+    "ev": 350,
     "rs": 0,
-    "ev_total": 367
+    "ev_total": 350
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1913,8 +1913,8 @@
   },
   "slate": {
    "total": 16,
-   "final": 1,
-   "live": 1,
+   "final": 2,
+   "live": 0,
    "left": 14,
    "by_window": {
     "Fri": 2,
@@ -1947,7 +1947,7 @@
      "when": "Fri 1:00 PM ET",
      "day": "Fri Dec 25",
      "window": "Fri",
-     "state": "in",
+     "state": "post",
      "score": "GB 19, CHI 21"
     },
     {
@@ -2052,20 +2052,20 @@
   },
   "starters": {
    "total": 36,
-   "played": 1,
-   "live": 4,
+   "played": 5,
+   "live": 0,
    "left": 31
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 4:11 PM ET",
+   "as_of": "Fri Dec 25, 4:16 PM ET",
    "teams": {
     "Whole": {
      "pts": 31.0,
      "proj": 202.9,
      "starters": 9,
-     "played": 0,
-     "live": 2,
+     "played": 2,
+     "live": 0,
      "left": 7,
      "left_by_window": {
       "SNF": 2,
@@ -2080,10 +2080,9 @@
        "nfl": "CHI",
        "matchup": "CHI 21 vs GB 21",
        "when": "Fri 1:00 PM",
-       "state": "live",
+       "state": "final",
        "pts": 7.0,
-       "stat": "3 rec, 4 tgt, 22 yds",
-       "clock": "0:32 - 4th"
+       "stat": "3 rec, 4 tgt, 22 yds"
       },
       {
        "slot": "WR-TE",
@@ -2091,10 +2090,9 @@
        "nfl": "GB",
        "matchup": "GB 19 @ CHI 21",
        "when": "Fri 1:00 PM",
-       "state": "live",
+       "state": "final",
        "pts": 24.0,
-       "stat": "4 rec, 6 tgt, 65 yds, 1 TD",
-       "clock": "0:32 - 4th"
+       "stat": "4 rec, 6 tgt, 65 yds, 1 TD"
       }
      ],
      "left_rows": [
@@ -2364,8 +2362,8 @@
      "pts": 46.0,
      "proj": 190.1,
      "starters": 9,
-     "played": 1,
-     "live": 2,
+     "played": 3,
+     "live": 0,
      "left": 6,
      "left_by_window": {
       "MNF": 1,
@@ -2381,10 +2379,9 @@
        "nfl": "CHI",
        "matchup": "CHI 21 vs GB 21",
        "when": "Fri 1:00 PM",
-       "state": "live",
+       "state": "final",
        "pts": 24.0,
-       "stat": "19 rush, 63 yds, 2 TD \u00b7 2 rec, 2 tgt, 17 yds",
-       "clock": "0:32 - 4th"
+       "stat": "19 rush, 63 yds, 2 TD \u00b7 2 rec, 2 tgt, 17 yds"
       },
       {
        "slot": "WR-TE",
@@ -2402,10 +2399,9 @@
        "nfl": "GB",
        "matchup": "GB 19 @ CHI 21",
        "when": "Fri 1:00 PM",
-       "state": "live",
+       "state": "final",
        "pts": 16.0,
-       "stat": "1/1, 9 pass yds \u00b7 4 rec, 8 tgt, 57 yds",
-       "clock": "0:32 - 4th"
+       "stat": "1/1, 9 pass yds \u00b7 4 rec, 8 tgt, 57 yds"
       }
      ],
      "left_rows": [
@@ -2466,15 +2462,15 @@
      ]
     }
    },
-   "lineups": "Starters from the CBS Week 16 lineups saved Fri Dec 25, 3:16 PM ET (lineups can still change before each kickoff).",
+   "lineups": "Starters from the CBS Week 16 lineups saved Fri Dec 25, 4:15 PM ET (lineups can still change before each kickoff).",
    "scoring": "Proj = league-scored Sleeper projection. Kickoff times ET."
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.775,
+   "Whole": 0.773,
    "Easy": 1.0,
    "Coolers": 1.0,
-   "EBris": 0.692
+   "EBris": 0.689
   },
   "odds_model": "v2"
  }
