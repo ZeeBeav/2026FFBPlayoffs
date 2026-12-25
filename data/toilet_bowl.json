@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 1:23 PM ET",
+ "as_of": "Fri Dec 25, 1:30 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -621,10 +621,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 0.0,
+    "16": 8.0,
     "17": null
    },
-   "total": 180.0,
+   "total": 188.0,
    "optimal": [
     {
      "name": "Patrick Mahomes",
@@ -678,15 +678,15 @@
      "grp": "WRTE",
      "nfl": "CHI",
      "state": "live",
-     "pts": 0,
+     "pts": 8.0,
      "proj": 20.6,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 0 vs GB 0",
-     "stat": "no stats recorded",
-     "clock": "7:07 - 1st",
+     "matchup": "CHI 6 vs GB 0",
+     "stat": "1 rec, 1 tgt, 1 yds, 1 TD",
+     "clock": "3:27 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -1180,10 +1180,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 2.0,
+    "16": 8.0,
     "17": null
    },
-   "total": 223.0,
+   "total": 229.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1192,15 +1192,15 @@
      "grp": "QB",
      "nfl": "CHI",
      "state": "live",
-     "pts": 0,
+     "pts": 6.0,
      "proj": 27.9,
      "roster_section": "starter",
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 0 vs GB 0",
-     "stat": "1/4, 8 pass yds · 1 rush, 5 yds",
-     "clock": "7:07 - 1st",
+     "matchup": "CHI 6 vs GB 0",
+     "stat": "5/8, 35 pass yds · 1 pass TD · 1 rush, 5 yds",
+     "clock": "3:27 - 1st",
      "slot": "QB"
     },
     {
@@ -1231,9 +1231,9 @@
      "opp": "@ CHI",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "GB 0 @ CHI 0",
+     "matchup": "GB 0 @ CHI 6",
      "stat": "2 rush, 6 yds",
-     "clock": "7:07 - 1st",
+     "clock": "3:27 - 1st",
      "slot": "RB"
     },
     {
@@ -1537,9 +1537,9 @@
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 0 vs GB 0",
+     "matchup": "CHI 6 vs GB 0",
      "stat": "3 rush, 10 yds",
-     "clock": "7:07 - 1st",
+     "clock": "3:27 - 1st",
      "slot": "RB"
     },
     {
@@ -1630,9 +1630,9 @@
      "opp": "vs GB",
      "when": "Fri 1:00 PM ET",
      "window": "Fri",
-     "matchup": "CHI 0 vs GB 0",
+     "matchup": "CHI 6 vs GB 0",
      "stat": "0 sacks · 0 INT · 0 PA · 16 yds allowed",
-     "clock": "7:07 - 1st",
+     "clock": "3:27 - 1st",
      "slot": "DEF"
     }
    ],
