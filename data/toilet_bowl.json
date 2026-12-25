@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 24, 8:49 PM ET",
+ "as_of": "Thu Dec 24, 8:56 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -216,7 +216,7 @@
      "window": "Thu",
      "matchup": "PHI 0 vs HOU 7",
      "stat": "0/0, 0 pass yds",
-     "clock": "15:00 - 2nd"
+     "clock": "12:50 - 2nd"
     },
     {
      "name": "Dylan Sampson",
@@ -347,10 +347,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 43.0,
+    "16": 45.0,
     "17": null
    },
-   "total": 273.0,
+   "total": 275.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -412,7 +412,7 @@
      "window": "Thu",
      "matchup": "PHI 0 vs HOU 7",
      "stat": "0 rec, 1 tgt, 0 yds",
-     "clock": "15:00 - 2nd",
+     "clock": "12:50 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -482,15 +482,15 @@
      "grp": "DEF",
      "nfl": "HOU",
      "state": "live",
-     "pts": 43.0,
+     "pts": 45.0,
      "proj": 23.2,
      "roster_section": "bench",
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
-     "stat": "0 sacks · 0 INT · 0 PA · 14 yds allowed",
-     "clock": "15:00 - 2nd",
+     "stat": "1 sacks · 0 INT · 0 PA · 9 yds allowed",
+     "clock": "12:50 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -1305,7 +1305,7 @@
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
      "stat": "FG 0/0 · XP 1/1",
-     "clock": "15:00 - 2nd",
+     "clock": "12:50 - 2nd",
      "slot": "K"
     },
     {
@@ -1382,7 +1382,7 @@
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
      "stat": "no stats recorded",
-     "clock": "15:00 - 2nd"
+     "clock": "12:50 - 2nd"
     },
     {
      "name": "Emeka Egbuka",
@@ -1784,10 +1784,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 20.0,
+    "16": 19.0,
     "17": null
    },
-   "total": 214.0,
+   "total": 213.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1804,7 +1804,7 @@
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
      "stat": "3/5, 30 pass yds · 1 pass TD · 2 rush, 5 yds",
-     "clock": "15:00 - 2nd",
+     "clock": "12:50 - 2nd",
      "slot": "QB"
     },
     {
@@ -1814,15 +1814,15 @@
      "grp": "RB",
      "nfl": "HOU",
      "state": "live",
-     "pts": 11,
+     "pts": 10,
      "proj": 13.1,
      "roster_section": "bench",
      "opp": "@ PHI",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
-     "stat": "5 rush, 33 yds",
-     "clock": "15:00 - 2nd",
+     "stat": "6 rush, 35 yds",
+     "clock": "12:50 - 2nd",
      "slot": "RB"
     },
     {
@@ -1855,7 +1855,7 @@
      "window": "Thu",
      "matchup": "HOU 7 @ PHI 0",
      "stat": "1 rec, 2 tgt, 11 yds",
-     "clock": "15:00 - 2nd",
+     "clock": "12:50 - 2nd",
      "slot": "WR/TE"
     },
     {
