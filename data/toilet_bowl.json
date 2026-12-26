@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 9:26 PM ET",
+ "as_of": "Fri Dec 25, 9:33 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -36,8 +36,8 @@
  "order": [
   "Calmer",
   "Franco",
-  "Camp",
   "Cajun",
+  "Camp",
   "Achane",
   "Bijan",
   "Twitchy",
@@ -631,24 +631,27 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 11.0,
+    "16": 13.0,
     "17": null
    },
-   "total": 191.0,
+   "total": 193.0,
    "optimal": [
     {
-     "name": "Patrick Mahomes",
-     "cbs_name": "Patrick Mahomes",
+     "name": "Matthew Stafford",
+     "cbs_name": "Matthew Stafford",
      "pos": "QB",
      "grp": "QB",
-     "nfl": "KC",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 23.5,
-     "roster_section": "starter",
-     "opp": "vs SF",
-     "when": "Sun 4:25 PM ET",
-     "window": "Sun 4p",
+     "nfl": "LAR",
+     "state": "live",
+     "pts": 2.0,
+     "proj": 13.1,
+     "roster_section": "bench",
+     "opp": "@ SEA",
+     "when": "Fri 8:15 PM ET",
+     "window": "Fri",
+     "matchup": "LAR 7 @ SEA 10",
+     "stat": "9/14, 93 pass yds · 1 INT",
+     "clock": "0:33 - 2nd",
      "slot": "QB"
     },
     {
@@ -776,21 +779,18 @@
    ],
    "not_counting": [
     {
-     "name": "Matthew Stafford",
-     "cbs_name": "Matthew Stafford",
+     "name": "Patrick Mahomes",
+     "cbs_name": "Patrick Mahomes",
      "pos": "QB",
      "grp": "QB",
-     "nfl": "LAR",
-     "state": "live",
-     "pts": -1.0,
-     "proj": 13.1,
-     "roster_section": "bench",
-     "opp": "@ SEA",
-     "when": "Fri 8:15 PM ET",
-     "window": "Fri",
-     "matchup": "LAR 7 @ SEA 10",
-     "stat": "5/8, 52 pass yds · 1 INT",
-     "clock": "1:57 - 2nd"
+     "nfl": "KC",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 23.5,
+     "roster_section": "starter",
+     "opp": "vs SF",
+     "when": "Sun 4:25 PM ET",
+     "window": "Sun 4p"
     },
     {
      "name": "Breece Hall",
@@ -849,7 +849,7 @@
      "window": "Fri",
      "matchup": "SEA 10 vs LAR 7",
      "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "1:57 - 2nd"
+     "clock": "0:33 - 2nd"
     },
     {
      "name": "A.J. Brown",
@@ -883,8 +883,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 1,
-    "live": 0,
-    "left": 8
+    "live": 1,
+    "left": 7
    },
    "roster_counts": {
     "total": 16,
@@ -1182,7 +1182,7 @@
     "left": 15
    },
    "w16_roster_players": 17,
-   "rank": 3
+   "rank": 4
   },
   "Cajun": {
    "name": "Cajun Coons",
@@ -1199,10 +1199,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 30.0,
+    "16": 37.0,
     "17": null
    },
-   "total": 251.0,
+   "total": 258.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1260,15 +1260,15 @@
      "grp": "WRTE",
      "nfl": "LAR",
      "state": "live",
-     "pts": 9.0,
+     "pts": 16.0,
      "proj": 13.9,
      "roster_section": "starter",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 10",
-     "stat": "3 rec, 4 tgt, 32 yds",
-     "clock": "1:57 - 2nd",
+     "stat": "4 rec, 5 tgt, 56 yds",
+     "clock": "0:33 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1392,8 +1392,8 @@
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 10",
-     "stat": "2 rush, 7 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "1:57 - 2nd"
+     "stat": "2 rush, 7 yds · 0 rec, 2 tgt, 0 yds",
+     "clock": "0:33 - 2nd"
     },
     {
      "name": "Jawhar Jordan",
@@ -1468,7 +1468,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 10",
      "stat": "no stats recorded",
-     "clock": "1:57 - 2nd"
+     "clock": "0:33 - 2nd"
     },
     {
      "name": "Jaguars",
@@ -1498,7 +1498,7 @@
     "left": 11
    },
    "w16_roster_players": 18,
-   "rank": 4
+   "rank": 3
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
@@ -1792,7 +1792,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 10",
      "stat": "no stats recorded",
-     "clock": "1:57 - 2nd"
+     "clock": "0:33 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -1973,7 +1973,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 10",
      "stat": "0 sacks · 0 INT · 10 PA · 131 yds allowed",
-     "clock": "1:57 - 2nd",
+     "clock": "0:33 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -2184,7 +2184,7 @@
      "window": "Fri",
      "matchup": "SEA 10 vs LAR 7",
      "stat": "11 rush, 63 yds · 1 rec, 1 tgt, 7 yds",
-     "clock": "1:57 - 2nd",
+     "clock": "0:33 - 2nd",
      "slot": "RB"
     },
     {
