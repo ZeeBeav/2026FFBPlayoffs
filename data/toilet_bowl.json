@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 7:55 PM ET",
+ "as_of": "Fri Dec 25, 8:02 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 34.0,
+    "16": 36.0,
     "17": null
    },
-   "total": 243.0,
+   "total": 245.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -193,14 +193,14 @@
      "grp": "DEF",
      "nfl": "DEN",
      "state": "final",
-     "pts": 17.0,
+     "pts": 19.0,
      "proj": 13.0,
      "roster_section": "bench",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "DEN 20 vs BUF 24",
-     "stat": "4 sacks · 0 INT · 2 FF · 24 PA · 362 yds allowed",
+     "stat": "4 sacks · 0 INT · 3 FF · 24 PA · 362 yds allowed",
      "slot": "DEF"
     }
    ],
@@ -319,7 +319,7 @@
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 24 @ DEN 20",
-     "stat": "0 sacks · 0 INT · 1 FF · 20 PA · 374 yds allowed"
+     "stat": "0 sacks · 0 INT · 1 FF · 20 PA · 377 yds allowed"
     }
    ],
    "optimal_counts": {
