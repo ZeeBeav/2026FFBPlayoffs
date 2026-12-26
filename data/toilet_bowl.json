@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 9:40 PM ET",
+ "as_of": "Fri Dec 25, 9:47 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -631,10 +631,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 15.0,
+    "16": 14.0,
     "17": null
    },
-   "total": 195.0,
+   "total": 194.0,
    "optimal": [
     {
      "name": "Matthew Stafford",
@@ -643,15 +643,15 @@
      "grp": "QB",
      "nfl": "LAR",
      "state": "live",
-     "pts": 4.0,
+     "pts": 3.0,
      "proj": 13.1,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 10",
-     "stat": "11/18, 111 pass yds · 1 INT",
-     "clock": "0:07 - 2nd",
+     "matchup": "LAR 10 @ SEA 10",
+     "stat": "11/19, 110 pass yds · 1 INT",
+     "clock": "Halftime",
      "slot": "QB"
     },
     {
@@ -847,9 +847,9 @@
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 10 vs LAR 7",
+     "matchup": "SEA 10 vs LAR 10",
      "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "0:07 - 2nd"
+     "clock": "Halftime"
     },
     {
      "name": "A.J. Brown",
@@ -1251,9 +1251,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 10",
+     "matchup": "LAR 10 @ SEA 10",
      "stat": "2 rush, 7 yds · 1 rec, 3 tgt, 11 yds",
-     "clock": "0:07 - 2nd",
+     "clock": "Halftime",
      "slot": "RB"
     },
     {
@@ -1269,9 +1269,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 10",
-     "stat": "4 rec, 5 tgt, 56 yds",
-     "clock": "0:07 - 2nd",
+     "matchup": "LAR 10 @ SEA 10",
+     "stat": "4 rec, 6 tgt, 56 yds",
+     "clock": "Halftime",
      "slot": "WR/TE"
     },
     {
@@ -1466,9 +1466,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 10",
+     "matchup": "LAR 10 @ SEA 10",
      "stat": "no stats recorded",
-     "clock": "0:07 - 2nd"
+     "clock": "Halftime"
     },
     {
      "name": "Jaguars",
@@ -1790,9 +1790,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 10",
+     "matchup": "LAR 10 @ SEA 10",
      "stat": "no stats recorded",
-     "clock": "0:07 - 2nd"
+     "clock": "Halftime"
     }
    ],
    "optimal_counts": {
@@ -1971,9 +1971,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 10",
+     "matchup": "LAR 10 @ SEA 10",
      "stat": "0 sacks · 0 INT · 10 PA · 131 yds allowed",
-     "clock": "0:07 - 2nd",
+     "clock": "Halftime",
      "slot": "DEF"
     }
    ],
@@ -2182,9 +2182,9 @@
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 10 vs LAR 7",
+     "matchup": "SEA 10 vs LAR 10",
      "stat": "11 rush, 63 yds · 1 rec, 1 tgt, 7 yds",
-     "clock": "0:07 - 2nd",
+     "clock": "Halftime",
      "slot": "RB"
     },
     {
