@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 5:30 PM ET",
+ "as_of": "Sat Dec 26, 5:37 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -77,9 +77,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 13",
+     "matchup": "CIN 17 @ IND 13",
      "stat": "8/9, 78 pass yds · 1 pass TD",
-     "clock": "2:55 - 2nd",
+     "clock": "2:00 - 2nd",
      "slot": "QB"
     },
     {
@@ -307,9 +307,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 13 vs CIN 10",
+     "matchup": "IND 13 vs CIN 17",
      "stat": "FG 0/0 · XP 1/2",
-     "clock": "2:55 - 2nd"
+     "clock": "2:00 - 2nd"
     },
     {
      "name": "Bills",
@@ -455,9 +455,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 13 vs CIN 10",
+     "matchup": "IND 13 vs CIN 17",
      "stat": "3 rec, 3 tgt, 27 yds",
-     "clock": "2:55 - 2nd",
+     "clock": "2:00 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -829,9 +829,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 13",
+     "matchup": "CIN 17 @ IND 13",
      "stat": "no stats recorded",
-     "clock": "2:55 - 2nd"
+     "clock": "2:00 - 2nd"
     },
     {
      "name": "Hunter Henry",
@@ -1209,10 +1209,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 80.0,
+    "16": 86.0,
     "17": null
    },
-   "total": 301.0,
+   "total": 307.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1238,15 +1238,15 @@
      "grp": "RB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 25.0,
+     "pts": 31.0,
      "proj": 20.7,
      "roster_section": "bench",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 13",
-     "stat": "11 rush, 107 yds · 1 rec, 1 tgt, 25 yds",
-     "clock": "2:55 - 2nd",
+     "matchup": "CIN 17 @ IND 13",
+     "stat": "12 rush, 108 yds, 1 TD · 1 rec, 1 tgt, 25 yds",
+     "clock": "2:00 - 2nd",
      "slot": "RB"
     },
     {
@@ -1716,9 +1716,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 13 vs CIN 10",
+     "matchup": "IND 13 vs CIN 17",
      "stat": "2 rush, 7 yds",
-     "clock": "2:55 - 2nd"
+     "clock": "2:00 - 2nd"
     },
     {
      "name": "TreVeyon Henderson",
@@ -1923,9 +1923,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 13",
+     "matchup": "CIN 17 @ IND 13",
      "stat": "3 rec, 3 tgt, 19 yds",
-     "clock": "2:55 - 2nd",
+     "clock": "2:00 - 2nd",
      "slot": "WR/TE"
     },
     {
