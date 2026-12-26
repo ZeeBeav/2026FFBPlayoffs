@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 11:04 PM ET",
+ "as_of": "Fri Dec 25, 11:11 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -631,10 +631,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 17.0,
+    "16": 18.0,
     "17": null
    },
-   "total": 197.0,
+   "total": 198.0,
    "optimal": [
     {
      "name": "Matthew Stafford",
@@ -643,15 +643,15 @@
      "grp": "QB",
      "nfl": "LAR",
      "state": "live",
-     "pts": 3.0,
+     "pts": 4.0,
      "proj": 13.2,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 20",
-     "stat": "17/31, 152 pass yds · 2 INT · 1 rush, 0 yds",
-     "clock": "2:53 - 4th",
+     "stat": "19/34, 161 pass yds · 2 INT · 1 rush, 0 yds",
+     "clock": "1:58 - 4th",
      "slot": "QB"
     },
     {
@@ -716,7 +716,7 @@
      "window": "Fri",
      "matchup": "SEA 20 vs LAR 10",
      "stat": "1 rec, 3 tgt, 12 yds",
-     "clock": "2:53 - 4th",
+     "clock": "1:58 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1199,10 +1199,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 47.0,
+    "16": 51.0,
     "17": null
    },
-   "total": 268.0,
+   "total": 272.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1222,6 +1222,24 @@
      "slot": "QB"
     },
     {
+     "name": "Kyren Williams",
+     "cbs_name": "Kyren Williams",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "LAR",
+     "state": "live",
+     "pts": 10.0,
+     "proj": 8.6,
+     "roster_section": "bench",
+     "opp": "@ SEA",
+     "when": "Fri 8:15 PM ET",
+     "window": "Fri",
+     "matchup": "LAR 10 @ SEA 20",
+     "stat": "4 rush, 14 yds · 4 rec, 7 tgt, 30 yds",
+     "clock": "1:58 - 4th",
+     "slot": "RB"
+    },
+    {
      "name": "Josh Jacobs",
      "cbs_name": "Josh Jacobs",
      "pos": "RB",
@@ -1239,39 +1257,21 @@
      "slot": "RB"
     },
     {
-     "name": "Kyren Williams",
-     "cbs_name": "Kyren Williams",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "LAR",
-     "state": "live",
-     "pts": 8.0,
-     "proj": 8.6,
-     "roster_section": "bench",
-     "opp": "@ SEA",
-     "when": "Fri 8:15 PM ET",
-     "window": "Fri",
-     "matchup": "LAR 10 @ SEA 20",
-     "stat": "3 rush, 12 yds · 3 rec, 6 tgt, 25 yds",
-     "clock": "2:53 - 4th",
-     "slot": "RB"
-    },
-    {
      "name": "Konata Mumpfield",
      "cbs_name": "Konata Mumpfield",
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "LAR",
      "state": "live",
-     "pts": 18.0,
+     "pts": 20.0,
      "proj": 13.9,
      "roster_section": "starter",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 20",
-     "stat": "5 rec, 10 tgt, 69 yds",
-     "clock": "2:53 - 4th",
+     "stat": "6 rec, 12 tgt, 73 yds",
+     "clock": "1:58 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1468,7 +1468,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 20",
      "stat": "no stats recorded",
-     "clock": "2:53 - 4th"
+     "clock": "1:58 - 4th"
     },
     {
      "name": "Jaguars",
@@ -1792,7 +1792,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 20",
      "stat": "no stats recorded",
-     "clock": "2:53 - 4th"
+     "clock": "1:58 - 4th"
     }
    ],
    "optimal_counts": {
@@ -1973,7 +1973,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 20",
      "stat": "1 sacks · 0 INT · 20 PA · 313 yds allowed",
-     "clock": "2:53 - 4th",
+     "clock": "1:58 - 4th",
      "slot": "DEF"
     }
    ],
@@ -2183,8 +2183,8 @@
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "SEA 20 vs LAR 10",
-     "stat": "25 rush, 115 yds · 2 rec, 2 tgt, 6 yds",
-     "clock": "2:53 - 4th",
+     "stat": "24 rush, 113 yds · 2 rec, 2 tgt, 6 yds",
+     "clock": "1:58 - 4th",
      "slot": "RB"
     },
     {
