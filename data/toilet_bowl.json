@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 9:19 PM ET",
+ "as_of": "Fri Dec 25, 9:26 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -788,9 +788,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 3",
+     "matchup": "LAR 7 @ SEA 10",
      "stat": "5/8, 52 pass yds · 1 INT",
-     "clock": "3:01 - 2nd"
+     "clock": "1:57 - 2nd"
     },
     {
      "name": "Breece Hall",
@@ -847,9 +847,9 @@
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 3 vs LAR 7",
+     "matchup": "SEA 10 vs LAR 7",
      "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "3:01 - 2nd"
+     "clock": "1:57 - 2nd"
     },
     {
      "name": "A.J. Brown",
@@ -1266,9 +1266,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 3",
+     "matchup": "LAR 7 @ SEA 10",
      "stat": "3 rec, 4 tgt, 32 yds",
-     "clock": "3:01 - 2nd",
+     "clock": "1:57 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1391,9 +1391,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 3",
+     "matchup": "LAR 7 @ SEA 10",
      "stat": "2 rush, 7 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "3:01 - 2nd"
+     "clock": "1:57 - 2nd"
     },
     {
      "name": "Jawhar Jordan",
@@ -1466,9 +1466,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 3",
+     "matchup": "LAR 7 @ SEA 10",
      "stat": "no stats recorded",
-     "clock": "3:01 - 2nd"
+     "clock": "1:57 - 2nd"
     },
     {
      "name": "Jaguars",
@@ -1790,9 +1790,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 3",
+     "matchup": "LAR 7 @ SEA 10",
      "stat": "no stats recorded",
-     "clock": "3:01 - 2nd"
+     "clock": "1:57 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -1825,10 +1825,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 101.0,
+    "16": 99.0,
     "17": null
    },
-   "total": 295.0,
+   "total": 293.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1965,15 +1965,15 @@
      "grp": "DEF",
      "nfl": "LAR",
      "state": "live",
-     "pts": 26.0,
+     "pts": 24.0,
      "proj": 16.2,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 7 @ SEA 3",
-     "stat": "0 sacks · 0 INT · 3 PA · 111 yds allowed",
-     "clock": "3:01 - 2nd",
+     "matchup": "LAR 7 @ SEA 10",
+     "stat": "0 sacks · 0 INT · 10 PA · 131 yds allowed",
+     "clock": "1:57 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -2149,10 +2149,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 9.0,
+    "16": 16.0,
     "17": null
    },
-   "total": 171.0,
+   "total": 178.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2176,15 +2176,15 @@
      "grp": "RB",
      "nfl": "SEA",
      "state": "live",
-     "pts": 9.0,
+     "pts": 16.0,
      "proj": 8.7,
      "roster_section": "starter",
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 3 vs LAR 7",
-     "stat": "9 rush, 44 yds · 1 rec, 1 tgt, 7 yds",
-     "clock": "3:01 - 2nd",
+     "matchup": "SEA 10 vs LAR 7",
+     "stat": "11 rush, 63 yds · 1 rec, 1 tgt, 7 yds",
+     "clock": "1:57 - 2nd",
      "slot": "RB"
     },
     {
