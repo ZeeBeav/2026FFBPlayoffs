@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 16.0,
-    "champ": 9.6,
-    "second": 6.3,
-    "third": 45.3,
-    "ev": 186,
+    "final": 15.6,
+    "champ": 9.4,
+    "second": 6.2,
+    "third": 45.6,
+    "ev": 184,
     "rs": 165,
-    "ev_total": 351
+    "ev_total": 349
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 48.9,
-    "champ": 32.2,
-    "second": 16.7,
-    "third": 28.9,
-    "ev": 396,
+    "final": 49.3,
+    "champ": 32.4,
+    "second": 16.8,
+    "third": 28.6,
+    "ev": 398,
     "rs": 0,
-    "ev_total": 396
+    "ev_total": 398
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 85.8,
+    "final": 85.7,
     "champ": 33.1,
     "second": 52.7,
     "third": 5.3,
-    "ev": 543,
+    "ev": 542,
     "rs": 0,
-    "ev_total": 543
+    "ev_total": 542
    }
   },
   "Calmer": {
@@ -506,7 +506,7 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 49.3,
+    "final": 49.4,
     "champ": 25.1,
     "second": 24.3,
     "third": 20.5,
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 8:30 PM ET",
+  "as_of": "Fri Dec 25, 8:37 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,34 +1864,34 @@
   },
   "odds": {
    "Whole": {
-    "final": 16.0,
-    "champ": 9.6,
-    "second": 6.3,
-    "third": 45.3,
-    "ev": 186,
+    "final": 15.6,
+    "champ": 9.4,
+    "second": 6.2,
+    "third": 45.6,
+    "ev": 184,
     "rs": 165,
-    "ev_total": 351
+    "ev_total": 349
    },
    "Easy": {
-    "final": 48.9,
-    "champ": 32.2,
-    "second": 16.7,
-    "third": 28.9,
-    "ev": 396,
+    "final": 49.3,
+    "champ": 32.4,
+    "second": 16.8,
+    "third": 28.6,
+    "ev": 398,
     "rs": 0,
-    "ev_total": 396
+    "ev_total": 398
    },
    "EBris": {
-    "final": 85.8,
+    "final": 85.7,
     "champ": 33.1,
     "second": 52.7,
     "third": 5.3,
-    "ev": 543,
+    "ev": 542,
     "rs": 0,
-    "ev_total": 543
+    "ev_total": 542
    },
    "Coolers": {
-    "final": 49.3,
+    "final": 49.4,
     "champ": 25.1,
     "second": 24.3,
     "third": 20.5,
@@ -2059,7 +2059,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 8:30 PM ET",
+   "as_of": "Fri Dec 25, 8:37 PM ET",
    "teams": {
     "Whole": {
      "pts": 40.0,
@@ -2113,7 +2113,7 @@
        "state": "live",
        "pts": 0,
        "stat": "no stats recorded",
-       "clock": "8:02 - 1st"
+       "clock": "6:37 - 1st"
       }
      ],
      "left_rows": [
@@ -2296,7 +2296,7 @@
        "state": "live",
        "pts": 0,
        "stat": "FG 0/0 \u00b7 XP 0/0",
-       "clock": "8:02 - 1st"
+       "clock": "6:37 - 1st"
       }
      ],
      "left_rows": [
@@ -2428,7 +2428,7 @@
        "state": "live",
        "pts": 33.0,
        "stat": "0 sacks \u00b7 0 INT \u00b7 7 PA \u00b7 55 yds allowed",
-       "clock": "8:02 - 1st"
+       "clock": "6:37 - 1st"
       }
      ],
      "left_rows": [
@@ -2476,10 +2476,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.665,
+   "Whole": 0.661,
    "Easy": 0.878,
-   "Coolers": 0.898,
-   "EBris": 0.564
+   "Coolers": 0.896,
+   "EBris": 0.562
   },
   "odds_model": "v2"
  }
