@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 8:02 PM ET",
+ "as_of": "Fri Dec 25, 8:23 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -30,12 +30,12 @@
  "nfl_w16": {
   "total": 16,
   "final": 3,
-  "live": 0,
-  "left": 13
+  "live": 1,
+  "left": 12
  },
  "order": [
-  "Franco",
   "Calmer",
+  "Franco",
   "Camp",
   "Achane",
   "Cajun",
@@ -614,7 +614,7 @@
     "left": 12
    },
    "w16_roster_players": 16,
-   "rank": 1
+   "rank": 2
   },
   "Twitchy": {
    "name": "Twitchy",
@@ -781,13 +781,16 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "LAR",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 13.1,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
-     "window": "Fri"
+     "window": "Fri",
+     "matchup": "LAR 0 @ SEA 0",
+     "stat": "3/4, 25 pass yds",
+     "clock": "10:46 - 1st"
     },
     {
      "name": "Breece Hall",
@@ -837,13 +840,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "SEA",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 7.0,
      "roster_section": "bench",
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
-     "window": "Fri"
+     "window": "Fri",
+     "matchup": "SEA 0 vs LAR 0",
+     "stat": "no stats recorded",
+     "clock": "10:46 - 1st"
     },
     {
      "name": "A.J. Brown",
@@ -883,8 +889,8 @@
    "roster_counts": {
     "total": 16,
     "played": 1,
-    "live": 0,
-    "left": 15
+    "live": 2,
+    "left": 13
    },
    "w16_roster_players": 16,
    "rank": 7
@@ -1193,10 +1199,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 21.0,
+    "16": 23.0,
     "17": null
    },
-   "total": 242.0,
+   "total": 244.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1248,6 +1254,24 @@
      "slot": "RB"
     },
     {
+     "name": "Konata Mumpfield",
+     "cbs_name": "Konata Mumpfield",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "LAR",
+     "state": "live",
+     "pts": 2.0,
+     "proj": 13.9,
+     "roster_section": "starter",
+     "opp": "@ SEA",
+     "when": "Fri 8:15 PM ET",
+     "window": "Fri",
+     "matchup": "LAR 0 @ SEA 0",
+     "stat": "1 rec, 1 tgt, 5 yds",
+     "clock": "10:46 - 1st",
+     "slot": "WR/TE"
+    },
+    {
      "name": "George Pickens",
      "cbs_name": "George Pickens",
      "pos": "WR",
@@ -1260,21 +1284,6 @@
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Konata Mumpfield",
-     "cbs_name": "Konata Mumpfield",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "LAR",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 13.9,
-     "roster_section": "starter",
-     "opp": "@ SEA",
-     "when": "Fri 8:15 PM ET",
-     "window": "Fri",
      "slot": "WR/TE"
     },
     {
@@ -1375,13 +1384,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "LAR",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 8.6,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
-     "window": "Fri"
+     "window": "Fri",
+     "matchup": "LAR 0 @ SEA 0",
+     "stat": "no stats recorded",
+     "clock": "10:46 - 1st"
     },
     {
      "name": "Jawhar Jordan",
@@ -1447,13 +1459,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "LAR",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 0,
      "roster_section": "injured",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
-     "window": "Fri"
+     "window": "Fri",
+     "matchup": "LAR 0 @ SEA 0",
+     "stat": "no stats recorded",
+     "clock": "10:46 - 1st"
     },
     {
      "name": "Jaguars",
@@ -1473,14 +1488,14 @@
    "optimal_counts": {
     "total": 9,
     "played": 3,
-    "live": 0,
-    "left": 6
+    "live": 1,
+    "left": 5
    },
    "roster_counts": {
     "total": 18,
     "played": 4,
-    "live": 0,
-    "left": 14
+    "live": 3,
+    "left": 11
    },
    "w16_roster_players": 18,
    "rank": 5
@@ -1768,13 +1783,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "LAR",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 0,
      "roster_section": "injured",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
-     "window": "Fri"
+     "window": "Fri",
+     "matchup": "LAR 0 @ SEA 0",
+     "stat": "no stats recorded",
+     "clock": "10:46 - 1st"
     }
    ],
    "optimal_counts": {
@@ -1786,8 +1804,8 @@
    "roster_counts": {
     "total": 18,
     "played": 4,
-    "live": 0,
-    "left": 14
+    "live": 1,
+    "left": 13
    },
    "w16_roster_players": 18,
    "rank": 6
@@ -1807,10 +1825,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 75.0,
+    "16": 118.0,
     "17": null
    },
-   "total": 269.0,
+   "total": 312.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1941,18 +1959,21 @@
      "slot": "K"
     },
     {
-     "name": "Jets",
-     "cbs_name": "Jets",
+     "name": "Rams",
+     "cbs_name": "Rams",
      "pos": "DEF",
      "grp": "DEF",
-     "nfl": "NYJ",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 18.2,
-     "roster_section": "starter",
-     "opp": "vs NE",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
+     "nfl": "LAR",
+     "state": "live",
+     "pts": 43.0,
+     "proj": 16.2,
+     "roster_section": "bench",
+     "opp": "@ SEA",
+     "when": "Fri 8:15 PM ET",
+     "window": "Fri",
+     "matchup": "LAR 0 @ SEA 0",
+     "stat": "0 sacks · 0 INT · 0 PA · 0 yds allowed",
+     "clock": "10:46 - 1st",
      "slot": "DEF"
     }
    ],
@@ -2084,34 +2105,34 @@
      "window": "Sun 4p"
     },
     {
-     "name": "Rams",
-     "cbs_name": "Rams",
+     "name": "Jets",
+     "cbs_name": "Jets",
      "pos": "DEF",
      "grp": "DEF",
-     "nfl": "LAR",
+     "nfl": "NYJ",
      "state": "pre",
      "pts": 0.0,
-     "proj": 16.2,
-     "roster_section": "bench",
-     "opp": "@ SEA",
-     "when": "Fri 8:15 PM ET",
-     "window": "Fri"
+     "proj": 18.2,
+     "roster_section": "starter",
+     "opp": "vs NE",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
     }
    ],
    "optimal_counts": {
     "total": 9,
     "played": 4,
-    "live": 0,
-    "left": 5
+    "live": 1,
+    "left": 4
    },
    "roster_counts": {
     "total": 19,
     "played": 4,
-    "live": 0,
-    "left": 15
+    "live": 1,
+    "left": 14
    },
    "w16_roster_players": 19,
-   "rank": 2
+   "rank": 1
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
@@ -2276,13 +2297,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "SEA",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 8.7,
      "roster_section": "starter",
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
-     "window": "Fri"
+     "window": "Fri",
+     "matchup": "SEA 0 vs LAR 0",
+     "stat": "no stats recorded",
+     "clock": "10:46 - 1st"
     },
     {
      "name": "J.K. Dobbins",
@@ -2378,8 +2402,8 @@
    "roster_counts": {
     "total": 16,
     "played": 0,
-    "live": 0,
-    "left": 16
+    "live": 1,
+    "left": 15
    },
    "w16_roster_players": 16,
    "rank": 8
