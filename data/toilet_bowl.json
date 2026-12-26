@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 8:51 PM ET",
+ "as_of": "Fri Dec 25, 8:58 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -790,7 +790,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "4/6, 30 pass yds",
-     "clock": "End of 1st"
+     "clock": "14:08 - 2nd"
     },
     {
      "name": "Breece Hall",
@@ -849,7 +849,7 @@
      "window": "Fri",
      "matchup": "SEA 3 vs LAR 7",
      "stat": "0 rec, 1 tgt, 0 yds",
-     "clock": "End of 1st"
+     "clock": "14:08 - 2nd"
     },
     {
      "name": "A.J. Brown",
@@ -1268,7 +1268,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "2 rec, 2 tgt, 10 yds",
-     "clock": "End of 1st",
+     "clock": "14:08 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1393,7 +1393,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "2 rush, 7 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "End of 1st"
+     "clock": "14:08 - 2nd"
     },
     {
      "name": "Jawhar Jordan",
@@ -1468,7 +1468,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "no stats recorded",
-     "clock": "End of 1st"
+     "clock": "14:08 - 2nd"
     },
     {
      "name": "Jaguars",
@@ -1792,7 +1792,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "no stats recorded",
-     "clock": "End of 1st"
+     "clock": "14:08 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -1972,8 +1972,8 @@
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
-     "stat": "0 sacks · 0 INT · 3 PA · 35 yds allowed",
-     "clock": "End of 1st",
+     "stat": "0 sacks · 0 INT · 3 PA · 42 yds allowed",
+     "clock": "14:08 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -2149,10 +2149,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 0.0,
+    "16": 1.0,
     "17": null
    },
-   "total": 162.0,
+   "total": 163.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2170,6 +2170,24 @@
      "slot": "QB"
     },
     {
+     "name": "Emanuel Wilson",
+     "cbs_name": "Emanuel Wilson",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "SEA",
+     "state": "live",
+     "pts": 1,
+     "proj": 8.7,
+     "roster_section": "starter",
+     "opp": "vs LAR",
+     "when": "Fri 8:15 PM ET",
+     "window": "Fri",
+     "matchup": "SEA 3 vs LAR 7",
+     "stat": "3 rush, 11 yds",
+     "clock": "14:08 - 2nd",
+     "slot": "RB"
+    },
+    {
      "name": "Sean Tucker",
      "cbs_name": "Sean Tucker",
      "pos": "RB",
@@ -2182,21 +2200,6 @@
      "opp": "@ ATL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "slot": "RB"
-    },
-    {
-     "name": "Tyrone Tracy Jr.",
-     "cbs_name": "Tyrone Tracy Jr.",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "NYG",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 9.7,
-     "roster_section": "bench",
-     "opp": "@ DET",
-     "when": "Mon 8:15 PM ET",
-     "window": "MNF",
      "slot": "RB"
     },
     {
@@ -2292,21 +2295,18 @@
    ],
    "not_counting": [
     {
-     "name": "Emanuel Wilson",
-     "cbs_name": "Emanuel Wilson",
+     "name": "Tyrone Tracy Jr.",
+     "cbs_name": "Tyrone Tracy Jr.",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "SEA",
-     "state": "live",
-     "pts": 0,
-     "proj": 8.7,
-     "roster_section": "starter",
-     "opp": "vs LAR",
-     "when": "Fri 8:15 PM ET",
-     "window": "Fri",
-     "matchup": "SEA 3 vs LAR 7",
-     "stat": "2 rush, 4 yds",
-     "clock": "End of 1st"
+     "nfl": "NYG",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 9.7,
+     "roster_section": "bench",
+     "opp": "@ DET",
+     "when": "Mon 8:15 PM ET",
+     "window": "MNF"
     },
     {
      "name": "J.K. Dobbins",
@@ -2396,8 +2396,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 0,
-    "live": 0,
-    "left": 9
+    "live": 1,
+    "left": 8
    },
    "roster_counts": {
     "total": 16,
