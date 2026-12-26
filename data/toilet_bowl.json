@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 6:59 PM ET",
+ "as_of": "Fri Dec 25, 7:03 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -148,7 +148,7 @@
      "state": "pre",
      "pts": 0.0,
      "proj": 14.8,
-     "roster_section": "bench",
+     "roster_section": "starter",
      "opp": "@ LV",
      "when": "Sun 4:05 PM ET",
      "window": "Sun 4p",
@@ -182,9 +182,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 9 vs BUF 10",
+     "matchup": "DEN 17 vs BUF 10",
      "stat": "FG 3/3 · (23, 27, 44 yd) · XP 0/0",
-     "clock": "12:10 - 4th",
+     "clock": "10:40 - 4th",
      "slot": "K"
     },
     {
@@ -200,9 +200,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 9 vs BUF 10",
+     "matchup": "DEN 17 vs BUF 10",
      "stat": "4 sacks · 0 INT · 1 FF · 10 PA · 234 yds allowed",
-     "clock": "12:10 - 4th",
+     "clock": "10:40 - 4th",
      "slot": "DEF"
     }
    ],
@@ -260,7 +260,7 @@
      "state": "pre",
      "pts": 0.0,
      "proj": 13.4,
-     "roster_section": "starter",
+     "roster_section": "bench",
      "opp": "vs SF",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p"
@@ -314,15 +314,15 @@
      "grp": "DEF",
      "nfl": "BUF",
      "state": "live",
-     "pts": 14.0,
+     "pts": 9.0,
      "proj": 15.5,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 9",
-     "stat": "0 sacks · 0 INT · 9 PA · 289 yds allowed",
-     "clock": "12:10 - 4th"
+     "matchup": "BUF 10 @ DEN 17",
+     "stat": "0 sacks · 0 INT · 17 PA · 321 yds allowed",
+     "clock": "10:40 - 4th"
     }
    ],
    "optimal_counts": {
@@ -418,9 +418,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 9 vs BUF 10",
+     "matchup": "DEN 17 vs BUF 10",
      "stat": "5 rec, 8 tgt, 49 yds",
-     "clock": "12:10 - 4th",
+     "clock": "10:40 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -483,9 +483,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 9",
+     "matchup": "BUF 10 @ DEN 17",
      "stat": "FG 1/2 · (43 yd) · XP 1/1",
-     "clock": "12:10 - 4th",
+     "clock": "10:40 - 4th",
      "slot": "K"
     },
     {
@@ -942,9 +942,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 9",
+     "matchup": "BUF 10 @ DEN 17",
      "stat": "11 rush, 43 yds · 4 rec, 4 tgt, 40 yds",
-     "clock": "12:10 - 4th",
+     "clock": "10:40 - 4th",
      "slot": "RB"
     },
     {
@@ -975,9 +975,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 9",
+     "matchup": "BUF 10 @ DEN 17",
      "stat": "6 rec, 7 tgt, 43 yds, 1 TD",
-     "clock": "12:10 - 4th",
+     "clock": "10:40 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1525,9 +1525,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 9",
+     "matchup": "BUF 10 @ DEN 17",
      "stat": "19/28, 178 pass yds · 1 pass TD · 3 rush, 26 yds",
-     "clock": "12:10 - 4th",
+     "clock": "10:40 - 4th",
      "slot": "QB"
     },
     {
@@ -1575,9 +1575,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 9 vs BUF 10",
+     "matchup": "DEN 17 vs BUF 10",
      "stat": "1 rec, 3 tgt, 8 yds",
-     "clock": "12:10 - 4th",
+     "clock": "10:40 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1868,9 +1868,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 9 vs BUF 10",
-     "stat": "6 rush, 24 yds · 3 rec, 4 tgt, 31 yds",
-     "clock": "12:10 - 4th",
+     "matchup": "DEN 17 vs BUF 10",
+     "stat": "7 rush, 31 yds · 3 rec, 4 tgt, 31 yds",
+     "clock": "10:40 - 4th",
      "slot": "RB"
     },
     {
