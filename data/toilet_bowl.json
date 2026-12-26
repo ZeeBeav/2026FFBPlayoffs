@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 9:05 PM ET",
+ "as_of": "Fri Dec 25, 9:12 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -782,15 +782,15 @@
      "grp": "QB",
      "nfl": "LAR",
      "state": "live",
-     "pts": 0,
+     "pts": -1.0,
      "proj": 13.1,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
-     "stat": "4/6, 30 pass yds",
-     "clock": "9:48 - 2nd"
+     "stat": "5/8, 52 pass yds · 1 INT",
+     "clock": "8:08 - 2nd"
     },
     {
      "name": "Breece Hall",
@@ -849,7 +849,7 @@
      "window": "Fri",
      "matchup": "SEA 3 vs LAR 7",
      "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "9:48 - 2nd"
+     "clock": "8:08 - 2nd"
     },
     {
      "name": "A.J. Brown",
@@ -1199,10 +1199,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 25.0,
+    "16": 30.0,
     "17": null
    },
-   "total": 246.0,
+   "total": 251.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1260,15 +1260,15 @@
      "grp": "WRTE",
      "nfl": "LAR",
      "state": "live",
-     "pts": 4.0,
+     "pts": 9.0,
      "proj": 13.9,
      "roster_section": "starter",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
-     "stat": "2 rec, 2 tgt, 10 yds",
-     "clock": "9:48 - 2nd",
+     "stat": "3 rec, 4 tgt, 32 yds",
+     "clock": "8:08 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1393,7 +1393,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "2 rush, 7 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "9:48 - 2nd"
+     "clock": "8:08 - 2nd"
     },
     {
      "name": "Jawhar Jordan",
@@ -1468,7 +1468,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "no stats recorded",
-     "clock": "9:48 - 2nd"
+     "clock": "8:08 - 2nd"
     },
     {
      "name": "Jaguars",
@@ -1792,7 +1792,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "no stats recorded",
-     "clock": "9:48 - 2nd"
+     "clock": "8:08 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -1973,7 +1973,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "0 sacks · 0 INT · 3 PA · 72 yds allowed",
-     "clock": "9:48 - 2nd",
+     "clock": "8:08 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -2184,7 +2184,7 @@
      "window": "Fri",
      "matchup": "SEA 3 vs LAR 7",
      "stat": "5 rush, 25 yds · 1 rec, 1 tgt, 7 yds",
-     "clock": "9:48 - 2nd",
+     "clock": "8:08 - 2nd",
      "slot": "RB"
     },
     {
