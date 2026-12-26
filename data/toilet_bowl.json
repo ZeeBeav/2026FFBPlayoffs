@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 9:12 PM ET",
+ "as_of": "Fri Dec 25, 9:19 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -790,7 +790,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "5/8, 52 pass yds · 1 INT",
-     "clock": "8:08 - 2nd"
+     "clock": "3:01 - 2nd"
     },
     {
      "name": "Breece Hall",
@@ -849,7 +849,7 @@
      "window": "Fri",
      "matchup": "SEA 3 vs LAR 7",
      "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "8:08 - 2nd"
+     "clock": "3:01 - 2nd"
     },
     {
      "name": "A.J. Brown",
@@ -1268,7 +1268,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "3 rec, 4 tgt, 32 yds",
-     "clock": "8:08 - 2nd",
+     "clock": "3:01 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1393,7 +1393,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "2 rush, 7 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "8:08 - 2nd"
+     "clock": "3:01 - 2nd"
     },
     {
      "name": "Jawhar Jordan",
@@ -1468,7 +1468,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "no stats recorded",
-     "clock": "8:08 - 2nd"
+     "clock": "3:01 - 2nd"
     },
     {
      "name": "Jaguars",
@@ -1792,7 +1792,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
      "stat": "no stats recorded",
-     "clock": "8:08 - 2nd"
+     "clock": "3:01 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -1825,10 +1825,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 108.0,
+    "16": 101.0,
     "17": null
    },
-   "total": 302.0,
+   "total": 295.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1965,15 +1965,15 @@
      "grp": "DEF",
      "nfl": "LAR",
      "state": "live",
-     "pts": 33.0,
+     "pts": 26.0,
      "proj": 16.2,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 3",
-     "stat": "0 sacks · 0 INT · 3 PA · 72 yds allowed",
-     "clock": "8:08 - 2nd",
+     "stat": "0 sacks · 0 INT · 3 PA · 111 yds allowed",
+     "clock": "3:01 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -2149,10 +2149,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 7.0,
+    "16": 9.0,
     "17": null
    },
-   "total": 169.0,
+   "total": 171.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2176,15 +2176,15 @@
      "grp": "RB",
      "nfl": "SEA",
      "state": "live",
-     "pts": 7.0,
+     "pts": 9.0,
      "proj": 8.7,
      "roster_section": "starter",
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "SEA 3 vs LAR 7",
-     "stat": "5 rush, 25 yds · 1 rec, 1 tgt, 7 yds",
-     "clock": "8:08 - 2nd",
+     "stat": "9 rush, 44 yds · 1 rec, 1 tgt, 7 yds",
+     "clock": "3:01 - 2nd",
      "slot": "RB"
     },
     {
