@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 7:06 PM ET",
+ "as_of": "Fri Dec 25, 7:13 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -36,8 +36,8 @@
  "order": [
   "Franco",
   "Calmer",
-  "Achane",
   "Camp",
+  "Achane",
   "Cajun",
   "Bijan",
   "Twitchy",
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 41.0,
+    "16": 38.0,
     "17": null
    },
-   "total": 250.0,
+   "total": 247.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -184,7 +184,7 @@
      "window": "Fri",
      "matchup": "DEN 17 vs BUF 10",
      "stat": "FG 3/3 · (23, 27, 44 yd) · XP 0/0",
-     "clock": "10:40 - 4th",
+     "clock": "6:30 - 4th",
      "slot": "K"
     },
     {
@@ -194,15 +194,15 @@
      "grp": "DEF",
      "nfl": "DEN",
      "state": "live",
-     "pts": 27.0,
+     "pts": 24.0,
      "proj": 13.0,
      "roster_section": "bench",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "DEN 17 vs BUF 10",
-     "stat": "4 sacks · 0 INT · 1 FF · 10 PA · 234 yds allowed",
-     "clock": "10:40 - 4th",
+     "stat": "4 sacks · 0 INT · 1 FF · 10 PA · 263 yds allowed",
+     "clock": "6:30 - 4th",
      "slot": "DEF"
     }
    ],
@@ -322,7 +322,7 @@
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 17",
      "stat": "0 sacks · 0 INT · 17 PA · 321 yds allowed",
-     "clock": "10:40 - 4th"
+     "clock": "6:30 - 4th"
     }
    ],
    "optimal_counts": {
@@ -338,7 +338,7 @@
     "left": 13
    },
    "w16_roster_players": 17,
-   "rank": 3
+   "rank": 4
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -420,7 +420,7 @@
      "window": "Fri",
      "matchup": "DEN 17 vs BUF 10",
      "stat": "5 rec, 8 tgt, 49 yds",
-     "clock": "10:40 - 4th",
+     "clock": "6:30 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -485,7 +485,7 @@
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 17",
      "stat": "FG 1/2 · (43 yd) · XP 1/1",
-     "clock": "10:40 - 4th",
+     "clock": "6:30 - 4th",
      "slot": "K"
     },
     {
@@ -909,10 +909,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 36.0,
+    "16": 38.0,
     "17": null
    },
-   "total": 248.0,
+   "total": 250.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -936,15 +936,15 @@
      "grp": "RB",
      "nfl": "BUF",
      "state": "live",
-     "pts": 16.0,
+     "pts": 18.0,
      "proj": 23.4,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 17",
-     "stat": "11 rush, 43 yds · 4 rec, 4 tgt, 40 yds",
-     "clock": "10:40 - 4th",
+     "stat": "14 rush, 54 yds · 4 rec, 4 tgt, 40 yds",
+     "clock": "6:30 - 4th",
      "slot": "RB"
     },
     {
@@ -977,7 +977,7 @@
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 17",
      "stat": "6 rec, 7 tgt, 43 yds, 1 TD",
-     "clock": "10:40 - 4th",
+     "clock": "6:30 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1183,7 +1183,7 @@
     "left": 15
    },
    "w16_roster_players": 17,
-   "rank": 4
+   "rank": 3
   },
   "Cajun": {
    "name": "Cajun Coons",
@@ -1507,10 +1507,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 51.0,
+    "16": 52.0,
     "17": null
    },
-   "total": 215.0,
+   "total": 216.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1519,15 +1519,15 @@
      "grp": "QB",
      "nfl": "BUF",
      "state": "live",
-     "pts": 17.0,
+     "pts": 18.0,
      "proj": 32.9,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 10 @ DEN 17",
-     "stat": "19/28, 178 pass yds · 1 pass TD · 3 rush, 26 yds",
-     "clock": "10:40 - 4th",
+     "stat": "21/32, 193 pass yds · 1 pass TD · 3 rush, 26 yds",
+     "clock": "6:30 - 4th",
      "slot": "QB"
     },
     {
@@ -1577,7 +1577,7 @@
      "window": "Fri",
      "matchup": "DEN 17 vs BUF 10",
      "stat": "1 rec, 3 tgt, 8 yds",
-     "clock": "10:40 - 4th",
+     "clock": "6:30 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1870,7 +1870,7 @@
      "window": "Fri",
      "matchup": "DEN 17 vs BUF 10",
      "stat": "7 rush, 31 yds · 3 rec, 4 tgt, 31 yds",
-     "clock": "10:40 - 4th",
+     "clock": "6:30 - 4th",
      "slot": "RB"
     },
     {
