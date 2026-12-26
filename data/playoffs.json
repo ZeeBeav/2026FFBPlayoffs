@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 39.6,
-    "champ": 22.8,
-    "second": 16.7,
-    "third": 33.3,
-    "ev": 326,
+    "final": 34.5,
+    "champ": 20.0,
+    "second": 14.5,
+    "third": 35.6,
+    "ev": 296,
     "rs": 165,
-    "ev_total": 491
+    "ev_total": 461
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 45.4,
-    "champ": 28.6,
-    "second": 16.9,
-    "third": 32.7,
-    "ev": 373,
+    "final": 40.7,
+    "champ": 25.7,
+    "second": 15.1,
+    "third": 35.2,
+    "ev": 344,
     "rs": 0,
-    "ev_total": 373
+    "ev_total": 344
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 61.2,
-    "champ": 23.8,
-    "second": 37.4,
-    "third": 14.5,
-    "ev": 405,
+    "final": 55.3,
+    "champ": 22.5,
+    "second": 32.8,
+    "third": 16.2,
+    "ev": 375,
     "rs": 0,
-    "ev_total": 405
+    "ev_total": 375
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 53.8,
-    "champ": 24.8,
-    "second": 29.0,
-    "third": 19.5,
-    "ev": 381,
+    "final": 69.5,
+    "champ": 31.8,
+    "second": 37.6,
+    "third": 13.0,
+    "ev": 470,
     "rs": 0,
-    "ev_total": 381
+    "ev_total": 470
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 7:13 PM ET",
+  "as_of": "Fri Dec 25, 7:20 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,47 +1864,47 @@
   },
   "odds": {
    "Whole": {
-    "final": 39.6,
-    "champ": 22.8,
-    "second": 16.7,
-    "third": 33.3,
-    "ev": 326,
+    "final": 34.5,
+    "champ": 20.0,
+    "second": 14.5,
+    "third": 35.6,
+    "ev": 296,
     "rs": 165,
-    "ev_total": 491
+    "ev_total": 461
    },
    "Easy": {
-    "final": 45.4,
-    "champ": 28.6,
-    "second": 16.9,
-    "third": 32.7,
-    "ev": 373,
+    "final": 40.7,
+    "champ": 25.7,
+    "second": 15.1,
+    "third": 35.2,
+    "ev": 344,
     "rs": 0,
-    "ev_total": 373
+    "ev_total": 344
    },
    "EBris": {
-    "final": 61.2,
-    "champ": 23.8,
-    "second": 37.4,
-    "third": 14.5,
-    "ev": 405,
+    "final": 55.3,
+    "champ": 22.5,
+    "second": 32.8,
+    "third": 16.2,
+    "ev": 375,
     "rs": 0,
-    "ev_total": 405
+    "ev_total": 375
    },
    "Coolers": {
-    "final": 53.8,
-    "champ": 24.8,
-    "second": 29.0,
-    "third": 19.5,
-    "ev": 381,
+    "final": 69.5,
+    "champ": 31.8,
+    "second": 37.6,
+    "third": 13.0,
+    "ev": 470,
     "rs": 0,
-    "ev_total": 381
+    "ev_total": 470
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
    "Whole": 40.0,
    "Easy": 1.0,
-   "Coolers": 18.0,
+   "Coolers": 34.0,
    "EBris": 82.0
   },
   "kickoff": {
@@ -1956,7 +1956,7 @@
      "day": "Fri Dec 25",
      "window": "Fri",
      "state": "in",
-     "score": "BUF 10, DEN 17"
+     "score": "BUF 17, DEN 17"
     },
     {
      "game": "LAR @ SEA",
@@ -2059,7 +2059,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 7:13 PM ET",
+   "as_of": "Fri Dec 25, 7:20 PM ET",
    "teams": {
     "Whole": {
      "pts": 40.0,
@@ -2084,7 +2084,7 @@
        "state": "live",
        "pts": 9.0,
        "stat": "8 rush, 24 yds \u00b7 3 rec, 3 tgt, 22 yds",
-       "clock": "6:30 - 4th"
+       "clock": "3:35 - 4th"
       },
       {
        "slot": "WR-TE",
@@ -2182,12 +2182,12 @@
        "slot": "WR-TE",
        "name": "DJ Moore",
        "nfl": "BUF",
-       "matchup": "BUF 10 @ DEN 17",
+       "matchup": "BUF 17 @ DEN 17",
        "when": "Fri 4:30 PM",
        "state": "live",
        "pts": 1.0,
-       "stat": "1 rec, 1 tgt, 12 yds \u00b7 1 fumble lost",
-       "clock": "6:30 - 4th"
+       "stat": "1 rec, 2 tgt, 12 yds \u00b7 1 fumble lost",
+       "clock": "3:35 - 4th"
       }
      ],
      "left_rows": [
@@ -2266,7 +2266,7 @@
      ]
     },
     "Coolers": {
-     "pts": 18.0,
+     "pts": 34.0,
      "proj": 186.8,
      "starters": 9,
      "played": 0,
@@ -2283,12 +2283,12 @@
        "slot": "RB-WR-TE",
        "name": "Khalil Shakir",
        "nfl": "BUF",
-       "matchup": "BUF 10 @ DEN 17",
+       "matchup": "BUF 17 @ DEN 17",
        "when": "Fri 4:30 PM",
        "state": "live",
-       "pts": 18.0,
-       "stat": "5 rec, 8 tgt, 71 yds",
-       "clock": "6:30 - 4th"
+       "pts": 34.0,
+       "stat": "7 rec, 10 tgt, 103 yds, 1 TD",
+       "clock": "3:35 - 4th"
       }
      ],
      "left_rows": [
@@ -2420,7 +2420,7 @@
        "state": "live",
        "pts": 36.0,
        "stat": "8 rec, 9 tgt, 101 yds, 1 TD",
-       "clock": "6:30 - 4th"
+       "clock": "3:35 - 4th"
       }
      ],
      "left_rows": [
@@ -2477,10 +2477,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.694,
-   "Easy": 0.891,
-   "Coolers": 0.916,
-   "EBris": 0.587
+   "Whole": 0.69,
+   "Easy": 0.885,
+   "Coolers": 0.912,
+   "EBris": 0.581
   },
   "odds_model": "v2"
  }
