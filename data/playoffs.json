@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 28.0,
-    "champ": 16.6,
-    "second": 11.5,
-    "third": 41.6,
-    "ev": 262,
+    "final": 28.1,
+    "champ": 16.5,
+    "second": 11.6,
+    "third": 41.9,
+    "ev": 263,
     "rs": 165,
-    "ev_total": 427
+    "ev_total": 428
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 52.4,
-    "champ": 33.2,
-    "second": 19.2,
-    "third": 27.7,
-    "ev": 415,
+    "final": 54.8,
+    "champ": 34.6,
+    "second": 20.2,
+    "third": 26.4,
+    "ev": 429,
     "rs": 0,
-    "ev_total": 415
+    "ev_total": 429
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 53.8,
-    "champ": 21.0,
-    "second": 32.8,
-    "third": 16.4,
-    "ev": 363,
+    "final": 50.2,
+    "champ": 19.6,
+    "second": 30.6,
+    "third": 17.8,
+    "ev": 342,
     "rs": 0,
-    "ev_total": 363
+    "ev_total": 342
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 65.8,
-    "champ": 29.2,
-    "second": 36.5,
-    "third": 14.3,
-    "ev": 445,
+    "final": 66.9,
+    "champ": 29.3,
+    "second": 37.6,
+    "third": 13.9,
+    "ev": 451,
     "rs": 0,
-    "ev_total": 445
+    "ev_total": 451
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 11:11 PM ET",
+  "as_of": "Fri Dec 25, 11:18 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 28.0,
-    "champ": 16.6,
-    "second": 11.5,
-    "third": 41.6,
-    "ev": 262,
+    "final": 28.1,
+    "champ": 16.5,
+    "second": 11.6,
+    "third": 41.9,
+    "ev": 263,
     "rs": 165,
-    "ev_total": 427
+    "ev_total": 428
    },
    "Easy": {
-    "final": 52.4,
-    "champ": 33.2,
-    "second": 19.2,
-    "third": 27.7,
-    "ev": 415,
+    "final": 54.8,
+    "champ": 34.6,
+    "second": 20.2,
+    "third": 26.4,
+    "ev": 429,
     "rs": 0,
-    "ev_total": 415
+    "ev_total": 429
    },
    "EBris": {
-    "final": 53.8,
-    "champ": 21.0,
-    "second": 32.8,
-    "third": 16.4,
-    "ev": 363,
+    "final": 50.2,
+    "champ": 19.6,
+    "second": 30.6,
+    "third": 17.8,
+    "ev": 342,
     "rs": 0,
-    "ev_total": 363
+    "ev_total": 342
    },
    "Coolers": {
-    "final": 65.8,
-    "champ": 29.2,
-    "second": 36.5,
-    "third": 14.3,
-    "ev": 445,
+    "final": 66.9,
+    "champ": 29.3,
+    "second": 37.6,
+    "third": 13.9,
+    "ev": 451,
     "rs": 0,
-    "ev_total": 445
+    "ev_total": 451
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1905,7 +1905,7 @@
    "Whole": 78.0,
    "Easy": 22.0,
    "Coolers": 54.0,
-   "EBris": 110.0
+   "EBris": 107.0
   },
   "kickoff": {
    "et": "Thu Dec 24, 8:15 PM ET",
@@ -1913,8 +1913,8 @@
   },
   "slate": {
    "total": 16,
-   "final": 3,
-   "live": 1,
+   "final": 4,
+   "live": 0,
    "left": 12,
    "by_window": {
     "Sat": 2,
@@ -1962,8 +1962,8 @@
      "when": "Fri 8:15 PM ET",
      "day": "Fri Dec 25",
      "window": "Fri",
-     "state": "in",
-     "score": "LAR 10, SEA 20"
+     "state": "post",
+     "score": "LAR 13, SEA 20"
     },
     {
      "game": "CIN @ IND",
@@ -2053,20 +2053,20 @@
   },
   "starters": {
    "total": 36,
-   "played": 9,
-   "live": 3,
+   "played": 12,
+   "live": 0,
    "left": 24
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 11:11 PM ET",
+   "as_of": "Fri Dec 25, 11:18 PM ET",
    "teams": {
     "Whole": {
      "pts": 78.0,
      "proj": 203.1,
      "starters": 9,
-     "played": 3,
-     "live": 1,
+     "played": 4,
+     "live": 0,
      "left": 5,
      "left_by_window": {
       "SNF": 2,
@@ -2108,12 +2108,11 @@
        "slot": "WR-TE",
        "name": "Jaxon Smith-Njigba",
        "nfl": "SEA",
-       "matchup": "SEA 20 vs LAR 10",
+       "matchup": "SEA 20 vs LAR 13",
        "when": "Fri 8:15 PM",
-       "state": "live",
+       "state": "final",
        "pts": 38.0,
-       "stat": "1 rush, 1 yds \u00b7 9 rec, 11 tgt, 121 yds, 1 TD",
-       "clock": "1:58 - 4th"
+       "stat": "1 rush, 1 yds \u00b7 9 rec, 11 tgt, 121 yds, 1 TD"
       }
      ],
      "left_rows": [
@@ -2268,8 +2267,8 @@
      "pts": 54.0,
      "proj": 186.7,
      "starters": 9,
-     "played": 1,
-     "live": 1,
+     "played": 2,
+     "live": 0,
      "left": 7,
      "left_by_window": {
       "Sun 4p": 2,
@@ -2291,12 +2290,11 @@
        "slot": "K",
        "name": "Jason Myers",
        "nfl": "SEA",
-       "matchup": "SEA 20 vs LAR 10",
+       "matchup": "SEA 20 vs LAR 13",
        "when": "Fri 8:15 PM",
-       "state": "live",
+       "state": "final",
        "pts": 20.0,
-       "stat": "FG 2/2 \u00b7 (57, 39 yd) \u00b7 XP 2/2",
-       "clock": "1:58 - 4th"
+       "stat": "FG 2/2 \u00b7 (57, 39 yd) \u00b7 XP 2/2"
       }
      ],
      "left_rows": [
@@ -2366,11 +2364,11 @@
      ]
     },
     "EBris": {
-     "pts": 110.0,
+     "pts": 107.0,
      "proj": 190.1,
      "starters": 9,
-     "played": 4,
-     "live": 1,
+     "played": 5,
+     "live": 0,
      "left": 4,
      "left_by_window": {
       "MNF": 1,
@@ -2423,12 +2421,11 @@
        "slot": "DST",
        "name": "Seahawks",
        "nfl": "SEA",
-       "matchup": "SEA 20 vs LAR 10",
+       "matchup": "SEA 20 vs LAR 13",
        "when": "Fri 8:15 PM",
-       "state": "live",
-       "pts": 21.0,
-       "stat": "0 sacks \u00b7 2 INT \u00b7 10 PA \u00b7 231 yds allowed",
-       "clock": "1:58 - 4th"
+       "state": "final",
+       "pts": 18.0,
+       "stat": "0 sacks \u00b7 2 INT \u00b7 13 PA \u00b7 261 yds allowed"
       }
      ],
      "left_rows": [
@@ -2476,10 +2473,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.522,
+   "Whole": 0.517,
    "Easy": 0.878,
-   "Coolers": 0.835,
-   "EBris": 0.486
+   "Coolers": 0.833,
+   "EBris": 0.483
   },
   "odds_model": "v2"
  }
