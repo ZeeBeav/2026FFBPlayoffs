@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 11:11 PM ET",
+ "as_of": "Fri Dec 25, 11:18 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -29,8 +29,8 @@
  },
  "nfl_w16": {
   "total": 16,
-  "final": 3,
-  "live": 1,
+  "final": 4,
+  "live": 0,
   "left": 12
  },
  "order": [
@@ -631,10 +631,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 18.0,
+    "16": 19.0,
     "17": null
    },
-   "total": 198.0,
+   "total": 199.0,
    "optimal": [
     {
      "name": "Matthew Stafford",
@@ -642,16 +642,15 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "LAR",
-     "state": "live",
-     "pts": 4.0,
+     "state": "final",
+     "pts": 5.0,
      "proj": 13.2,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 20",
-     "stat": "19/34, 161 pass yds · 2 INT · 1 rush, 0 yds",
-     "clock": "1:58 - 4th",
+     "matchup": "LAR 13 @ SEA 20",
+     "stat": "24/41, 191 pass yds · 2 INT · 1 rush, 0 yds",
      "slot": "QB"
     },
     {
@@ -707,16 +706,15 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "SEA",
-     "state": "live",
+     "state": "final",
      "pts": 3.0,
      "proj": 7.0,
      "roster_section": "bench",
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 20 vs LAR 10",
+     "matchup": "SEA 20 vs LAR 13",
      "stat": "1 rec, 3 tgt, 12 yds",
-     "clock": "1:58 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -882,14 +880,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 1,
-    "live": 2,
+    "played": 3,
+    "live": 0,
     "left": 6
    },
    "roster_counts": {
     "total": 16,
-    "played": 1,
-    "live": 2,
+    "played": 3,
+    "live": 0,
     "left": 13
    },
    "w16_roster_players": 16,
@@ -1199,10 +1197,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 51.0,
+    "16": 55.0,
     "17": null
    },
-   "total": 272.0,
+   "total": 276.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1227,16 +1225,15 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "LAR",
-     "state": "live",
-     "pts": 10.0,
+     "state": "final",
+     "pts": 14.0,
      "proj": 8.6,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 20",
-     "stat": "4 rush, 14 yds · 4 rec, 7 tgt, 30 yds",
-     "clock": "1:58 - 4th",
+     "matchup": "LAR 13 @ SEA 20",
+     "stat": "4 rush, 14 yds · 6 rec, 9 tgt, 32 yds",
      "slot": "RB"
     },
     {
@@ -1262,16 +1259,15 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "LAR",
-     "state": "live",
+     "state": "final",
      "pts": 20.0,
      "proj": 13.9,
      "roster_section": "starter",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 20",
+     "matchup": "LAR 13 @ SEA 20",
      "stat": "6 rec, 12 tgt, 73 yds",
-     "clock": "1:58 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1459,16 +1455,15 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "LAR",
-     "state": "live",
+     "state": "final",
      "pts": 0,
      "proj": 0,
      "roster_section": "injured",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 20",
-     "stat": "no stats recorded",
-     "clock": "1:58 - 4th"
+     "matchup": "LAR 13 @ SEA 20",
+     "stat": "no stats recorded"
     },
     {
      "name": "Jaguars",
@@ -1487,14 +1482,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 3,
-    "live": 2,
+    "played": 5,
+    "live": 0,
     "left": 4
    },
    "roster_counts": {
     "total": 18,
-    "played": 4,
-    "live": 3,
+    "played": 7,
+    "live": 0,
     "left": 11
    },
    "w16_roster_players": 18,
@@ -1783,16 +1778,15 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "LAR",
-     "state": "live",
+     "state": "final",
      "pts": 0,
      "proj": 0,
      "roster_section": "injured",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 20",
-     "stat": "no stats recorded",
-     "clock": "1:58 - 4th"
+     "matchup": "LAR 13 @ SEA 20",
+     "stat": "no stats recorded"
     }
    ],
    "optimal_counts": {
@@ -1803,8 +1797,8 @@
    },
    "roster_counts": {
     "total": 18,
-    "played": 4,
-    "live": 1,
+    "played": 5,
+    "live": 0,
     "left": 13
    },
    "w16_roster_players": 18,
@@ -1964,16 +1958,15 @@
      "pos": "DEF",
      "grp": "DEF",
      "nfl": "LAR",
-     "state": "live",
+     "state": "final",
      "pts": 11.0,
      "proj": 16.3,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 20",
-     "stat": "1 sacks · 0 INT · 20 PA · 313 yds allowed",
-     "clock": "1:58 - 4th",
+     "matchup": "LAR 13 @ SEA 20",
+     "stat": "1 sacks · 0 INT · 20 PA · 312 yds allowed",
      "slot": "DEF"
     }
    ],
@@ -2121,14 +2114,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 4,
-    "live": 1,
+    "played": 5,
+    "live": 0,
     "left": 4
    },
    "roster_counts": {
     "total": 19,
-    "played": 4,
-    "live": 1,
+    "played": 5,
+    "live": 0,
     "left": 14
    },
    "w16_roster_players": 19,
@@ -2175,16 +2168,15 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "SEA",
-     "state": "live",
+     "state": "final",
      "pts": 22.0,
      "proj": 8.6,
      "roster_section": "starter",
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 20 vs LAR 10",
+     "matchup": "SEA 20 vs LAR 13",
      "stat": "24 rush, 113 yds · 2 rec, 2 tgt, 6 yds",
-     "clock": "1:58 - 4th",
      "slot": "RB"
     },
     {
@@ -2395,14 +2387,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 8
    },
    "roster_counts": {
     "total": 16,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 15
    },
    "w16_roster_players": 16,
