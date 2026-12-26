@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 10:57 PM ET",
+ "as_of": "Fri Dec 25, 11:04 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -649,9 +649,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 17",
+     "matchup": "LAR 10 @ SEA 20",
      "stat": "17/31, 152 pass yds · 2 INT · 1 rush, 0 yds",
-     "clock": "5:27 - 4th",
+     "clock": "2:53 - 4th",
      "slot": "QB"
     },
     {
@@ -714,9 +714,9 @@
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 17 vs LAR 10",
+     "matchup": "SEA 20 vs LAR 10",
      "stat": "1 rec, 3 tgt, 12 yds",
-     "clock": "5:27 - 4th",
+     "clock": "2:53 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1251,9 +1251,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 17",
+     "matchup": "LAR 10 @ SEA 20",
      "stat": "3 rush, 12 yds · 3 rec, 6 tgt, 25 yds",
-     "clock": "5:27 - 4th",
+     "clock": "2:53 - 4th",
      "slot": "RB"
     },
     {
@@ -1269,9 +1269,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 17",
+     "matchup": "LAR 10 @ SEA 20",
      "stat": "5 rec, 10 tgt, 69 yds",
-     "clock": "5:27 - 4th",
+     "clock": "2:53 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1466,9 +1466,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 17",
+     "matchup": "LAR 10 @ SEA 20",
      "stat": "no stats recorded",
-     "clock": "5:27 - 4th"
+     "clock": "2:53 - 4th"
     },
     {
      "name": "Jaguars",
@@ -1790,9 +1790,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 17",
+     "matchup": "LAR 10 @ SEA 20",
      "stat": "no stats recorded",
-     "clock": "5:27 - 4th"
+     "clock": "2:53 - 4th"
     }
    ],
    "optimal_counts": {
@@ -1825,10 +1825,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 89.0,
+    "16": 86.0,
     "17": null
    },
-   "total": 283.0,
+   "total": 280.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1965,15 +1965,15 @@
      "grp": "DEF",
      "nfl": "LAR",
      "state": "live",
-     "pts": 14.0,
+     "pts": 11.0,
      "proj": 16.3,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 17",
-     "stat": "1 sacks · 0 INT · 17 PA · 279 yds allowed",
-     "clock": "5:27 - 4th",
+     "matchup": "LAR 10 @ SEA 20",
+     "stat": "1 sacks · 0 INT · 20 PA · 313 yds allowed",
+     "clock": "2:53 - 4th",
      "slot": "DEF"
     }
    ],
@@ -2149,10 +2149,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 24.0,
+    "16": 22.0,
     "17": null
    },
-   "total": 186.0,
+   "total": 184.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2176,15 +2176,15 @@
      "grp": "RB",
      "nfl": "SEA",
      "state": "live",
-     "pts": 24.0,
+     "pts": 22.0,
      "proj": 8.6,
      "roster_section": "starter",
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 17 vs LAR 10",
-     "stat": "22 rush, 114 yds · 2 rec, 2 tgt, 6 yds",
-     "clock": "5:27 - 4th",
+     "matchup": "SEA 20 vs LAR 10",
+     "stat": "25 rush, 115 yds · 2 rec, 2 tgt, 6 yds",
+     "clock": "2:53 - 4th",
      "slot": "RB"
     },
     {
