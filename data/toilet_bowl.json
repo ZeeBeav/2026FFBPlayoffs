@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 5:23 PM ET",
+ "as_of": "Sat Dec 26, 5:30 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -34,8 +34,8 @@
   "left": 11
  },
  "order": [
-  "Franco",
   "Cajun",
+  "Franco",
   "Calmer",
   "Camp",
   "Achane",
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 43.0,
+    "16": 44.0,
     "17": null
    },
-   "total": 252.0,
+   "total": 253.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 7.0,
+     "pts": 8.0,
      "proj": 37.3,
      "roster_section": "starter",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 12",
-     "stat": "5/6, 52 pass yds · 1 pass TD",
-     "clock": "5:44 - 2nd",
+     "matchup": "CIN 10 @ IND 13",
+     "stat": "8/9, 78 pass yds · 1 pass TD",
+     "clock": "2:55 - 2nd",
      "slot": "QB"
     },
     {
@@ -301,15 +301,15 @@
      "grp": "K",
      "nfl": "IND",
      "state": "live",
-     "pts": -1.0,
+     "pts": 0.0,
      "proj": 15.2,
      "roster_section": "bench",
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 12 vs CIN 10",
-     "stat": "FG 0/0 · XP 0/1",
-     "clock": "5:44 - 2nd"
+     "matchup": "IND 13 vs CIN 10",
+     "stat": "FG 0/0 · XP 1/2",
+     "clock": "2:55 - 2nd"
     },
     {
      "name": "Bills",
@@ -455,9 +455,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 12 vs CIN 10",
+     "matchup": "IND 13 vs CIN 10",
      "stat": "3 rec, 3 tgt, 27 yds",
-     "clock": "5:44 - 2nd",
+     "clock": "2:55 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -623,7 +623,7 @@
     "left": 11
    },
    "w16_roster_players": 16,
-   "rank": 1
+   "rank": 2
   },
   "Twitchy": {
    "name": "Twitchy",
@@ -829,9 +829,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 12",
+     "matchup": "CIN 10 @ IND 13",
      "stat": "no stats recorded",
-     "clock": "5:44 - 2nd"
+     "clock": "2:55 - 2nd"
     },
     {
      "name": "Hunter Henry",
@@ -1209,10 +1209,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 76.0,
+    "16": 80.0,
     "17": null
    },
-   "total": 297.0,
+   "total": 301.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1238,15 +1238,15 @@
      "grp": "RB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 21.0,
+     "pts": 25.0,
      "proj": 20.7,
      "roster_section": "bench",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 12",
-     "stat": "9 rush, 84 yds · 1 rec, 1 tgt, 25 yds",
-     "clock": "5:44 - 2nd",
+     "matchup": "CIN 10 @ IND 13",
+     "stat": "11 rush, 107 yds · 1 rec, 1 tgt, 25 yds",
+     "clock": "2:55 - 2nd",
      "slot": "RB"
     },
     {
@@ -1508,7 +1508,7 @@
     "left": 10
    },
    "w16_roster_players": 18,
-   "rank": 2
+   "rank": 1
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
@@ -1716,9 +1716,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 12 vs CIN 10",
+     "matchup": "IND 13 vs CIN 10",
      "stat": "2 rush, 7 yds",
-     "clock": "5:44 - 2nd"
+     "clock": "2:55 - 2nd"
     },
     {
      "name": "TreVeyon Henderson",
@@ -1837,10 +1837,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 88.0,
+    "16": 93.0,
     "17": null
    },
-   "total": 282.0,
+   "total": 287.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1917,15 +1917,15 @@
      "grp": "WRTE",
      "nfl": "CIN",
      "state": "live",
-     "pts": 2.0,
+     "pts": 7.0,
      "proj": 28.4,
      "roster_section": "starter",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 12",
-     "stat": "1 rec, 1 tgt, 5 yds",
-     "clock": "5:44 - 2nd",
+     "matchup": "CIN 10 @ IND 13",
+     "stat": "3 rec, 3 tgt, 19 yds",
+     "clock": "2:55 - 2nd",
      "slot": "WR/TE"
     },
     {
