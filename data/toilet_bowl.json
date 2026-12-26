@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 7:41 PM ET",
+ "as_of": "Fri Dec 25, 7:48 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 38.0,
+    "16": 34.0,
     "17": null
    },
-   "total": 247.0,
+   "total": 243.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -182,9 +182,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 20 vs BUF 17",
+     "matchup": "DEN 20 vs BUF 24",
      "stat": "FG 4/4 · (23, 27, 44, 32 yd) · XP 0/0",
-     "clock": "1:30 - 4th",
+     "clock": "0:35 - 4th",
      "slot": "K"
     },
     {
@@ -194,15 +194,15 @@
      "grp": "DEF",
      "nfl": "DEN",
      "state": "live",
-     "pts": 21.0,
+     "pts": 17.0,
      "proj": 13.0,
      "roster_section": "bench",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 20 vs BUF 17",
-     "stat": "4 sacks · 0 INT · 2 FF · 17 PA · 305 yds allowed",
-     "clock": "1:30 - 4th",
+     "matchup": "DEN 20 vs BUF 24",
+     "stat": "4 sacks · 0 INT · 2 FF · 24 PA · 363 yds allowed",
+     "clock": "0:35 - 4th",
      "slot": "DEF"
     }
    ],
@@ -314,15 +314,15 @@
      "grp": "DEF",
      "nfl": "BUF",
      "state": "live",
-     "pts": 9.0,
+     "pts": 7.0,
      "proj": 15.5,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 17 @ DEN 20",
-     "stat": "0 sacks · 0 INT · 20 PA · 332 yds allowed",
-     "clock": "1:30 - 4th"
+     "matchup": "BUF 24 @ DEN 20",
+     "stat": "0 sacks · 0 INT · 20 PA · 369 yds allowed",
+     "clock": "0:35 - 4th"
     }
    ],
    "optimal_counts": {
@@ -355,10 +355,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 58.0,
+    "16": 59.0,
     "17": null
    },
-   "total": 288.0,
+   "total": 289.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -418,9 +418,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 20 vs BUF 17",
+     "matchup": "DEN 20 vs BUF 24",
      "stat": "5 rec, 8 tgt, 49 yds",
-     "clock": "1:30 - 4th",
+     "clock": "0:35 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -477,15 +477,15 @@
      "grp": "K",
      "nfl": "BUF",
      "state": "live",
-     "pts": 7.0,
+     "pts": 8.0,
      "proj": 14.4,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 17 @ DEN 20",
-     "stat": "FG 1/2 · (43 yd) · XP 2/2",
-     "clock": "1:30 - 4th",
+     "matchup": "BUF 24 @ DEN 20",
+     "stat": "FG 1/2 · (43 yd) · XP 3/3",
+     "clock": "0:35 - 4th",
      "slot": "K"
     },
     {
@@ -942,9 +942,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 17 @ DEN 20",
+     "matchup": "BUF 24 @ DEN 20",
      "stat": "16 rush, 56 yds · 4 rec, 4 tgt, 40 yds",
-     "clock": "1:30 - 4th",
+     "clock": "0:35 - 4th",
      "slot": "RB"
     },
     {
@@ -975,9 +975,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 17 @ DEN 20",
+     "matchup": "BUF 24 @ DEN 20",
      "stat": "7 rec, 8 tgt, 51 yds, 1 TD",
-     "clock": "1:30 - 4th",
+     "clock": "0:35 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1507,10 +1507,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 61.0,
+    "16": 71.0,
     "17": null
    },
-   "total": 225.0,
+   "total": 235.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1519,15 +1519,15 @@
      "grp": "QB",
      "nfl": "BUF",
      "state": "live",
-     "pts": 27.0,
+     "pts": 37.0,
      "proj": 32.9,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 17 @ DEN 20",
-     "stat": "24/36, 233 pass yds · 2 pass TD · 3 rush, 26 yds",
-     "clock": "1:30 - 4th",
+     "matchup": "BUF 24 @ DEN 20",
+     "stat": "26/39, 291 pass yds · 3 pass TD · 3 rush, 26 yds",
+     "clock": "0:35 - 4th",
      "slot": "QB"
     },
     {
@@ -1575,9 +1575,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 20 vs BUF 17",
+     "matchup": "DEN 20 vs BUF 24",
      "stat": "1 rec, 4 tgt, 8 yds",
-     "clock": "1:30 - 4th",
+     "clock": "0:35 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1816,10 +1816,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 70.0,
+    "16": 75.0,
     "17": null
    },
-   "total": 264.0,
+   "total": 269.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1839,6 +1839,24 @@
      "slot": "QB"
     },
     {
+     "name": "RJ Harvey",
+     "cbs_name": "RJ Harvey",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "DEN",
+     "state": "live",
+     "pts": 18.0,
+     "proj": 12.4,
+     "roster_section": "starter",
+     "opp": "vs BUF",
+     "when": "Fri 4:30 PM ET",
+     "window": "Fri",
+     "matchup": "DEN 20 vs BUF 24",
+     "stat": "8 rush, 33 yds · 5 rec, 6 tgt, 49 yds",
+     "clock": "0:35 - 4th",
+     "slot": "RB"
+    },
+    {
      "name": "Woody Marks",
      "cbs_name": "Woody Marks",
      "pos": "RB",
@@ -1853,24 +1871,6 @@
      "window": "Thu",
      "matchup": "HOU 17 @ PHI 13",
      "stat": "17 rush, 68 yds · 2 rec, 2 tgt, 11 yds",
-     "slot": "RB"
-    },
-    {
-     "name": "RJ Harvey",
-     "cbs_name": "RJ Harvey",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "DEN",
-     "state": "live",
-     "pts": 13.0,
-     "proj": 12.4,
-     "roster_section": "starter",
-     "opp": "vs BUF",
-     "when": "Fri 4:30 PM ET",
-     "window": "Fri",
-     "matchup": "DEN 20 vs BUF 17",
-     "stat": "8 rush, 33 yds · 4 rec, 5 tgt, 34 yds",
-     "clock": "1:30 - 4th",
      "slot": "RB"
     },
     {
