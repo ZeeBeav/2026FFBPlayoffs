@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 5:02 PM ET",
+ "as_of": "Sat Dec 26, 5:09 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 42.0,
+    "16": 43.0,
     "17": null
    },
-   "total": 251.0,
+   "total": 252.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 6.0,
+     "pts": 7.0,
      "proj": 37.3,
      "roster_section": "starter",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
      "matchup": "CIN 7 @ IND 6",
-     "stat": "4/4, 47 pass yds · 1 pass TD",
-     "clock": "15:00 - 2nd",
+     "stat": "5/6, 52 pass yds · 1 pass TD",
+     "clock": "12:24 - 2nd",
      "slot": "QB"
     },
     {
@@ -309,7 +309,7 @@
      "window": "Sat",
      "matchup": "IND 6 vs CIN 7",
      "stat": "FG 0/0 · XP 0/1",
-     "clock": "15:00 - 2nd"
+     "clock": "12:24 - 2nd"
     },
     {
      "name": "Bills",
@@ -457,7 +457,7 @@
      "window": "Sat",
      "matchup": "IND 6 vs CIN 7",
      "stat": "2 rec, 2 tgt, 17 yds",
-     "clock": "15:00 - 2nd",
+     "clock": "12:24 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -831,7 +831,7 @@
      "window": "Sat",
      "matchup": "CIN 7 @ IND 6",
      "stat": "no stats recorded",
-     "clock": "15:00 - 2nd"
+     "clock": "12:24 - 2nd"
     },
     {
      "name": "Hunter Henry",
@@ -1245,8 +1245,8 @@
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
      "matchup": "CIN 7 @ IND 6",
-     "stat": "6 rush, 83 yds · 1 rec, 1 tgt, 25 yds",
-     "clock": "15:00 - 2nd",
+     "stat": "8 rush, 85 yds · 1 rec, 1 tgt, 25 yds",
+     "clock": "12:24 - 2nd",
      "slot": "RB"
     },
     {
@@ -1718,7 +1718,7 @@
      "window": "Sat",
      "matchup": "IND 6 vs CIN 7",
      "stat": "1 rush, 3 yds",
-     "clock": "15:00 - 2nd"
+     "clock": "12:24 - 2nd"
     },
     {
      "name": "TreVeyon Henderson",
@@ -1837,10 +1837,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 86.0,
+    "16": 88.0,
     "17": null
    },
-   "total": 280.0,
+   "total": 282.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1917,15 +1917,15 @@
      "grp": "WRTE",
      "nfl": "CIN",
      "state": "live",
-     "pts": 0,
+     "pts": 2.0,
      "proj": 28.4,
      "roster_section": "starter",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
      "matchup": "CIN 7 @ IND 6",
-     "stat": "no stats recorded",
-     "clock": "15:00 - 2nd",
+     "stat": "1 rec, 1 tgt, 5 yds",
+     "clock": "12:24 - 2nd",
      "slot": "WR/TE"
     },
     {
