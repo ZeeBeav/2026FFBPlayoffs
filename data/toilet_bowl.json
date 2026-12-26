@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 10:43 PM ET",
+ "as_of": "Fri Dec 25, 10:50 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -651,7 +651,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
      "stat": "15/28, 130 pass yds · 1 INT · 1 rush, 0 yds",
-     "clock": "10:48 - 4th",
+     "clock": "8:40 - 4th",
      "slot": "QB"
     },
     {
@@ -849,7 +849,7 @@
      "window": "Fri",
      "matchup": "SEA 17 vs LAR 10",
      "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "10:48 - 4th"
+     "clock": "8:40 - 4th"
     },
     {
      "name": "A.J. Brown",
@@ -1253,7 +1253,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
      "stat": "2 rush, 7 yds · 3 rec, 6 tgt, 25 yds",
-     "clock": "10:48 - 4th",
+     "clock": "8:40 - 4th",
      "slot": "RB"
     },
     {
@@ -1271,7 +1271,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
      "stat": "4 rec, 8 tgt, 56 yds",
-     "clock": "10:48 - 4th",
+     "clock": "8:40 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1468,7 +1468,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
      "stat": "no stats recorded",
-     "clock": "10:48 - 4th"
+     "clock": "8:40 - 4th"
     },
     {
      "name": "Jaguars",
@@ -1792,7 +1792,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
      "stat": "no stats recorded",
-     "clock": "10:48 - 4th"
+     "clock": "8:40 - 4th"
     }
    ],
    "optimal_counts": {
@@ -1972,8 +1972,8 @@
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
-     "stat": "1 sacks · 0 INT · 17 PA · 254 yds allowed",
-     "clock": "10:48 - 4th",
+     "stat": "1 sacks · 0 INT · 17 PA · 263 yds allowed",
+     "clock": "8:40 - 4th",
      "slot": "DEF"
     }
    ],
@@ -2149,10 +2149,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 25.0,
+    "16": 24.0,
     "17": null
    },
-   "total": 187.0,
+   "total": 186.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2176,15 +2176,15 @@
      "grp": "RB",
      "nfl": "SEA",
      "state": "live",
-     "pts": 25.0,
+     "pts": 24.0,
      "proj": 8.6,
      "roster_section": "starter",
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "SEA 17 vs LAR 10",
-     "stat": "19 rush, 105 yds · 2 rec, 2 tgt, 6 yds",
-     "clock": "10:48 - 4th",
+     "stat": "22 rush, 114 yds · 2 rec, 2 tgt, 6 yds",
+     "clock": "8:40 - 4th",
      "slot": "RB"
     },
     {
