@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 10:36 PM ET",
+ "as_of": "Fri Dec 25, 10:43 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -650,8 +650,8 @@
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
-     "stat": "13/24, 119 pass yds · 1 INT · 1 rush, 0 yds",
-     "clock": "13:08 - 4th",
+     "stat": "15/28, 130 pass yds · 1 INT · 1 rush, 0 yds",
+     "clock": "10:48 - 4th",
      "slot": "QB"
     },
     {
@@ -849,7 +849,7 @@
      "window": "Fri",
      "matchup": "SEA 17 vs LAR 10",
      "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "13:08 - 4th"
+     "clock": "10:48 - 4th"
     },
     {
      "name": "A.J. Brown",
@@ -1199,10 +1199,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 42.0,
+    "16": 44.0,
     "17": null
    },
-   "total": 263.0,
+   "total": 265.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1245,15 +1245,15 @@
      "grp": "RB",
      "nfl": "LAR",
      "state": "live",
-     "pts": 5.0,
+     "pts": 7.0,
      "proj": 8.6,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
-     "stat": "2 rush, 7 yds · 2 rec, 4 tgt, 19 yds",
-     "clock": "13:08 - 4th",
+     "stat": "2 rush, 7 yds · 3 rec, 6 tgt, 25 yds",
+     "clock": "10:48 - 4th",
      "slot": "RB"
     },
     {
@@ -1271,7 +1271,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
      "stat": "4 rec, 8 tgt, 56 yds",
-     "clock": "13:08 - 4th",
+     "clock": "10:48 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1468,7 +1468,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
      "stat": "no stats recorded",
-     "clock": "13:08 - 4th"
+     "clock": "10:48 - 4th"
     },
     {
      "name": "Jaguars",
@@ -1792,7 +1792,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
      "stat": "no stats recorded",
-     "clock": "13:08 - 4th"
+     "clock": "10:48 - 4th"
     }
    ],
    "optimal_counts": {
@@ -1973,7 +1973,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
      "stat": "1 sacks · 0 INT · 17 PA · 254 yds allowed",
-     "clock": "13:08 - 4th",
+     "clock": "10:48 - 4th",
      "slot": "DEF"
     }
    ],
@@ -2184,7 +2184,7 @@
      "window": "Fri",
      "matchup": "SEA 17 vs LAR 10",
      "stat": "19 rush, 105 yds · 2 rec, 2 tgt, 6 yds",
-     "clock": "13:08 - 4th",
+     "clock": "10:48 - 4th",
      "slot": "RB"
     },
     {
