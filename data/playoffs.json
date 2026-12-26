@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 29.5,
-    "champ": 17.3,
-    "second": 12.2,
-    "third": 40.5,
-    "ev": 270,
+    "final": 26.1,
+    "champ": 14.6,
+    "second": 11.5,
+    "third": 43.9,
+    "ev": 250,
     "rs": 165,
-    "ev_total": 435
+    "ev_total": 415
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 56.8,
-    "champ": 38.1,
-    "second": 18.7,
-    "third": 26.6,
-    "ev": 451,
+    "final": 68.6,
+    "champ": 46.0,
+    "second": 22.6,
+    "third": 19.3,
+    "ev": 523,
     "rs": 0,
-    "ev_total": 451
+    "ev_total": 523
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 61.9,
-    "champ": 21.0,
-    "second": 40.9,
-    "third": 12.9,
-    "ev": 397,
+    "final": 57.4,
+    "champ": 18.7,
+    "second": 38.7,
+    "third": 14.7,
+    "ev": 370,
     "rs": 0,
-    "ev_total": 397
+    "ev_total": 370
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 51.8,
-    "champ": 23.6,
-    "second": 28.2,
-    "third": 20.0,
-    "ev": 367,
+    "final": 47.9,
+    "champ": 20.7,
+    "second": 27.2,
+    "third": 22.1,
+    "ev": 342,
     "rs": 0,
-    "ev_total": 367
+    "ev_total": 342
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sat Dec 26, 5:44 PM ET",
+  "as_of": "Sat Dec 26, 5:51 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,46 +1864,46 @@
   },
   "odds": {
    "Whole": {
-    "final": 29.5,
-    "champ": 17.3,
-    "second": 12.2,
-    "third": 40.5,
-    "ev": 270,
+    "final": 26.1,
+    "champ": 14.6,
+    "second": 11.5,
+    "third": 43.9,
+    "ev": 250,
     "rs": 165,
-    "ev_total": 435
+    "ev_total": 415
    },
    "Easy": {
-    "final": 56.8,
-    "champ": 38.1,
-    "second": 18.7,
-    "third": 26.6,
-    "ev": 451,
+    "final": 68.6,
+    "champ": 46.0,
+    "second": 22.6,
+    "third": 19.3,
+    "ev": 523,
     "rs": 0,
-    "ev_total": 451
+    "ev_total": 523
    },
    "EBris": {
-    "final": 61.9,
-    "champ": 21.0,
-    "second": 40.9,
-    "third": 12.9,
-    "ev": 397,
+    "final": 57.4,
+    "champ": 18.7,
+    "second": 38.7,
+    "third": 14.7,
+    "ev": 370,
     "rs": 0,
-    "ev_total": 397
+    "ev_total": 370
    },
    "Coolers": {
-    "final": 51.8,
-    "champ": 23.6,
-    "second": 28.2,
-    "third": 20.0,
-    "ev": 367,
+    "final": 47.9,
+    "champ": 20.7,
+    "second": 27.2,
+    "third": 22.1,
+    "ev": 342,
     "rs": 0,
-    "ev_total": 367
+    "ev_total": 342
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
    "Whole": 78.0,
-   "Easy": 28.0,
+   "Easy": 40.0,
    "Coolers": 54.0,
    "EBris": 122.0
   },
@@ -1971,7 +1971,7 @@
      "day": "Sat Dec 26",
      "window": "Sat",
      "state": "in",
-     "score": "CIN 17, IND 13"
+     "score": "CIN 20, IND 13"
     },
     {
      "game": "WSH @ MIN",
@@ -2060,7 +2060,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sat Dec 26, 5:44 PM ET",
+   "as_of": "Sat Dec 26, 5:51 PM ET",
    "teams": {
     "Whole": {
      "pts": 78.0,
@@ -2165,7 +2165,7 @@
      ]
     },
     "Easy": {
-     "pts": 28.0,
+     "pts": 40.0,
      "proj": 178.3,
      "starters": 9,
      "played": 1,
@@ -2191,12 +2191,12 @@
        "slot": "K",
        "name": "Evan McPherson",
        "nfl": "CIN",
-       "matchup": "CIN 17 @ IND 13",
+       "matchup": "CIN 20 @ IND 13",
        "when": "Sat 4:30 PM",
        "state": "live",
-       "pts": 6.0,
-       "stat": "FG 1/1 \u00b7 (35 yd) \u00b7 XP 2/2",
-       "clock": "1:08 - 2nd"
+       "pts": 18.0,
+       "stat": "FG 2/2 \u00b7 (35, 56 yd) \u00b7 XP 2/2",
+       "clock": "0:45 - 2nd"
       }
      ],
      "left_rows": [
@@ -2282,12 +2282,12 @@
        "slot": "WR-TE",
        "name": "Tee Higgins",
        "nfl": "CIN",
-       "matchup": "CIN 17 @ IND 13",
+       "matchup": "CIN 20 @ IND 13",
        "when": "Sat 4:30 PM",
        "state": "live",
        "pts": 0,
        "stat": "no stats recorded",
-       "clock": "1:08 - 2nd"
+       "clock": "0:45 - 2nd"
       },
       {
        "slot": "RB-WR-TE",
@@ -2394,12 +2394,12 @@
        "slot": "RB",
        "name": "Jonathan Taylor",
        "nfl": "IND",
-       "matchup": "IND 13 vs CIN 17",
+       "matchup": "IND 13 vs CIN 20",
        "when": "Sat 4:30 PM",
        "state": "live",
        "pts": 15.0,
        "stat": "7 rush, 38 yds, 1 TD",
-       "clock": "1:08 - 2nd"
+       "clock": "0:45 - 2nd"
       },
       {
        "slot": "WR-TE",
@@ -2479,8 +2479,8 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.516,
-   "Easy": 0.833,
-   "Coolers": 0.765,
+   "Easy": 0.832,
+   "Coolers": 0.764,
    "EBris": 0.432
   },
   "odds_model": "v2"
