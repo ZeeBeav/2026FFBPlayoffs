@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 5:51 PM ET",
+ "as_of": "Sat Dec 26, 5:58 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -77,9 +77,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 20 @ IND 13",
+     "matchup": "CIN 20 @ IND 16",
      "stat": "8/11, 78 pass yds · 1 pass TD",
-     "clock": "0:45 - 2nd",
+     "clock": "Halftime",
      "slot": "QB"
     },
     {
@@ -307,9 +307,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 13 vs CIN 20",
-     "stat": "FG 0/0 · XP 1/2",
-     "clock": "0:45 - 2nd"
+     "matchup": "IND 16 vs CIN 20",
+     "stat": "FG 0/0 · (31 yd) · XP 1/2",
+     "clock": "Halftime"
     },
     {
      "name": "Bills",
@@ -455,9 +455,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 13 vs CIN 20",
-     "stat": "3 rec, 4 tgt, 27 yds",
-     "clock": "0:45 - 2nd",
+     "matchup": "IND 16 vs CIN 20",
+     "stat": "4 rec, 4 tgt, 35 yds",
+     "clock": "Halftime",
      "slot": "WR/TE"
     },
     {
@@ -829,9 +829,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 20 @ IND 13",
+     "matchup": "CIN 20 @ IND 16",
      "stat": "no stats recorded",
-     "clock": "0:45 - 2nd"
+     "clock": "Halftime"
     },
     {
      "name": "Hunter Henry",
@@ -1244,9 +1244,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 20 @ IND 13",
+     "matchup": "CIN 20 @ IND 16",
      "stat": "12 rush, 108 yds, 1 TD · 1 rec, 2 tgt, 25 yds",
-     "clock": "0:45 - 2nd",
+     "clock": "Halftime",
      "slot": "RB"
     },
     {
@@ -1525,10 +1525,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 71.0,
+    "16": 73.0,
     "17": null
    },
-   "total": 235.0,
+   "total": 237.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1565,18 +1565,21 @@
      "slot": "RB"
     },
     {
-     "name": "Brian Robinson Jr.",
-     "cbs_name": "Brian Robinson Jr.",
+     "name": "Seth McGowan",
+     "cbs_name": "Seth McGowan",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "ATL",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 13.6,
+     "nfl": "IND",
+     "state": "live",
+     "pts": 2.0,
+     "proj": 5.0,
      "roster_section": "bench",
-     "opp": "vs TB",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
+     "opp": "vs CIN",
+     "when": "Sat 4:30 PM ET",
+     "window": "Sat",
+     "matchup": "IND 16 vs CIN 20",
+     "stat": "2 rush, 7 yds · 1 rec, 1 tgt, 10 yds",
+     "clock": "Halftime",
      "slot": "RB"
     },
     {
@@ -1690,6 +1693,20 @@
      "window": "Sun 1p"
     },
     {
+     "name": "Brian Robinson Jr.",
+     "cbs_name": "Brian Robinson Jr.",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "ATL",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 13.6,
+     "roster_section": "bench",
+     "opp": "vs TB",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
+    },
+    {
      "name": "Quinshon Judkins",
      "cbs_name": "Quinshon Judkins",
      "pos": "RB",
@@ -1702,23 +1719,6 @@
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p"
-    },
-    {
-     "name": "Seth McGowan",
-     "cbs_name": "Seth McGowan",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "IND",
-     "state": "live",
-     "pts": 0,
-     "proj": 5.0,
-     "roster_section": "bench",
-     "opp": "vs CIN",
-     "when": "Sat 4:30 PM ET",
-     "window": "Sat",
-     "matchup": "IND 13 vs CIN 20",
-     "stat": "2 rush, 7 yds",
-     "clock": "0:45 - 2nd"
     },
     {
      "name": "TreVeyon Henderson",
@@ -1810,8 +1810,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 4,
-    "live": 0,
-    "left": 5
+    "live": 1,
+    "left": 4
    },
    "roster_counts": {
     "total": 18,
@@ -1923,9 +1923,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 20 @ IND 13",
+     "matchup": "CIN 20 @ IND 16",
      "stat": "3 rec, 3 tgt, 19 yds",
-     "clock": "0:45 - 2nd",
+     "clock": "Halftime",
      "slot": "WR/TE"
     },
     {
