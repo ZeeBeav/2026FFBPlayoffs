@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 11.1,
-    "champ": 6.7,
-    "second": 4.5,
-    "third": 47.5,
-    "ev": 155,
+    "final": 10.9,
+    "champ": 6.6,
+    "second": 4.4,
+    "third": 47.7,
+    "ev": 154,
     "rs": 165,
-    "ev_total": 320
+    "ev_total": 319
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 46.3,
-    "champ": 30.4,
-    "second": 15.9,
-    "third": 29.8,
-    "ev": 379,
+    "final": 47.5,
+    "champ": 31.1,
+    "second": 16.3,
+    "third": 29.2,
+    "ev": 386,
     "rs": 0,
-    "ev_total": 379
+    "ev_total": 386
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 82.7,
-    "champ": 32.8,
-    "second": 49.9,
-    "third": 6.3,
-    "ev": 528,
+    "final": 82.1,
+    "champ": 32.5,
+    "second": 49.6,
+    "third": 6.5,
+    "ev": 524,
     "rs": 0,
-    "ev_total": 528
+    "ev_total": 524
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 59.9,
-    "champ": 30.1,
+    "final": 59.5,
+    "champ": 29.8,
     "second": 29.7,
-    "third": 16.4,
-    "ev": 423,
+    "third": 16.6,
+    "ev": 420,
     "rs": 0,
-    "ev_total": 423
+    "ev_total": 420
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 9:12 PM ET",
+  "as_of": "Fri Dec 25, 9:19 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,45 +1864,45 @@
   },
   "odds": {
    "Whole": {
-    "final": 11.1,
-    "champ": 6.7,
-    "second": 4.5,
-    "third": 47.5,
-    "ev": 155,
+    "final": 10.9,
+    "champ": 6.6,
+    "second": 4.4,
+    "third": 47.7,
+    "ev": 154,
     "rs": 165,
-    "ev_total": 320
+    "ev_total": 319
    },
    "Easy": {
-    "final": 46.3,
-    "champ": 30.4,
-    "second": 15.9,
-    "third": 29.8,
-    "ev": 379,
+    "final": 47.5,
+    "champ": 31.1,
+    "second": 16.3,
+    "third": 29.2,
+    "ev": 386,
     "rs": 0,
-    "ev_total": 379
+    "ev_total": 386
    },
    "EBris": {
-    "final": 82.7,
-    "champ": 32.8,
-    "second": 49.9,
-    "third": 6.3,
-    "ev": 528,
+    "final": 82.1,
+    "champ": 32.5,
+    "second": 49.6,
+    "third": 6.5,
+    "ev": 524,
     "rs": 0,
-    "ev_total": 528
+    "ev_total": 524
    },
    "Coolers": {
-    "final": 59.9,
-    "champ": 30.1,
+    "final": 59.5,
+    "champ": 29.8,
     "second": 29.7,
-    "third": 16.4,
-    "ev": 423,
+    "third": 16.6,
+    "ev": 420,
     "rs": 0,
-    "ev_total": 423
+    "ev_total": 420
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
-   "Whole": 43.0,
+   "Whole": 45.0,
    "Easy": 22.0,
    "Coolers": 46.0,
    "EBris": 124.0
@@ -2059,10 +2059,10 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 9:12 PM ET",
+   "as_of": "Fri Dec 25, 9:19 PM ET",
    "teams": {
     "Whole": {
-     "pts": 43.0,
+     "pts": 45.0,
      "proj": 203.0,
      "starters": 9,
      "played": 3,
@@ -2078,7 +2078,7 @@
        "slot": "RB",
        "name": "Jonah Coleman",
        "nfl": "DEN",
-       "matchup": "DEN 20 vs BUF 20",
+       "matchup": "DEN 20 vs BUF 24",
        "when": "Fri 4:30 PM",
        "state": "final",
        "pts": 9.0,
@@ -2088,7 +2088,7 @@
        "slot": "WR-TE",
        "name": "Luther Burden III",
        "nfl": "CHI",
-       "matchup": "CHI 21 vs GB 21",
+       "matchup": "CHI 21 vs GB 19",
        "when": "Fri 1:00 PM",
        "state": "final",
        "pts": 7.0,
@@ -2108,12 +2108,12 @@
        "slot": "WR-TE",
        "name": "Jaxon Smith-Njigba",
        "nfl": "SEA",
-       "matchup": "SEA 3 vs LAR 3",
+       "matchup": "SEA 3 vs LAR 7",
        "when": "Fri 8:15 PM",
        "state": "live",
-       "pts": 3.0,
-       "stat": "1 rec, 1 tgt, 18 yds",
-       "clock": "8:08 - 2nd"
+       "pts": 5.0,
+       "stat": "1 rush, 1 yds \u00b7 2 rec, 2 tgt, 26 yds",
+       "clock": "3:01 - 2nd"
       }
      ],
      "left_rows": [
@@ -2291,12 +2291,12 @@
        "slot": "K",
        "name": "Jason Myers",
        "nfl": "SEA",
-       "matchup": "SEA 3 vs LAR 3",
+       "matchup": "SEA 3 vs LAR 7",
        "when": "Fri 8:15 PM",
        "state": "live",
        "pts": 12.0,
        "stat": "FG 1/1 \u00b7 (57 yd) \u00b7 XP 0/0",
-       "clock": "8:08 - 2nd"
+       "clock": "3:01 - 2nd"
       }
      ],
      "left_rows": [
@@ -2383,7 +2383,7 @@
        "slot": "RB",
        "name": "D'Andre Swift",
        "nfl": "CHI",
-       "matchup": "CHI 21 vs GB 21",
+       "matchup": "CHI 21 vs GB 19",
        "when": "Fri 1:00 PM",
        "state": "final",
        "pts": 24.0,
@@ -2413,7 +2413,7 @@
        "slot": "RB-WR-TE",
        "name": "Pat Bryant",
        "nfl": "DEN",
-       "matchup": "DEN 20 vs BUF 20",
+       "matchup": "DEN 20 vs BUF 24",
        "when": "Fri 4:30 PM",
        "state": "final",
        "pts": 43.0,
@@ -2423,12 +2423,12 @@
        "slot": "DST",
        "name": "Seahawks",
        "nfl": "SEA",
-       "matchup": "SEA 3 vs LAR 3",
+       "matchup": "SEA 3 vs LAR 7",
        "when": "Fri 8:15 PM",
        "state": "live",
        "pts": 35.0,
        "stat": "0 sacks \u00b7 1 INT \u00b7 7 PA \u00b7 93 yds allowed",
-       "clock": "8:08 - 2nd"
+       "clock": "3:01 - 2nd"
       }
      ],
      "left_rows": [
@@ -2476,10 +2476,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.623,
+   "Whole": 0.609,
    "Easy": 0.878,
-   "Coolers": 0.88,
-   "EBris": 0.541
+   "Coolers": 0.873,
+   "EBris": 0.533
   },
   "odds_model": "v2"
  }
