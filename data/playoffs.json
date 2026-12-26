@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 12.2,
-    "champ": 7.1,
-    "second": 5.1,
-    "third": 48.0,
-    "ev": 163,
+    "final": 12.6,
+    "champ": 7.3,
+    "second": 5.3,
+    "third": 47.9,
+    "ev": 166,
     "rs": 165,
-    "ev_total": 328
+    "ev_total": 331
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 52.2,
-    "champ": 33.9,
-    "second": 18.3,
-    "third": 26.7,
-    "ev": 414,
+    "final": 53.1,
+    "champ": 34.4,
+    "second": 18.7,
+    "third": 26.3,
+    "ev": 420,
     "rs": 0,
-    "ev_total": 414
+    "ev_total": 420
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 70.9,
-    "champ": 28.1,
-    "second": 42.8,
-    "third": 10.7,
-    "ev": 461,
+    "final": 68.8,
+    "champ": 27.3,
+    "second": 41.5,
+    "third": 11.4,
+    "ev": 450,
     "rs": 0,
-    "ev_total": 461
+    "ev_total": 450
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 64.7,
-    "champ": 30.9,
-    "second": 33.8,
-    "third": 14.6,
-    "ev": 446,
+    "final": 65.5,
+    "champ": 31.0,
+    "second": 34.5,
+    "third": 14.4,
+    "ev": 450,
     "rs": 0,
-    "ev_total": 446
+    "ev_total": 450
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 9:40 PM ET",
+  "as_of": "Fri Dec 25, 9:47 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 12.2,
-    "champ": 7.1,
-    "second": 5.1,
-    "third": 48.0,
-    "ev": 163,
+    "final": 12.6,
+    "champ": 7.3,
+    "second": 5.3,
+    "third": 47.9,
+    "ev": 166,
     "rs": 165,
-    "ev_total": 328
+    "ev_total": 331
    },
    "Easy": {
-    "final": 52.2,
-    "champ": 33.9,
-    "second": 18.3,
-    "third": 26.7,
-    "ev": 414,
+    "final": 53.1,
+    "champ": 34.4,
+    "second": 18.7,
+    "third": 26.3,
+    "ev": 420,
     "rs": 0,
-    "ev_total": 414
+    "ev_total": 420
    },
    "EBris": {
-    "final": 70.9,
-    "champ": 28.1,
-    "second": 42.8,
-    "third": 10.7,
-    "ev": 461,
+    "final": 68.8,
+    "champ": 27.3,
+    "second": 41.5,
+    "third": 11.4,
+    "ev": 450,
     "rs": 0,
-    "ev_total": 461
+    "ev_total": 450
    },
    "Coolers": {
-    "final": 64.7,
-    "champ": 30.9,
-    "second": 33.8,
-    "third": 14.6,
-    "ev": 446,
+    "final": 65.5,
+    "champ": 31.0,
+    "second": 34.5,
+    "third": 14.4,
+    "ev": 450,
     "rs": 0,
-    "ev_total": 446
+    "ev_total": 450
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1905,7 +1905,7 @@
    "Whole": 45.0,
    "Easy": 22.0,
    "Coolers": 47.0,
-   "EBris": 112.0
+   "EBris": 110.0
   },
   "kickoff": {
    "et": "Thu Dec 24, 8:15 PM ET",
@@ -1963,7 +1963,7 @@
      "day": "Fri Dec 25",
      "window": "Fri",
      "state": "in",
-     "score": "LAR 7, SEA 10"
+     "score": "LAR 10, SEA 10"
     },
     {
      "game": "CIN @ IND",
@@ -2059,7 +2059,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 9:40 PM ET",
+   "as_of": "Fri Dec 25, 9:47 PM ET",
    "teams": {
     "Whole": {
      "pts": 45.0,
@@ -2108,12 +2108,12 @@
        "slot": "WR-TE",
        "name": "Jaxon Smith-Njigba",
        "nfl": "SEA",
-       "matchup": "SEA 10 vs LAR 7",
+       "matchup": "SEA 10 vs LAR 10",
        "when": "Fri 8:15 PM",
        "state": "live",
        "pts": 5.0,
        "stat": "1 rush, 1 yds \u00b7 2 rec, 2 tgt, 26 yds",
-       "clock": "0:07 - 2nd"
+       "clock": "Halftime"
       }
      ],
      "left_rows": [
@@ -2291,12 +2291,12 @@
        "slot": "K",
        "name": "Jason Myers",
        "nfl": "SEA",
-       "matchup": "SEA 10 vs LAR 7",
+       "matchup": "SEA 10 vs LAR 10",
        "when": "Fri 8:15 PM",
        "state": "live",
        "pts": 13.0,
        "stat": "FG 1/1 \u00b7 (57 yd) \u00b7 XP 1/1",
-       "clock": "0:07 - 2nd"
+       "clock": "Halftime"
       }
      ],
      "left_rows": [
@@ -2366,7 +2366,7 @@
      ]
     },
     "EBris": {
-     "pts": 112.0,
+     "pts": 110.0,
      "proj": 190.0,
      "starters": 9,
      "played": 4,
@@ -2423,12 +2423,12 @@
        "slot": "DST",
        "name": "Seahawks",
        "nfl": "SEA",
-       "matchup": "SEA 10 vs LAR 7",
+       "matchup": "SEA 10 vs LAR 10",
        "when": "Fri 8:15 PM",
        "state": "live",
-       "pts": 23.0,
-       "stat": "0 sacks \u00b7 1 INT \u00b7 7 PA \u00b7 152 yds allowed",
-       "clock": "0:07 - 2nd"
+       "pts": 21.0,
+       "stat": "0 sacks \u00b7 1 INT \u00b7 10 PA \u00b7 151 yds allowed",
+       "clock": "Halftime"
       }
      ],
      "left_rows": [
@@ -2476,7 +2476,7 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.601,
+   "Whole": 0.6,
    "Easy": 0.878,
    "Coolers": 0.87,
    "EBris": 0.529
