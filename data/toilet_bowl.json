@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 7:48 PM ET",
+ "as_of": "Fri Dec 25, 7:55 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -29,8 +29,8 @@
  },
  "nfl_w16": {
   "total": 16,
-  "final": 2,
-  "live": 1,
+  "final": 3,
+  "live": 0,
   "left": 13
  },
  "order": [
@@ -175,7 +175,7 @@
      "pos": "K",
      "grp": "K",
      "nfl": "DEN",
-     "state": "live",
+     "state": "final",
      "pts": 17.0,
      "proj": 12.8,
      "roster_section": "starter",
@@ -184,7 +184,6 @@
      "window": "Fri",
      "matchup": "DEN 20 vs BUF 24",
      "stat": "FG 4/4 · (23, 27, 44, 32 yd) · XP 0/0",
-     "clock": "0:35 - 4th",
      "slot": "K"
     },
     {
@@ -193,7 +192,7 @@
      "pos": "DEF",
      "grp": "DEF",
      "nfl": "DEN",
-     "state": "live",
+     "state": "final",
      "pts": 17.0,
      "proj": 13.0,
      "roster_section": "bench",
@@ -201,8 +200,7 @@
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "DEN 20 vs BUF 24",
-     "stat": "4 sacks · 0 INT · 2 FF · 24 PA · 363 yds allowed",
-     "clock": "0:35 - 4th",
+     "stat": "4 sacks · 0 INT · 2 FF · 24 PA · 362 yds allowed",
      "slot": "DEF"
     }
    ],
@@ -313,28 +311,27 @@
      "pos": "DEF",
      "grp": "DEF",
      "nfl": "BUF",
-     "state": "live",
-     "pts": 7.0,
+     "state": "final",
+     "pts": 9.0,
      "proj": 15.5,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 24 @ DEN 20",
-     "stat": "0 sacks · 0 INT · 20 PA · 369 yds allowed",
-     "clock": "0:35 - 4th"
+     "stat": "0 sacks · 0 INT · 1 FF · 20 PA · 374 yds allowed"
     }
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 7
    },
    "roster_counts": {
     "total": 17,
-    "played": 1,
-    "live": 3,
+    "played": 4,
+    "live": 0,
     "left": 13
    },
    "w16_roster_players": 17,
@@ -411,7 +408,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "DEN",
-     "state": "live",
+     "state": "final",
      "pts": 14.0,
      "proj": 14.2,
      "roster_section": "starter",
@@ -420,7 +417,6 @@
      "window": "Fri",
      "matchup": "DEN 20 vs BUF 24",
      "stat": "5 rec, 8 tgt, 49 yds",
-     "clock": "0:35 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -476,7 +472,7 @@
      "pos": "K",
      "grp": "K",
      "nfl": "BUF",
-     "state": "live",
+     "state": "final",
      "pts": 8.0,
      "proj": 14.4,
      "roster_section": "starter",
@@ -485,7 +481,6 @@
      "window": "Fri",
      "matchup": "BUF 24 @ DEN 20",
      "stat": "FG 1/2 · (43 yd) · XP 3/3",
-     "clock": "0:35 - 4th",
      "slot": "K"
     },
     {
@@ -608,14 +603,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 2,
-    "live": 2,
+    "played": 4,
+    "live": 0,
     "left": 5
    },
    "roster_counts": {
     "total": 16,
-    "played": 2,
-    "live": 2,
+    "played": 4,
+    "live": 0,
     "left": 12
    },
    "w16_roster_players": 16,
@@ -935,7 +930,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "BUF",
-     "state": "live",
+     "state": "final",
      "pts": 19.0,
      "proj": 23.4,
      "roster_section": "starter",
@@ -944,7 +939,6 @@
      "window": "Fri",
      "matchup": "BUF 24 @ DEN 20",
      "stat": "16 rush, 56 yds · 4 rec, 4 tgt, 40 yds",
-     "clock": "0:35 - 4th",
      "slot": "RB"
     },
     {
@@ -968,7 +962,7 @@
      "pos": "TE",
      "grp": "WRTE",
      "nfl": "BUF",
-     "state": "live",
+     "state": "final",
      "pts": 24.0,
      "proj": 13.2,
      "roster_section": "bench",
@@ -977,7 +971,6 @@
      "window": "Fri",
      "matchup": "BUF 24 @ DEN 20",
      "stat": "7 rec, 8 tgt, 51 yds, 1 TD",
-     "clock": "0:35 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1172,14 +1165,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 7
    },
    "roster_counts": {
     "total": 17,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 15
    },
    "w16_roster_players": 17,
@@ -1518,7 +1511,7 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "BUF",
-     "state": "live",
+     "state": "final",
      "pts": 37.0,
      "proj": 32.9,
      "roster_section": "starter",
@@ -1526,8 +1519,7 @@
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
      "matchup": "BUF 24 @ DEN 20",
-     "stat": "26/39, 291 pass yds · 3 pass TD · 3 rush, 26 yds",
-     "clock": "0:35 - 4th",
+     "stat": "26/39, 291 pass yds · 3 pass TD · 4 rush, 25 yds",
      "slot": "QB"
     },
     {
@@ -1568,7 +1560,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "DEN",
-     "state": "live",
+     "state": "final",
      "pts": 2.0,
      "proj": 4.4,
      "roster_section": "starter",
@@ -1577,7 +1569,6 @@
      "window": "Fri",
      "matchup": "DEN 20 vs BUF 24",
      "stat": "1 rec, 4 tgt, 8 yds",
-     "clock": "0:35 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1788,14 +1779,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 2,
-    "live": 2,
+    "played": 4,
+    "live": 0,
     "left": 5
    },
    "roster_counts": {
     "total": 18,
-    "played": 2,
-    "live": 2,
+    "played": 4,
+    "live": 0,
     "left": 14
    },
    "w16_roster_players": 18,
@@ -1844,7 +1835,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "DEN",
-     "state": "live",
+     "state": "final",
      "pts": 18.0,
      "proj": 12.4,
      "roster_section": "starter",
@@ -1853,7 +1844,6 @@
      "window": "Fri",
      "matchup": "DEN 20 vs BUF 24",
      "stat": "8 rush, 33 yds · 5 rec, 6 tgt, 49 yds",
-     "clock": "0:35 - 4th",
      "slot": "RB"
     },
     {
@@ -2110,14 +2100,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 3,
-    "live": 1,
+    "played": 4,
+    "live": 0,
     "left": 5
    },
    "roster_counts": {
     "total": 19,
-    "played": 3,
-    "live": 1,
+    "played": 4,
+    "live": 0,
     "left": 15
    },
    "w16_roster_players": 19,
