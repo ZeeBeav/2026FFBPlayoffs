@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 10:50 PM ET",
+ "as_of": "Fri Dec 25, 10:57 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -631,10 +631,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 13.0,
+    "16": 17.0,
     "17": null
    },
-   "total": 193.0,
+   "total": 197.0,
    "optimal": [
     {
      "name": "Matthew Stafford",
@@ -643,15 +643,15 @@
      "grp": "QB",
      "nfl": "LAR",
      "state": "live",
-     "pts": 2.0,
+     "pts": 3.0,
      "proj": 13.2,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
-     "stat": "15/28, 130 pass yds · 1 INT · 1 rush, 0 yds",
-     "clock": "8:40 - 4th",
+     "stat": "17/31, 152 pass yds · 2 INT · 1 rush, 0 yds",
+     "clock": "5:27 - 4th",
      "slot": "QB"
     },
     {
@@ -702,6 +702,24 @@
      "slot": "WR/TE"
     },
     {
+     "name": "Cooper Kupp",
+     "cbs_name": "Cooper Kupp",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "SEA",
+     "state": "live",
+     "pts": 3.0,
+     "proj": 7.0,
+     "roster_section": "bench",
+     "opp": "vs LAR",
+     "when": "Fri 8:15 PM ET",
+     "window": "Fri",
+     "matchup": "SEA 17 vs LAR 10",
+     "stat": "1 rec, 3 tgt, 12 yds",
+     "clock": "5:27 - 4th",
+     "slot": "WR/TE"
+    },
+    {
      "name": "Garrett Wilson",
      "cbs_name": "Garrett Wilson",
      "pos": "WR",
@@ -729,21 +747,6 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Hunter Henry",
-     "cbs_name": "Hunter Henry",
-     "pos": "TE",
-     "grp": "WRTE",
-     "nfl": "NE",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 12.5,
-     "roster_section": "bench",
-     "opp": "@ NYJ",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
      "slot": "FLEX"
     },
     {
@@ -821,6 +824,20 @@
      "window": "SNF"
     },
     {
+     "name": "Hunter Henry",
+     "cbs_name": "Hunter Henry",
+     "pos": "TE",
+     "grp": "WRTE",
+     "nfl": "NE",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 12.5,
+     "roster_section": "bench",
+     "opp": "@ NYJ",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
+    },
+    {
      "name": "Mark Andrews",
      "cbs_name": "Mark Andrews",
      "pos": "TE",
@@ -833,23 +850,6 @@
      "opp": "vs CLE",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p"
-    },
-    {
-     "name": "Cooper Kupp",
-     "cbs_name": "Cooper Kupp",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "SEA",
-     "state": "live",
-     "pts": 0,
-     "proj": 7.0,
-     "roster_section": "bench",
-     "opp": "vs LAR",
-     "when": "Fri 8:15 PM ET",
-     "window": "Fri",
-     "matchup": "SEA 17 vs LAR 10",
-     "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "8:40 - 4th"
     },
     {
      "name": "A.J. Brown",
@@ -883,8 +883,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 1,
-    "live": 1,
-    "left": 7
+    "live": 2,
+    "left": 6
    },
    "roster_counts": {
     "total": 16,
@@ -1199,10 +1199,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 44.0,
+    "16": 47.0,
     "17": null
    },
-   "total": 265.0,
+   "total": 268.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1245,15 +1245,15 @@
      "grp": "RB",
      "nfl": "LAR",
      "state": "live",
-     "pts": 7.0,
+     "pts": 8.0,
      "proj": 8.6,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
-     "stat": "2 rush, 7 yds · 3 rec, 6 tgt, 25 yds",
-     "clock": "8:40 - 4th",
+     "stat": "3 rush, 12 yds · 3 rec, 6 tgt, 25 yds",
+     "clock": "5:27 - 4th",
      "slot": "RB"
     },
     {
@@ -1263,15 +1263,15 @@
      "grp": "WRTE",
      "nfl": "LAR",
      "state": "live",
-     "pts": 16.0,
+     "pts": 18.0,
      "proj": 13.9,
      "roster_section": "starter",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
-     "stat": "4 rec, 8 tgt, 56 yds",
-     "clock": "8:40 - 4th",
+     "stat": "5 rec, 10 tgt, 69 yds",
+     "clock": "5:27 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1468,7 +1468,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
      "stat": "no stats recorded",
-     "clock": "8:40 - 4th"
+     "clock": "5:27 - 4th"
     },
     {
      "name": "Jaguars",
@@ -1792,7 +1792,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
      "stat": "no stats recorded",
-     "clock": "8:40 - 4th"
+     "clock": "5:27 - 4th"
     }
    ],
    "optimal_counts": {
@@ -1972,8 +1972,8 @@
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 17",
-     "stat": "1 sacks · 0 INT · 17 PA · 263 yds allowed",
-     "clock": "8:40 - 4th",
+     "stat": "1 sacks · 0 INT · 17 PA · 279 yds allowed",
+     "clock": "5:27 - 4th",
      "slot": "DEF"
     }
    ],
@@ -2184,7 +2184,7 @@
      "window": "Fri",
      "matchup": "SEA 17 vs LAR 10",
      "stat": "22 rush, 114 yds · 2 rec, 2 tgt, 6 yds",
-     "clock": "8:40 - 4th",
+     "clock": "5:27 - 4th",
      "slot": "RB"
     },
     {
