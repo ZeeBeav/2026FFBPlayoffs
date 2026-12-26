@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 5:16 PM ET",
+ "as_of": "Sat Dec 26, 5:23 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -34,8 +34,8 @@
   "left": 11
  },
  "order": [
-  "Cajun",
   "Franco",
+  "Cajun",
   "Calmer",
   "Camp",
   "Achane",
@@ -77,9 +77,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 6",
+     "matchup": "CIN 10 @ IND 12",
      "stat": "5/6, 52 pass yds · 1 pass TD",
-     "clock": "9:13 - 2nd",
+     "clock": "5:44 - 2nd",
      "slot": "QB"
     },
     {
@@ -307,9 +307,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 6 vs CIN 10",
+     "matchup": "IND 12 vs CIN 10",
      "stat": "FG 0/0 · XP 0/1",
-     "clock": "9:13 - 2nd"
+     "clock": "5:44 - 2nd"
     },
     {
      "name": "Bills",
@@ -358,10 +358,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 64.0,
+    "16": 68.0,
     "17": null
    },
-   "total": 294.0,
+   "total": 298.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -449,15 +449,15 @@
      "grp": "WRTE",
      "nfl": "IND",
      "state": "live",
-     "pts": 5.0,
+     "pts": 9.0,
      "proj": 15.3,
      "roster_section": "starter",
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 6 vs CIN 10",
-     "stat": "2 rec, 2 tgt, 17 yds",
-     "clock": "9:13 - 2nd",
+     "matchup": "IND 12 vs CIN 10",
+     "stat": "3 rec, 3 tgt, 27 yds",
+     "clock": "5:44 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -623,7 +623,7 @@
     "left": 11
    },
    "w16_roster_players": 16,
-   "rank": 2
+   "rank": 1
   },
   "Twitchy": {
    "name": "Twitchy",
@@ -829,9 +829,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 6",
+     "matchup": "CIN 10 @ IND 12",
      "stat": "no stats recorded",
-     "clock": "9:13 - 2nd"
+     "clock": "5:44 - 2nd"
     },
     {
      "name": "Hunter Henry",
@@ -1244,9 +1244,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 6",
+     "matchup": "CIN 10 @ IND 12",
      "stat": "9 rush, 84 yds · 1 rec, 1 tgt, 25 yds",
-     "clock": "9:13 - 2nd",
+     "clock": "5:44 - 2nd",
      "slot": "RB"
     },
     {
@@ -1508,7 +1508,7 @@
     "left": 10
    },
    "w16_roster_players": 18,
-   "rank": 1
+   "rank": 2
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
@@ -1716,9 +1716,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 6 vs CIN 10",
-     "stat": "1 rush, 3 yds",
-     "clock": "9:13 - 2nd"
+     "matchup": "IND 12 vs CIN 10",
+     "stat": "2 rush, 7 yds",
+     "clock": "5:44 - 2nd"
     },
     {
      "name": "TreVeyon Henderson",
@@ -1923,9 +1923,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 10 @ IND 6",
+     "matchup": "CIN 10 @ IND 12",
      "stat": "1 rec, 1 tgt, 5 yds",
-     "clock": "9:13 - 2nd",
+     "clock": "5:44 - 2nd",
      "slot": "WR/TE"
     },
     {
