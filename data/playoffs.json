@@ -183,9 +183,9 @@
    "odds": {
     "r1": 100.0,
     "final": 40.7,
-    "champ": 25.7,
+    "champ": 25.6,
     "second": 15.1,
-    "third": 35.2,
+    "third": 35.3,
     "ev": 344,
     "rs": 0,
     "ev_total": 344
@@ -265,10 +265,10 @@
     "final": 55.3,
     "champ": 22.5,
     "second": 32.8,
-    "third": 16.2,
-    "ev": 375,
+    "third": 16.1,
+    "ev": 374,
     "rs": 0,
-    "ev_total": 375
+    "ev_total": 374
    }
   },
   "Calmer": {
@@ -507,12 +507,12 @@
    "odds": {
     "r1": 100.0,
     "final": 69.5,
-    "champ": 31.8,
+    "champ": 31.9,
     "second": 37.6,
     "third": 13.0,
-    "ev": 470,
+    "ev": 471,
     "rs": 0,
-    "ev_total": 470
+    "ev_total": 471
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 7:20 PM ET",
+  "as_of": "Fri Dec 25, 7:27 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1874,9 +1874,9 @@
    },
    "Easy": {
     "final": 40.7,
-    "champ": 25.7,
+    "champ": 25.6,
     "second": 15.1,
-    "third": 35.2,
+    "third": 35.3,
     "ev": 344,
     "rs": 0,
     "ev_total": 344
@@ -1885,19 +1885,19 @@
     "final": 55.3,
     "champ": 22.5,
     "second": 32.8,
-    "third": 16.2,
-    "ev": 375,
+    "third": 16.1,
+    "ev": 374,
     "rs": 0,
-    "ev_total": 375
+    "ev_total": 374
    },
    "Coolers": {
     "final": 69.5,
-    "champ": 31.8,
+    "champ": 31.9,
     "second": 37.6,
     "third": 13.0,
-    "ev": 470,
+    "ev": 471,
     "rs": 0,
-    "ev_total": 470
+    "ev_total": 471
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -2059,7 +2059,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 7:20 PM ET",
+   "as_of": "Fri Dec 25, 7:27 PM ET",
    "teams": {
     "Whole": {
      "pts": 40.0,
@@ -2083,8 +2083,8 @@
        "when": "Fri 4:30 PM",
        "state": "live",
        "pts": 9.0,
-       "stat": "8 rush, 24 yds \u00b7 3 rec, 3 tgt, 22 yds",
-       "clock": "3:35 - 4th"
+       "stat": "9 rush, 28 yds \u00b7 3 rec, 3 tgt, 22 yds",
+       "clock": "2:53 - 4th"
       },
       {
        "slot": "WR-TE",
@@ -2187,7 +2187,7 @@
        "state": "live",
        "pts": 1.0,
        "stat": "1 rec, 2 tgt, 12 yds \u00b7 1 fumble lost",
-       "clock": "3:35 - 4th"
+       "clock": "2:53 - 4th"
       }
      ],
      "left_rows": [
@@ -2288,7 +2288,7 @@
        "state": "live",
        "pts": 34.0,
        "stat": "7 rec, 10 tgt, 103 yds, 1 TD",
-       "clock": "3:35 - 4th"
+       "clock": "2:53 - 4th"
       }
      ],
      "left_rows": [
@@ -2420,7 +2420,7 @@
        "state": "live",
        "pts": 36.0,
        "stat": "8 rec, 9 tgt, 101 yds, 1 TD",
-       "clock": "3:35 - 4th"
+       "clock": "2:53 - 4th"
       }
      ],
      "left_rows": [
@@ -2477,10 +2477,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.69,
-   "Easy": 0.885,
-   "Coolers": 0.912,
-   "EBris": 0.581
+   "Whole": 0.689,
+   "Easy": 0.884,
+   "Coolers": 0.911,
+   "EBris": 0.58
   },
   "odds_model": "v2"
  }
