@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 10:15 PM ET",
+ "as_of": "Fri Dec 25, 10:22 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -34,8 +34,8 @@
   "left": 12
  },
  "order": [
-  "Calmer",
   "Franco",
+  "Calmer",
   "Cajun",
   "Camp",
   "Achane",
@@ -614,7 +614,7 @@
     "left": 12
    },
    "w16_roster_players": 16,
-   "rank": 2
+   "rank": 1
   },
   "Twitchy": {
    "name": "Twitchy",
@@ -651,7 +651,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 10",
      "stat": "11/21, 110 pass yds · 1 INT",
-     "clock": "6:34 - 3rd",
+     "clock": "2:12 - 3rd",
      "slot": "QB"
     },
     {
@@ -849,7 +849,7 @@
      "window": "Fri",
      "matchup": "SEA 10 vs LAR 10",
      "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "6:34 - 3rd"
+     "clock": "2:12 - 3rd"
     },
     {
      "name": "A.J. Brown",
@@ -1253,7 +1253,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 10",
      "stat": "2 rush, 7 yds · 1 rec, 3 tgt, 11 yds",
-     "clock": "6:34 - 3rd",
+     "clock": "2:12 - 3rd",
      "slot": "RB"
     },
     {
@@ -1271,7 +1271,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 10",
      "stat": "4 rec, 7 tgt, 56 yds",
-     "clock": "6:34 - 3rd",
+     "clock": "2:12 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1468,7 +1468,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 10",
      "stat": "no stats recorded",
-     "clock": "6:34 - 3rd"
+     "clock": "2:12 - 3rd"
     },
     {
      "name": "Jaguars",
@@ -1792,7 +1792,7 @@
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 10",
      "stat": "no stats recorded",
-     "clock": "6:34 - 3rd"
+     "clock": "2:12 - 3rd"
     }
    ],
    "optimal_counts": {
@@ -1825,10 +1825,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 96.0,
+    "16": 94.0,
     "17": null
    },
-   "total": 290.0,
+   "total": 288.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1965,15 +1965,15 @@
      "grp": "DEF",
      "nfl": "LAR",
      "state": "live",
-     "pts": 21.0,
+     "pts": 19.0,
      "proj": 16.3,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 10 @ SEA 10",
-     "stat": "1 sacks · 0 INT · 10 PA · 198 yds allowed",
-     "clock": "6:34 - 3rd",
+     "stat": "1 sacks · 0 INT · 10 PA · 227 yds allowed",
+     "clock": "2:12 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -2132,7 +2132,7 @@
     "left": 14
    },
    "w16_roster_players": 19,
-   "rank": 1
+   "rank": 2
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
@@ -2149,10 +2149,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 18.0,
+    "16": 25.0,
     "17": null
    },
-   "total": 180.0,
+   "total": 187.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2176,15 +2176,15 @@
      "grp": "RB",
      "nfl": "SEA",
      "state": "live",
-     "pts": 18.0,
+     "pts": 25.0,
      "proj": 8.6,
      "roster_section": "starter",
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "SEA 10 vs LAR 10",
-     "stat": "17 rush, 93 yds · 1 rec, 1 tgt, 7 yds",
-     "clock": "6:34 - 3rd",
+     "stat": "19 rush, 105 yds · 2 rec, 2 tgt, 6 yds",
+     "clock": "2:12 - 3rd",
      "slot": "RB"
     },
     {
