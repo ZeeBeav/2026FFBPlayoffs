@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 7:13 PM ET",
+ "as_of": "Fri Dec 25, 7:20 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 38.0,
+    "16": 33.0,
     "17": null
    },
-   "total": 247.0,
+   "total": 242.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -182,9 +182,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 17 vs BUF 10",
+     "matchup": "DEN 17 vs BUF 17",
      "stat": "FG 3/3 · (23, 27, 44 yd) · XP 0/0",
-     "clock": "6:30 - 4th",
+     "clock": "3:35 - 4th",
      "slot": "K"
     },
     {
@@ -194,15 +194,15 @@
      "grp": "DEF",
      "nfl": "DEN",
      "state": "live",
-     "pts": 24.0,
+     "pts": 19.0,
      "proj": 13.0,
      "roster_section": "bench",
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 17 vs BUF 10",
-     "stat": "4 sacks · 0 INT · 1 FF · 10 PA · 263 yds allowed",
-     "clock": "6:30 - 4th",
+     "matchup": "DEN 17 vs BUF 17",
+     "stat": "4 sacks · 0 INT · 1 FF · 17 PA · 305 yds allowed",
+     "clock": "3:35 - 4th",
      "slot": "DEF"
     }
    ],
@@ -320,9 +320,9 @@
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 17",
+     "matchup": "BUF 17 @ DEN 17",
      "stat": "0 sacks · 0 INT · 17 PA · 321 yds allowed",
-     "clock": "6:30 - 4th"
+     "clock": "3:35 - 4th"
     }
    ],
    "optimal_counts": {
@@ -355,10 +355,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 57.0,
+    "16": 58.0,
     "17": null
    },
-   "total": 287.0,
+   "total": 288.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -418,9 +418,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 17 vs BUF 10",
+     "matchup": "DEN 17 vs BUF 17",
      "stat": "5 rec, 8 tgt, 49 yds",
-     "clock": "6:30 - 4th",
+     "clock": "3:35 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -477,15 +477,15 @@
      "grp": "K",
      "nfl": "BUF",
      "state": "live",
-     "pts": 6.0,
+     "pts": 7.0,
      "proj": 14.4,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 17",
-     "stat": "FG 1/2 · (43 yd) · XP 1/1",
-     "clock": "6:30 - 4th",
+     "matchup": "BUF 17 @ DEN 17",
+     "stat": "FG 1/2 · (43 yd) · XP 2/2",
+     "clock": "3:35 - 4th",
      "slot": "K"
     },
     {
@@ -909,10 +909,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 38.0,
+    "16": 43.0,
     "17": null
    },
-   "total": 250.0,
+   "total": 255.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -936,15 +936,15 @@
      "grp": "RB",
      "nfl": "BUF",
      "state": "live",
-     "pts": 18.0,
+     "pts": 19.0,
      "proj": 23.4,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 17",
-     "stat": "14 rush, 54 yds · 4 rec, 4 tgt, 40 yds",
-     "clock": "6:30 - 4th",
+     "matchup": "BUF 17 @ DEN 17",
+     "stat": "16 rush, 56 yds · 4 rec, 4 tgt, 40 yds",
+     "clock": "3:35 - 4th",
      "slot": "RB"
     },
     {
@@ -969,15 +969,15 @@
      "grp": "WRTE",
      "nfl": "BUF",
      "state": "live",
-     "pts": 20.0,
+     "pts": 24.0,
      "proj": 13.2,
      "roster_section": "bench",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 17",
-     "stat": "6 rec, 7 tgt, 43 yds, 1 TD",
-     "clock": "6:30 - 4th",
+     "matchup": "BUF 17 @ DEN 17",
+     "stat": "7 rec, 8 tgt, 51 yds, 1 TD",
+     "clock": "3:35 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1507,10 +1507,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 52.0,
+    "16": 61.0,
     "17": null
    },
-   "total": 216.0,
+   "total": 225.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1519,15 +1519,15 @@
      "grp": "QB",
      "nfl": "BUF",
      "state": "live",
-     "pts": 18.0,
+     "pts": 27.0,
      "proj": 32.9,
      "roster_section": "starter",
      "opp": "@ DEN",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "BUF 10 @ DEN 17",
-     "stat": "21/32, 193 pass yds · 1 pass TD · 3 rush, 26 yds",
-     "clock": "6:30 - 4th",
+     "matchup": "BUF 17 @ DEN 17",
+     "stat": "24/36, 233 pass yds · 2 pass TD · 3 rush, 26 yds",
+     "clock": "3:35 - 4th",
      "slot": "QB"
     },
     {
@@ -1575,9 +1575,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 17 vs BUF 10",
+     "matchup": "DEN 17 vs BUF 17",
      "stat": "1 rec, 3 tgt, 8 yds",
-     "clock": "6:30 - 4th",
+     "clock": "3:35 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1868,9 +1868,9 @@
      "opp": "vs BUF",
      "when": "Fri 4:30 PM ET",
      "window": "Fri",
-     "matchup": "DEN 17 vs BUF 10",
+     "matchup": "DEN 17 vs BUF 17",
      "stat": "7 rush, 31 yds · 3 rec, 4 tgt, 31 yds",
-     "clock": "6:30 - 4th",
+     "clock": "3:35 - 4th",
      "slot": "RB"
     },
     {
