@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 9:33 PM ET",
+ "as_of": "Fri Dec 25, 9:40 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -631,10 +631,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 13.0,
+    "16": 15.0,
     "17": null
    },
-   "total": 193.0,
+   "total": 195.0,
    "optimal": [
     {
      "name": "Matthew Stafford",
@@ -643,15 +643,15 @@
      "grp": "QB",
      "nfl": "LAR",
      "state": "live",
-     "pts": 2.0,
+     "pts": 4.0,
      "proj": 13.1,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 10",
-     "stat": "9/14, 93 pass yds · 1 INT",
-     "clock": "0:33 - 2nd",
+     "stat": "11/18, 111 pass yds · 1 INT",
+     "clock": "0:07 - 2nd",
      "slot": "QB"
     },
     {
@@ -849,7 +849,7 @@
      "window": "Fri",
      "matchup": "SEA 10 vs LAR 7",
      "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "0:33 - 2nd"
+     "clock": "0:07 - 2nd"
     },
     {
      "name": "A.J. Brown",
@@ -1199,10 +1199,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 37.0,
+    "16": 40.0,
     "17": null
    },
-   "total": 258.0,
+   "total": 261.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1239,18 +1239,21 @@
      "slot": "RB"
     },
     {
-     "name": "Bhayshul Tuten",
-     "cbs_name": "Bhayshul Tuten",
+     "name": "Kyren Williams",
+     "cbs_name": "Kyren Williams",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "JAX",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 20.1,
-     "roster_section": "starter",
-     "opp": "@ DAL",
-     "when": "Sun 8:20 PM ET",
-     "window": "SNF",
+     "nfl": "LAR",
+     "state": "live",
+     "pts": 3.0,
+     "proj": 8.6,
+     "roster_section": "bench",
+     "opp": "@ SEA",
+     "when": "Fri 8:15 PM ET",
+     "window": "Fri",
+     "matchup": "LAR 7 @ SEA 10",
+     "stat": "2 rush, 7 yds · 1 rec, 3 tgt, 11 yds",
+     "clock": "0:07 - 2nd",
      "slot": "RB"
     },
     {
@@ -1268,7 +1271,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 10",
      "stat": "4 rec, 5 tgt, 56 yds",
-     "clock": "0:33 - 2nd",
+     "clock": "0:07 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1302,18 +1305,18 @@
      "slot": "WR/TE"
     },
     {
-     "name": "Braelon Allen",
-     "cbs_name": "Braelon Allen",
+     "name": "Bhayshul Tuten",
+     "cbs_name": "Bhayshul Tuten",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "NYJ",
+     "nfl": "JAX",
      "state": "pre",
      "pts": 0.0,
-     "proj": 15.2,
-     "roster_section": "bench",
-     "opp": "vs NE",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
+     "proj": 20.1,
+     "roster_section": "starter",
+     "opp": "@ DAL",
+     "when": "Sun 8:20 PM ET",
+     "window": "SNF",
      "slot": "FLEX"
     },
     {
@@ -1351,6 +1354,20 @@
    ],
    "not_counting": [
     {
+     "name": "Braelon Allen",
+     "cbs_name": "Braelon Allen",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "NYJ",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 15.2,
+     "roster_section": "bench",
+     "opp": "vs NE",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
+    },
+    {
      "name": "Samaje Perine",
      "cbs_name": "Samaje Perine",
      "pos": "RB",
@@ -1377,23 +1394,6 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat"
-    },
-    {
-     "name": "Kyren Williams",
-     "cbs_name": "Kyren Williams",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "LAR",
-     "state": "live",
-     "pts": 0,
-     "proj": 8.6,
-     "roster_section": "bench",
-     "opp": "@ SEA",
-     "when": "Fri 8:15 PM ET",
-     "window": "Fri",
-     "matchup": "LAR 7 @ SEA 10",
-     "stat": "2 rush, 7 yds · 0 rec, 2 tgt, 0 yds",
-     "clock": "0:33 - 2nd"
     },
     {
      "name": "Jawhar Jordan",
@@ -1468,7 +1468,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 10",
      "stat": "no stats recorded",
-     "clock": "0:33 - 2nd"
+     "clock": "0:07 - 2nd"
     },
     {
      "name": "Jaguars",
@@ -1488,8 +1488,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 3,
-    "live": 1,
-    "left": 5
+    "live": 2,
+    "left": 4
    },
    "roster_counts": {
     "total": 18,
@@ -1792,7 +1792,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 10",
      "stat": "no stats recorded",
-     "clock": "0:33 - 2nd"
+     "clock": "0:07 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -1973,7 +1973,7 @@
      "window": "Fri",
      "matchup": "LAR 7 @ SEA 10",
      "stat": "0 sacks · 0 INT · 10 PA · 131 yds allowed",
-     "clock": "0:33 - 2nd",
+     "clock": "0:07 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -2184,7 +2184,7 @@
      "window": "Fri",
      "matchup": "SEA 10 vs LAR 7",
      "stat": "11 rush, 63 yds · 1 rec, 1 tgt, 7 yds",
-     "clock": "0:33 - 2nd",
+     "clock": "0:07 - 2nd",
      "slot": "RB"
     },
     {
