@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 4:48 PM ET",
+ "as_of": "Sat Dec 26, 4:55 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -77,9 +77,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 7 @ IND 0",
+     "matchup": "CIN 7 @ IND 6",
      "stat": "2/2, 14 pass yds · 1 pass TD",
-     "clock": "7:31 - 1st",
+     "clock": "4:09 - 1st",
      "slot": "QB"
     },
     {
@@ -301,15 +301,15 @@
      "grp": "K",
      "nfl": "IND",
      "state": "live",
-     "pts": 0,
+     "pts": -1.0,
      "proj": 15.2,
      "roster_section": "bench",
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 0 vs CIN 7",
-     "stat": "FG 0/0 · XP 0/0",
-     "clock": "7:31 - 1st"
+     "matchup": "IND 6 vs CIN 7",
+     "stat": "FG 0/0 · XP 0/1",
+     "clock": "4:09 - 1st"
     },
     {
      "name": "Bills",
@@ -455,9 +455,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 0 vs CIN 7",
+     "matchup": "IND 6 vs CIN 7",
      "stat": "2 rec, 2 tgt, 17 yds",
-     "clock": "7:31 - 1st",
+     "clock": "4:09 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -829,9 +829,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 7 @ IND 0",
+     "matchup": "CIN 7 @ IND 6",
      "stat": "no stats recorded",
-     "clock": "7:31 - 1st"
+     "clock": "4:09 - 1st"
     },
     {
      "name": "Hunter Henry",
@@ -1325,9 +1325,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 7 @ IND 0",
+     "matchup": "CIN 7 @ IND 6",
      "stat": "2 rush, 59 yds",
-     "clock": "7:31 - 1st",
+     "clock": "4:09 - 1st",
      "slot": "FLEX"
     },
     {
@@ -1716,9 +1716,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 0 vs CIN 7",
+     "matchup": "IND 6 vs CIN 7",
      "stat": "1 rush, 3 yds",
-     "clock": "7:31 - 1st"
+     "clock": "4:09 - 1st"
     },
     {
      "name": "TreVeyon Henderson",
@@ -1923,9 +1923,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 7 @ IND 0",
+     "matchup": "CIN 7 @ IND 6",
      "stat": "no stats recorded",
-     "clock": "7:31 - 1st",
+     "clock": "4:09 - 1st",
      "slot": "WR/TE"
     },
     {
