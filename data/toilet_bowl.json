@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 4:34 PM ET",
+ "as_of": "Sat Dec 26, 4:41 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -35,8 +35,8 @@
  },
  "order": [
   "Franco",
-  "Calmer",
   "Cajun",
+  "Calmer",
   "Camp",
   "Achane",
   "Bijan",
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 36.0,
+    "16": 42.0,
     "17": null
    },
-   "total": 245.0,
+   "total": 251.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 0,
+     "pts": 6.0,
      "proj": 37.3,
      "roster_section": "starter",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 0 @ IND 0",
-     "stat": "0/0, 0 pass yds",
-     "clock": "15:00 - 1st",
+     "matchup": "CIN 7 @ IND 0",
+     "stat": "2/2, 14 pass yds · 1 pass TD",
+     "clock": "11:40 - 1st",
      "slot": "QB"
     },
     {
@@ -307,9 +307,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 0 vs CIN 0",
+     "matchup": "IND 0 vs CIN 7",
      "stat": "FG 0/0 · XP 0/0",
-     "clock": "15:00 - 1st"
+     "clock": "11:40 - 1st"
     },
     {
      "name": "Bills",
@@ -470,9 +470,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 0 vs CIN 0",
+     "matchup": "IND 0 vs CIN 7",
      "stat": "no stats recorded",
-     "clock": "15:00 - 1st",
+     "clock": "11:40 - 1st",
      "slot": "FLEX"
     },
     {
@@ -829,9 +829,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 0 @ IND 0",
+     "matchup": "CIN 7 @ IND 0",
      "stat": "no stats recorded",
-     "clock": "15:00 - 1st"
+     "clock": "11:40 - 1st"
     },
     {
      "name": "Hunter Henry",
@@ -1209,10 +1209,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 55.0,
+    "16": 59.0,
     "17": null
    },
-   "total": 276.0,
+   "total": 280.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1319,15 +1319,15 @@
      "grp": "RB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 0,
+     "pts": 4,
      "proj": 20.7,
      "roster_section": "bench",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 0 @ IND 0",
-     "stat": "no stats recorded",
-     "clock": "15:00 - 1st",
+     "matchup": "CIN 7 @ IND 0",
+     "stat": "2 rush, 59 yds",
+     "clock": "11:40 - 1st",
      "slot": "FLEX"
     },
     {
@@ -1508,7 +1508,7 @@
     "left": 10
    },
    "w16_roster_players": 18,
-   "rank": 3
+   "rank": 2
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
@@ -1716,9 +1716,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 0 vs CIN 0",
+     "matchup": "IND 0 vs CIN 7",
      "stat": "no stats recorded",
-     "clock": "15:00 - 1st"
+     "clock": "11:40 - 1st"
     },
     {
      "name": "TreVeyon Henderson",
@@ -1923,9 +1923,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 0 @ IND 0",
+     "matchup": "CIN 7 @ IND 0",
      "stat": "no stats recorded",
-     "clock": "15:00 - 1st",
+     "clock": "11:40 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -2146,7 +2146,7 @@
     "left": 13
    },
    "w16_roster_players": 19,
-   "rank": 2
+   "rank": 3
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
