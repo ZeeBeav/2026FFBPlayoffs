@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 5:44 PM ET",
+ "as_of": "Sat Dec 26, 5:51 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -37,8 +37,8 @@
   "Cajun",
   "Franco",
   "Calmer",
-  "Camp",
   "Achane",
+  "Camp",
   "Bijan",
   "Twitchy",
   "Kayvon"
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 44.0,
+    "16": 48.0,
     "17": null
    },
-   "total": 253.0,
+   "total": 257.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 8.0,
+     "pts": 12.0,
      "proj": 37.3,
      "roster_section": "starter",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 17 @ IND 13",
-     "stat": "8/9, 78 pass yds · 1 pass TD",
-     "clock": "1:08 - 2nd",
+     "matchup": "CIN 20 @ IND 13",
+     "stat": "8/11, 78 pass yds · 1 pass TD",
+     "clock": "0:45 - 2nd",
      "slot": "QB"
     },
     {
@@ -307,9 +307,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 13 vs CIN 17",
+     "matchup": "IND 13 vs CIN 20",
      "stat": "FG 0/0 · XP 1/2",
-     "clock": "1:08 - 2nd"
+     "clock": "0:45 - 2nd"
     },
     {
      "name": "Bills",
@@ -341,7 +341,7 @@
     "left": 11
    },
    "w16_roster_players": 17,
-   "rank": 5
+   "rank": 4
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -455,9 +455,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 13 vs CIN 17",
+     "matchup": "IND 13 vs CIN 20",
      "stat": "3 rec, 4 tgt, 27 yds",
-     "clock": "1:08 - 2nd",
+     "clock": "0:45 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -829,9 +829,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 17 @ IND 13",
+     "matchup": "CIN 20 @ IND 13",
      "stat": "no stats recorded",
-     "clock": "1:08 - 2nd"
+     "clock": "0:45 - 2nd"
     },
     {
      "name": "Hunter Henry",
@@ -1192,7 +1192,7 @@
     "left": 15
    },
    "w16_roster_players": 17,
-   "rank": 4
+   "rank": 5
   },
   "Cajun": {
    "name": "Cajun Coons",
@@ -1244,9 +1244,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 17 @ IND 13",
-     "stat": "12 rush, 108 yds, 1 TD · 1 rec, 1 tgt, 25 yds",
-     "clock": "1:08 - 2nd",
+     "matchup": "CIN 20 @ IND 13",
+     "stat": "12 rush, 108 yds, 1 TD · 1 rec, 2 tgt, 25 yds",
+     "clock": "0:45 - 2nd",
      "slot": "RB"
     },
     {
@@ -1716,9 +1716,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 13 vs CIN 17",
+     "matchup": "IND 13 vs CIN 20",
      "stat": "2 rush, 7 yds",
-     "clock": "1:08 - 2nd"
+     "clock": "0:45 - 2nd"
     },
     {
      "name": "TreVeyon Henderson",
@@ -1923,9 +1923,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 17 @ IND 13",
+     "matchup": "CIN 20 @ IND 13",
      "stat": "3 rec, 3 tgt, 19 yds",
-     "clock": "1:08 - 2nd",
+     "clock": "0:45 - 2nd",
      "slot": "WR/TE"
     },
     {
