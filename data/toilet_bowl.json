@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 10:29 PM ET",
+ "as_of": "Fri Dec 25, 10:36 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -649,9 +649,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 10",
-     "stat": "11/22, 110 pass yds · 1 INT",
-     "clock": "15:00 - 4th",
+     "matchup": "LAR 10 @ SEA 17",
+     "stat": "13/24, 119 pass yds · 1 INT · 1 rush, 0 yds",
+     "clock": "13:08 - 4th",
      "slot": "QB"
     },
     {
@@ -847,9 +847,9 @@
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 10 vs LAR 10",
+     "matchup": "SEA 17 vs LAR 10",
      "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "15:00 - 4th"
+     "clock": "13:08 - 4th"
     },
     {
      "name": "A.J. Brown",
@@ -1199,10 +1199,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 40.0,
+    "16": 42.0,
     "17": null
    },
-   "total": 261.0,
+   "total": 263.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1245,15 +1245,15 @@
      "grp": "RB",
      "nfl": "LAR",
      "state": "live",
-     "pts": 3.0,
+     "pts": 5.0,
      "proj": 8.6,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 10",
-     "stat": "2 rush, 7 yds · 1 rec, 3 tgt, 11 yds",
-     "clock": "15:00 - 4th",
+     "matchup": "LAR 10 @ SEA 17",
+     "stat": "2 rush, 7 yds · 2 rec, 4 tgt, 19 yds",
+     "clock": "13:08 - 4th",
      "slot": "RB"
     },
     {
@@ -1269,9 +1269,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 10",
+     "matchup": "LAR 10 @ SEA 17",
      "stat": "4 rec, 8 tgt, 56 yds",
-     "clock": "15:00 - 4th",
+     "clock": "13:08 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1466,9 +1466,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 10",
+     "matchup": "LAR 10 @ SEA 17",
      "stat": "no stats recorded",
-     "clock": "15:00 - 4th"
+     "clock": "13:08 - 4th"
     },
     {
      "name": "Jaguars",
@@ -1790,9 +1790,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 10",
+     "matchup": "LAR 10 @ SEA 17",
      "stat": "no stats recorded",
-     "clock": "15:00 - 4th"
+     "clock": "13:08 - 4th"
     }
    ],
    "optimal_counts": {
@@ -1825,10 +1825,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 94.0,
+    "16": 89.0,
     "17": null
    },
-   "total": 288.0,
+   "total": 283.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1965,15 +1965,15 @@
      "grp": "DEF",
      "nfl": "LAR",
      "state": "live",
-     "pts": 19.0,
+     "pts": 14.0,
      "proj": 16.3,
      "roster_section": "bench",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 10 @ SEA 10",
-     "stat": "1 sacks · 0 INT · 10 PA · 225 yds allowed",
-     "clock": "15:00 - 4th",
+     "matchup": "LAR 10 @ SEA 17",
+     "stat": "1 sacks · 0 INT · 17 PA · 254 yds allowed",
+     "clock": "13:08 - 4th",
      "slot": "DEF"
     }
    ],
@@ -2182,9 +2182,9 @@
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 10 vs LAR 10",
+     "matchup": "SEA 17 vs LAR 10",
      "stat": "19 rush, 105 yds · 2 rec, 2 tgt, 6 yds",
-     "clock": "15:00 - 4th",
+     "clock": "13:08 - 4th",
      "slot": "RB"
     },
     {
