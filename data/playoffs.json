@@ -182,7 +182,7 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 40.7,
+    "final": 40.6,
     "champ": 25.6,
     "second": 15.0,
     "third": 35.3,
@@ -262,7 +262,7 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 55.2,
+    "final": 55.3,
     "champ": 22.5,
     "second": 32.8,
     "third": 16.2,
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Fri Dec 25, 7:34 PM ET",
+  "as_of": "Fri Dec 25, 7:41 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1873,7 +1873,7 @@
     "ev_total": 461
    },
    "Easy": {
-    "final": 40.7,
+    "final": 40.6,
     "champ": 25.6,
     "second": 15.0,
     "third": 35.3,
@@ -1882,7 +1882,7 @@
     "ev_total": 344
    },
    "EBris": {
-    "final": 55.2,
+    "final": 55.3,
     "champ": 22.5,
     "second": 32.8,
     "third": 16.2,
@@ -1956,7 +1956,7 @@
      "day": "Fri Dec 25",
      "window": "Fri",
      "state": "in",
-     "score": "BUF 17, DEN 17"
+     "score": "BUF 17, DEN 20"
     },
     {
      "game": "LAR @ SEA",
@@ -2059,7 +2059,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Fri Dec 25, 7:34 PM ET",
+   "as_of": "Fri Dec 25, 7:41 PM ET",
    "teams": {
     "Whole": {
      "pts": 40.0,
@@ -2079,12 +2079,12 @@
        "slot": "RB",
        "name": "Jonah Coleman",
        "nfl": "DEN",
-       "matchup": "DEN 17 vs BUF 17",
+       "matchup": "DEN 20 vs BUF 20",
        "when": "Fri 4:30 PM",
        "state": "live",
        "pts": 9.0,
-       "stat": "9 rush, 28 yds \u00b7 3 rec, 3 tgt, 22 yds",
-       "clock": "1:56 - 4th"
+       "stat": "10 rush, 30 yds \u00b7 3 rec, 3 tgt, 22 yds",
+       "clock": "1:30 - 4th"
       },
       {
        "slot": "WR-TE",
@@ -2182,12 +2182,12 @@
        "slot": "WR-TE",
        "name": "DJ Moore",
        "nfl": "BUF",
-       "matchup": "BUF 17 @ DEN 17",
+       "matchup": "BUF 17 @ DEN 20",
        "when": "Fri 4:30 PM",
        "state": "live",
        "pts": 1.0,
        "stat": "1 rec, 2 tgt, 12 yds \u00b7 1 fumble lost",
-       "clock": "1:56 - 4th"
+       "clock": "1:30 - 4th"
       }
      ],
      "left_rows": [
@@ -2283,12 +2283,12 @@
        "slot": "RB-WR-TE",
        "name": "Khalil Shakir",
        "nfl": "BUF",
-       "matchup": "BUF 17 @ DEN 17",
+       "matchup": "BUF 17 @ DEN 20",
        "when": "Fri 4:30 PM",
        "state": "live",
        "pts": 34.0,
        "stat": "7 rec, 10 tgt, 103 yds, 1 TD",
-       "clock": "1:56 - 4th"
+       "clock": "1:30 - 4th"
       }
      ],
      "left_rows": [
@@ -2415,12 +2415,12 @@
        "slot": "RB-WR-TE",
        "name": "Pat Bryant",
        "nfl": "DEN",
-       "matchup": "DEN 17 vs BUF 17",
+       "matchup": "DEN 20 vs BUF 20",
        "when": "Fri 4:30 PM",
        "state": "live",
        "pts": 36.0,
        "stat": "8 rec, 9 tgt, 101 yds, 1 TD",
-       "clock": "1:56 - 4th"
+       "clock": "1:30 - 4th"
       }
      ],
      "left_rows": [
@@ -2477,10 +2477,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.687,
-   "Easy": 0.882,
+   "Whole": 0.686,
+   "Easy": 0.881,
    "Coolers": 0.909,
-   "EBris": 0.578
+   "EBris": 0.577
   },
   "odds_model": "v2"
  }
