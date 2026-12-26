@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Fri Dec 25, 8:23 PM ET",
+ "as_of": "Fri Dec 25, 8:30 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -37,8 +37,8 @@
   "Calmer",
   "Franco",
   "Camp",
-  "Achane",
   "Cajun",
+  "Achane",
   "Bijan",
   "Twitchy",
   "Kayvon"
@@ -335,7 +335,7 @@
     "left": 13
    },
    "w16_roster_players": 17,
-   "rank": 4
+   "rank": 5
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -788,9 +788,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 0 @ SEA 0",
-     "stat": "3/4, 25 pass yds",
-     "clock": "10:46 - 1st"
+     "matchup": "LAR 7 @ SEA 0",
+     "stat": "4/5, 30 pass yds",
+     "clock": "8:02 - 1st"
     },
     {
      "name": "Breece Hall",
@@ -847,9 +847,9 @@
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 0 vs LAR 0",
+     "matchup": "SEA 0 vs LAR 7",
      "stat": "no stats recorded",
-     "clock": "10:46 - 1st"
+     "clock": "8:02 - 1st"
     },
     {
      "name": "A.J. Brown",
@@ -1199,10 +1199,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 23.0,
+    "16": 25.0,
     "17": null
    },
-   "total": 244.0,
+   "total": 246.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1260,15 +1260,15 @@
      "grp": "WRTE",
      "nfl": "LAR",
      "state": "live",
-     "pts": 2.0,
+     "pts": 4.0,
      "proj": 13.9,
      "roster_section": "starter",
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 0 @ SEA 0",
-     "stat": "1 rec, 1 tgt, 5 yds",
-     "clock": "10:46 - 1st",
+     "matchup": "LAR 7 @ SEA 0",
+     "stat": "2 rec, 2 tgt, 10 yds",
+     "clock": "8:02 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -1391,9 +1391,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 0 @ SEA 0",
-     "stat": "no stats recorded",
-     "clock": "10:46 - 1st"
+     "matchup": "LAR 7 @ SEA 0",
+     "stat": "1 rush, 4 yds",
+     "clock": "8:02 - 1st"
     },
     {
      "name": "Jawhar Jordan",
@@ -1466,9 +1466,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 0 @ SEA 0",
+     "matchup": "LAR 7 @ SEA 0",
      "stat": "no stats recorded",
-     "clock": "10:46 - 1st"
+     "clock": "8:02 - 1st"
     },
     {
      "name": "Jaguars",
@@ -1498,7 +1498,7 @@
     "left": 11
    },
    "w16_roster_players": 18,
-   "rank": 5
+   "rank": 4
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
@@ -1790,9 +1790,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 0 @ SEA 0",
+     "matchup": "LAR 7 @ SEA 0",
      "stat": "no stats recorded",
-     "clock": "10:46 - 1st"
+     "clock": "8:02 - 1st"
     }
    ],
    "optimal_counts": {
@@ -1971,9 +1971,9 @@
      "opp": "@ SEA",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "LAR 0 @ SEA 0",
+     "matchup": "LAR 7 @ SEA 0",
      "stat": "0 sacks · 0 INT · 0 PA · 0 yds allowed",
-     "clock": "10:46 - 1st",
+     "clock": "8:02 - 1st",
      "slot": "DEF"
     }
    ],
@@ -2304,9 +2304,9 @@
      "opp": "vs LAR",
      "when": "Fri 8:15 PM ET",
      "window": "Fri",
-     "matchup": "SEA 0 vs LAR 0",
+     "matchup": "SEA 0 vs LAR 7",
      "stat": "no stats recorded",
-     "clock": "10:46 - 1st"
+     "clock": "8:02 - 1st"
     },
     {
      "name": "J.K. Dobbins",
