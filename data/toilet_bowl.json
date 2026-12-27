@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 10:17 PM ET",
+ "as_of": "Sat Dec 26, 10:24 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -356,10 +356,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 119.0,
+    "16": 121.0,
     "17": null
    },
-   "total": 349.0,
+   "total": 351.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -376,7 +376,7 @@
      "window": "Sat",
      "matchup": "WAS 10 @ MIN 10",
      "stat": "11/15, 174 pass yds · 1 rush, 6 yds",
-     "clock": "0:29 - 3rd",
+     "clock": "14:26 - 4th",
      "slot": "QB"
     },
     {
@@ -386,15 +386,15 @@
      "grp": "RB",
      "nfl": "MIN",
      "state": "live",
-     "pts": 14.0,
+     "pts": 16.0,
      "proj": 8.6,
      "roster_section": "bench",
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 10",
-     "stat": "9 rush, 46 yds · 2 rec, 2 tgt, 13 yds",
-     "clock": "0:29 - 3rd",
+     "stat": "10 rush, 52 yds · 2 rec, 2 tgt, 13 yds",
+     "clock": "14:26 - 4th",
      "slot": "RB"
     },
     {
@@ -478,7 +478,7 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 10",
      "stat": "1 rush, -2 yds · 3 rec, 4 tgt, 13 yds",
-     "clock": "0:29 - 3rd",
+     "clock": "14:26 - 4th",
      "slot": "FLEX"
     },
     {
@@ -747,7 +747,7 @@
      "window": "Sat",
      "matchup": "WAS 10 @ MIN 10",
      "stat": "1 rec, 1 tgt, 7 yds",
-     "clock": "0:29 - 3rd",
+     "clock": "14:26 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1012,7 +1012,7 @@
      "window": "Sat",
      "matchup": "WAS 10 @ MIN 10",
      "stat": "4 rec, 5 tgt, 81 yds",
-     "clock": "0:29 - 3rd",
+     "clock": "14:26 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1274,7 +1274,7 @@
      "window": "Sat",
      "matchup": "WAS 10 @ MIN 10",
      "stat": "13 rush, 78 yds, 1 TD · 1 rec, 1 tgt, 14 yds",
-     "clock": "0:29 - 3rd",
+     "clock": "14:26 - 4th",
      "slot": "RB"
     },
     {
@@ -1984,7 +1984,7 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 10",
      "stat": "FG 1/1 · (55 yd) · XP 1/1",
-     "clock": "0:29 - 3rd",
+     "clock": "14:26 - 4th",
      "slot": "K"
     },
     {
@@ -2119,7 +2119,7 @@
      "window": "Sat",
      "matchup": "WAS 10 @ MIN 10",
      "stat": "no stats recorded",
-     "clock": "0:29 - 3rd"
+     "clock": "14:26 - 4th"
     },
     {
      "name": "Christian Kirk",
@@ -2247,7 +2247,7 @@
      "window": "Sat",
      "matchup": "WAS 10 @ MIN 10",
      "stat": "2 rec, 2 tgt, 26 yds",
-     "clock": "0:29 - 3rd",
+     "clock": "14:26 - 4th",
      "slot": "WR/TE"
     },
     {
