@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 9:49 PM ET",
+ "as_of": "Sat Dec 26, 9:56 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -34,8 +34,8 @@
   "left": 10
  },
  "order": [
-  "Franco",
   "Cajun",
+  "Franco",
   "Calmer",
   "Achane",
   "Camp",
@@ -374,9 +374,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 3 @ MIN 10",
+     "matchup": "WAS 10 @ MIN 10",
      "stat": "10/12, 162 pass yds · 1 rush, 6 yds",
-     "clock": "11:28 - 3rd",
+     "clock": "10:46 - 3rd",
      "slot": "QB"
     },
     {
@@ -392,9 +392,9 @@
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "MIN 10 vs WAS 3",
+     "matchup": "MIN 10 vs WAS 10",
      "stat": "7 rush, 33 yds · 2 rec, 2 tgt, 13 yds",
-     "clock": "11:28 - 3rd",
+     "clock": "10:46 - 3rd",
      "slot": "RB"
     },
     {
@@ -476,9 +476,9 @@
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "MIN 10 vs WAS 3",
+     "matchup": "MIN 10 vs WAS 10",
      "stat": "1 rush, -2 yds · 2 rec, 3 tgt, 7 yds",
-     "clock": "11:28 - 3rd",
+     "clock": "10:46 - 3rd",
      "slot": "FLEX"
     },
     {
@@ -629,7 +629,7 @@
     "left": 8
    },
    "w16_roster_players": 16,
-   "rank": 1
+   "rank": 2
   },
   "Twitchy": {
    "name": "Twitchy",
@@ -745,9 +745,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 3 @ MIN 10",
+     "matchup": "WAS 10 @ MIN 10",
      "stat": "1 rec, 1 tgt, 7 yds",
-     "clock": "11:28 - 3rd",
+     "clock": "10:46 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1010,9 +1010,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 3 @ MIN 10",
+     "matchup": "WAS 10 @ MIN 10",
      "stat": "3 rec, 3 tgt, 69 yds",
-     "clock": "11:28 - 3rd",
+     "clock": "10:46 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1220,10 +1220,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 115.0,
+    "16": 122.0,
     "17": null
    },
-   "total": 336.0,
+   "total": 343.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1266,15 +1266,15 @@
      "grp": "RB",
      "nfl": "WAS",
      "state": "live",
-     "pts": 19.0,
+     "pts": 26.0,
      "proj": 9.0,
      "roster_section": "starter",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 3 @ MIN 10",
-     "stat": "11 rush, 72 yds · 1 rec, 1 tgt, 14 yds",
-     "clock": "11:28 - 3rd",
+     "matchup": "WAS 10 @ MIN 10",
+     "stat": "13 rush, 78 yds, 1 TD · 1 rec, 1 tgt, 14 yds",
+     "clock": "10:46 - 3rd",
      "slot": "RB"
     },
     {
@@ -1521,7 +1521,7 @@
     "left": 9
    },
    "w16_roster_players": 18,
-   "rank": 2
+   "rank": 1
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
@@ -1982,9 +1982,9 @@
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "MIN 10 vs WAS 3",
+     "matchup": "MIN 10 vs WAS 10",
      "stat": "FG 1/1 · (55 yd) · XP 1/1",
-     "clock": "11:28 - 3rd",
+     "clock": "10:46 - 3rd",
      "slot": "K"
     },
     {
@@ -2117,9 +2117,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 3 @ MIN 10",
+     "matchup": "WAS 10 @ MIN 10",
      "stat": "no stats recorded",
-     "clock": "11:28 - 3rd"
+     "clock": "10:46 - 3rd"
     },
     {
      "name": "Christian Kirk",
@@ -2245,9 +2245,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 3 @ MIN 10",
+     "matchup": "WAS 10 @ MIN 10",
      "stat": "2 rec, 2 tgt, 26 yds",
-     "clock": "11:28 - 3rd",
+     "clock": "10:46 - 3rd",
      "slot": "WR/TE"
     },
     {
