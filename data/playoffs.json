@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 20.6,
-    "champ": 12.3,
-    "second": 8.4,
-    "third": 46.4,
-    "ev": 219,
+    "final": 30.6,
+    "champ": 18.2,
+    "second": 12.4,
+    "third": 40.7,
+    "ev": 279,
     "rs": 165,
-    "ev_total": 384
+    "ev_total": 444
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 60.8,
-    "champ": 41.7,
-    "second": 19.1,
-    "third": 23.9,
-    "ev": 478,
+    "final": 57.3,
+    "champ": 38.8,
+    "second": 18.5,
+    "third": 26.7,
+    "ev": 456,
     "rs": 0,
-    "ev_total": 478
+    "ev_total": 456
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 39.7,
-    "champ": 17.2,
-    "second": 22.5,
-    "third": 21.7,
-    "ev": 289,
+    "final": 35.3,
+    "champ": 15.2,
+    "second": 20.1,
+    "third": 23.5,
+    "ev": 263,
     "rs": 0,
-    "ev_total": 289
+    "ev_total": 263
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 78.9,
-    "champ": 28.8,
-    "second": 50.0,
-    "third": 8.0,
-    "ev": 499,
+    "final": 76.8,
+    "champ": 27.8,
+    "second": 49.0,
+    "third": 9.1,
+    "ev": 487,
     "rs": 0,
-    "ev_total": 499
+    "ev_total": 487
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 2:09 PM ET",
+  "as_of": "Sun Dec 27, 2:16 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,47 +1864,47 @@
   },
   "odds": {
    "Whole": {
-    "final": 20.6,
-    "champ": 12.3,
-    "second": 8.4,
-    "third": 46.4,
-    "ev": 219,
+    "final": 30.6,
+    "champ": 18.2,
+    "second": 12.4,
+    "third": 40.7,
+    "ev": 279,
     "rs": 165,
-    "ev_total": 384
+    "ev_total": 444
    },
    "Easy": {
-    "final": 60.8,
-    "champ": 41.7,
-    "second": 19.1,
-    "third": 23.9,
-    "ev": 478,
+    "final": 57.3,
+    "champ": 38.8,
+    "second": 18.5,
+    "third": 26.7,
+    "ev": 456,
     "rs": 0,
-    "ev_total": 478
+    "ev_total": 456
    },
    "EBris": {
-    "final": 39.7,
-    "champ": 17.2,
-    "second": 22.5,
-    "third": 21.7,
-    "ev": 289,
+    "final": 35.3,
+    "champ": 15.2,
+    "second": 20.1,
+    "third": 23.5,
+    "ev": 263,
     "rs": 0,
-    "ev_total": 289
+    "ev_total": 263
    },
    "Coolers": {
-    "final": 78.9,
-    "champ": 28.8,
-    "second": 50.0,
-    "third": 8.0,
-    "ev": 499,
+    "final": 76.8,
+    "champ": 27.8,
+    "second": 49.0,
+    "third": 9.1,
+    "ev": 487,
     "rs": 0,
-    "ev_total": 499
+    "ev_total": 487
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
-   "Whole": 107.0,
+   "Whole": 117.0,
    "Easy": 76.0,
-   "Coolers": 135.0,
+   "Coolers": 137.0,
    "EBris": 130.0
   },
   "kickoff": {
@@ -1985,7 +1985,7 @@
      "day": "Sun Dec 27",
      "window": "Sun 1p",
      "state": "in",
-     "score": "TB 13, ATL 3"
+     "score": "TB 20, ATL 3"
     },
     {
      "game": "LAC @ MIA",
@@ -2001,7 +2001,7 @@
      "day": "Sun Dec 27",
      "window": "Sun 1p",
      "state": "in",
-     "score": "ARI 6, NO 14"
+     "score": "ARI 13, NO 14"
     },
     {
      "game": "NE @ NYJ",
@@ -2065,10 +2065,10 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 2:09 PM ET",
+   "as_of": "Sun Dec 27, 2:16 PM ET",
    "teams": {
     "Whole": {
-     "pts": 107.0,
+     "pts": 117.0,
      "proj": 203.1,
      "starters": 9,
      "played": 5,
@@ -2095,9 +2095,9 @@
        "matchup": "BAL 10 vs CLE 6",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 7.0,
-       "stat": "4 rush, 31 yds, 1 TD \u00b7 0 rec, 1 tgt, 0 yds",
-       "clock": "6:18 - 2nd"
+       "pts": 17.0,
+       "stat": "5 rush, 31 yds, 1 TD \u00b7 0 rec, 1 tgt, 0 yds",
+       "clock": "3:00 - 2nd"
       },
       {
        "slot": "WR-TE",
@@ -2133,12 +2133,12 @@
        "slot": "RB-WR-TE",
        "name": "Harrison Wallace III",
        "nfl": "ARI",
-       "matchup": "ARI 6 @ NO 14",
+       "matchup": "ARI 13 @ NO 14",
        "when": "Sun 1:00 PM",
        "state": "live",
        "pts": 5.0,
-       "stat": "2 rec, 3 tgt, 27 yds",
-       "clock": "7:32 - 2nd"
+       "stat": "1 rush, 8 yds \u00b7 2 rec, 3 tgt, 27 yds",
+       "clock": "3:27 - 2nd"
       },
       {
        "slot": "DST",
@@ -2191,9 +2191,9 @@
        "matchup": "BAL 10 vs CLE 6",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 4,
-       "stat": "7/11, 74 pass yds",
-       "clock": "6:18 - 2nd"
+       "pts": 2,
+       "stat": "7/13, 74 pass yds",
+       "clock": "3:00 - 2nd"
       },
       {
        "slot": "RB",
@@ -2202,20 +2202,20 @@
        "matchup": "NE 0 @ NYJ 14",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 8.0,
-       "stat": "6 rush, 25 yds \u00b7 2 rec, 2 tgt, 8 yds",
-       "clock": "1:59 - 2nd"
+       "pts": 10.0,
+       "stat": "6 rush, 25 yds \u00b7 3 rec, 3 tgt, 8 yds",
+       "clock": "1:37 - 2nd"
       },
       {
        "slot": "WR-TE",
        "name": "Drake London",
        "nfl": "ATL",
-       "matchup": "ATL 3 vs TB 13",
+       "matchup": "ATL 3 vs TB 20",
        "when": "Sun 1:00 PM",
        "state": "live",
        "pts": 0,
        "stat": "no stats recorded",
-       "clock": "2:00 - 2nd"
+       "clock": "1:03 - 2nd"
       },
       {
        "slot": "WR-TE",
@@ -2246,7 +2246,7 @@
        "state": "live",
        "pts": 21.0,
        "stat": "0 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 14 PA \u00b7 194 yds allowed",
-       "clock": "1:59 - 2nd"
+       "clock": "1:37 - 2nd"
       }
      ],
      "left_rows": [
@@ -2280,7 +2280,7 @@
      ]
     },
     "Coolers": {
-     "pts": 135.0,
+     "pts": 137.0,
      "proj": 186.1,
      "starters": 9,
      "played": 5,
@@ -2299,7 +2299,7 @@
        "state": "live",
        "pts": 8.0,
        "stat": "9 rush, 23 yds, 1 TD \u00b7 1 rec, 1 tgt, 3 yds \u00b7 1 fumble lost",
-       "clock": "5:42 - 2nd"
+       "clock": "1:52 - 2nd"
       },
       {
        "slot": "RB",
@@ -2358,9 +2358,9 @@
        "matchup": "BAL 10 vs CLE 6",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 28.0,
-       "stat": "1 sacks \u00b7 0 INT \u00b7 6 PA \u00b7 135 yds allowed",
-       "clock": "6:18 - 2nd"
+       "pts": 30.0,
+       "stat": "2 sacks \u00b7 0 INT \u00b7 6 PA \u00b7 142 yds allowed",
+       "clock": "3:00 - 2nd"
       }
      ],
      "left_rows": [
@@ -2435,7 +2435,7 @@
        "state": "live",
        "pts": 5.0,
        "stat": "2 rec, 4 tgt, 31 yds",
-       "clock": "5:42 - 2nd"
+       "clock": "1:52 - 2nd"
       },
       {
        "slot": "WR-TE",
@@ -2495,10 +2495,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.352,
-   "Easy": 0.662,
-   "Coolers": 0.391,
-   "EBris": 0.324
+   "Whole": 0.34,
+   "Easy": 0.656,
+   "Coolers": 0.376,
+   "EBris": 0.315
   },
   "odds_model": "v2"
  }
