@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 7:36 PM ET",
+ "as_of": "Sat Dec 26, 7:43 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -29,8 +29,8 @@
  },
  "nfl_w16": {
   "total": 16,
-  "final": 4,
-  "live": 1,
+  "final": 5,
+  "live": 0,
   "left": 11
  },
  "order": [
@@ -70,7 +70,7 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "CIN",
-     "state": "live",
+     "state": "final",
      "pts": 33.0,
      "proj": 37.3,
      "roster_section": "starter",
@@ -79,7 +79,6 @@
      "window": "Sat",
      "matchup": "CIN 41 @ IND 23",
      "stat": "17/23, 117 pass yds · 4 pass TD · 1 rush, 8 yds",
-     "clock": "1:15 - 4th",
      "slot": "QB"
     },
     {
@@ -300,7 +299,7 @@
      "pos": "K",
      "grp": "K",
      "nfl": "IND",
-     "state": "live",
+     "state": "final",
      "pts": 4.0,
      "proj": 15.2,
      "roster_section": "bench",
@@ -308,8 +307,7 @@
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
      "matchup": "IND 23 vs CIN 41",
-     "stat": "FG 1/1 · (31 yd) · XP 2/3",
-     "clock": "1:15 - 4th"
+     "stat": "FG 1/1 · (31 yd) · XP 2/3"
     },
     {
      "name": "Bills",
@@ -330,14 +328,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 2,
-    "live": 1,
+    "played": 3,
+    "live": 0,
     "left": 6
    },
    "roster_counts": {
     "total": 17,
-    "played": 4,
-    "live": 2,
+    "played": 6,
+    "live": 0,
     "left": 11
    },
    "w16_roster_players": 17,
@@ -414,7 +412,7 @@
      "pos": "TE",
      "grp": "WRTE",
      "nfl": "IND",
-     "state": "live",
+     "state": "final",
      "pts": 29.0,
      "proj": 15.3,
      "roster_section": "starter",
@@ -423,7 +421,6 @@
      "window": "Sat",
      "matchup": "IND 23 vs CIN 41",
      "stat": "7 rec, 10 tgt, 83 yds, 1 TD",
-     "clock": "1:15 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -612,14 +609,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 4,
-    "live": 1,
+    "played": 5,
+    "live": 0,
     "left": 4
    },
    "roster_counts": {
     "total": 16,
-    "played": 4,
-    "live": 1,
+    "played": 5,
+    "live": 0,
     "left": 11
    },
    "w16_roster_players": 16,
@@ -822,7 +819,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "CIN",
-     "state": "live",
+     "state": "final",
      "pts": 0,
      "proj": 0,
      "roster_section": "starter",
@@ -830,8 +827,7 @@
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
      "matchup": "CIN 41 @ IND 23",
-     "stat": "no stats recorded",
-     "clock": "1:15 - 4th"
+     "stat": "no stats recorded"
     },
     {
      "name": "Hunter Henry",
@@ -898,8 +894,8 @@
    },
    "roster_counts": {
     "total": 16,
-    "played": 3,
-    "live": 1,
+    "played": 4,
+    "live": 0,
     "left": 12
    },
    "w16_roster_players": 16,
@@ -1237,7 +1233,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "CIN",
-     "state": "live",
+     "state": "final",
      "pts": 49.0,
      "proj": 20.7,
      "roster_section": "bench",
@@ -1246,7 +1242,6 @@
      "window": "Sat",
      "matchup": "CIN 41 @ IND 23",
      "stat": "20 rush, 137 yds, 1 TD · 3 rec, 4 tgt, 29 yds, 1 TD",
-     "clock": "1:15 - 4th",
      "slot": "RB"
     },
     {
@@ -1497,14 +1492,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 5,
-    "live": 1,
+    "played": 6,
+    "live": 0,
     "left": 3
    },
    "roster_counts": {
     "total": 18,
-    "played": 7,
-    "live": 1,
+    "played": 8,
+    "live": 0,
     "left": 10
    },
    "w16_roster_players": 18,
@@ -1570,7 +1565,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "IND",
-     "state": "live",
+     "state": "final",
      "pts": 5.0,
      "proj": 5.0,
      "roster_section": "bench",
@@ -1579,7 +1574,6 @@
      "window": "Sat",
      "matchup": "IND 23 vs CIN 41",
      "stat": "5 rush, 21 yds · 1 rec, 1 tgt, 10 yds",
-     "clock": "1:15 - 4th",
      "slot": "RB"
     },
     {
@@ -1809,14 +1803,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 4,
-    "live": 1,
+    "played": 5,
+    "live": 0,
     "left": 4
    },
    "roster_counts": {
     "total": 18,
-    "played": 5,
-    "live": 1,
+    "played": 6,
+    "live": 0,
     "left": 12
    },
    "w16_roster_players": 18,
@@ -1916,7 +1910,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "CIN",
-     "state": "live",
+     "state": "final",
      "pts": 17.0,
      "proj": 28.4,
      "roster_section": "starter",
@@ -1925,7 +1919,6 @@
      "window": "Sat",
      "matchup": "CIN 41 @ IND 23",
      "stat": "5 rec, 5 tgt, 30 yds, 1 TD",
-     "clock": "1:15 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2135,14 +2128,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 5,
-    "live": 1,
+    "played": 6,
+    "live": 0,
     "left": 3
    },
    "roster_counts": {
     "total": 19,
-    "played": 5,
-    "live": 1,
+    "played": 6,
+    "live": 0,
     "left": 13
    },
    "w16_roster_players": 19,
