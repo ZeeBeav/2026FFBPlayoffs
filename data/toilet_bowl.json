@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 7:43 PM ET",
+ "as_of": "Sat Dec 26, 8:11 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -30,8 +30,8 @@
  "nfl_w16": {
   "total": 16,
   "final": 5,
-  "live": 0,
-  "left": 11
+  "live": 1,
+  "left": 10
  },
  "order": [
   "Cajun",
@@ -367,13 +367,16 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "WAS",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 27.3,
      "roster_section": "bench",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
+     "matchup": "WAS 0 @ MIN 0",
+     "stat": "0/0, 0 pass yds",
+     "clock": "15:00 - 1st",
      "slot": "QB"
     },
     {
@@ -463,13 +466,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "MIN",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 15.9,
      "roster_section": "starter",
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
+     "matchup": "MIN 0 vs WAS 0",
+     "stat": "no stats recorded",
+     "clock": "15:00 - 1st",
      "slot": "FLEX"
     },
     {
@@ -528,13 +534,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "MIN",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 8.6,
      "roster_section": "bench",
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
-     "window": "Sat"
+     "window": "Sat",
+     "matchup": "MIN 0 vs WAS 0",
+     "stat": "no stats recorded",
+     "clock": "15:00 - 1st"
     },
     {
      "name": "Jonathon Brooks",
@@ -610,14 +619,14 @@
    "optimal_counts": {
     "total": 9,
     "played": 5,
-    "live": 0,
-    "left": 4
+    "live": 2,
+    "left": 2
    },
    "roster_counts": {
     "total": 16,
     "played": 5,
-    "live": 0,
-    "left": 11
+    "live": 3,
+    "left": 8
    },
    "w16_roster_players": 16,
    "rank": 2
@@ -744,13 +753,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "WAS",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 14.4,
      "roster_section": "starter",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
+     "matchup": "WAS 0 @ MIN 0",
+     "stat": "no stats recorded",
+     "clock": "15:00 - 1st",
      "slot": "FLEX"
     },
     {
@@ -889,14 +901,14 @@
    "optimal_counts": {
     "total": 9,
     "played": 3,
-    "live": 0,
-    "left": 6
+    "live": 1,
+    "left": 5
    },
    "roster_counts": {
     "total": 16,
     "played": 4,
-    "live": 0,
-    "left": 12
+    "live": 1,
+    "left": 11
    },
    "w16_roster_players": 16,
    "rank": 7
@@ -1110,13 +1122,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "WAS",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 12.4,
      "roster_section": "bench",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
-     "window": "Sat"
+     "window": "Sat",
+     "matchup": "WAS 0 @ MIN 0",
+     "stat": "no stats recorded",
+     "clock": "15:00 - 1st"
     },
     {
      "name": "Ted Hurst III",
@@ -1184,8 +1199,8 @@
    "roster_counts": {
     "total": 17,
     "played": 2,
-    "live": 0,
-    "left": 15
+    "live": 1,
+    "left": 14
    },
    "w16_roster_players": 17,
    "rank": 5
@@ -1393,13 +1408,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "WAS",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 9.0,
      "roster_section": "starter",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
-     "window": "Sat"
+     "window": "Sat",
+     "matchup": "WAS 0 @ MIN 0",
+     "stat": "no stats recorded",
+     "clock": "15:00 - 1st"
     },
     {
      "name": "Jawhar Jordan",
@@ -1499,8 +1517,8 @@
    "roster_counts": {
     "total": 18,
     "played": 8,
-    "live": 0,
-    "left": 10
+    "live": 1,
+    "left": 9
    },
    "w16_roster_players": 18,
    "rank": 1
@@ -1957,13 +1975,16 @@
      "pos": "K",
      "grp": "K",
      "nfl": "MIN",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 17.6,
      "roster_section": "starter",
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
+     "matchup": "MIN 0 vs WAS 0",
+     "stat": "FG 0/0 · XP 0/0",
+     "clock": "15:00 - 1st",
      "slot": "K"
     },
     {
@@ -2089,13 +2110,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "WAS",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 0,
      "roster_section": "bench",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
-     "window": "Sat"
+     "window": "Sat",
+     "matchup": "WAS 0 @ MIN 0",
+     "stat": "no stats recorded",
+     "clock": "15:00 - 1st"
     },
     {
      "name": "Christian Kirk",
@@ -2129,14 +2153,14 @@
    "optimal_counts": {
     "total": 9,
     "played": 6,
-    "live": 0,
-    "left": 3
+    "live": 1,
+    "left": 2
    },
    "roster_counts": {
     "total": 19,
     "played": 6,
-    "live": 0,
-    "left": 13
+    "live": 2,
+    "left": 11
    },
    "w16_roster_players": 19,
    "rank": 3
@@ -2390,13 +2414,16 @@
      "pos": "TE",
      "grp": "WRTE",
      "nfl": "WAS",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 10.1,
      "roster_section": "bench",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
-     "window": "Sat"
+     "window": "Sat",
+     "matchup": "WAS 0 @ MIN 0",
+     "stat": "no stats recorded",
+     "clock": "15:00 - 1st"
     }
    ],
    "optimal_counts": {
@@ -2408,8 +2435,8 @@
    "roster_counts": {
     "total": 16,
     "played": 1,
-    "live": 0,
-    "left": 15
+    "live": 1,
+    "left": 14
    },
    "w16_roster_players": 16,
    "rank": 8
