@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 8:11 PM ET",
+ "as_of": "Sat Dec 26, 8:18 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -356,10 +356,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 88.0,
+    "16": 90.0,
     "17": null
    },
-   "total": 318.0,
+   "total": 320.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -376,8 +376,26 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 0",
      "stat": "0/0, 0 pass yds",
-     "clock": "15:00 - 1st",
+     "clock": "9:15 - 1st",
      "slot": "QB"
+    },
+    {
+     "name": "Jordan Mason",
+     "cbs_name": "Jordan Mason",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "MIN",
+     "state": "live",
+     "pts": 2.0,
+     "proj": 8.6,
+     "roster_section": "bench",
+     "opp": "vs WAS",
+     "when": "Sat 8:00 PM ET",
+     "window": "Sat",
+     "matchup": "MIN 0 vs WAS 0",
+     "stat": "2 rush, 7 yds · 1 rec, 1 tgt, 8 yds",
+     "clock": "9:15 - 1st",
+     "slot": "RB"
     },
     {
      "name": "Christian McCaffrey",
@@ -392,21 +410,6 @@
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "slot": "RB"
-    },
-    {
-     "name": "Omarion Hampton",
-     "cbs_name": "Omarion Hampton",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "LAC",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 15.4,
-     "roster_section": "starter",
-     "opp": "@ MIA",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
      "slot": "RB"
     },
     {
@@ -475,7 +478,7 @@
      "window": "Sat",
      "matchup": "MIN 0 vs WAS 0",
      "stat": "no stats recorded",
-     "clock": "15:00 - 1st",
+     "clock": "9:15 - 1st",
      "slot": "FLEX"
     },
     {
@@ -529,21 +532,18 @@
      "window": "Sun 1p"
     },
     {
-     "name": "Jordan Mason",
-     "cbs_name": "Jordan Mason",
+     "name": "Omarion Hampton",
+     "cbs_name": "Omarion Hampton",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "MIN",
-     "state": "live",
-     "pts": 0,
-     "proj": 8.6,
-     "roster_section": "bench",
-     "opp": "vs WAS",
-     "when": "Sat 8:00 PM ET",
-     "window": "Sat",
-     "matchup": "MIN 0 vs WAS 0",
-     "stat": "no stats recorded",
-     "clock": "15:00 - 1st"
+     "nfl": "LAC",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 15.4,
+     "roster_section": "starter",
+     "opp": "@ MIA",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
     },
     {
      "name": "Jonathon Brooks",
@@ -619,8 +619,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 5,
-    "live": 2,
-    "left": 2
+    "live": 3,
+    "left": 1
    },
    "roster_counts": {
     "total": 16,
@@ -762,7 +762,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 0",
      "stat": "no stats recorded",
-     "clock": "15:00 - 1st",
+     "clock": "9:15 - 1st",
      "slot": "FLEX"
     },
     {
@@ -1131,7 +1131,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 0",
      "stat": "no stats recorded",
-     "clock": "15:00 - 1st"
+     "clock": "9:15 - 1st"
     },
     {
      "name": "Ted Hurst III",
@@ -1417,7 +1417,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 0",
      "stat": "no stats recorded",
-     "clock": "15:00 - 1st"
+     "clock": "9:15 - 1st"
     },
     {
      "name": "Jawhar Jordan",
@@ -1984,7 +1984,7 @@
      "window": "Sat",
      "matchup": "MIN 0 vs WAS 0",
      "stat": "FG 0/0 · XP 0/0",
-     "clock": "15:00 - 1st",
+     "clock": "9:15 - 1st",
      "slot": "K"
     },
     {
@@ -2119,7 +2119,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 0",
      "stat": "no stats recorded",
-     "clock": "15:00 - 1st"
+     "clock": "9:15 - 1st"
     },
     {
      "name": "Christian Kirk",
@@ -2423,7 +2423,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 0",
      "stat": "no stats recorded",
-     "clock": "15:00 - 1st"
+     "clock": "9:15 - 1st"
     }
    ],
    "optimal_counts": {
