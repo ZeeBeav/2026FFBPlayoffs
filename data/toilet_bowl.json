@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 6:49 PM ET",
+ "as_of": "Sun Dec 27, 6:56 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 173.0,
+    "16": 178.0,
     "17": null
    },
-   "total": 382.0,
+   "total": 387.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -88,15 +88,15 @@
      "grp": "RB",
      "nfl": "LV",
      "state": "live",
-     "pts": 38.0,
+     "pts": 41.0,
      "proj": 22.2,
      "roster_section": "starter",
      "opp": "vs TEN",
      "when": "Sun 4:05 PM ET",
      "window": "Sun 4p",
      "matchup": "LV 16 vs TEN 10",
-     "stat": "16 rush, 83 yds, 1 TD · 6 rec, 7 tgt, 56 yds · 1 fumble lost",
-     "clock": "3:44 - 4th",
+     "stat": "19 rush, 101 yds, 1 TD · 6 rec, 7 tgt, 56 yds · 1 fumble lost",
+     "clock": "2:00 - 4th",
      "slot": "RB"
     },
     {
@@ -123,15 +123,15 @@
      "grp": "WRTE",
      "nfl": "KC",
      "state": "live",
-     "pts": 20.0,
+     "pts": 22.0,
      "proj": 13.5,
      "roster_section": "bench",
      "opp": "vs SF",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "matchup": "KC 13 vs SF 9",
-     "stat": "6 rec, 7 tgt, 50 yds, 1 TD",
-     "clock": "5:33 - 4th",
+     "matchup": "KC 20 vs SF 9",
+     "stat": "7 rec, 8 tgt, 48 yds, 1 TD",
+     "clock": "3:50 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -183,7 +183,7 @@
      "window": "Sun 4p",
      "matchup": "TEN 10 @ LV 16",
      "stat": "4 rec, 9 tgt, 30 yds",
-     "clock": "3:44 - 4th",
+     "clock": "2:00 - 4th",
      "slot": "FLEX"
     },
     {
@@ -309,7 +309,7 @@
      "window": "Sun 4p",
      "matchup": "TEN 10 @ LV 16",
      "stat": "no stats recorded",
-     "clock": "3:44 - 4th"
+     "clock": "2:00 - 4th"
     },
     {
      "name": "Spencer Shrader",
@@ -563,9 +563,9 @@
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "matchup": "SF 9 @ KC 13",
-     "stat": "10 rush, 20 yds · 3 rec, 4 tgt, 12 yds",
-     "clock": "5:33 - 4th"
+     "matchup": "SF 9 @ KC 20",
+     "stat": "10 rush, 20 yds · 3 rec, 5 tgt, 12 yds",
+     "clock": "3:50 - 4th"
     },
     {
      "name": "Kaytron Allen",
@@ -612,9 +612,9 @@
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "matchup": "SF 9 @ KC 13",
+     "matchup": "SF 9 @ KC 20",
      "stat": "3 rush, 10 yds",
-     "clock": "5:33 - 4th"
+     "clock": "3:50 - 4th"
     },
     {
      "name": "Devaughn Vele",
@@ -679,10 +679,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 105.0,
+    "16": 112.0,
     "17": null
    },
-   "total": 285.0,
+   "total": 292.0,
    "optimal": [
     {
      "name": "Patrick Mahomes",
@@ -691,15 +691,15 @@
      "grp": "QB",
      "nfl": "KC",
      "state": "live",
-     "pts": 13.0,
+     "pts": 20.0,
      "proj": 23.9,
      "roster_section": "starter",
      "opp": "vs SF",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "matchup": "KC 13 vs SF 9",
-     "stat": "20/32, 187 pass yds · 1 pass TD · 1 INT · 1 rush, 1 yds",
-     "clock": "5:33 - 4th",
+     "matchup": "KC 20 vs SF 9",
+     "stat": "22/34, 188 pass yds · 2 pass TD · 1 INT · 1 rush, 1 yds",
+     "clock": "3:50 - 4th",
      "slot": "QB"
     },
     {
@@ -945,9 +945,9 @@
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "matchup": "SF 9 @ KC 13",
+     "matchup": "SF 9 @ KC 20",
      "stat": "no stats recorded",
-     "clock": "5:33 - 4th"
+     "clock": "3:50 - 4th"
     }
    ],
    "optimal_counts": {
@@ -980,10 +980,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 177.0,
+    "16": 187.0,
     "17": null
    },
-   "total": 389.0,
+   "total": 399.0,
    "optimal": [
     {
      "name": "Cam Ward",
@@ -1000,8 +1000,26 @@
      "window": "Sun 4p",
      "matchup": "TEN 10 @ LV 16",
      "stat": "20/35, 225 pass yds · 1 INT · 3 rush, 15 yds",
-     "clock": "3:44 - 4th",
+     "clock": "2:00 - 4th",
      "slot": "QB"
+    },
+    {
+     "name": "Kenneth Walker III",
+     "cbs_name": "Kenneth Walker III",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "KC",
+     "state": "live",
+     "pts": 20.0,
+     "proj": 23.2,
+     "roster_section": "starter",
+     "opp": "vs SF",
+     "when": "Sun 4:25 PM ET",
+     "window": "Sun 4p",
+     "matchup": "KC 20 vs SF 9",
+     "stat": "19 rush, 66 yds · 3 rec, 4 tgt, 16 yds, 1 TD",
+     "clock": "3:50 - 4th",
+     "slot": "RB"
     },
     {
      "name": "James Cook III",
@@ -1018,24 +1036,6 @@
      "window": "Fri",
      "matchup": "BUF 24 @ DEN 20",
      "stat": "16 rush, 56 yds · 4 rec, 4 tgt, 40 yds",
-     "slot": "RB"
-    },
-    {
-     "name": "Kenneth Walker III",
-     "cbs_name": "Kenneth Walker III",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "KC",
-     "state": "live",
-     "pts": 12.0,
-     "proj": 23.2,
-     "roster_section": "starter",
-     "opp": "vs SF",
-     "when": "Sun 4:25 PM ET",
-     "window": "Sun 4p",
-     "matchup": "KC 13 vs SF 9",
-     "stat": "19 rush, 66 yds · 2 rec, 3 tgt, 13 yds",
-     "clock": "5:33 - 4th",
      "slot": "RB"
     },
     {
@@ -1062,15 +1062,15 @@
      "grp": "WRTE",
      "nfl": "LV",
      "state": "live",
-     "pts": 25.0,
+     "pts": 27.0,
      "proj": 27.0,
      "roster_section": "starter",
      "opp": "vs TEN",
      "when": "Sun 4:05 PM ET",
      "window": "Sun 4p",
      "matchup": "LV 16 vs TEN 10",
-     "stat": "1 rush, 1 yds · 7 rec, 7 tgt, 85 yds",
-     "clock": "3:44 - 4th",
+     "stat": "1 rush, 1 yds · 9 rec, 9 tgt, 99 yds",
+     "clock": "2:00 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1545,7 +1545,7 @@
      "window": "Sun 4p",
      "matchup": "TEN 10 @ LV 16",
      "stat": "no stats recorded",
-     "clock": "3:44 - 4th"
+     "clock": "2:00 - 4th"
     },
     {
      "name": "Kendrick Bourne",
@@ -1863,7 +1863,7 @@
      "window": "Sun 4p",
      "matchup": "LV 16 vs TEN 10",
      "stat": "1 rec, 2 tgt, 8 yds",
-     "clock": "3:44 - 4th"
+     "clock": "2:00 - 4th"
     },
     {
      "name": "DeMario Douglas",
@@ -2225,9 +2225,9 @@
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "matchup": "SF 9 @ KC 13",
+     "matchup": "SF 9 @ KC 20",
      "stat": "2 rec, 4 tgt, 27 yds",
-     "clock": "5:33 - 4th"
+     "clock": "3:50 - 4th"
     },
     {
      "name": "Brandon Aiyuk",
@@ -2258,9 +2258,9 @@
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "matchup": "SF 9 @ KC 13",
+     "matchup": "SF 9 @ KC 20",
      "stat": "no stats recorded",
-     "clock": "5:33 - 4th"
+     "clock": "3:50 - 4th"
     },
     {
      "name": "Rams",
@@ -2309,10 +2309,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 197.0,
+    "16": 193.0,
     "17": null
    },
-   "total": 359.0,
+   "total": 355.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2321,15 +2321,15 @@
      "grp": "QB",
      "nfl": "SF",
      "state": "live",
-     "pts": 6.0,
+     "pts": 4.0,
      "proj": 28.3,
      "roster_section": "starter",
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "matchup": "SF 9 @ KC 13",
-     "stat": "17/29, 185 pass yds · 1 INT · 2 rush, 4 yds",
-     "clock": "5:33 - 4th",
+     "matchup": "SF 9 @ KC 20",
+     "stat": "17/30, 185 pass yds · 2 INT · 2 rush, 4 yds",
+     "clock": "3:50 - 4th",
      "slot": "QB"
     },
     {
@@ -2458,15 +2458,15 @@
      "grp": "DEF",
      "nfl": "SF",
      "state": "live",
-     "pts": 18.0,
+     "pts": 16.0,
      "proj": 12.8,
      "roster_section": "starter",
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "matchup": "SF 9 @ KC 13",
-     "stat": "1 sacks · 1 INT · 13 PA · 292 yds allowed",
-     "clock": "5:33 - 4th",
+     "matchup": "SF 9 @ KC 20",
+     "stat": "1 sacks · 1 INT · 20 PA · 293 yds allowed",
+     "clock": "3:50 - 4th",
      "slot": "DEF"
     }
    ],
@@ -2484,9 +2484,9 @@
      "opp": "vs SF",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
-     "matchup": "KC 13 vs SF 9",
+     "matchup": "KC 20 vs SF 9",
      "stat": "4 rush, 24 yds · 2 rec, 2 tgt, 9 yds",
-     "clock": "5:33 - 4th"
+     "clock": "3:50 - 4th"
     },
     {
      "name": "Tyrone Tracy Jr.",
