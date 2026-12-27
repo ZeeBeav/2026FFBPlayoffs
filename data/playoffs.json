@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 31.0,
-    "champ": 17.2,
-    "second": 13.8,
-    "third": 41.5,
-    "ev": 279,
+    "final": 32.0,
+    "champ": 17.7,
+    "second": 14.3,
+    "third": 41.0,
+    "ev": 284,
     "rs": 165,
-    "ev_total": 444
+    "ev_total": 449
    }
   },
   "Easy": {
@@ -185,7 +185,7 @@
     "final": 68.7,
     "champ": 45.4,
     "second": 23.3,
-    "third": 19.4,
+    "third": 19.5,
     "ev": 522,
     "rs": 0,
     "ev_total": 522
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 52.2,
-    "champ": 17.1,
-    "second": 35.1,
-    "third": 16.5,
-    "ev": 342,
+    "final": 51.8,
+    "champ": 16.9,
+    "second": 34.9,
+    "third": 16.7,
+    "ev": 340,
     "rs": 0,
-    "ev_total": 342
+    "ev_total": 340
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 48.1,
-    "champ": 20.3,
-    "second": 27.8,
-    "third": 22.6,
-    "ev": 342,
+    "final": 47.5,
+    "champ": 20.0,
+    "second": 27.5,
+    "third": 22.8,
+    "ev": 339,
     "rs": 0,
-    "ev_total": 342
+    "ev_total": 339
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sat Dec 26, 7:36 PM ET",
+  "as_of": "Sat Dec 26, 7:43 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 31.0,
-    "champ": 17.2,
-    "second": 13.8,
-    "third": 41.5,
-    "ev": 279,
+    "final": 32.0,
+    "champ": 17.7,
+    "second": 14.3,
+    "third": 41.0,
+    "ev": 284,
     "rs": 165,
-    "ev_total": 444
+    "ev_total": 449
    },
    "Easy": {
     "final": 68.7,
     "champ": 45.4,
     "second": 23.3,
-    "third": 19.4,
+    "third": 19.5,
     "ev": 522,
     "rs": 0,
     "ev_total": 522
    },
    "EBris": {
-    "final": 52.2,
-    "champ": 17.1,
-    "second": 35.1,
-    "third": 16.5,
-    "ev": 342,
+    "final": 51.8,
+    "champ": 16.9,
+    "second": 34.9,
+    "third": 16.7,
+    "ev": 340,
     "rs": 0,
-    "ev_total": 342
+    "ev_total": 340
    },
    "Coolers": {
-    "final": 48.1,
-    "champ": 20.3,
-    "second": 27.8,
-    "third": 22.6,
-    "ev": 342,
+    "final": 47.5,
+    "champ": 20.0,
+    "second": 27.5,
+    "third": 22.8,
+    "ev": 339,
     "rs": 0,
-    "ev_total": 342
+    "ev_total": 339
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1913,8 +1913,8 @@
   },
   "slate": {
    "total": 16,
-   "final": 4,
-   "live": 1,
+   "final": 5,
+   "live": 0,
    "left": 11,
    "by_window": {
     "Sat": 1,
@@ -1970,7 +1970,7 @@
      "when": "Sat 4:30 PM ET",
      "day": "Sat Dec 26",
      "window": "Sat",
-     "state": "in",
+     "state": "post",
      "score": "CIN 41, IND 23"
     },
     {
@@ -2054,13 +2054,13 @@
   },
   "starters": {
    "total": 36,
-   "played": 12,
-   "live": 3,
+   "played": 15,
+   "live": 0,
    "left": 21
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sat Dec 26, 7:36 PM ET",
+   "as_of": "Sat Dec 26, 7:43 PM ET",
    "teams": {
     "Whole": {
      "pts": 78.0,
@@ -2168,8 +2168,8 @@
      "pts": 43.0,
      "proj": 178.3,
      "starters": 9,
-     "played": 1,
-     "live": 1,
+     "played": 2,
+     "live": 0,
      "left": 7,
      "left_by_window": {
       "Sun 1p": 4,
@@ -2193,10 +2193,9 @@
        "nfl": "CIN",
        "matchup": "CIN 41 @ IND 23",
        "when": "Sat 4:30 PM",
-       "state": "live",
+       "state": "final",
        "pts": 21.0,
-       "stat": "FG 2/2 \u00b7 (35, 56 yd) \u00b7 XP 5/5",
-       "clock": "1:15 - 4th"
+       "stat": "FG 2/2 \u00b7 (35, 56 yd) \u00b7 XP 5/5"
       }
      ],
      "left_rows": [
@@ -2269,8 +2268,8 @@
      "pts": 62.0,
      "proj": 185.7,
      "starters": 9,
-     "played": 2,
-     "live": 1,
+     "played": 3,
+     "live": 0,
      "left": 6,
      "left_by_window": {
       "Sun 4p": 2,
@@ -2284,10 +2283,9 @@
        "nfl": "CIN",
        "matchup": "CIN 41 @ IND 23",
        "when": "Sat 4:30 PM",
-       "state": "live",
+       "state": "final",
        "pts": 8.0,
-       "stat": "1 rec, 2 tgt, 3 yds, 1 TD",
-       "clock": "1:15 - 4th"
+       "stat": "1 rec, 2 tgt, 3 yds, 1 TD"
       },
       {
        "slot": "RB-WR-TE",
@@ -2371,8 +2369,8 @@
      "pts": 125.0,
      "proj": 189.8,
      "starters": 9,
-     "played": 5,
-     "live": 1,
+     "played": 6,
+     "live": 0,
      "left": 3,
      "left_by_window": {
       "MNF": 1,
@@ -2396,10 +2394,9 @@
        "nfl": "IND",
        "matchup": "IND 23 vs CIN 41",
        "when": "Sat 4:30 PM",
-       "state": "live",
+       "state": "final",
        "pts": 18.0,
-       "stat": "13 rush, 62 yds, 1 TD \u00b7 1 rec, 2 tgt, 3 yds",
-       "clock": "1:15 - 4th"
+       "stat": "13 rush, 62 yds, 1 TD \u00b7 1 rec, 2 tgt, 3 yds"
       },
       {
        "slot": "WR-TE",
@@ -2479,9 +2476,9 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.516,
-   "Easy": 0.784,
-   "Coolers": 0.695,
-   "EBris": 0.38
+   "Easy": 0.782,
+   "Coolers": 0.692,
+   "EBris": 0.378
   },
   "odds_model": "v2"
  }
