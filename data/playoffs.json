@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 13.8,
-    "champ": 8.6,
-    "second": 5.3,
-    "third": 44.0,
-    "ev": 169,
+    "final": 14.7,
+    "champ": 9.1,
+    "second": 5.6,
+    "third": 43.5,
+    "ev": 175,
     "rs": 165,
-    "ev_total": 334
+    "ev_total": 340
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 36.2,
-    "champ": 25.1,
+    "final": 35.8,
+    "champ": 24.8,
     "second": 11.0,
-    "third": 38.1,
-    "ev": 325,
+    "third": 38.4,
+    "ev": 323,
     "rs": 0,
-    "ev_total": 325
+    "ev_total": 323
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 72.1,
-    "champ": 33.9,
-    "second": 38.2,
-    "third": 10.3,
-    "ev": 486,
+    "final": 73.1,
+    "champ": 34.2,
+    "second": 38.9,
+    "third": 10.0,
+    "ev": 491,
     "rs": 0,
-    "ev_total": 486
+    "ev_total": 491
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 77.9,
-    "champ": 32.4,
-    "second": 45.5,
-    "third": 7.6,
-    "ev": 505,
+    "final": 76.4,
+    "champ": 31.9,
+    "second": 44.5,
+    "third": 8.1,
+    "ev": 497,
     "rs": 0,
-    "ev_total": 505
+    "ev_total": 497
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 4:08 PM ET",
+  "as_of": "Sun Dec 27, 4:15 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 13.8,
-    "champ": 8.6,
-    "second": 5.3,
-    "third": 44.0,
-    "ev": 169,
+    "final": 14.7,
+    "champ": 9.1,
+    "second": 5.6,
+    "third": 43.5,
+    "ev": 175,
     "rs": 165,
-    "ev_total": 334
+    "ev_total": 340
    },
    "Easy": {
-    "final": 36.2,
-    "champ": 25.1,
+    "final": 35.8,
+    "champ": 24.8,
     "second": 11.0,
-    "third": 38.1,
-    "ev": 325,
+    "third": 38.4,
+    "ev": 323,
     "rs": 0,
-    "ev_total": 325
+    "ev_total": 323
    },
    "EBris": {
-    "final": 72.1,
-    "champ": 33.9,
-    "second": 38.2,
-    "third": 10.3,
-    "ev": 486,
+    "final": 73.1,
+    "champ": 34.2,
+    "second": 38.9,
+    "third": 10.0,
+    "ev": 491,
     "rs": 0,
-    "ev_total": 486
+    "ev_total": 491
    },
    "Coolers": {
-    "final": 77.9,
-    "champ": 32.4,
-    "second": 45.5,
-    "third": 7.6,
-    "ev": 505,
+    "final": 76.4,
+    "champ": 31.9,
+    "second": 44.5,
+    "third": 8.1,
+    "ev": 497,
     "rs": 0,
-    "ev_total": 505
+    "ev_total": 497
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1913,8 +1913,8 @@
   },
   "slate": {
    "total": 16,
-   "final": 8,
-   "live": 5,
+   "final": 11,
+   "live": 2,
    "left": 3,
    "by_window": {
     "Sun 4p": 1,
@@ -1992,7 +1992,7 @@
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 1p",
-     "state": "in",
+     "state": "post",
      "score": "LAC 22, MIA 20"
     },
     {
@@ -2000,7 +2000,7 @@
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 1p",
-     "state": "in",
+     "state": "post",
      "score": "ARI 16, NO 41"
     },
     {
@@ -2008,7 +2008,7 @@
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 1p",
-     "state": "in",
+     "state": "post",
      "score": "CAR 16, PIT 6"
     },
     {
@@ -2060,20 +2060,20 @@
   },
   "starters": {
    "total": 36,
-   "played": 20,
-   "live": 8,
+   "played": 23,
+   "live": 5,
    "left": 8
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 4:08 PM ET",
+   "as_of": "Sun Dec 27, 4:15 PM ET",
    "teams": {
     "Whole": {
      "pts": 129.0,
      "proj": 203.5,
      "starters": 9,
-     "played": 5,
-     "live": 2,
+     "played": 6,
+     "live": 1,
      "left": 2,
      "left_by_window": {
       "SNF": 2
@@ -2098,7 +2098,7 @@
        "state": "live",
        "pts": 22.0,
        "stat": "13 rush, 74 yds, 1 TD \u00b7 1 rec, 2 tgt, 1 yds",
-       "clock": "0:01 - 4th"
+       "clock": "9:00 - OT"
       },
       {
        "slot": "WR-TE",
@@ -2136,10 +2136,9 @@
        "nfl": "ARI",
        "matchup": "ARI 16 @ NO 41",
        "when": "Sun 1:00 PM",
-       "state": "live",
+       "state": "final",
        "pts": 12.0,
-       "stat": "1 rush, 8 yds \u00b7 4 rec, 7 tgt, 42 yds",
-       "clock": "1:27 - 4th"
+       "stat": "1 rush, 8 yds \u00b7 4 rec, 7 tgt, 42 yds"
       },
       {
        "slot": "DST",
@@ -2193,8 +2192,8 @@
        "when": "Sun 1:00 PM",
        "state": "live",
        "pts": 14.0,
-       "stat": "17/27, 179 pass yds \u00b7 1 pass TD \u00b7 1 INT \u00b7 3 rush, 14 yds",
-       "clock": "0:01 - 4th"
+       "stat": "17/27, 179 pass yds \u00b7 1 pass TD \u00b7 1 INT \u00b7 4 rush, 13 yds",
+       "clock": "9:00 - OT"
       },
       {
        "slot": "RB",
@@ -2205,7 +2204,7 @@
        "state": "live",
        "pts": 0,
        "stat": "no stats recorded",
-       "clock": "14:30 - 1st"
+       "clock": "10:08 - 1st"
       },
       {
        "slot": "WR-TE",
@@ -2282,8 +2281,8 @@
      "pts": 158.0,
      "proj": 186.2,
      "starters": 9,
-     "played": 5,
-     "live": 3,
+     "played": 6,
+     "live": 2,
      "left": 1,
      "left_by_window": {
       "Sun 4p": 1
@@ -2297,8 +2296,8 @@
        "when": "Sun 4:05 PM",
        "state": "live",
        "pts": 0,
-       "stat": "2/2, 17 pass yds",
-       "clock": "14:30 - 1st"
+       "stat": "4/4, 25 pass yds \u00b7 1 rush, 2 yds",
+       "clock": "10:08 - 1st"
       },
       {
        "slot": "RB",
@@ -2306,10 +2305,9 @@
        "nfl": "CAR",
        "matchup": "CAR 16 @ PIT 6",
        "when": "Sun 1:00 PM",
-       "state": "live",
+       "state": "final",
        "pts": 26.0,
-       "stat": "27 rush, 124 yds, 1 TD \u00b7 2 rec, 4 tgt, 13 yds \u00b7 2 fumble lost",
-       "clock": "0:30 - 4th"
+       "stat": "27 rush, 124 yds, 1 TD \u00b7 2 rec, 4 tgt, 13 yds \u00b7 2 fumble lost"
       },
       {
        "slot": "RB",
@@ -2370,7 +2368,7 @@
        "state": "live",
        "pts": 33.0,
        "stat": "7 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 14 PA \u00b7 237 yds allowed",
-       "clock": "0:01 - 4th"
+       "clock": "9:00 - OT"
       }
      ],
      "left_rows": [
@@ -2389,8 +2387,8 @@
      "pts": 157.0,
      "proj": 189.9,
      "starters": 9,
-     "played": 6,
-     "live": 1,
+     "played": 7,
+     "live": 0,
      "left": 2,
      "left_by_window": {
       "MNF": 1,
@@ -2433,10 +2431,9 @@
        "nfl": "CAR",
        "matchup": "CAR 16 @ PIT 6",
        "when": "Sun 1:00 PM",
-       "state": "live",
+       "state": "final",
        "pts": 32.0,
-       "stat": "10 rec, 15 tgt, 117 yds",
-       "clock": "0:30 - 4th"
+       "stat": "10 rec, 15 tgt, 117 yds"
       },
       {
        "slot": "WR-TE",
@@ -2497,9 +2494,9 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.238,
-   "Easy": 0.549,
-   "Coolers": 0.251,
-   "EBris": 0.246
+   "Easy": 0.541,
+   "Coolers": 0.241,
+   "EBris": 0.245
   },
   "odds_model": "v2"
  }
