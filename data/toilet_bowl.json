@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 5:25 PM ET",
+ "as_of": "Sun Dec 27, 5:32 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -165,7 +165,7 @@
      "window": "Sun 4p",
      "matchup": "KC 6 vs SF 6",
      "stat": "4 rec, 5 tgt, 32 yds",
-     "clock": "3:44 - 2nd",
+     "clock": "1:57 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -581,7 +581,7 @@
      "window": "Sun 4p",
      "matchup": "SF 6 @ KC 6",
      "stat": "6 rush, 8 yds · 2 rec, 2 tgt, 8 yds",
-     "clock": "3:44 - 2nd"
+     "clock": "1:57 - 2nd"
     },
     {
      "name": "Jonathon Brooks",
@@ -614,7 +614,7 @@
      "window": "Sun 4p",
      "matchup": "SF 6 @ KC 6",
      "stat": "1 rush, 1 yds",
-     "clock": "3:44 - 2nd"
+     "clock": "1:57 - 2nd"
     },
     {
      "name": "Devaughn Vele",
@@ -699,7 +699,7 @@
      "window": "Sun 4p",
      "matchup": "KC 6 vs SF 6",
      "stat": "10/15, 95 pass yds",
-     "clock": "3:44 - 2nd",
+     "clock": "1:57 - 2nd",
      "slot": "QB"
     },
     {
@@ -947,7 +947,7 @@
      "window": "Sun 4p",
      "matchup": "SF 6 @ KC 6",
      "stat": "no stats recorded",
-     "clock": "3:44 - 2nd"
+     "clock": "1:57 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -1168,7 +1168,7 @@
      "window": "Sun 4p",
      "matchup": "KC 6 vs SF 6",
      "stat": "10 rush, 22 yds",
-     "clock": "3:44 - 2nd"
+     "clock": "1:57 - 2nd"
     },
     {
      "name": "Corey Kiner",
@@ -2227,7 +2227,7 @@
      "window": "Sun 4p",
      "matchup": "SF 6 @ KC 6",
      "stat": "1 rec, 3 tgt, 5 yds",
-     "clock": "3:44 - 2nd"
+     "clock": "1:57 - 2nd"
     },
     {
      "name": "Brandon Aiyuk",
@@ -2260,7 +2260,7 @@
      "window": "Sun 4p",
      "matchup": "SF 6 @ KC 6",
      "stat": "no stats recorded",
-     "clock": "3:44 - 2nd"
+     "clock": "1:57 - 2nd"
     },
     {
      "name": "Rams",
@@ -2309,10 +2309,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 203.0,
+    "16": 202.0,
     "17": null
    },
-   "total": 365.0,
+   "total": 364.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2321,15 +2321,15 @@
      "grp": "QB",
      "nfl": "SF",
      "state": "live",
-     "pts": 2.0,
+     "pts": 1.0,
      "proj": 28.3,
      "roster_section": "starter",
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
      "matchup": "SF 6 @ KC 6",
-     "stat": "10/16, 98 pass yds · 1 INT",
-     "clock": "3:44 - 2nd",
+     "stat": "10/17, 98 pass yds · 1 INT · 2 rush, 6 yds",
+     "clock": "1:57 - 2nd",
      "slot": "QB"
     },
     {
@@ -2466,7 +2466,7 @@
      "window": "Sun 4p",
      "matchup": "SF 6 @ KC 6",
      "stat": "1 sacks · 0 INT · 6 PA · 118 yds allowed",
-     "clock": "3:44 - 2nd",
+     "clock": "1:57 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -2486,7 +2486,7 @@
      "window": "Sun 4p",
      "matchup": "KC 6 vs SF 6",
      "stat": "1 rec, 1 tgt, 8 yds",
-     "clock": "3:44 - 2nd"
+     "clock": "1:57 - 2nd"
     },
     {
      "name": "Tyrone Tracy Jr.",
