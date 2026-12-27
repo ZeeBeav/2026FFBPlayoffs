@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 8:18 PM ET",
+ "as_of": "Sat Dec 26, 8:25 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -356,10 +356,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 90.0,
+    "16": 91.0,
     "17": null
    },
-   "total": 320.0,
+   "total": 321.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -374,9 +374,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 0",
+     "matchup": "WAS 0 @ MIN 7",
      "stat": "0/0, 0 pass yds",
-     "clock": "9:15 - 1st",
+     "clock": "7:26 - 1st",
      "slot": "QB"
     },
     {
@@ -386,15 +386,15 @@
      "grp": "RB",
      "nfl": "MIN",
      "state": "live",
-     "pts": 2.0,
+     "pts": 3.0,
      "proj": 8.6,
      "roster_section": "bench",
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "MIN 0 vs WAS 0",
-     "stat": "2 rush, 7 yds · 1 rec, 1 tgt, 8 yds",
-     "clock": "9:15 - 1st",
+     "matchup": "MIN 7 vs WAS 0",
+     "stat": "3 rush, 11 yds · 1 rec, 1 tgt, 8 yds",
+     "clock": "7:26 - 1st",
      "slot": "RB"
     },
     {
@@ -476,9 +476,9 @@
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "MIN 0 vs WAS 0",
+     "matchup": "MIN 7 vs WAS 0",
      "stat": "no stats recorded",
-     "clock": "9:15 - 1st",
+     "clock": "7:26 - 1st",
      "slot": "FLEX"
     },
     {
@@ -760,9 +760,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 0",
+     "matchup": "WAS 0 @ MIN 7",
      "stat": "no stats recorded",
-     "clock": "9:15 - 1st",
+     "clock": "7:26 - 1st",
      "slot": "FLEX"
     },
     {
@@ -1129,9 +1129,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 0",
+     "matchup": "WAS 0 @ MIN 7",
      "stat": "no stats recorded",
-     "clock": "9:15 - 1st"
+     "clock": "7:26 - 1st"
     },
     {
      "name": "Ted Hurst III",
@@ -1415,9 +1415,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 0",
-     "stat": "no stats recorded",
-     "clock": "9:15 - 1st"
+     "matchup": "WAS 0 @ MIN 7",
+     "stat": "1 rush, 4 yds",
+     "clock": "7:26 - 1st"
     },
     {
      "name": "Jawhar Jordan",
@@ -1849,10 +1849,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 103.0,
+    "16": 104.0,
     "17": null
    },
-   "total": 297.0,
+   "total": 298.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1976,15 +1976,15 @@
      "grp": "K",
      "nfl": "MIN",
      "state": "live",
-     "pts": 0,
+     "pts": 1.0,
      "proj": 17.6,
      "roster_section": "starter",
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "MIN 0 vs WAS 0",
-     "stat": "FG 0/0 · XP 0/0",
-     "clock": "9:15 - 1st",
+     "matchup": "MIN 7 vs WAS 0",
+     "stat": "FG 0/0 · XP 1/1",
+     "clock": "7:26 - 1st",
      "slot": "K"
     },
     {
@@ -2117,9 +2117,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 0",
+     "matchup": "WAS 0 @ MIN 7",
      "stat": "no stats recorded",
-     "clock": "9:15 - 1st"
+     "clock": "7:26 - 1st"
     },
     {
      "name": "Christian Kirk",
@@ -2421,9 +2421,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 0",
+     "matchup": "WAS 0 @ MIN 7",
      "stat": "no stats recorded",
-     "clock": "9:15 - 1st"
+     "clock": "7:26 - 1st"
     }
    ],
    "optimal_counts": {
