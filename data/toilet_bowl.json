@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 7:15 PM ET",
+ "as_of": "Sat Dec 26, 7:22 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 64.0,
+    "16": 69.0,
     "17": null
    },
-   "total": 273.0,
+   "total": 278.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 28.0,
+     "pts": 33.0,
      "proj": 37.3,
      "roster_section": "starter",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 34 @ IND 16",
-     "stat": "16/21, 114 pass yds · 3 pass TD",
-     "clock": "9:56 - 4th",
+     "matchup": "CIN 41 @ IND 16",
+     "stat": "17/23, 117 pass yds · 4 pass TD · 1 rush, 8 yds",
+     "clock": "7:51 - 4th",
      "slot": "QB"
     },
     {
@@ -307,9 +307,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 16 vs CIN 34",
+     "matchup": "IND 16 vs CIN 41",
      "stat": "FG 1/1 · (31 yd) · XP 1/2",
-     "clock": "9:56 - 4th"
+     "clock": "7:51 - 4th"
     },
     {
      "name": "Bills",
@@ -421,9 +421,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 16 vs CIN 34",
+     "matchup": "IND 16 vs CIN 41",
      "stat": "5 rec, 8 tgt, 47 yds",
-     "clock": "9:56 - 4th",
+     "clock": "7:51 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -829,9 +829,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 34 @ IND 16",
+     "matchup": "CIN 41 @ IND 16",
      "stat": "no stats recorded",
-     "clock": "9:56 - 4th"
+     "clock": "7:51 - 4th"
     },
     {
      "name": "Hunter Henry",
@@ -1209,10 +1209,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 94.0,
+    "16": 104.0,
     "17": null
    },
-   "total": 315.0,
+   "total": 325.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1238,15 +1238,15 @@
      "grp": "RB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 39.0,
+     "pts": 49.0,
      "proj": 20.7,
      "roster_section": "bench",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 34 @ IND 16",
-     "stat": "19 rush, 134 yds, 1 TD · 2 rec, 3 tgt, 26 yds",
-     "clock": "9:56 - 4th",
+     "matchup": "CIN 41 @ IND 16",
+     "stat": "20 rush, 137 yds, 1 TD · 3 rec, 4 tgt, 29 yds, 1 TD",
+     "clock": "7:51 - 4th",
      "slot": "RB"
     },
     {
@@ -1577,9 +1577,9 @@
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 16 vs CIN 34",
+     "matchup": "IND 16 vs CIN 41",
      "stat": "3 rush, 6 yds · 1 rec, 1 tgt, 10 yds",
-     "clock": "9:56 - 4th",
+     "clock": "7:51 - 4th",
      "slot": "RB"
     },
     {
@@ -1923,9 +1923,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 34 @ IND 16",
+     "matchup": "CIN 41 @ IND 16",
      "stat": "5 rec, 5 tgt, 30 yds, 1 TD",
-     "clock": "9:56 - 4th",
+     "clock": "7:51 - 4th",
      "slot": "WR/TE"
     },
     {
