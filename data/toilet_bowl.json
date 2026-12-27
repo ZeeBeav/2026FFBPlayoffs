@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 9:42 PM ET",
+ "as_of": "Sat Dec 26, 9:49 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -356,10 +356,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 111.0,
+    "16": 113.0,
     "17": null
    },
-   "total": 341.0,
+   "total": 343.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -368,15 +368,15 @@
      "grp": "QB",
      "nfl": "WAS",
      "state": "live",
-     "pts": 8,
+     "pts": 10,
      "proj": 27.3,
      "roster_section": "bench",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 3 @ MIN 10",
-     "stat": "9/11, 148 pass yds · 1 rush, 6 yds",
-     "clock": "14:34 - 3rd",
+     "stat": "10/12, 162 pass yds · 1 rush, 6 yds",
+     "clock": "11:28 - 3rd",
      "slot": "QB"
     },
     {
@@ -394,7 +394,7 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 3",
      "stat": "7 rush, 33 yds · 2 rec, 2 tgt, 13 yds",
-     "clock": "14:34 - 3rd",
+     "clock": "11:28 - 3rd",
      "slot": "RB"
     },
     {
@@ -478,7 +478,7 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 3",
      "stat": "1 rush, -2 yds · 2 rec, 3 tgt, 7 yds",
-     "clock": "14:34 - 3rd",
+     "clock": "11:28 - 3rd",
      "slot": "FLEX"
     },
     {
@@ -747,7 +747,7 @@
      "window": "Sat",
      "matchup": "WAS 3 @ MIN 10",
      "stat": "1 rec, 1 tgt, 7 yds",
-     "clock": "14:34 - 3rd",
+     "clock": "11:28 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1012,7 +1012,7 @@
      "window": "Sat",
      "matchup": "WAS 3 @ MIN 10",
      "stat": "3 rec, 3 tgt, 69 yds",
-     "clock": "14:34 - 3rd",
+     "clock": "11:28 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1220,10 +1220,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 109.0,
+    "16": 115.0,
     "17": null
    },
-   "total": 330.0,
+   "total": 336.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1260,20 +1260,21 @@
      "slot": "RB"
     },
     {
-     "name": "Kyren Williams",
-     "cbs_name": "Kyren Williams",
+     "name": "Jacory Croskey-Merritt",
+     "cbs_name": "Jacory Croskey-Merritt",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "LAR",
-     "state": "final",
-     "pts": 14.0,
-     "proj": 8.6,
-     "roster_section": "bench",
-     "opp": "@ SEA",
-     "when": "Fri 8:15 PM ET",
-     "window": "Fri",
-     "matchup": "LAR 13 @ SEA 20",
-     "stat": "4 rush, 14 yds · 6 rec, 9 tgt, 32 yds",
+     "nfl": "WAS",
+     "state": "live",
+     "pts": 19.0,
+     "proj": 9.0,
+     "roster_section": "starter",
+     "opp": "@ MIN",
+     "when": "Sat 8:00 PM ET",
+     "window": "Sat",
+     "matchup": "WAS 3 @ MIN 10",
+     "stat": "11 rush, 72 yds · 1 rec, 1 tgt, 14 yds",
+     "clock": "11:28 - 3rd",
      "slot": "RB"
     },
     {
@@ -1324,21 +1325,20 @@
      "slot": "WR/TE"
     },
     {
-     "name": "Jacory Croskey-Merritt",
-     "cbs_name": "Jacory Croskey-Merritt",
+     "name": "Kyren Williams",
+     "cbs_name": "Kyren Williams",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "WAS",
-     "state": "live",
-     "pts": 13,
-     "proj": 9.0,
-     "roster_section": "starter",
-     "opp": "@ MIN",
-     "when": "Sat 8:00 PM ET",
-     "window": "Sat",
-     "matchup": "WAS 3 @ MIN 10",
-     "stat": "7 rush, 46 yds",
-     "clock": "14:34 - 3rd",
+     "nfl": "LAR",
+     "state": "final",
+     "pts": 14.0,
+     "proj": 8.6,
+     "roster_section": "bench",
+     "opp": "@ SEA",
+     "when": "Fri 8:15 PM ET",
+     "window": "Fri",
+     "matchup": "LAR 13 @ SEA 20",
+     "stat": "4 rush, 14 yds · 6 rec, 9 tgt, 32 yds",
      "slot": "FLEX"
     },
     {
@@ -1984,7 +1984,7 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 3",
      "stat": "FG 1/1 · (55 yd) · XP 1/1",
-     "clock": "14:34 - 3rd",
+     "clock": "11:28 - 3rd",
      "slot": "K"
     },
     {
@@ -2119,7 +2119,7 @@
      "window": "Sat",
      "matchup": "WAS 3 @ MIN 10",
      "stat": "no stats recorded",
-     "clock": "14:34 - 3rd"
+     "clock": "11:28 - 3rd"
     },
     {
      "name": "Christian Kirk",
@@ -2247,7 +2247,7 @@
      "window": "Sat",
      "matchup": "WAS 3 @ MIN 10",
      "stat": "2 rec, 2 tgt, 26 yds",
-     "clock": "14:34 - 3rd",
+     "clock": "11:28 - 3rd",
      "slot": "WR/TE"
     },
     {
