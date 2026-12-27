@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 43.5,
-    "champ": 23.9,
-    "second": 19.5,
-    "third": 34.1,
-    "ev": 350,
+    "final": 32.7,
+    "champ": 16.9,
+    "second": 15.7,
+    "third": 38.5,
+    "ev": 281,
     "rs": 165,
-    "ev_total": 515
+    "ev_total": 446
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 65.7,
-    "champ": 42.4,
-    "second": 23.3,
-    "third": 21.9,
-    "ev": 501,
+    "final": 69.8,
+    "champ": 46.6,
+    "second": 23.2,
+    "third": 19.3,
+    "ev": 531,
     "rs": 0,
-    "ev_total": 501
+    "ev_total": 531
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 47.2,
-    "champ": 15.4,
-    "second": 31.8,
-    "third": 18.7,
-    "ev": 315,
+    "final": 53.7,
+    "champ": 17.6,
+    "second": 36.1,
+    "third": 16.8,
+    "ev": 352,
     "rs": 0,
-    "ev_total": 315
+    "ev_total": 352
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 43.6,
-    "champ": 18.3,
-    "second": 25.4,
-    "third": 25.3,
-    "ev": 318,
+    "final": 43.8,
+    "champ": 18.9,
+    "second": 25.0,
+    "third": 25.4,
+    "ev": 321,
     "rs": 0,
-    "ev_total": 318
+    "ev_total": 321
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sat Dec 26, 10:31 PM ET",
+  "as_of": "Sat Dec 26, 10:38 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,45 +1864,45 @@
   },
   "odds": {
    "Whole": {
-    "final": 43.5,
-    "champ": 23.9,
-    "second": 19.5,
-    "third": 34.1,
-    "ev": 350,
+    "final": 32.7,
+    "champ": 16.9,
+    "second": 15.7,
+    "third": 38.5,
+    "ev": 281,
     "rs": 165,
-    "ev_total": 515
+    "ev_total": 446
    },
    "Easy": {
-    "final": 65.7,
-    "champ": 42.4,
-    "second": 23.3,
-    "third": 21.9,
-    "ev": 501,
+    "final": 69.8,
+    "champ": 46.6,
+    "second": 23.2,
+    "third": 19.3,
+    "ev": 531,
     "rs": 0,
-    "ev_total": 501
+    "ev_total": 531
    },
    "EBris": {
-    "final": 47.2,
-    "champ": 15.4,
-    "second": 31.8,
-    "third": 18.7,
-    "ev": 315,
+    "final": 53.7,
+    "champ": 17.6,
+    "second": 36.1,
+    "third": 16.8,
+    "ev": 352,
     "rs": 0,
-    "ev_total": 315
+    "ev_total": 352
    },
    "Coolers": {
-    "final": 43.6,
-    "champ": 18.3,
-    "second": 25.4,
-    "third": 25.3,
-    "ev": 318,
+    "final": 43.8,
+    "champ": 18.9,
+    "second": 25.0,
+    "third": 25.4,
+    "ev": 321,
     "rs": 0,
-    "ev_total": 318
+    "ev_total": 321
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
-   "Whole": 103.0,
+   "Whole": 95.0,
    "Easy": 43.0,
    "Coolers": 92.0,
    "EBris": 125.0
@@ -1978,7 +1978,7 @@
      "day": "Sat Dec 26",
      "window": "Sat",
      "state": "in",
-     "score": "WSH 10, MIN 10"
+     "score": "WSH 16, MIN 10"
     },
     {
      "game": "TB @ ATL",
@@ -2060,11 +2060,11 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sat Dec 26, 10:31 PM ET",
+   "as_of": "Sat Dec 26, 10:38 PM ET",
    "teams": {
     "Whole": {
-     "pts": 103.0,
-     "proj": 202.7,
+     "pts": 95.0,
+     "proj": 202.5,
      "starters": 9,
      "played": 4,
      "live": 1,
@@ -2118,12 +2118,12 @@
        "slot": "DST",
        "name": "Vikings",
        "nfl": "MIN",
-       "matchup": "MIN 10 vs WAS 10",
+       "matchup": "MIN 10 vs WAS 16",
        "when": "Sat 8:00 PM",
        "state": "live",
-       "pts": 25.0,
-       "stat": "4 sacks \u00b7 0 INT \u00b7 10 PA \u00b7 245 yds allowed",
-       "clock": "11:33 - 4th"
+       "pts": 17.0,
+       "stat": "4 sacks \u00b7 0 INT \u00b7 16 PA \u00b7 302 yds allowed",
+       "clock": "6:25 - 4th"
       }
      ],
      "left_rows": [
@@ -2152,7 +2152,7 @@
        "opp": "@ DAL",
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
-       "proj": 29.8
+       "proj": 29.7
       },
       {
        "slot": "K",
@@ -2161,7 +2161,7 @@
        "opp": "vs JAX",
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
-       "proj": 17.3
+       "proj": 17.2
       }
      ]
     },
@@ -2281,12 +2281,12 @@
        "slot": "RB",
        "name": "Aaron Jones",
        "nfl": "MIN",
-       "matchup": "MIN 10 vs WAS 10",
+       "matchup": "MIN 10 vs WAS 16",
        "when": "Sat 8:00 PM",
        "state": "live",
        "pts": 21.0,
        "stat": "11 rush, 65 yds \u00b7 3 rec, 3 tgt, 24 yds",
-       "clock": "11:33 - 4th"
+       "clock": "6:25 - 4th"
       },
       {
        "slot": "WR-TE",
@@ -2302,12 +2302,12 @@
        "slot": "WR-TE",
        "name": "Justin Jefferson",
        "nfl": "MIN",
-       "matchup": "MIN 10 vs WAS 10",
+       "matchup": "MIN 10 vs WAS 16",
        "when": "Sat 8:00 PM",
        "state": "live",
        "pts": 9.0,
        "stat": "3 rec, 5 tgt, 29 yds",
-       "clock": "11:33 - 4th"
+       "clock": "6:25 - 4th"
       },
       {
        "slot": "RB-WR-TE",
@@ -2479,9 +2479,9 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.442,
+   "Whole": 0.434,
    "Easy": 0.782,
-   "Coolers": 0.525,
+   "Coolers": 0.507,
    "EBris": 0.378
   },
   "odds_model": "v2"
