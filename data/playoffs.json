@@ -186,9 +186,9 @@
     "champ": 31.9,
     "second": 14.0,
     "third": 31.6,
-    "ev": 385,
+    "ev": 384,
     "rs": 0,
-    "ev_total": 385
+    "ev_total": 384
    }
   },
   "EBris": {
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 3:34 PM ET",
+  "as_of": "Sun Dec 27, 3:35 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1877,9 +1877,9 @@
     "champ": 31.9,
     "second": 14.0,
     "third": 31.6,
-    "ev": 385,
+    "ev": 384,
     "rs": 0,
-    "ev_total": 385
+    "ev_total": 384
    },
    "EBris": {
     "final": 52.2,
@@ -2065,7 +2065,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 3:34 PM ET",
+   "as_of": "Sun Dec 27, 3:35 PM ET",
    "teams": {
     "Whole": {
      "pts": 126.0,
@@ -2214,7 +2214,7 @@
        "state": "live",
        "pts": 13.0,
        "stat": "6 rush, 25 yds \u00b7 4 rec, 4 tgt, 19 yds",
-       "clock": "12:39 - 4th"
+       "clock": "11:27 - 4th"
       },
       {
        "slot": "K",
@@ -2235,7 +2235,7 @@
        "state": "live",
        "pts": 7.0,
        "stat": "1 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 31 PA \u00b7 390 yds allowed",
-       "clock": "12:39 - 4th"
+       "clock": "11:27 - 4th"
       }
      ],
      "left_rows": [
@@ -2297,7 +2297,7 @@
        "state": "live",
        "pts": 28.0,
        "stat": "20 rush, 112 yds, 1 TD \u00b7 2 rec, 3 tgt, 13 yds \u00b7 2 fumble lost",
-       "clock": "12:52 - 4th"
+       "clock": "12:02 - 4th"
       },
       {
        "slot": "RB",
@@ -2433,7 +2433,7 @@
        "state": "live",
        "pts": 25.0,
        "stat": "8 rec, 12 tgt, 89 yds",
-       "clock": "12:52 - 4th"
+       "clock": "12:02 - 4th"
       },
       {
        "slot": "WR-TE",
@@ -2494,9 +2494,9 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.267,
-   "Easy": 0.596,
-   "Coolers": 0.292,
-   "EBris": 0.273
+   "Easy": 0.592,
+   "Coolers": 0.29,
+   "EBris": 0.271
   },
   "odds_model": "v2"
  }
