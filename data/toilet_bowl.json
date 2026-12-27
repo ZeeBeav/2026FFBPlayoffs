@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 10:59 PM ET",
+ "as_of": "Sat Dec 26, 11:06 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -29,8 +29,8 @@
  },
  "nfl_w16": {
   "total": 16,
-  "final": 5,
-  "live": 1,
+  "final": 6,
+  "live": 0,
   "left": 10
  },
  "order": [
@@ -367,7 +367,7 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "WAS",
-     "state": "live",
+     "state": "final",
      "pts": 18.0,
      "proj": 27.3,
      "roster_section": "bench",
@@ -375,8 +375,7 @@
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 17 @ MIN 10",
-     "stat": "13/19, 218 pass yds · 1 pass TD · 2 rush, 9 yds",
-     "clock": "1:57 - 4th",
+     "stat": "13/19, 218 pass yds · 1 pass TD · 4 rush, 7 yds",
      "slot": "QB"
     },
     {
@@ -385,7 +384,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "MIN",
-     "state": "live",
+     "state": "final",
      "pts": 16.0,
      "proj": 8.6,
      "roster_section": "bench",
@@ -394,7 +393,6 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 17",
      "stat": "10 rush, 52 yds · 2 rec, 2 tgt, 13 yds",
-     "clock": "1:57 - 4th",
      "slot": "RB"
     },
     {
@@ -469,7 +467,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "MIN",
-     "state": "live",
+     "state": "final",
      "pts": 11.0,
      "proj": 15.9,
      "roster_section": "starter",
@@ -478,7 +476,6 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 17",
      "stat": "1 rush, -2 yds · 5 rec, 7 tgt, 24 yds",
-     "clock": "1:57 - 4th",
      "slot": "FLEX"
     },
     {
@@ -618,14 +615,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 5,
-    "live": 3,
+    "played": 8,
+    "live": 0,
     "left": 1
    },
    "roster_counts": {
     "total": 16,
-    "played": 5,
-    "live": 3,
+    "played": 8,
+    "live": 0,
     "left": 8
    },
    "w16_roster_players": 16,
@@ -738,7 +735,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "WAS",
-     "state": "live",
+     "state": "final",
      "pts": 2.0,
      "proj": 14.4,
      "roster_section": "starter",
@@ -747,7 +744,6 @@
      "window": "Sat",
      "matchup": "WAS 17 @ MIN 10",
      "stat": "1 rec, 1 tgt, 7 yds",
-     "clock": "1:57 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -900,14 +896,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 3,
-    "live": 1,
+    "played": 4,
+    "live": 0,
     "left": 5
    },
    "roster_counts": {
     "total": 16,
-    "played": 4,
-    "live": 1,
+    "played": 5,
+    "live": 0,
     "left": 11
    },
    "w16_roster_players": 16,
@@ -986,7 +982,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "WAS",
-     "state": "live",
+     "state": "final",
      "pts": 34.0,
      "proj": 12.4,
      "roster_section": "bench",
@@ -995,7 +991,6 @@
      "window": "Sat",
      "matchup": "WAS 17 @ MIN 10",
      "stat": "5 rec, 6 tgt, 103 yds, 1 TD",
-     "clock": "1:57 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1192,14 +1187,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 2,
-    "live": 1,
+    "played": 3,
+    "live": 0,
     "left": 6
    },
    "roster_counts": {
     "total": 17,
-    "played": 2,
-    "live": 1,
+    "played": 3,
+    "live": 0,
     "left": 14
    },
    "w16_roster_players": 17,
@@ -1220,10 +1215,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 127.0,
+    "16": 132.0,
     "17": null
    },
-   "total": 348.0,
+   "total": 353.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1265,16 +1260,15 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "WAS",
-     "state": "live",
-     "pts": 31.0,
+     "state": "final",
+     "pts": 36.0,
      "proj": 9.0,
      "roster_section": "starter",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 17 @ MIN 10",
-     "stat": "22 rush, 123 yds, 1 TD · 1 rec, 1 tgt, 14 yds",
-     "clock": "1:57 - 4th",
+     "stat": "23 rush, 128 yds, 1 TD · 1 rec, 1 tgt, 14 yds",
      "slot": "RB"
     },
     {
@@ -1510,14 +1504,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 5,
-    "live": 1,
+    "played": 6,
+    "live": 0,
     "left": 3
    },
    "roster_counts": {
     "total": 18,
-    "played": 8,
-    "live": 1,
+    "played": 9,
+    "live": 0,
     "left": 9
    },
    "w16_roster_players": 18,
@@ -1975,7 +1969,7 @@
      "pos": "K",
      "grp": "K",
      "nfl": "MIN",
-     "state": "live",
+     "state": "final",
      "pts": 13.0,
      "proj": 17.6,
      "roster_section": "starter",
@@ -1984,7 +1978,6 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 17",
      "stat": "FG 1/1 · (55 yd) · XP 1/1",
-     "clock": "1:57 - 4th",
      "slot": "K"
     },
     {
@@ -2110,7 +2103,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "WAS",
-     "state": "live",
+     "state": "final",
      "pts": 0,
      "proj": 0,
      "roster_section": "bench",
@@ -2118,8 +2111,7 @@
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 17 @ MIN 10",
-     "stat": "no stats recorded",
-     "clock": "1:57 - 4th"
+     "stat": "no stats recorded"
     },
     {
      "name": "Christian Kirk",
@@ -2152,14 +2144,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 6,
-    "live": 1,
+    "played": 7,
+    "live": 0,
     "left": 2
    },
    "roster_counts": {
     "total": 19,
-    "played": 6,
-    "live": 2,
+    "played": 8,
+    "live": 0,
     "left": 11
    },
    "w16_roster_players": 19,
@@ -2238,7 +2230,7 @@
      "pos": "TE",
      "grp": "WRTE",
      "nfl": "WAS",
-     "state": "live",
+     "state": "final",
      "pts": 5.0,
      "proj": 10.1,
      "roster_section": "bench",
@@ -2247,7 +2239,6 @@
      "window": "Sat",
      "matchup": "WAS 17 @ MIN 10",
      "stat": "2 rec, 2 tgt, 26 yds",
-     "clock": "1:57 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2428,14 +2419,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 1,
-    "live": 1,
+    "played": 2,
+    "live": 0,
     "left": 7
    },
    "roster_counts": {
     "total": 16,
-    "played": 1,
-    "live": 1,
+    "played": 2,
+    "live": 0,
     "left": 14
    },
    "w16_roster_players": 16,
