@@ -97,12 +97,12 @@
    "odds": {
     "r1": 100.0,
     "final": 13.8,
-    "champ": 8.7,
-    "second": 5.2,
-    "third": 45.6,
-    "ev": 172,
+    "champ": 8.6,
+    "second": 5.3,
+    "third": 44.0,
+    "ev": 169,
     "rs": 165,
-    "ev_total": 337
+    "ev_total": 334
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 37.1,
-    "champ": 25.5,
-    "second": 11.5,
-    "third": 36.6,
-    "ev": 328,
+    "final": 36.2,
+    "champ": 25.1,
+    "second": 11.0,
+    "third": 38.1,
+    "ev": 325,
     "rs": 0,
-    "ev_total": 328
+    "ev_total": 325
    }
   },
   "EBris": {
@@ -263,12 +263,12 @@
    "odds": {
     "r1": 100.0,
     "final": 72.1,
-    "champ": 32.5,
-    "second": 39.6,
-    "third": 9.8,
-    "ev": 480,
+    "champ": 33.9,
+    "second": 38.2,
+    "third": 10.3,
+    "ev": 486,
     "rs": 0,
-    "ev_total": 480
+    "ev_total": 486
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 77.0,
-    "champ": 33.3,
-    "second": 43.7,
-    "third": 8.0,
-    "ev": 504,
+    "final": 77.9,
+    "champ": 32.4,
+    "second": 45.5,
+    "third": 7.6,
+    "ev": 505,
     "rs": 0,
-    "ev_total": 504
+    "ev_total": 505
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 4:01 PM ET",
+  "as_of": "Sun Dec 27, 4:08 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1865,46 +1865,46 @@
   "odds": {
    "Whole": {
     "final": 13.8,
-    "champ": 8.7,
-    "second": 5.2,
-    "third": 45.6,
-    "ev": 172,
+    "champ": 8.6,
+    "second": 5.3,
+    "third": 44.0,
+    "ev": 169,
     "rs": 165,
-    "ev_total": 337
+    "ev_total": 334
    },
    "Easy": {
-    "final": 37.1,
-    "champ": 25.5,
-    "second": 11.5,
-    "third": 36.6,
-    "ev": 328,
+    "final": 36.2,
+    "champ": 25.1,
+    "second": 11.0,
+    "third": 38.1,
+    "ev": 325,
     "rs": 0,
-    "ev_total": 328
+    "ev_total": 325
    },
    "EBris": {
     "final": 72.1,
-    "champ": 32.5,
-    "second": 39.6,
-    "third": 9.8,
-    "ev": 480,
+    "champ": 33.9,
+    "second": 38.2,
+    "third": 10.3,
+    "ev": 486,
     "rs": 0,
-    "ev_total": 480
+    "ev_total": 486
    },
    "Coolers": {
-    "final": 77.0,
-    "champ": 33.3,
-    "second": 43.7,
-    "third": 8.0,
-    "ev": 504,
+    "final": 77.9,
+    "champ": 32.4,
+    "second": 45.5,
+    "third": 7.6,
+    "ev": 505,
     "rs": 0,
-    "ev_total": 504
+    "ev_total": 505
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
    "Whole": 129.0,
-   "Easy": 77.0,
-   "Coolers": 157.0,
+   "Easy": 76.0,
+   "Coolers": 158.0,
    "EBris": 157.0
   },
   "kickoff": {
@@ -1913,11 +1913,11 @@
   },
   "slate": {
    "total": 16,
-   "final": 7,
+   "final": 8,
    "live": 5,
-   "left": 4,
+   "left": 3,
    "by_window": {
-    "Sun 4p": 2,
+    "Sun 4p": 1,
     "SNF": 1,
     "MNF": 1
    },
@@ -1984,7 +1984,7 @@
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 1p",
-     "state": "in",
+     "state": "post",
      "score": "TB 26, ATL 9"
     },
     {
@@ -2032,7 +2032,8 @@
      "when": "Sun 4:05 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 4p",
-     "state": "pre"
+     "state": "in",
+     "score": "TEN 0, LV 0"
     },
     {
      "game": "SF @ KC",
@@ -2060,16 +2061,16 @@
   "starters": {
    "total": 36,
    "played": 20,
-   "live": 6,
-   "left": 10
+   "live": 8,
+   "left": 8
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 4:01 PM ET",
+   "as_of": "Sun Dec 27, 4:08 PM ET",
    "teams": {
     "Whole": {
      "pts": 129.0,
-     "proj": 203.1,
+     "proj": 203.5,
      "starters": 9,
      "played": 5,
      "live": 2,
@@ -2097,7 +2098,7 @@
        "state": "live",
        "pts": 22.0,
        "stat": "13 rush, 74 yds, 1 TD \u00b7 1 rec, 2 tgt, 1 yds",
-       "clock": "1:31 - 4th"
+       "clock": "0:01 - 4th"
       },
       {
        "slot": "WR-TE",
@@ -2138,7 +2139,7 @@
        "state": "live",
        "pts": 12.0,
        "stat": "1 rush, 8 yds \u00b7 4 rec, 7 tgt, 42 yds",
-       "clock": "2:51 - 4th"
+       "clock": "1:27 - 4th"
       },
       {
        "slot": "DST",
@@ -2159,7 +2160,7 @@
        "opp": "@ DAL",
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
-       "proj": 29.9
+       "proj": 30.1
       },
       {
        "slot": "K",
@@ -2168,20 +2169,20 @@
        "opp": "vs JAX",
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
-       "proj": 17.5
+       "proj": 17.6
       }
      ]
     },
     "Easy": {
-     "pts": 77.0,
-     "proj": 198.5,
+     "pts": 76.0,
+     "proj": 198.7,
      "starters": 9,
      "played": 4,
-     "live": 1,
-     "left": 4,
+     "live": 2,
+     "left": 3,
      "left_by_window": {
       "MNF": 2,
-      "Sun 4p": 2
+      "Sun 4p": 1
      },
      "played_rows": [
       {
@@ -2191,9 +2192,20 @@
        "matchup": "BAL 20 vs CLE 20",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 15.0,
-       "stat": "17/26, 179 pass yds \u00b7 1 pass TD \u00b7 1 INT \u00b7 3 rush, 14 yds",
-       "clock": "1:31 - 4th"
+       "pts": 14.0,
+       "stat": "17/27, 179 pass yds \u00b7 1 pass TD \u00b7 1 INT \u00b7 3 rush, 14 yds",
+       "clock": "0:01 - 4th"
+      },
+      {
+       "slot": "RB",
+       "name": "Tony Pollard",
+       "nfl": "TEN",
+       "matchup": "TEN 0 @ LV 0",
+       "when": "Sun 4:05 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "14:30 - 1st"
       },
       {
        "slot": "WR-TE",
@@ -2238,15 +2250,6 @@
      ],
      "left_rows": [
       {
-       "slot": "RB",
-       "name": "Tony Pollard",
-       "nfl": "TEN",
-       "opp": "@ LV",
-       "window": "Sun 4p",
-       "when": "Sun 4:05 PM ET",
-       "proj": 26.1
-      },
-      {
        "slot": "WR-TE",
        "name": "Keenan Allen",
        "nfl": "SF",
@@ -2276,16 +2279,27 @@
      ]
     },
     "Coolers": {
-     "pts": 157.0,
-     "proj": 186.1,
+     "pts": 158.0,
+     "proj": 186.2,
      "starters": 9,
      "played": 5,
-     "live": 2,
-     "left": 2,
+     "live": 3,
+     "left": 1,
      "left_by_window": {
-      "Sun 4p": 2
+      "Sun 4p": 1
      },
      "played_rows": [
+      {
+       "slot": "QB",
+       "name": "Fernando Mendoza",
+       "nfl": "LV",
+       "matchup": "LV 0 vs TEN 0",
+       "when": "Sun 4:05 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "2/2, 17 pass yds",
+       "clock": "14:30 - 1st"
+      },
       {
        "slot": "RB",
        "name": "Chuba Hubbard",
@@ -2293,9 +2307,9 @@
        "matchup": "CAR 16 @ PIT 6",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 25.0,
-       "stat": "24 rush, 120 yds, 1 TD \u00b7 2 rec, 4 tgt, 13 yds \u00b7 2 fumble lost",
-       "clock": "2:32 - 4th"
+       "pts": 26.0,
+       "stat": "27 rush, 124 yds, 1 TD \u00b7 2 rec, 4 tgt, 13 yds \u00b7 2 fumble lost",
+       "clock": "0:30 - 4th"
       },
       {
        "slot": "RB",
@@ -2355,20 +2369,11 @@
        "when": "Sun 1:00 PM",
        "state": "live",
        "pts": 33.0,
-       "stat": "7 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 14 PA \u00b7 229 yds allowed",
-       "clock": "1:31 - 4th"
+       "stat": "7 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 14 PA \u00b7 237 yds allowed",
+       "clock": "0:01 - 4th"
       }
      ],
      "left_rows": [
-      {
-       "slot": "QB",
-       "name": "Fernando Mendoza",
-       "nfl": "LV",
-       "opp": "vs TEN",
-       "window": "Sun 4p",
-       "when": "Sun 4:05 PM ET",
-       "proj": 27.0
-      },
       {
        "slot": "WR-TE",
        "name": "Travis Kelce",
@@ -2382,7 +2387,7 @@
     },
     "EBris": {
      "pts": 157.0,
-     "proj": 189.8,
+     "proj": 189.9,
      "starters": 9,
      "played": 6,
      "live": 1,
@@ -2430,8 +2435,8 @@
        "when": "Sun 1:00 PM",
        "state": "live",
        "pts": 32.0,
-       "stat": "10 rec, 14 tgt, 117 yds",
-       "clock": "2:32 - 4th"
+       "stat": "10 rec, 15 tgt, 117 yds",
+       "clock": "0:30 - 4th"
       },
       {
        "slot": "WR-TE",
@@ -2472,7 +2477,7 @@
        "opp": "@ DAL",
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
-       "proj": 18.8
+       "proj": 18.9
       },
       {
        "slot": "QB",
@@ -2491,10 +2496,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.24,
-   "Easy": 0.551,
-   "Coolers": 0.257,
-   "EBris": 0.25
+   "Whole": 0.238,
+   "Easy": 0.549,
+   "Coolers": 0.251,
+   "EBris": 0.246
   },
   "odds_model": "v2"
  }
