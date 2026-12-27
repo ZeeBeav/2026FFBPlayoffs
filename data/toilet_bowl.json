@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 4:01 PM ET",
+ "as_of": "Sun Dec 27, 4:08 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -29,9 +29,9 @@
  },
  "nfl_w16": {
   "total": 16,
-  "final": 7,
+  "final": 8,
   "live": 5,
-  "left": 4
+  "left": 3
  },
  "order": [
   "Cajun",
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 104.0,
+    "16": 106.0,
     "17": null
    },
-   "total": 313.0,
+   "total": 315.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -88,15 +88,15 @@
      "grp": "RB",
      "nfl": "CLE",
      "state": "live",
-     "pts": 9.0,
+     "pts": 11.0,
      "proj": 7.6,
      "roster_section": "starter",
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "CLE 20 @ BAL 20",
-     "stat": "7 rush, 23 yds · 3 rec, 3 tgt, 16 yds",
-     "clock": "1:31 - 4th",
+     "stat": "7 rush, 23 yds · 4 rec, 5 tgt, 18 yds",
+     "clock": "0:01 - 4th",
      "slot": "RB"
     },
     {
@@ -105,13 +105,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "LV",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 22.1,
+     "state": "live",
+     "pts": 0,
+     "proj": 22.2,
      "roster_section": "starter",
      "opp": "vs TEN",
      "when": "Sun 4:05 PM ET",
      "window": "Sun 4p",
+     "matchup": "LV 0 vs TEN 0",
+     "stat": "no stats recorded",
+     "clock": "14:30 - 1st",
      "slot": "RB"
     },
     {
@@ -129,7 +132,7 @@
      "window": "Sun 1p",
      "matchup": "CLE 20 @ BAL 20",
      "stat": "5 rec, 8 tgt, 59 yds",
-     "clock": "1:31 - 4th",
+     "clock": "0:01 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -138,7 +141,7 @@
      "pos": "TE",
      "grp": "WRTE",
      "nfl": "ATL",
-     "state": "live",
+     "state": "final",
      "pts": 10.0,
      "proj": 14.5,
      "roster_section": "bench",
@@ -147,7 +150,6 @@
      "window": "Sun 1p",
      "matchup": "ATL 9 vs TB 26",
      "stat": "3 rec, 6 tgt, 36 yds",
-     "clock": "2:00 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -171,13 +173,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "TEN",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 14.7,
+     "state": "live",
+     "pts": 0,
+     "proj": 14.9,
      "roster_section": "starter",
      "opp": "@ LV",
      "when": "Sun 4:05 PM ET",
      "window": "Sun 4p",
+     "matchup": "TEN 0 @ LV 0",
+     "stat": "no stats recorded",
+     "clock": "14:30 - 1st",
      "slot": "FLEX"
     },
     {
@@ -294,13 +299,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "TEN",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 0,
      "roster_section": "injured",
      "opp": "@ LV",
      "when": "Sun 4:05 PM ET",
-     "window": "Sun 4p"
+     "window": "Sun 4p",
+     "matchup": "TEN 0 @ LV 0",
+     "stat": "no stats recorded",
+     "clock": "14:30 - 1st"
     },
     {
      "name": "Spencer Shrader",
@@ -337,15 +345,15 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 3,
-    "live": 3,
-    "left": 3
+    "played": 4,
+    "live": 4,
+    "left": 1
    },
    "roster_counts": {
     "total": 17,
-    "played": 6,
-    "live": 3,
-    "left": 8
+    "played": 7,
+    "live": 5,
+    "left": 5
    },
    "w16_roster_players": 17,
    "rank": 6
@@ -419,7 +427,7 @@
      "window": "Sun 1p",
      "matchup": "LAC 22 @ MIA 20",
      "stat": "23 rush, 73 yds · 2 rec, 2 tgt, 15 yds",
-     "clock": "1:35 - 4th",
+     "clock": "0:15 - 4th",
      "slot": "RB"
     },
     {
@@ -540,8 +548,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "CAR 16 @ PIT 6",
-     "stat": "18/33, 172 pass yds · 1 pass TD · 4 rush, 25 yds",
-     "clock": "2:32 - 4th"
+     "stat": "18/34, 172 pass yds · 1 pass TD · 4 rush, 25 yds",
+     "clock": "0:30 - 4th"
     },
     {
      "name": "Kaytron Allen",
@@ -558,7 +566,7 @@
      "window": "Sun 1p",
      "matchup": "MIA 20 vs LAC 22",
      "stat": "7 rush, 25 yds, 1 TD",
-     "clock": "1:35 - 4th"
+     "clock": "0:15 - 4th"
     },
     {
      "name": "Jonathon Brooks",
@@ -575,7 +583,7 @@
      "window": "Sun 1p",
      "matchup": "CAR 16 @ PIT 6",
      "stat": "6 rush, 25 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "2:32 - 4th"
+     "clock": "0:30 - 4th"
     },
     {
      "name": "Christian McCaffrey",
@@ -599,7 +607,7 @@
      "nfl": "SF",
      "state": "pre",
      "pts": 0.0,
-     "proj": 3.1,
+     "proj": 3.0,
      "roster_section": "bench",
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
@@ -620,7 +628,7 @@
      "window": "Sun 1p",
      "matchup": "NO 41 vs ARI 16",
      "stat": "2 rec, 2 tgt, 16 yds",
-     "clock": "2:51 - 4th"
+     "clock": "1:27 - 4th"
     },
     {
      "name": "Steelers",
@@ -636,8 +644,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "PIT 6 vs CAR 16",
-     "stat": "3 sacks · 0 INT · 3 FF · 16 PA · 320 yds allowed",
-     "clock": "2:32 - 4th"
+     "stat": "3 sacks · 0 INT · 3 FF · 16 PA · 324 yds allowed",
+     "clock": "0:30 - 4th"
     }
    ],
    "optimal_counts": {
@@ -724,7 +732,7 @@
      "window": "Sun 1p",
      "matchup": "PIT 6 vs CAR 16",
      "stat": "13 rush, 23 yds · 1 rec, 1 tgt, 8 yds",
-     "clock": "2:32 - 4th",
+     "clock": "0:30 - 4th",
      "slot": "RB"
     },
     {
@@ -776,7 +784,7 @@
      "window": "Sun 1p",
      "matchup": "BAL 20 vs CLE 20",
      "stat": "4 rec, 5 tgt, 33 yds",
-     "clock": "1:31 - 4th",
+     "clock": "0:01 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -811,7 +819,7 @@
      "window": "Sun 1p",
      "matchup": "LAC 22 @ MIA 20",
      "stat": "FG 3/4 · (26, 27, 30 yd) · XP 1/1",
-     "clock": "1:35 - 4th",
+     "clock": "0:15 - 4th",
      "slot": "K"
     },
     {
@@ -839,7 +847,7 @@
      "nfl": "KC",
      "state": "pre",
      "pts": 0.0,
-     "proj": 23.7,
+     "proj": 23.9,
      "roster_section": "starter",
      "opp": "vs SF",
      "when": "Sun 4:25 PM ET",
@@ -981,7 +989,7 @@
      "nfl": "DAL",
      "state": "pre",
      "pts": 0.0,
-     "proj": 28.9,
+     "proj": 29.2,
      "roster_section": "bench",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
@@ -1020,7 +1028,7 @@
      "window": "Sun 1p",
      "matchup": "NO 41 vs ARI 16",
      "stat": "14 rush, 55 yds · 1 rec, 1 tgt, 2 yds",
-     "clock": "2:51 - 4th",
+     "clock": "1:27 - 4th",
      "slot": "RB"
     },
     {
@@ -1080,7 +1088,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "TB",
-     "state": "live",
+     "state": "final",
      "pts": 16.0,
      "proj": 8.9,
      "roster_section": "bench",
@@ -1089,7 +1097,6 @@
      "window": "Sun 1p",
      "matchup": "TB 26 @ ATL 9",
      "stat": "5 rec, 8 tgt, 51 yds",
-     "clock": "2:00 - 4th",
      "slot": "FLEX"
     },
     {
@@ -1113,7 +1120,7 @@
      "pos": "DEF",
      "grp": "DEF",
      "nfl": "TB",
-     "state": "live",
+     "state": "final",
      "pts": 29.0,
      "proj": 21.1,
      "roster_section": "starter",
@@ -1121,8 +1128,7 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "TB 26 @ ATL 9",
-     "stat": "4 sacks · 1 INT · 9 PA · 191 yds allowed",
-     "clock": "2:00 - 4th",
+     "stat": "4 sacks · 1 INT · 9 PA · 199 yds allowed",
      "slot": "DEF"
     }
    ],
@@ -1133,13 +1139,16 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "TEN",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 24.8,
+     "state": "live",
+     "pts": 0,
+     "proj": 25.2,
      "roster_section": "starter",
      "opp": "@ LV",
      "when": "Sun 4:05 PM ET",
-     "window": "Sun 4p"
+     "window": "Sun 4p",
+     "matchup": "TEN 0 @ LV 0",
+     "stat": "0/0, 0 pass yds",
+     "clock": "14:30 - 1st"
     },
     {
      "name": "Corey Kiner",
@@ -1177,13 +1186,16 @@
      "pos": "TE",
      "grp": "WRTE",
      "nfl": "LV",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 26.9,
+     "state": "live",
+     "pts": 3.0,
+     "proj": 27.0,
      "roster_section": "starter",
      "opp": "vs TEN",
      "when": "Sun 4:05 PM ET",
-     "window": "Sun 4p"
+     "window": "Sun 4p",
+     "matchup": "LV 0 vs TEN 0",
+     "stat": "1 rec, 1 tgt, 14 yds",
+     "clock": "14:30 - 1st"
     },
     {
      "name": "Jameson Williams",
@@ -1228,7 +1240,7 @@
      "window": "Sun 1p",
      "matchup": "LAC 22 @ MIA 20",
      "stat": "no stats recorded",
-     "clock": "1:35 - 4th"
+     "clock": "0:15 - 4th"
     },
     {
      "name": "Malik Washington",
@@ -1245,20 +1257,20 @@
      "window": "Sun 1p",
      "matchup": "MIA 20 vs LAC 22",
      "stat": "no stats recorded",
-     "clock": "1:35 - 4th"
+     "clock": "0:15 - 4th"
     }
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 4,
-    "live": 3,
+    "played": 6,
+    "live": 1,
     "left": 2
    },
    "roster_counts": {
     "total": 17,
-    "played": 5,
+    "played": 7,
     "live": 5,
-    "left": 7
+    "left": 5
    },
    "w16_roster_players": 17,
    "rank": 4
@@ -1278,10 +1290,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 230.0,
+    "16": 232.0,
     "17": null
    },
-   "total": 451.0,
+   "total": 453.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1340,7 +1352,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "TB",
-     "state": "live",
+     "state": "final",
      "pts": 31.0,
      "proj": 13.1,
      "roster_section": "bench",
@@ -1349,7 +1361,6 @@
      "window": "Sun 1p",
      "matchup": "TB 26 @ ATL 9",
      "stat": "8 rec, 9 tgt, 89 yds, 1 TD",
-     "clock": "2:00 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1367,7 +1378,7 @@
      "window": "Sun 1p",
      "matchup": "NO 41 vs ARI 16",
      "stat": "6 rec, 10 tgt, 86 yds",
-     "clock": "2:51 - 4th",
+     "clock": "1:27 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1428,15 +1439,15 @@
      "grp": "DEF",
      "nfl": "CLE",
      "state": "live",
-     "pts": 30.0,
+     "pts": 32.0,
      "proj": 15.3,
      "roster_section": "starter",
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "CLE 20 @ BAL 20",
-     "stat": "4 sacks · 1 INT · 1 FF · 1 def TD · 20 PA · 252 yds allowed",
-     "clock": "1:31 - 4th",
+     "stat": "5 sacks · 1 INT · 1 FF · 1 def TD · 20 PA · 255 yds allowed",
+     "clock": "0:01 - 4th",
      "slot": "DEF"
     }
    ],
@@ -1481,7 +1492,7 @@
      "nfl": "JAX",
      "state": "pre",
      "pts": 0.0,
-     "proj": 20.0,
+     "proj": 20.1,
      "roster_section": "starter",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
@@ -1511,7 +1522,7 @@
      "nfl": "DAL",
      "state": "pre",
      "pts": 0.0,
-     "proj": 22.4,
+     "proj": 22.5,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
@@ -1523,13 +1534,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "TEN",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 0,
      "roster_section": "starter",
      "opp": "@ LV",
      "when": "Sun 4:05 PM ET",
-     "window": "Sun 4p"
+     "window": "Sun 4p",
+     "matchup": "TEN 0 @ LV 0",
+     "stat": "no stats recorded",
+     "clock": "14:30 - 1st"
     },
     {
      "name": "Kendrick Bourne",
@@ -1546,7 +1560,7 @@
      "window": "Sun 1p",
      "matchup": "ARI 16 @ NO 41",
      "stat": "no stats recorded",
-     "clock": "2:51 - 4th"
+     "clock": "1:27 - 4th"
     },
     {
      "name": "Puka Nacua",
@@ -1572,7 +1586,7 @@
      "nfl": "JAX",
      "state": "pre",
      "pts": 0.0,
-     "proj": 13.2,
+     "proj": 13.3,
      "roster_section": "bench",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
@@ -1581,15 +1595,15 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 6,
-    "live": 3,
+    "played": 7,
+    "live": 2,
     "left": 0
    },
    "roster_counts": {
     "total": 18,
-    "played": 10,
+    "played": 11,
     "live": 4,
-    "left": 4
+    "left": 3
    },
    "w16_roster_players": 18,
    "rank": 1
@@ -1654,7 +1668,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "ATL",
-     "state": "live",
+     "state": "final",
      "pts": 6.0,
      "proj": 13.7,
      "roster_section": "bench",
@@ -1663,7 +1677,6 @@
      "window": "Sun 1p",
      "matchup": "ATL 9 vs TB 26",
      "stat": "8 rush, 29 yds · 2 rec, 2 tgt, 3 yds",
-     "clock": "2:00 - 4th",
      "slot": "RB"
     },
     {
@@ -1681,7 +1694,7 @@
      "window": "Sun 1p",
      "matchup": "NO 41 vs ARI 16",
      "stat": "1 rec, 1 tgt, 42 yds, 1 TD",
-     "clock": "2:51 - 4th",
+     "clock": "1:27 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1699,7 +1712,7 @@
      "window": "Sun 1p",
      "matchup": "CLE 20 @ BAL 20",
      "stat": "3 rec, 7 tgt, 25 yds",
-     "clock": "1:31 - 4th",
+     "clock": "0:01 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1716,8 +1729,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "ARI 16 @ NO 41",
-     "stat": "2 rec, 8 tgt, 22 yds",
-     "clock": "2:51 - 4th",
+     "stat": "2 rec, 9 tgt, 22 yds",
+     "clock": "1:27 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1735,7 +1748,7 @@
      "window": "Sun 1p",
      "matchup": "CLE 20 @ BAL 20",
      "stat": "8 rush, 34 yds · 1 rec, 1 tgt, 4 yds",
-     "clock": "1:31 - 4th",
+     "clock": "0:01 - 4th",
      "slot": "FLEX"
     },
     {
@@ -1753,7 +1766,7 @@
      "window": "Sun 1p",
      "matchup": "CAR 16 @ PIT 6",
      "stat": "FG 1/1 · (24 yd) · XP 1/2",
-     "clock": "2:32 - 4th",
+     "clock": "0:30 - 4th",
      "slot": "K"
     },
     {
@@ -1781,7 +1794,7 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "TB",
-     "state": "live",
+     "state": "final",
      "pts": 23.0,
      "proj": 17.5,
      "roster_section": "bench",
@@ -1789,8 +1802,7 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "TB 26 @ ATL 9",
-     "stat": "23/30, 212 pass yds · 1 pass TD · 3 rush, 16 yds",
-     "clock": "2:00 - 4th"
+     "stat": "23/30, 212 pass yds · 1 pass TD · 3 rush, 16 yds"
     },
     {
      "name": "Seth McGowan",
@@ -1830,7 +1842,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "ATL",
-     "state": "live",
+     "state": "final",
      "pts": 0,
      "proj": 0,
      "roster_section": "starter",
@@ -1838,8 +1850,7 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "ATL 9 vs TB 26",
-     "stat": "no stats recorded",
-     "clock": "2:00 - 4th"
+     "stat": "no stats recorded"
     },
     {
      "name": "DeMario Douglas",
@@ -1881,7 +1892,7 @@
      "nfl": "JAX",
      "state": "pre",
      "pts": 0.0,
-     "proj": 13.8,
+     "proj": 13.9,
      "roster_section": "starter",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
@@ -1893,13 +1904,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "LV",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 9.6,
+     "state": "live",
+     "pts": 0,
+     "proj": 9.7,
      "roster_section": "bench",
      "opp": "vs TEN",
      "when": "Sun 4:05 PM ET",
-     "window": "Sun 4p"
+     "window": "Sun 4p",
+     "matchup": "LV 0 vs TEN 0",
+     "stat": "no stats recorded",
+     "clock": "14:30 - 1st"
     },
     {
      "name": "Davante Adams",
@@ -1920,15 +1934,15 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 3,
-    "live": 6,
+    "played": 4,
+    "live": 5,
     "left": 0
    },
    "roster_counts": {
     "total": 18,
-    "played": 8,
-    "live": 8,
-    "left": 2
+    "played": 11,
+    "live": 6,
+    "left": 1
    },
    "w16_roster_players": 18,
    "rank": 8
@@ -1948,10 +1962,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 205.0,
+    "16": 202.0,
     "17": null
    },
-   "total": 399.0,
+   "total": 396.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1971,24 +1985,6 @@
      "slot": "QB"
     },
     {
-     "name": "Tyler Allgeier",
-     "cbs_name": "Tyler Allgeier",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "ARI",
-     "state": "live",
-     "pts": 20.0,
-     "proj": 12.6,
-     "roster_section": "bench",
-     "opp": "@ NO",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
-     "matchup": "ARI 16 @ NO 41",
-     "stat": "6 rush, 34 yds, 1 TD · 2 rec, 2 tgt, 4 yds",
-     "clock": "2:51 - 4th",
-     "slot": "RB"
-    },
-    {
      "name": "Ollie Gordon II",
      "cbs_name": "Ollie Gordon II",
      "pos": "RB",
@@ -2003,7 +1999,24 @@
      "window": "Sun 1p",
      "matchup": "MIA 20 vs LAC 22",
      "stat": "16 rush, 62 yds, 1 TD · 3 rec, 4 tgt, 6 yds",
-     "clock": "1:35 - 4th",
+     "clock": "0:15 - 4th",
+     "slot": "RB"
+    },
+    {
+     "name": "RJ Harvey",
+     "cbs_name": "RJ Harvey",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "DEN",
+     "state": "final",
+     "pts": 18.0,
+     "proj": 12.4,
+     "roster_section": "starter",
+     "opp": "vs BUF",
+     "when": "Fri 4:30 PM ET",
+     "window": "Fri",
+     "matchup": "DEN 20 vs BUF 24",
+     "stat": "8 rush, 33 yds · 5 rec, 6 tgt, 49 yds",
      "slot": "RB"
     },
     {
@@ -2021,7 +2034,7 @@
      "window": "Sun 1p",
      "matchup": "NO 41 vs ARI 16",
      "stat": "3 rec, 5 tgt, 79 yds, 1 TD",
-     "clock": "2:51 - 4th",
+     "clock": "1:27 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2059,20 +2072,21 @@
      "slot": "WR/TE"
     },
     {
-     "name": "RJ Harvey",
-     "cbs_name": "RJ Harvey",
+     "name": "Tyler Allgeier",
+     "cbs_name": "Tyler Allgeier",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "DEN",
-     "state": "final",
-     "pts": 18.0,
-     "proj": 12.4,
-     "roster_section": "starter",
-     "opp": "vs BUF",
-     "when": "Fri 4:30 PM ET",
-     "window": "Fri",
-     "matchup": "DEN 20 vs BUF 24",
-     "stat": "8 rush, 33 yds · 5 rec, 6 tgt, 49 yds",
+     "nfl": "ARI",
+     "state": "live",
+     "pts": 17.0,
+     "proj": 12.6,
+     "roster_section": "bench",
+     "opp": "@ NO",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p",
+     "matchup": "ARI 16 @ NO 41",
+     "stat": "9 rush, 45 yds, 1 TD · 2 rec, 2 tgt, 4 yds",
+     "clock": "1:27 - 4th",
      "slot": "FLEX"
     },
     {
@@ -2106,7 +2120,7 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "NYJ 34 vs NE 0",
-     "stat": "3 sacks · 0 INT · 1 FF · 0 PA · 96 yds allowed",
+     "stat": "3 sacks · 0 INT · 1 FF · 0 PA · 97 yds allowed",
      "slot": "DEF"
     }
    ],
@@ -2118,15 +2132,15 @@
      "grp": "QB",
      "nfl": "MIA",
      "state": "live",
-     "pts": 8.0,
+     "pts": 7.0,
      "proj": 25.6,
      "roster_section": "bench",
      "opp": "vs LAC",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "MIA 20 vs LAC 22",
-     "stat": "15/23, 205 pass yds · 2 INT",
-     "clock": "1:35 - 4th"
+     "stat": "17/30, 233 pass yds · 2 INT",
+     "clock": "0:15 - 4th"
     },
     {
      "name": "Lamar Jackson",
@@ -2143,7 +2157,7 @@
      "window": "Sun 1p",
      "matchup": "BAL 20 vs CLE 20",
      "stat": "0/0, 0 pass yds",
-     "clock": "1:31 - 4th"
+     "clock": "0:01 - 4th"
     },
     {
      "name": "Deshaun Watson",
@@ -2160,7 +2174,7 @@
      "window": "Sun 1p",
      "matchup": "CLE 20 @ BAL 20",
      "stat": "0/0, 0 pass yds",
-     "clock": "1:31 - 4th"
+     "clock": "0:01 - 4th"
     },
     {
      "name": "Woody Marks",
@@ -2186,7 +2200,7 @@
      "nfl": "DAL",
      "state": "pre",
      "pts": 0.0,
-     "proj": 17.8,
+     "proj": 17.9,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
@@ -2207,7 +2221,7 @@
      "window": "Sun 1p",
      "matchup": "PIT 6 vs CAR 16",
      "stat": "4 rec, 11 tgt, 47 yds",
-     "clock": "2:32 - 4th"
+     "clock": "0:30 - 4th"
     },
     {
      "name": "George Kittle",
@@ -2300,10 +2314,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 159.0,
+    "16": 166.0,
     "17": null
    },
-   "total": 321.0,
+   "total": 328.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2326,7 +2340,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "TB",
-     "state": "live",
+     "state": "final",
      "pts": 29.0,
      "proj": 21.8,
      "roster_section": "starter",
@@ -2334,8 +2348,7 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "TB 26 @ ATL 9",
-     "stat": "28 rush, 120 yds, 1 TD · 3 rec, 4 tgt, 4 yds",
-     "clock": "2:00 - 4th",
+     "stat": "30 rush, 125 yds, 1 TD · 3 rec, 4 tgt, 4 yds",
      "slot": "RB"
     },
     {
@@ -2362,15 +2375,15 @@
      "grp": "WRTE",
      "nfl": "MIA",
      "state": "live",
-     "pts": 42.0,
+     "pts": 49.0,
      "proj": 19.3,
      "roster_section": "bench",
      "opp": "vs LAC",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "MIA 20 vs LAC 22",
-     "stat": "7 rec, 11 tgt, 160 yds",
-     "clock": "1:35 - 4th",
+     "stat": "8 rec, 13 tgt, 180 yds",
+     "clock": "0:15 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2388,7 +2401,7 @@
      "window": "Sun 1p",
      "matchup": "CLE 20 @ BAL 20",
      "stat": "4 rec, 5 tgt, 69 yds, 1 TD",
-     "clock": "1:31 - 4th",
+     "clock": "0:01 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2406,7 +2419,7 @@
      "window": "Sun 1p",
      "matchup": "LAC 22 @ MIA 20",
      "stat": "5 rec, 6 tgt, 52 yds",
-     "clock": "1:35 - 4th",
+     "clock": "0:15 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2423,8 +2436,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "BAL 20 vs CLE 20",
-     "stat": "4 rec, 7 tgt, 50 yds",
-     "clock": "1:31 - 4th",
+     "stat": "4 rec, 8 tgt, 50 yds",
+     "clock": "0:01 - 4th",
      "slot": "FLEX"
     },
     {
@@ -2527,7 +2540,7 @@
      "nfl": "DAL",
      "state": "pre",
      "pts": 0.0,
-     "proj": 28.5,
+     "proj": 28.7,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
@@ -2541,7 +2554,7 @@
      "nfl": "JAX",
      "state": "pre",
      "pts": 0.0,
-     "proj": 26.2,
+     "proj": 26.3,
      "roster_section": "bench",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
@@ -2564,14 +2577,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 2,
-    "live": 5,
+    "played": 3,
+    "live": 4,
     "left": 2
    },
    "roster_counts": {
     "total": 16,
-    "played": 3,
-    "live": 5,
+    "played": 4,
+    "live": 4,
     "left": 8
    },
    "w16_roster_players": 16,
