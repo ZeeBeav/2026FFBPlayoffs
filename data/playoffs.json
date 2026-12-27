@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 14.7,
-    "champ": 9.1,
-    "second": 5.6,
-    "third": 43.5,
-    "ev": 175,
+    "final": 21.4,
+    "champ": 13.1,
+    "second": 8.3,
+    "third": 40.3,
+    "ev": 215,
     "rs": 165,
-    "ev_total": 340
+    "ev_total": 380
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 35.8,
-    "champ": 24.8,
-    "second": 11.0,
-    "third": 38.4,
-    "ev": 323,
+    "final": 34.9,
+    "champ": 24.1,
+    "second": 10.9,
+    "third": 39.7,
+    "ev": 318,
     "rs": 0,
-    "ev_total": 323
+    "ev_total": 318
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 73.1,
-    "champ": 34.2,
-    "second": 38.9,
-    "third": 10.0,
-    "ev": 491,
+    "final": 71.3,
+    "champ": 32.8,
+    "second": 38.4,
+    "third": 10.6,
+    "ev": 479,
     "rs": 0,
-    "ev_total": 491
+    "ev_total": 479
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 76.4,
-    "champ": 31.9,
-    "second": 44.5,
-    "third": 8.1,
-    "ev": 497,
+    "final": 72.4,
+    "champ": 30.0,
+    "second": 42.4,
+    "third": 9.4,
+    "ev": 473,
     "rs": 0,
-    "ev_total": 497
+    "ev_total": 473
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 4:15 PM ET",
+  "as_of": "Sun Dec 27, 4:22 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,46 +1864,46 @@
   },
   "odds": {
    "Whole": {
-    "final": 14.7,
-    "champ": 9.1,
-    "second": 5.6,
-    "third": 43.5,
-    "ev": 175,
+    "final": 21.4,
+    "champ": 13.1,
+    "second": 8.3,
+    "third": 40.3,
+    "ev": 215,
     "rs": 165,
-    "ev_total": 340
+    "ev_total": 380
    },
    "Easy": {
-    "final": 35.8,
-    "champ": 24.8,
-    "second": 11.0,
-    "third": 38.4,
-    "ev": 323,
+    "final": 34.9,
+    "champ": 24.1,
+    "second": 10.9,
+    "third": 39.7,
+    "ev": 318,
     "rs": 0,
-    "ev_total": 323
+    "ev_total": 318
    },
    "EBris": {
-    "final": 73.1,
-    "champ": 34.2,
-    "second": 38.9,
-    "third": 10.0,
-    "ev": 491,
+    "final": 71.3,
+    "champ": 32.8,
+    "second": 38.4,
+    "third": 10.6,
+    "ev": 479,
     "rs": 0,
-    "ev_total": 491
+    "ev_total": 479
    },
    "Coolers": {
-    "final": 76.4,
-    "champ": 31.9,
-    "second": 44.5,
-    "third": 8.1,
-    "ev": 497,
+    "final": 72.4,
+    "champ": 30.0,
+    "second": 42.4,
+    "third": 9.4,
+    "ev": 473,
     "rs": 0,
-    "ev_total": 497
+    "ev_total": 473
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
-   "Whole": 129.0,
-   "Easy": 76.0,
+   "Whole": 134.0,
+   "Easy": 77.0,
    "Coolers": 158.0,
    "EBris": 157.0
   },
@@ -1980,6 +1980,14 @@
      "score": "WSH 17, MIN 10"
     },
     {
+     "game": "CLE @ BAL",
+     "when": "Sun 1:00 PM ET",
+     "day": "Sun Dec 27",
+     "window": "Sun 1p",
+     "state": "in",
+     "score": "CLE 20, BAL 20"
+    },
+    {
      "game": "TB @ ATL",
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
@@ -2004,28 +2012,20 @@
      "score": "ARI 16, NO 41"
     },
     {
-     "game": "CAR @ PIT",
-     "when": "Sun 1:00 PM ET",
-     "day": "Sun Dec 27",
-     "window": "Sun 1p",
-     "state": "post",
-     "score": "CAR 16, PIT 6"
-    },
-    {
-     "game": "CLE @ BAL",
-     "when": "Sun 1:00 PM ET",
-     "day": "Sun Dec 27",
-     "window": "Sun 1p",
-     "state": "in",
-     "score": "CLE 20, BAL 20"
-    },
-    {
      "game": "NE @ NYJ",
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 1p",
      "state": "post",
      "score": "NE 0, NYJ 34"
+    },
+    {
+     "game": "CAR @ PIT",
+     "when": "Sun 1:00 PM ET",
+     "day": "Sun Dec 27",
+     "window": "Sun 1p",
+     "state": "post",
+     "score": "CAR 16, PIT 6"
     },
     {
      "game": "TEN @ LV",
@@ -2066,10 +2066,10 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 4:15 PM ET",
+   "as_of": "Sun Dec 27, 4:22 PM ET",
    "teams": {
     "Whole": {
-     "pts": 129.0,
+     "pts": 134.0,
      "proj": 203.5,
      "starters": 9,
      "played": 6,
@@ -2096,9 +2096,9 @@
        "matchup": "BAL 20 vs CLE 20",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 22.0,
-       "stat": "13 rush, 74 yds, 1 TD \u00b7 1 rec, 2 tgt, 1 yds",
-       "clock": "9:00 - OT"
+       "pts": 27.0,
+       "stat": "15 rush, 92 yds, 1 TD \u00b7 1 rec, 2 tgt, 1 yds",
+       "clock": "4:05 - OT"
       },
       {
        "slot": "WR-TE",
@@ -2173,7 +2173,7 @@
      ]
     },
     "Easy": {
-     "pts": 76.0,
+     "pts": 77.0,
      "proj": 198.7,
      "starters": 9,
      "played": 4,
@@ -2191,9 +2191,9 @@
        "matchup": "BAL 20 vs CLE 20",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 14.0,
-       "stat": "17/27, 179 pass yds \u00b7 1 pass TD \u00b7 1 INT \u00b7 4 rush, 13 yds",
-       "clock": "9:00 - OT"
+       "pts": 15.0,
+       "stat": "19/29, 191 pass yds \u00b7 1 pass TD \u00b7 1 INT \u00b7 4 rush, 13 yds",
+       "clock": "4:05 - OT"
       },
       {
        "slot": "RB",
@@ -2204,7 +2204,7 @@
        "state": "live",
        "pts": 0,
        "stat": "no stats recorded",
-       "clock": "10:08 - 1st"
+       "clock": "7:26 - 1st"
       },
       {
        "slot": "WR-TE",
@@ -2295,9 +2295,9 @@
        "matchup": "LV 0 vs TEN 0",
        "when": "Sun 4:05 PM",
        "state": "live",
-       "pts": 0,
-       "stat": "4/4, 25 pass yds \u00b7 1 rush, 2 yds",
-       "clock": "10:08 - 1st"
+       "pts": 1,
+       "stat": "8/8, 50 pass yds \u00b7 1 rush, 2 yds",
+       "clock": "7:26 - 1st"
       },
       {
        "slot": "RB",
@@ -2366,9 +2366,9 @@
        "matchup": "BAL 20 vs CLE 20",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 33.0,
-       "stat": "7 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 14 PA \u00b7 237 yds allowed",
-       "clock": "9:00 - OT"
+       "pts": 32.0,
+       "stat": "7 sacks \u00b7 0 INT \u00b7 2 FF \u00b7 14 PA \u00b7 256 yds allowed",
+       "clock": "4:05 - OT"
       }
      ],
      "left_rows": [
@@ -2494,8 +2494,8 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.238,
-   "Easy": 0.541,
-   "Coolers": 0.241,
+   "Easy": 0.535,
+   "Coolers": 0.234,
    "EBris": 0.245
   },
   "odds_model": "v2"
