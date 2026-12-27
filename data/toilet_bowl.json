@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 8:25 PM ET",
+ "as_of": "Sat Dec 26, 8:32 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -375,8 +375,8 @@
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
-     "stat": "0/0, 0 pass yds",
-     "clock": "7:26 - 1st",
+     "stat": "2/2, 16 pass yds",
+     "clock": "3:44 - 1st",
      "slot": "QB"
     },
     {
@@ -393,8 +393,8 @@
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "MIN 7 vs WAS 0",
-     "stat": "3 rush, 11 yds · 1 rec, 1 tgt, 8 yds",
-     "clock": "7:26 - 1st",
+     "stat": "4 rush, 15 yds · 1 rec, 1 tgt, 8 yds",
+     "clock": "3:44 - 1st",
      "slot": "RB"
     },
     {
@@ -478,7 +478,7 @@
      "window": "Sat",
      "matchup": "MIN 7 vs WAS 0",
      "stat": "no stats recorded",
-     "clock": "7:26 - 1st",
+     "clock": "3:44 - 1st",
      "slot": "FLEX"
     },
     {
@@ -646,10 +646,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 19.0,
+    "16": 21.0,
     "17": null
    },
-   "total": 199.0,
+   "total": 201.0,
    "optimal": [
     {
      "name": "Matthew Stafford",
@@ -733,6 +733,24 @@
      "slot": "WR/TE"
     },
     {
+     "name": "Stefon Diggs",
+     "cbs_name": "Stefon Diggs",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "WAS",
+     "state": "live",
+     "pts": 2.0,
+     "proj": 14.4,
+     "roster_section": "starter",
+     "opp": "@ MIN",
+     "when": "Sat 8:00 PM ET",
+     "window": "Sat",
+     "matchup": "WAS 0 @ MIN 7",
+     "stat": "1 rec, 1 tgt, 7 yds",
+     "clock": "3:44 - 1st",
+     "slot": "WR/TE"
+    },
+    {
      "name": "Garrett Wilson",
      "cbs_name": "Garrett Wilson",
      "pos": "WR",
@@ -745,24 +763,6 @@
      "opp": "vs NE",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Stefon Diggs",
-     "cbs_name": "Stefon Diggs",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "WAS",
-     "state": "live",
-     "pts": 0,
-     "proj": 14.4,
-     "roster_section": "starter",
-     "opp": "@ MIN",
-     "when": "Sat 8:00 PM ET",
-     "window": "Sat",
-     "matchup": "WAS 0 @ MIN 7",
-     "stat": "no stats recorded",
-     "clock": "7:26 - 1st",
      "slot": "FLEX"
     },
     {
@@ -928,10 +928,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 43.0,
+    "16": 45.0,
     "17": null
    },
-   "total": 255.0,
+   "total": 257.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -998,6 +998,24 @@
      "slot": "WR/TE"
     },
     {
+     "name": "Antonio Williams",
+     "cbs_name": "Antonio Williams",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "WAS",
+     "state": "live",
+     "pts": 2.0,
+     "proj": 12.4,
+     "roster_section": "bench",
+     "opp": "@ MIN",
+     "when": "Sat 8:00 PM ET",
+     "window": "Sat",
+     "matchup": "WAS 0 @ MIN 7",
+     "stat": "1 rec, 1 tgt, 9 yds",
+     "clock": "3:44 - 1st",
+     "slot": "WR/TE"
+    },
+    {
      "name": "Brock Bowers",
      "cbs_name": "Brock Bowers",
      "pos": "TE",
@@ -1025,21 +1043,6 @@
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Travis Etienne Jr.",
-     "cbs_name": "Travis Etienne Jr",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "NO",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 14.3,
-     "roster_section": "starter",
-     "opp": "vs ARI",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
      "slot": "FLEX"
     },
     {
@@ -1089,6 +1092,20 @@
      "window": "Sun 4p"
     },
     {
+     "name": "Travis Etienne Jr.",
+     "cbs_name": "Travis Etienne Jr",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "NO",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 14.3,
+     "roster_section": "starter",
+     "opp": "vs ARI",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
+    },
+    {
      "name": "Corey Kiner",
      "cbs_name": "Corey Kiner",
      "pos": "RB",
@@ -1115,23 +1132,6 @@
      "opp": "vs NE",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p"
-    },
-    {
-     "name": "Antonio Williams",
-     "cbs_name": "Antonio Williams",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "WAS",
-     "state": "live",
-     "pts": 0,
-     "proj": 12.4,
-     "roster_section": "bench",
-     "opp": "@ MIN",
-     "when": "Sat 8:00 PM ET",
-     "window": "Sat",
-     "matchup": "WAS 0 @ MIN 7",
-     "stat": "no stats recorded",
-     "clock": "7:26 - 1st"
     },
     {
      "name": "Ted Hurst III",
@@ -1193,8 +1193,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 2,
-    "live": 0,
-    "left": 7
+    "live": 1,
+    "left": 6
    },
    "roster_counts": {
     "total": 17,
@@ -1416,8 +1416,8 @@
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
-     "stat": "1 rush, 4 yds",
-     "clock": "7:26 - 1st"
+     "stat": "2 rush, 3 yds",
+     "clock": "3:44 - 1st"
     },
     {
      "name": "Jawhar Jordan",
@@ -1984,7 +1984,7 @@
      "window": "Sat",
      "matchup": "MIN 7 vs WAS 0",
      "stat": "FG 0/0 · XP 1/1",
-     "clock": "7:26 - 1st",
+     "clock": "3:44 - 1st",
      "slot": "K"
     },
     {
@@ -2119,7 +2119,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
      "stat": "no stats recorded",
-     "clock": "7:26 - 1st"
+     "clock": "3:44 - 1st"
     },
     {
      "name": "Christian Kirk",
@@ -2423,7 +2423,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
      "stat": "no stats recorded",
-     "clock": "7:26 - 1st"
+     "clock": "3:44 - 1st"
     }
    ],
    "optimal_counts": {
