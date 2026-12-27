@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 16.8,
-    "champ": 10.8,
-    "second": 5.9,
-    "third": 42.3,
-    "ev": 189,
+    "final": 13.1,
+    "champ": 8.3,
+    "second": 4.8,
+    "third": 47.6,
+    "ev": 171,
     "rs": 165,
-    "ev_total": 354
+    "ev_total": 336
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 26.4,
-    "champ": 18.3,
-    "second": 8.1,
-    "third": 42.9,
-    "ev": 262,
+    "final": 45.9,
+    "champ": 31.9,
+    "second": 14.0,
+    "third": 31.6,
+    "ev": 385,
     "rs": 0,
-    "ev_total": 262
+    "ev_total": 385
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 64.0,
-    "champ": 31.3,
-    "second": 32.8,
-    "third": 12.3,
-    "ev": 440,
+    "final": 52.2,
+    "champ": 24.5,
+    "second": 27.7,
+    "third": 16.8,
+    "ev": 367,
     "rs": 0,
-    "ev_total": 440
+    "ev_total": 367
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 92.8,
-    "champ": 39.6,
-    "second": 53.2,
-    "third": 2.5,
-    "ev": 594,
+    "final": 88.8,
+    "champ": 35.3,
+    "second": 53.5,
+    "third": 4.0,
+    "ev": 563,
     "rs": 0,
-    "ev_total": 594
+    "ev_total": 563
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 3:33 PM ET",
+  "as_of": "Sun Dec 27, 3:34 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 16.8,
-    "champ": 10.8,
-    "second": 5.9,
-    "third": 42.3,
-    "ev": 189,
+    "final": 13.1,
+    "champ": 8.3,
+    "second": 4.8,
+    "third": 47.6,
+    "ev": 171,
     "rs": 165,
-    "ev_total": 354
+    "ev_total": 336
    },
    "Easy": {
-    "final": 26.4,
-    "champ": 18.3,
-    "second": 8.1,
-    "third": 42.9,
-    "ev": 262,
+    "final": 45.9,
+    "champ": 31.9,
+    "second": 14.0,
+    "third": 31.6,
+    "ev": 385,
     "rs": 0,
-    "ev_total": 262
+    "ev_total": 385
    },
    "EBris": {
-    "final": 64.0,
-    "champ": 31.3,
-    "second": 32.8,
-    "third": 12.3,
-    "ev": 440,
+    "final": 52.2,
+    "champ": 24.5,
+    "second": 27.7,
+    "third": 16.8,
+    "ev": 367,
     "rs": 0,
-    "ev_total": 440
+    "ev_total": 367
    },
    "Coolers": {
-    "final": 92.8,
-    "champ": 39.6,
-    "second": 53.2,
-    "third": 2.5,
-    "ev": 594,
+    "final": 88.8,
+    "champ": 35.3,
+    "second": 53.5,
+    "third": 4.0,
+    "ev": 563,
     "rs": 0,
-    "ev_total": 594
+    "ev_total": 563
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -2060,12 +2060,12 @@
   "starters": {
    "total": 36,
    "played": 18,
-   "live": 9,
-   "left": 9
+   "live": 8,
+   "left": 10
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 3:33 PM ET",
+   "as_of": "Sun Dec 27, 3:34 PM ET",
    "teams": {
     "Whole": {
      "pts": 126.0,
@@ -2174,14 +2174,14 @@
     },
     "Easy": {
      "pts": 77.0,
-     "proj": 181.5,
+     "proj": 198.5,
      "starters": 9,
      "played": 2,
-     "live": 4,
-     "left": 3,
+     "live": 3,
+     "left": 4,
      "left_by_window": {
       "MNF": 2,
-      "Sun 4p": 1
+      "Sun 4p": 2
      },
      "played_rows": [
       {
@@ -2196,28 +2196,6 @@
        "clock": "8:13 - 4th"
       },
       {
-       "slot": "RB",
-       "name": "Rhamondre Stevenson",
-       "nfl": "NE",
-       "matchup": "NE 0 @ NYJ 31",
-       "when": "Sun 1:00 PM",
-       "state": "live",
-       "pts": 13.0,
-       "stat": "6 rush, 25 yds \u00b7 4 rec, 4 tgt, 19 yds",
-       "clock": "12:39 - 4th"
-      },
-      {
-       "slot": "WR-TE",
-       "name": "Drake London",
-       "nfl": "ATL",
-       "matchup": "ATL 9 vs TB 23",
-       "when": "Sun 1:00 PM",
-       "state": "live",
-       "pts": 0,
-       "stat": "no stats recorded",
-       "clock": "11:40 - 4th"
-      },
-      {
        "slot": "WR-TE",
        "name": "DJ Moore",
        "nfl": "BUF",
@@ -2226,6 +2204,17 @@
        "state": "final",
        "pts": 22.0,
        "stat": "3 rec, 4 tgt, 70 yds, 1 TD \u00b7 1 fumble lost"
+      },
+      {
+       "slot": "RB-WR-TE",
+       "name": "Rhamondre Stevenson",
+       "nfl": "NE",
+       "matchup": "NE 0 @ NYJ 31",
+       "when": "Sun 1:00 PM",
+       "state": "live",
+       "pts": 13.0,
+       "stat": "6 rush, 25 yds \u00b7 4 rec, 4 tgt, 19 yds",
+       "clock": "12:39 - 4th"
       },
       {
        "slot": "K",
@@ -2251,13 +2240,22 @@
      ],
      "left_rows": [
       {
-       "slot": "RB-WR-TE",
+       "slot": "RB",
        "name": "Tony Pollard",
        "nfl": "TEN",
        "opp": "@ LV",
        "window": "Sun 4p",
        "when": "Sun 4:05 PM ET",
        "proj": 26.1
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Keenan Allen",
+       "nfl": "SF",
+       "opp": "@ KC",
+       "window": "Sun 4p",
+       "when": "Sun 4:25 PM ET",
+       "proj": 17.0
       },
       {
        "slot": "RB",
@@ -2490,13 +2488,13 @@
      ]
     }
    },
-   "lineups": "Starters from the CBS Week 16 lineups saved Fri Dec 25, 8:05 PM ET (lineups can still change before each kickoff).",
+   "lineups": "Starters from the CBS Week 16 lineups saved Sun Dec 27, 3:32 PM ET (lineups can still change before each kickoff).",
    "scoring": "Proj = league-scored Sleeper projection. Kickoff times ET."
   },
   "problems": [],
   "remaining_share": {
    "Whole": 0.267,
-   "Easy": 0.558,
+   "Easy": 0.596,
    "Coolers": 0.292,
    "EBris": 0.273
   },
