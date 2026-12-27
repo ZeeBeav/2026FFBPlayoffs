@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 7:08 PM ET",
+ "as_of": "Sat Dec 26, 7:15 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 62.0,
+    "16": 64.0,
     "17": null
    },
-   "total": 271.0,
+   "total": 273.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 26.0,
+     "pts": 28.0,
      "proj": 37.3,
      "roster_section": "starter",
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
      "matchup": "CIN 34 @ IND 16",
-     "stat": "15/20, 105 pass yds · 3 pass TD",
-     "clock": "11:07 - 4th",
+     "stat": "16/21, 114 pass yds · 3 pass TD",
+     "clock": "9:56 - 4th",
      "slot": "QB"
     },
     {
@@ -309,7 +309,7 @@
      "window": "Sat",
      "matchup": "IND 16 vs CIN 34",
      "stat": "FG 1/1 · (31 yd) · XP 1/2",
-     "clock": "11:07 - 4th"
+     "clock": "9:56 - 4th"
     },
     {
      "name": "Bills",
@@ -422,8 +422,8 @@
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
      "matchup": "IND 16 vs CIN 34",
-     "stat": "5 rec, 7 tgt, 47 yds",
-     "clock": "11:07 - 4th",
+     "stat": "5 rec, 8 tgt, 47 yds",
+     "clock": "9:56 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -831,7 +831,7 @@
      "window": "Sat",
      "matchup": "CIN 34 @ IND 16",
      "stat": "no stats recorded",
-     "clock": "11:07 - 4th"
+     "clock": "9:56 - 4th"
     },
     {
      "name": "Hunter Henry",
@@ -1246,7 +1246,7 @@
      "window": "Sat",
      "matchup": "CIN 34 @ IND 16",
      "stat": "19 rush, 134 yds, 1 TD · 2 rec, 3 tgt, 26 yds",
-     "clock": "11:07 - 4th",
+     "clock": "9:56 - 4th",
      "slot": "RB"
     },
     {
@@ -1579,7 +1579,7 @@
      "window": "Sat",
      "matchup": "IND 16 vs CIN 34",
      "stat": "3 rush, 6 yds · 1 rec, 1 tgt, 10 yds",
-     "clock": "11:07 - 4th",
+     "clock": "9:56 - 4th",
      "slot": "RB"
     },
     {
@@ -1925,7 +1925,7 @@
      "window": "Sat",
      "matchup": "CIN 34 @ IND 16",
      "stat": "5 rec, 5 tgt, 30 yds, 1 TD",
-     "clock": "11:07 - 4th",
+     "clock": "9:56 - 4th",
      "slot": "WR/TE"
     },
     {
