@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 5:46 PM ET",
+ "as_of": "Sun Dec 27, 5:53 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 150.0,
+    "16": 151.0,
     "17": null
    },
-   "total": 359.0,
+   "total": 360.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -88,15 +88,15 @@
      "grp": "RB",
      "nfl": "LV",
      "state": "live",
-     "pts": 31.0,
+     "pts": 32.0,
      "proj": 22.2,
      "roster_section": "starter",
      "opp": "vs TEN",
      "when": "Sun 4:05 PM ET",
      "window": "Sun 4p",
      "matchup": "LV 13 vs TEN 0",
-     "stat": "11 rush, 69 yds, 1 TD · 4 rec, 4 tgt, 32 yds",
-     "clock": "11:35 - 3rd",
+     "stat": "13 rush, 77 yds, 1 TD · 4 rec, 4 tgt, 32 yds",
+     "clock": "9:57 - 3rd",
      "slot": "RB"
     },
     {
@@ -183,7 +183,7 @@
      "window": "Sun 4p",
      "matchup": "TEN 0 @ LV 13",
      "stat": "2 rec, 4 tgt, 8 yds",
-     "clock": "11:35 - 3rd",
+     "clock": "9:57 - 3rd",
      "slot": "FLEX"
     },
     {
@@ -309,7 +309,7 @@
      "window": "Sun 4p",
      "matchup": "TEN 0 @ LV 13",
      "stat": "no stats recorded",
-     "clock": "11:35 - 3rd"
+     "clock": "9:57 - 3rd"
     },
     {
      "name": "Spencer Shrader",
@@ -1000,7 +1000,7 @@
      "window": "Sun 4p",
      "matchup": "TEN 0 @ LV 13",
      "stat": "6/12, 41 pass yds · 2 rush, 8 yds",
-     "clock": "11:35 - 3rd",
+     "clock": "9:57 - 3rd",
      "slot": "QB"
     },
     {
@@ -1201,7 +1201,7 @@
      "window": "Sun 4p",
      "matchup": "LV 13 vs TEN 0",
      "stat": "4 rec, 4 tgt, 38 yds",
-     "clock": "11:35 - 3rd"
+     "clock": "9:57 - 3rd"
     },
     {
      "name": "Jameson Williams",
@@ -1545,7 +1545,7 @@
      "window": "Sun 4p",
      "matchup": "TEN 0 @ LV 13",
      "stat": "no stats recorded",
-     "clock": "11:35 - 3rd"
+     "clock": "9:57 - 3rd"
     },
     {
      "name": "Kendrick Bourne",
@@ -1863,7 +1863,7 @@
      "window": "Sun 4p",
      "matchup": "LV 13 vs TEN 0",
      "stat": "1 rec, 1 tgt, 8 yds",
-     "clock": "11:35 - 3rd"
+     "clock": "9:57 - 3rd"
     },
     {
      "name": "DeMario Douglas",
