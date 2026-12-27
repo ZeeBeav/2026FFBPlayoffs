@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 12.8,
-    "champ": 8.2,
-    "second": 4.7,
-    "third": 46.2,
-    "ev": 167,
+    "final": 16.3,
+    "champ": 10.3,
+    "second": 6.0,
+    "third": 44.7,
+    "ev": 188,
     "rs": 165,
-    "ev_total": 332
+    "ev_total": 353
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 37.8,
-    "champ": 26.1,
-    "second": 11.6,
-    "third": 36.1,
-    "ev": 333,
+    "final": 38.7,
+    "champ": 26.7,
+    "second": 12.0,
+    "third": 35.9,
+    "ev": 339,
     "rs": 0,
-    "ev_total": 333
+    "ev_total": 339
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 63.1,
-    "champ": 29.5,
-    "second": 33.6,
-    "third": 12.9,
-    "ev": 431,
+    "final": 62.0,
+    "champ": 28.5,
+    "second": 33.5,
+    "third": 13.4,
+    "ev": 423,
     "rs": 0,
-    "ev_total": 431
+    "ev_total": 423
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 86.3,
-    "champ": 36.2,
-    "second": 50.1,
-    "third": 4.8,
-    "ev": 555,
+    "final": 83.0,
+    "champ": 34.5,
+    "second": 48.5,
+    "third": 6.0,
+    "ev": 535,
     "rs": 0,
-    "ev_total": 555
+    "ev_total": 535
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 3:47 PM ET",
+  "as_of": "Sun Dec 27, 3:54 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,47 +1864,47 @@
   },
   "odds": {
    "Whole": {
-    "final": 12.8,
-    "champ": 8.2,
-    "second": 4.7,
-    "third": 46.2,
-    "ev": 167,
+    "final": 16.3,
+    "champ": 10.3,
+    "second": 6.0,
+    "third": 44.7,
+    "ev": 188,
     "rs": 165,
-    "ev_total": 332
+    "ev_total": 353
    },
    "Easy": {
-    "final": 37.8,
-    "champ": 26.1,
-    "second": 11.6,
-    "third": 36.1,
-    "ev": 333,
+    "final": 38.7,
+    "champ": 26.7,
+    "second": 12.0,
+    "third": 35.9,
+    "ev": 339,
     "rs": 0,
-    "ev_total": 333
+    "ev_total": 339
    },
    "EBris": {
-    "final": 63.1,
-    "champ": 29.5,
-    "second": 33.6,
-    "third": 12.9,
-    "ev": 431,
+    "final": 62.0,
+    "champ": 28.5,
+    "second": 33.5,
+    "third": 13.4,
+    "ev": 423,
     "rs": 0,
-    "ev_total": 431
+    "ev_total": 423
    },
    "Coolers": {
-    "final": 86.3,
-    "champ": 36.2,
-    "second": 50.1,
-    "third": 4.8,
-    "ev": 555,
+    "final": 83.0,
+    "champ": 34.5,
+    "second": 48.5,
+    "third": 6.0,
+    "ev": 535,
     "rs": 0,
-    "ev_total": 555
+    "ev_total": 535
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
-   "Whole": 126.0,
-   "Easy": 74.0,
-   "Coolers": 162.0,
+   "Whole": 129.0,
+   "Easy": 76.0,
+   "Coolers": 160.0,
    "EBris": 152.0
   },
   "kickoff": {
@@ -1985,7 +1985,7 @@
      "day": "Sun Dec 27",
      "window": "Sun 1p",
      "state": "in",
-     "score": "TB 23, ATL 9"
+     "score": "TB 26, ATL 9"
     },
     {
      "game": "LAC @ MIA",
@@ -2009,7 +2009,7 @@
      "day": "Sun Dec 27",
      "window": "Sun 1p",
      "state": "in",
-     "score": "NE 0, NYJ 31"
+     "score": "NE 0, NYJ 34"
     },
     {
      "game": "CAR @ PIT",
@@ -2017,7 +2017,7 @@
      "day": "Sun Dec 27",
      "window": "Sun 1p",
      "state": "in",
-     "score": "CAR 16, PIT 0"
+     "score": "CAR 16, PIT 6"
     },
     {
      "game": "CLE @ BAL",
@@ -2025,7 +2025,7 @@
      "day": "Sun Dec 27",
      "window": "Sun 1p",
      "state": "in",
-     "score": "CLE 6, BAL 20"
+     "score": "CLE 13, BAL 20"
     },
     {
      "game": "TEN @ LV",
@@ -2065,10 +2065,10 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 3:47 PM ET",
+   "as_of": "Sun Dec 27, 3:54 PM ET",
    "teams": {
     "Whole": {
-     "pts": 126.0,
+     "pts": 129.0,
      "proj": 203.1,
      "starters": 9,
      "played": 5,
@@ -2092,12 +2092,12 @@
        "slot": "RB",
        "name": "Justice Hill",
        "nfl": "BAL",
-       "matchup": "BAL 20 vs CLE 6",
+       "matchup": "BAL 20 vs CLE 13",
        "when": "Sun 1:00 PM",
        "state": "live",
        "pts": 22.0,
        "stat": "12 rush, 71 yds, 1 TD \u00b7 1 rec, 2 tgt, 1 yds",
-       "clock": "2:15 - 4th"
+       "clock": "2:00 - 4th"
       },
       {
        "slot": "WR-TE",
@@ -2136,9 +2136,9 @@
        "matchup": "ARI 16 @ NO 38",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 9.0,
-       "stat": "1 rush, 8 yds \u00b7 4 rec, 7 tgt, 30 yds",
-       "clock": "10:06 - 4th"
+       "pts": 12.0,
+       "stat": "1 rush, 8 yds \u00b7 4 rec, 7 tgt, 42 yds",
+       "clock": "7:52 - 4th"
       },
       {
        "slot": "DST",
@@ -2173,7 +2173,7 @@
      ]
     },
     "Easy": {
-     "pts": 74.0,
+     "pts": 76.0,
      "proj": 198.5,
      "starters": 9,
      "played": 2,
@@ -2188,12 +2188,12 @@
        "slot": "QB",
        "name": "Jacoby Brissett",
        "nfl": "BAL",
-       "matchup": "BAL 20 vs CLE 6",
+       "matchup": "BAL 20 vs CLE 13",
        "when": "Sun 1:00 PM",
        "state": "live",
        "pts": 14.0,
        "stat": "16/25, 170 pass yds \u00b7 1 pass TD \u00b7 1 INT \u00b7 3 rush, 14 yds",
-       "clock": "2:15 - 4th"
+       "clock": "2:00 - 4th"
       },
       {
        "slot": "WR-TE",
@@ -2209,12 +2209,12 @@
        "slot": "RB-WR-TE",
        "name": "Rhamondre Stevenson",
        "nfl": "NE",
-       "matchup": "NE 0 @ NYJ 31",
+       "matchup": "NE 0 @ NYJ 34",
        "when": "Sun 1:00 PM",
        "state": "live",
        "pts": 13.0,
        "stat": "6 rush, 25 yds \u00b7 4 rec, 4 tgt, 19 yds",
-       "clock": "5:24 - 4th"
+       "clock": "2:00 - 4th"
       },
       {
        "slot": "K",
@@ -2230,12 +2230,12 @@
        "slot": "DST",
        "name": "Patriots",
        "nfl": "NE",
-       "matchup": "NE 0 @ NYJ 31",
+       "matchup": "NE 0 @ NYJ 34",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 4.0,
-       "stat": "1 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 31 PA \u00b7 455 yds allowed",
-       "clock": "5:24 - 4th"
+       "pts": 6.0,
+       "stat": "2 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 34 PA \u00b7 450 yds allowed",
+       "clock": "2:00 - 4th"
       }
      ],
      "left_rows": [
@@ -2278,7 +2278,7 @@
      ]
     },
     "Coolers": {
-     "pts": 162.0,
+     "pts": 160.0,
      "proj": 186.1,
      "starters": 9,
      "played": 5,
@@ -2292,12 +2292,12 @@
        "slot": "RB",
        "name": "Chuba Hubbard",
        "nfl": "CAR",
-       "matchup": "CAR 16 @ PIT 0",
+       "matchup": "CAR 16 @ PIT 6",
        "when": "Sun 1:00 PM",
        "state": "live",
        "pts": 28.0,
        "stat": "20 rush, 112 yds, 1 TD \u00b7 2 rec, 4 tgt, 13 yds \u00b7 2 fumble lost",
-       "clock": "7:53 - 4th"
+       "clock": "5:03 - 4th"
       },
       {
        "slot": "RB",
@@ -2353,12 +2353,12 @@
        "slot": "DST",
        "name": "Ravens",
        "nfl": "BAL",
-       "matchup": "BAL 20 vs CLE 6",
+       "matchup": "BAL 20 vs CLE 13",
        "when": "Sun 1:00 PM",
        "state": "live",
-       "pts": 35.0,
-       "stat": "7 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 6 PA \u00b7 225 yds allowed",
-       "clock": "2:15 - 4th"
+       "pts": 33.0,
+       "stat": "7 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 13 PA \u00b7 229 yds allowed",
+       "clock": "2:00 - 4th"
       }
      ],
      "left_rows": [
@@ -2428,12 +2428,12 @@
        "slot": "WR-TE",
        "name": "Tetairoa McMillan",
        "nfl": "CAR",
-       "matchup": "CAR 16 @ PIT 0",
+       "matchup": "CAR 16 @ PIT 6",
        "when": "Sun 1:00 PM",
        "state": "live",
        "pts": 27.0,
        "stat": "9 rec, 13 tgt, 98 yds",
-       "clock": "7:53 - 4th"
+       "clock": "5:03 - 4th"
       },
       {
        "slot": "WR-TE",
@@ -2493,10 +2493,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.252,
-   "Easy": 0.567,
-   "Coolers": 0.271,
-   "EBris": 0.262
+   "Whole": 0.248,
+   "Easy": 0.557,
+   "Coolers": 0.264,
+   "EBris": 0.256
   },
   "odds_model": "v2"
  }
