@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 8:39 PM ET",
+ "as_of": "Sat Dec 26, 8:46 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -375,8 +375,8 @@
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
-     "stat": "3/3, 28 pass yds",
-     "clock": "1:03 - 1st",
+     "stat": "4/6, 42 pass yds · 1 rush, 6 yds",
+     "clock": "13:08 - 2nd",
      "slot": "QB"
     },
     {
@@ -394,7 +394,7 @@
      "window": "Sat",
      "matchup": "MIN 7 vs WAS 0",
      "stat": "5 rush, 15 yds · 1 rec, 1 tgt, 8 yds",
-     "clock": "1:03 - 1st",
+     "clock": "13:08 - 2nd",
      "slot": "RB"
     },
     {
@@ -478,7 +478,7 @@
      "window": "Sat",
      "matchup": "MIN 7 vs WAS 0",
      "stat": "no stats recorded",
-     "clock": "1:03 - 1st",
+     "clock": "13:08 - 2nd",
      "slot": "FLEX"
     },
     {
@@ -747,7 +747,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
      "stat": "1 rec, 1 tgt, 7 yds",
-     "clock": "1:03 - 1st",
+     "clock": "13:08 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1011,8 +1011,8 @@
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
-     "stat": "2 rec, 2 tgt, 21 yds",
-     "clock": "1:03 - 1st",
+     "stat": "2 rec, 2 tgt, 22 yds",
+     "clock": "13:08 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1375,6 +1375,23 @@
    ],
    "not_counting": [
     {
+     "name": "Jacory Croskey-Merritt",
+     "cbs_name": "Jacory Croskey-Merritt",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "WAS",
+     "state": "live",
+     "pts": 1,
+     "proj": 9.0,
+     "roster_section": "starter",
+     "opp": "@ MIN",
+     "when": "Sat 8:00 PM ET",
+     "window": "Sat",
+     "matchup": "WAS 0 @ MIN 7",
+     "stat": "4 rush, 31 yds",
+     "clock": "13:08 - 2nd"
+    },
+    {
      "name": "Bhayshul Tuten",
      "cbs_name": "Bhayshul Tuten",
      "pos": "RB",
@@ -1401,23 +1418,6 @@
      "opp": "vs NE",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p"
-    },
-    {
-     "name": "Jacory Croskey-Merritt",
-     "cbs_name": "Jacory Croskey-Merritt",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "WAS",
-     "state": "live",
-     "pts": 0,
-     "proj": 9.0,
-     "roster_section": "starter",
-     "opp": "@ MIN",
-     "when": "Sat 8:00 PM ET",
-     "window": "Sat",
-     "matchup": "WAS 0 @ MIN 7",
-     "stat": "2 rush, 3 yds",
-     "clock": "1:03 - 1st"
     },
     {
      "name": "Jawhar Jordan",
@@ -1984,7 +1984,7 @@
      "window": "Sat",
      "matchup": "MIN 7 vs WAS 0",
      "stat": "FG 0/0 · XP 1/1",
-     "clock": "1:03 - 1st",
+     "clock": "13:08 - 2nd",
      "slot": "K"
     },
     {
@@ -2119,7 +2119,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
      "stat": "no stats recorded",
-     "clock": "1:03 - 1st"
+     "clock": "13:08 - 2nd"
     },
     {
      "name": "Christian Kirk",
@@ -2180,10 +2180,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 22.0,
+    "16": 25.0,
     "17": null
    },
-   "total": 184.0,
+   "total": 187.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2233,6 +2233,24 @@
      "slot": "RB"
     },
     {
+     "name": "Chig Okonkwo",
+     "cbs_name": "Chigoziem Okonkwo",
+     "pos": "TE",
+     "grp": "WRTE",
+     "nfl": "WAS",
+     "state": "live",
+     "pts": 3.0,
+     "proj": 10.1,
+     "roster_section": "bench",
+     "opp": "@ MIN",
+     "when": "Sat 8:00 PM ET",
+     "window": "Sat",
+     "matchup": "WAS 0 @ MIN 7",
+     "stat": "1 rec, 1 tgt, 13 yds",
+     "clock": "13:08 - 2nd",
+     "slot": "WR/TE"
+    },
+    {
      "name": "CeeDee Lamb",
      "cbs_name": "CeeDee Lamb",
      "pos": "WR",
@@ -2273,21 +2291,6 @@
      "proj": 26.0,
      "roster_section": "starter",
      "opp": "vs CLE",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Ladd McConkey",
-     "cbs_name": "Ladd McConkey",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "LAC",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 22.1,
-     "roster_section": "starter",
-     "opp": "@ MIA",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "slot": "FLEX"
@@ -2367,6 +2370,20 @@
      "window": "Sun 4p"
     },
     {
+     "name": "Ladd McConkey",
+     "cbs_name": "Ladd McConkey",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "LAC",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 22.1,
+     "roster_section": "starter",
+     "opp": "@ MIA",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
+    },
+    {
      "name": "Isaiah Likely",
      "cbs_name": "Isaiah Likely",
      "pos": "TE",
@@ -2407,30 +2424,13 @@
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p"
-    },
-    {
-     "name": "Chig Okonkwo",
-     "cbs_name": "Chigoziem Okonkwo",
-     "pos": "TE",
-     "grp": "WRTE",
-     "nfl": "WAS",
-     "state": "live",
-     "pts": 0,
-     "proj": 10.1,
-     "roster_section": "bench",
-     "opp": "@ MIN",
-     "when": "Sat 8:00 PM ET",
-     "window": "Sat",
-     "matchup": "WAS 0 @ MIN 7",
-     "stat": "no stats recorded",
-     "clock": "1:03 - 1st"
     }
    ],
    "optimal_counts": {
     "total": 9,
     "played": 1,
-    "live": 0,
-    "left": 8
+    "live": 1,
+    "left": 7
    },
    "roster_counts": {
     "total": 16,
