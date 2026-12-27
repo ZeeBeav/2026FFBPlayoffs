@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 29.2,
-    "champ": 15.2,
-    "second": 14.0,
-    "third": 40.4,
-    "ev": 261,
+    "final": 8.6,
+    "champ": 4.9,
+    "second": 3.7,
+    "third": 56.9,
+    "ev": 152,
     "rs": 165,
-    "ev_total": 426
+    "ev_total": 317
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 69.9,
-    "champ": 46.8,
-    "second": 23.1,
-    "third": 19.1,
-    "ev": 532,
+    "final": 84.5,
+    "champ": 58.8,
+    "second": 25.7,
+    "third": 9.2,
+    "ev": 628,
     "rs": 0,
-    "ev_total": 532
+    "ev_total": 628
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 53.9,
-    "champ": 17.7,
-    "second": 36.1,
-    "third": 16.7,
-    "ev": 353,
+    "final": 18.2,
+    "champ": 7.7,
+    "second": 10.5,
+    "third": 29.5,
+    "ev": 164,
     "rs": 0,
-    "ev_total": 353
+    "ev_total": 164
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 47.0,
-    "champ": 20.3,
-    "second": 26.8,
-    "third": 23.8,
-    "ev": 339,
+    "final": 88.7,
+    "champ": 28.6,
+    "second": 60.1,
+    "third": 4.4,
+    "ev": 541,
     "rs": 0,
-    "ev_total": 339
+    "ev_total": 541
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sat Dec 26, 11:06 PM ET",
+  "as_of": "Sun Dec 27, 1:06 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,47 +1864,47 @@
   },
   "odds": {
    "Whole": {
-    "final": 29.2,
-    "champ": 15.2,
-    "second": 14.0,
-    "third": 40.4,
-    "ev": 261,
+    "final": 8.6,
+    "champ": 4.9,
+    "second": 3.7,
+    "third": 56.9,
+    "ev": 152,
     "rs": 165,
-    "ev_total": 426
+    "ev_total": 317
    },
    "Easy": {
-    "final": 69.9,
-    "champ": 46.8,
-    "second": 23.1,
-    "third": 19.1,
-    "ev": 532,
+    "final": 84.5,
+    "champ": 58.8,
+    "second": 25.7,
+    "third": 9.2,
+    "ev": 628,
     "rs": 0,
-    "ev_total": 532
+    "ev_total": 628
    },
    "EBris": {
-    "final": 53.9,
-    "champ": 17.7,
-    "second": 36.1,
-    "third": 16.7,
-    "ev": 353,
+    "final": 18.2,
+    "champ": 7.7,
+    "second": 10.5,
+    "third": 29.5,
+    "ev": 164,
     "rs": 0,
-    "ev_total": 353
+    "ev_total": 164
    },
    "Coolers": {
-    "final": 47.0,
-    "champ": 20.3,
-    "second": 26.8,
-    "third": 23.8,
-    "ev": 339,
+    "final": 88.7,
+    "champ": 28.6,
+    "second": 60.1,
+    "third": 4.4,
+    "ev": 541,
     "rs": 0,
-    "ev_total": 339
+    "ev_total": 541
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
    "Whole": 95.0,
-   "Easy": 43.0,
-   "Coolers": 99.0,
+   "Easy": 87.0,
+   "Coolers": 142.0,
    "EBris": 125.0
   },
   "kickoff": {
@@ -1914,10 +1914,9 @@
   "slate": {
    "total": 16,
    "final": 6,
-   "live": 0,
-   "left": 10,
+   "live": 6,
+   "left": 4,
    "by_window": {
-    "Sun 1p": 6,
     "Sun 4p": 2,
     "SNF": 1,
     "MNF": 1
@@ -1985,42 +1984,48 @@
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 1p",
-     "state": "pre"
+     "state": "in",
+     "score": "TB 0, ATL 0"
     },
     {
      "game": "LAC @ MIA",
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 1p",
-     "state": "pre"
+     "state": "in",
+     "score": "LAC 0, MIA 0"
     },
     {
      "game": "ARI @ NO",
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 1p",
-     "state": "pre"
+     "state": "in",
+     "score": "ARI 0, NO 0"
     },
     {
      "game": "NE @ NYJ",
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 1p",
-     "state": "pre"
+     "state": "in",
+     "score": "NE 0, NYJ 0"
     },
     {
      "game": "CAR @ PIT",
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 1p",
-     "state": "pre"
+     "state": "in",
+     "score": "CAR 0, PIT 0"
     },
     {
      "game": "CLE @ BAL",
      "when": "Sun 1:00 PM ET",
      "day": "Sun Dec 27",
      "window": "Sun 1p",
-     "state": "pre"
+     "state": "in",
+     "score": "CLE 0, BAL 0"
     },
     {
      "game": "TEN @ LV",
@@ -2055,23 +2060,22 @@
   "starters": {
    "total": 36,
    "played": 18,
-   "live": 0,
-   "left": 18
+   "live": 9,
+   "left": 9
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sat Dec 26, 11:06 PM ET",
+   "as_of": "Sun Dec 27, 1:06 PM ET",
    "teams": {
     "Whole": {
      "pts": 95.0,
-     "proj": 202.5,
+     "proj": 203.1,
      "starters": 9,
      "played": 5,
-     "live": 0,
-     "left": 4,
+     "live": 2,
+     "left": 2,
      "left_by_window": {
-      "SNF": 2,
-      "Sun 1p": 2
+      "SNF": 2
      },
      "played_rows": [
       {
@@ -2083,6 +2087,17 @@
        "state": "final",
        "pts": 9.0,
        "stat": "10 rush, 30 yds \u00b7 3 rec, 3 tgt, 22 yds"
+      },
+      {
+       "slot": "RB",
+       "name": "Justice Hill",
+       "nfl": "BAL",
+       "matchup": "BAL 0 vs CLE 0",
+       "when": "Sun 1:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "14:01 - 1st"
       },
       {
        "slot": "WR-TE",
@@ -2115,6 +2130,17 @@
        "stat": "1 rush, 1 yds \u00b7 9 rec, 11 tgt, 121 yds, 1 TD"
       },
       {
+       "slot": "RB-WR-TE",
+       "name": "Harrison Wallace III",
+       "nfl": "ARI",
+       "matchup": "ARI 0 @ NO 0",
+       "when": "Sun 1:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "13:01 - 1st"
+      },
+      {
        "slot": "DST",
        "name": "Vikings",
        "nfl": "MIN",
@@ -2127,31 +2153,13 @@
      ],
      "left_rows": [
       {
-       "slot": "RB",
-       "name": "Justice Hill",
-       "nfl": "BAL",
-       "opp": "vs CLE",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 20.5
-      },
-      {
-       "slot": "RB-WR-TE",
-       "name": "Harrison Wallace III",
-       "nfl": "ARI",
-       "opp": "@ NO",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 18.5
-      },
-      {
        "slot": "QB",
        "name": "Trevor Lawrence",
        "nfl": "JAX",
        "opp": "@ DAL",
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
-       "proj": 29.7
+       "proj": 29.9
       },
       {
        "slot": "K",
@@ -2160,23 +2168,55 @@
        "opp": "vs JAX",
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
-       "proj": 17.2
+       "proj": 17.5
       }
      ]
     },
     "Easy": {
-     "pts": 43.0,
-     "proj": 178.3,
+     "pts": 87.0,
+     "proj": 181.5,
      "starters": 9,
      "played": 2,
-     "live": 0,
-     "left": 7,
+     "live": 4,
+     "left": 3,
      "left_by_window": {
-      "Sun 1p": 4,
       "MNF": 2,
       "Sun 4p": 1
      },
      "played_rows": [
+      {
+       "slot": "QB",
+       "name": "Jacoby Brissett",
+       "nfl": "BAL",
+       "matchup": "BAL 0 vs CLE 0",
+       "when": "Sun 1:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "0/0, 0 pass yds",
+       "clock": "14:01 - 1st"
+      },
+      {
+       "slot": "RB",
+       "name": "Rhamondre Stevenson",
+       "nfl": "NE",
+       "matchup": "NE 0 @ NYJ 0",
+       "when": "Sun 1:00 PM",
+       "state": "live",
+       "pts": 1,
+       "stat": "4 rush, 19 yds",
+       "clock": "12:57 - 1st"
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Drake London",
+       "nfl": "ATL",
+       "matchup": "ATL 0 vs TB 0",
+       "when": "Sun 1:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "13:32 - 1st"
+      },
       {
        "slot": "WR-TE",
        "name": "DJ Moore",
@@ -2196,45 +2236,20 @@
        "state": "final",
        "pts": 21.0,
        "stat": "FG 2/2 \u00b7 (35, 56 yd) \u00b7 XP 5/5"
-      }
-     ],
-     "left_rows": [
-      {
-       "slot": "QB",
-       "name": "Jacoby Brissett",
-       "nfl": "BAL",
-       "opp": "vs CLE",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 14.0
-      },
-      {
-       "slot": "RB",
-       "name": "Rhamondre Stevenson",
-       "nfl": "NE",
-       "opp": "@ NYJ",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 18.3
-      },
-      {
-       "slot": "WR-TE",
-       "name": "Drake London",
-       "nfl": "ATL",
-       "opp": "vs TB",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 0
       },
       {
        "slot": "DST",
        "name": "Patriots",
        "nfl": "NE",
-       "opp": "@ NYJ",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 15.2
-      },
+       "matchup": "NE 0 @ NYJ 0",
+       "when": "Sun 1:00 PM",
+       "state": "live",
+       "pts": 43.0,
+       "stat": "0 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 0 yds allowed",
+       "clock": "12:57 - 1st"
+      }
+     ],
+     "left_rows": [
       {
        "slot": "RB-WR-TE",
        "name": "Tony Pollard",
@@ -2260,22 +2275,32 @@
        "opp": "@ DET",
        "window": "MNF",
        "when": "Mon 8:15 PM ET",
-       "proj": 25.7
+       "proj": 25.6
       }
      ]
     },
     "Coolers": {
-     "pts": 99.0,
-     "proj": 185.7,
+     "pts": 142.0,
+     "proj": 186.1,
      "starters": 9,
      "played": 5,
-     "live": 0,
-     "left": 4,
+     "live": 2,
+     "left": 2,
      "left_by_window": {
-      "Sun 4p": 2,
-      "Sun 1p": 2
+      "Sun 4p": 2
      },
      "played_rows": [
+      {
+       "slot": "RB",
+       "name": "Chuba Hubbard",
+       "nfl": "CAR",
+       "matchup": "CAR 0 @ PIT 0",
+       "when": "Sun 1:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "13:29 - 1st"
+      },
       {
        "slot": "RB",
        "name": "Aaron Jones",
@@ -2325,27 +2350,20 @@
        "state": "final",
        "pts": 20.0,
        "stat": "FG 2/2 \u00b7 (57, 39 yd) \u00b7 XP 2/2"
-      }
-     ],
-     "left_rows": [
-      {
-       "slot": "RB",
-       "name": "Chuba Hubbard",
-       "nfl": "CAR",
-       "opp": "@ PIT",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 25.7
       },
       {
        "slot": "DST",
        "name": "Ravens",
        "nfl": "BAL",
-       "opp": "vs CLE",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 18.0
-      },
+       "matchup": "BAL 0 vs CLE 0",
+       "when": "Sun 1:00 PM",
+       "state": "live",
+       "pts": 43.0,
+       "stat": "0 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 4 yds allowed",
+       "clock": "14:01 - 1st"
+      }
+     ],
+     "left_rows": [
       {
        "slot": "QB",
        "name": "Fernando Mendoza",
@@ -2362,7 +2380,7 @@
        "opp": "vs SF",
        "window": "Sun 4p",
        "when": "Sun 4:25 PM ET",
-       "proj": 19.2
+       "proj": 19.3
       }
      ]
     },
@@ -2371,11 +2389,10 @@
      "proj": 189.8,
      "starters": 9,
      "played": 6,
-     "live": 0,
-     "left": 3,
+     "live": 1,
+     "left": 2,
      "left_by_window": {
       "MNF": 1,
-      "Sun 1p": 1,
       "SNF": 1
      },
      "played_rows": [
@@ -2411,6 +2428,17 @@
       },
       {
        "slot": "WR-TE",
+       "name": "Tetairoa McMillan",
+       "nfl": "CAR",
+       "matchup": "CAR 0 @ PIT 0",
+       "when": "Sun 1:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "13:29 - 1st"
+      },
+      {
+       "slot": "WR-TE",
        "name": "Christian Watson",
        "nfl": "GB",
        "matchup": "GB 19 @ CHI 21",
@@ -2442,15 +2470,6 @@
      ],
      "left_rows": [
       {
-       "slot": "WR-TE",
-       "name": "Tetairoa McMillan",
-       "nfl": "CAR",
-       "opp": "@ PIT",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 25.4
-      },
-      {
        "slot": "K",
        "name": "Cam Little",
        "nfl": "JAX",
@@ -2476,10 +2495,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.424,
-   "Easy": 0.782,
-   "Coolers": 0.485,
-   "EBris": 0.378
+   "Whole": 0.421,
+   "Easy": 0.778,
+   "Coolers": 0.48,
+   "EBris": 0.375
   },
   "odds_model": "v2"
  }
