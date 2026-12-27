@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 7:22 PM ET",
+ "as_of": "Sat Dec 26, 7:29 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -77,9 +77,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 41 @ IND 16",
+     "matchup": "CIN 41 @ IND 23",
      "stat": "17/23, 117 pass yds · 4 pass TD · 1 rush, 8 yds",
-     "clock": "7:51 - 4th",
+     "clock": "3:37 - 4th",
      "slot": "QB"
     },
     {
@@ -301,15 +301,15 @@
      "grp": "K",
      "nfl": "IND",
      "state": "live",
-     "pts": 3.0,
+     "pts": 4.0,
      "proj": 15.2,
      "roster_section": "bench",
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 16 vs CIN 41",
-     "stat": "FG 1/1 · (31 yd) · XP 1/2",
-     "clock": "7:51 - 4th"
+     "matchup": "IND 23 vs CIN 41",
+     "stat": "FG 1/1 · (31 yd) · XP 2/3",
+     "clock": "3:37 - 4th"
     },
     {
      "name": "Bills",
@@ -358,10 +358,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 73.0,
+    "16": 88.0,
     "17": null
    },
-   "total": 303.0,
+   "total": 318.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -415,15 +415,15 @@
      "grp": "WRTE",
      "nfl": "IND",
      "state": "live",
-     "pts": 14.0,
+     "pts": 29.0,
      "proj": 15.3,
      "roster_section": "starter",
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 16 vs CIN 41",
-     "stat": "5 rec, 8 tgt, 47 yds",
-     "clock": "7:51 - 4th",
+     "matchup": "IND 23 vs CIN 41",
+     "stat": "7 rec, 10 tgt, 83 yds, 1 TD",
+     "clock": "3:37 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -829,9 +829,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 41 @ IND 16",
+     "matchup": "CIN 41 @ IND 23",
      "stat": "no stats recorded",
-     "clock": "7:51 - 4th"
+     "clock": "3:37 - 4th"
     },
     {
      "name": "Hunter Henry",
@@ -1244,9 +1244,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 41 @ IND 16",
+     "matchup": "CIN 41 @ IND 23",
      "stat": "20 rush, 137 yds, 1 TD · 3 rec, 4 tgt, 29 yds, 1 TD",
-     "clock": "7:51 - 4th",
+     "clock": "3:37 - 4th",
      "slot": "RB"
     },
     {
@@ -1525,10 +1525,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 73.0,
+    "16": 76.0,
     "17": null
    },
-   "total": 237.0,
+   "total": 240.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1571,15 +1571,15 @@
      "grp": "RB",
      "nfl": "IND",
      "state": "live",
-     "pts": 2.0,
+     "pts": 5.0,
      "proj": 5.0,
      "roster_section": "bench",
      "opp": "vs CIN",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "IND 16 vs CIN 41",
-     "stat": "3 rush, 6 yds · 1 rec, 1 tgt, 10 yds",
-     "clock": "7:51 - 4th",
+     "matchup": "IND 23 vs CIN 41",
+     "stat": "5 rush, 21 yds · 1 rec, 1 tgt, 10 yds",
+     "clock": "3:37 - 4th",
      "slot": "RB"
     },
     {
@@ -1923,9 +1923,9 @@
      "opp": "@ IND",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "matchup": "CIN 41 @ IND 16",
+     "matchup": "CIN 41 @ IND 23",
      "stat": "5 rec, 5 tgt, 30 yds, 1 TD",
-     "clock": "7:51 - 4th",
+     "clock": "3:37 - 4th",
      "slot": "WR/TE"
     },
     {
