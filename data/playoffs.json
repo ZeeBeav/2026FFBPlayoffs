@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 32.0,
-    "champ": 17.7,
-    "second": 14.3,
-    "third": 41.0,
-    "ev": 284,
+    "final": 82.1,
+    "champ": 45.2,
+    "second": 37.0,
+    "third": 10.9,
+    "ev": 573,
     "rs": 165,
-    "ev_total": 449
+    "ev_total": 738
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 68.7,
-    "champ": 45.4,
-    "second": 23.3,
-    "third": 19.5,
-    "ev": 522,
+    "final": 55.0,
+    "champ": 32.3,
+    "second": 22.7,
+    "third": 30.5,
+    "ev": 429,
     "rs": 0,
-    "ev_total": 522
+    "ev_total": 429
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 51.8,
-    "champ": 16.9,
-    "second": 34.9,
-    "third": 16.7,
-    "ev": 340,
+    "final": 31.2,
+    "champ": 9.9,
+    "second": 21.3,
+    "third": 25.4,
+    "ev": 229,
     "rs": 0,
-    "ev_total": 340
+    "ev_total": 229
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 47.5,
-    "champ": 20.0,
-    "second": 27.5,
-    "third": 22.8,
-    "ev": 339,
+    "final": 31.7,
+    "champ": 12.6,
+    "second": 19.0,
+    "third": 33.2,
+    "ev": 253,
     "rs": 0,
-    "ev_total": 339
+    "ev_total": 253
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sat Dec 26, 7:43 PM ET",
+  "as_of": "Sat Dec 26, 8:11 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,45 +1864,45 @@
   },
   "odds": {
    "Whole": {
-    "final": 32.0,
-    "champ": 17.7,
-    "second": 14.3,
-    "third": 41.0,
-    "ev": 284,
+    "final": 82.1,
+    "champ": 45.2,
+    "second": 37.0,
+    "third": 10.9,
+    "ev": 573,
     "rs": 165,
-    "ev_total": 449
+    "ev_total": 738
    },
    "Easy": {
-    "final": 68.7,
-    "champ": 45.4,
-    "second": 23.3,
-    "third": 19.5,
-    "ev": 522,
+    "final": 55.0,
+    "champ": 32.3,
+    "second": 22.7,
+    "third": 30.5,
+    "ev": 429,
     "rs": 0,
-    "ev_total": 522
+    "ev_total": 429
    },
    "EBris": {
-    "final": 51.8,
-    "champ": 16.9,
-    "second": 34.9,
-    "third": 16.7,
-    "ev": 340,
+    "final": 31.2,
+    "champ": 9.9,
+    "second": 21.3,
+    "third": 25.4,
+    "ev": 229,
     "rs": 0,
-    "ev_total": 340
+    "ev_total": 229
    },
    "Coolers": {
-    "final": 47.5,
-    "champ": 20.0,
-    "second": 27.5,
-    "third": 22.8,
-    "ev": 339,
+    "final": 31.7,
+    "champ": 12.6,
+    "second": 19.0,
+    "third": 33.2,
+    "ev": 253,
     "rs": 0,
-    "ev_total": 339
+    "ev_total": 253
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
-   "Whole": 78.0,
+   "Whole": 121.0,
    "Easy": 43.0,
    "Coolers": 62.0,
    "EBris": 125.0
@@ -1914,10 +1914,9 @@
   "slate": {
    "total": 16,
    "final": 5,
-   "live": 0,
-   "left": 11,
+   "live": 1,
+   "left": 10,
    "by_window": {
-    "Sat": 1,
     "Sun 1p": 6,
     "Sun 4p": 2,
     "SNF": 1,
@@ -1978,7 +1977,8 @@
      "when": "Sat 8:00 PM ET",
      "day": "Sat Dec 26",
      "window": "Sat",
-     "state": "pre"
+     "state": "in",
+     "score": "WSH 0, MIN 0"
     },
     {
      "game": "TB @ ATL",
@@ -2055,24 +2055,23 @@
   "starters": {
    "total": 36,
    "played": 15,
-   "live": 0,
-   "left": 21
+   "live": 3,
+   "left": 18
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sat Dec 26, 7:43 PM ET",
+   "as_of": "Sat Dec 26, 8:11 PM ET",
    "teams": {
     "Whole": {
-     "pts": 78.0,
+     "pts": 121.0,
      "proj": 202.7,
      "starters": 9,
      "played": 4,
-     "live": 0,
-     "left": 5,
+     "live": 1,
+     "left": 4,
      "left_by_window": {
       "SNF": 2,
-      "Sun 1p": 2,
-      "Sat": 1
+      "Sun 1p": 2
      },
      "played_rows": [
       {
@@ -2114,18 +2113,20 @@
        "state": "final",
        "pts": 38.0,
        "stat": "1 rush, 1 yds \u00b7 9 rec, 11 tgt, 121 yds, 1 TD"
-      }
-     ],
-     "left_rows": [
+      },
       {
        "slot": "DST",
        "name": "Vikings",
        "nfl": "MIN",
-       "opp": "vs WAS",
-       "window": "Sat",
-       "when": "Sat 8:00 PM ET",
-       "proj": 18.5
-      },
+       "matchup": "MIN 0 vs WAS 0",
+       "when": "Sat 8:00 PM",
+       "state": "live",
+       "pts": 43.0,
+       "stat": "0 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 0 yds allowed",
+       "clock": "15:00 - 1st"
+      }
+     ],
+     "left_rows": [
       {
        "slot": "RB",
        "name": "Justice Hill",
@@ -2269,14 +2270,24 @@
      "proj": 185.7,
      "starters": 9,
      "played": 3,
-     "live": 0,
-     "left": 6,
+     "live": 2,
+     "left": 4,
      "left_by_window": {
       "Sun 4p": 2,
-      "Sun 1p": 2,
-      "Sat": 2
+      "Sun 1p": 2
      },
      "played_rows": [
+      {
+       "slot": "RB",
+       "name": "Aaron Jones",
+       "nfl": "MIN",
+       "matchup": "MIN 0 vs WAS 0",
+       "when": "Sat 8:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "15:00 - 1st"
+      },
       {
        "slot": "WR-TE",
        "name": "Tee Higgins",
@@ -2286,6 +2297,17 @@
        "state": "final",
        "pts": 8.0,
        "stat": "1 rec, 2 tgt, 3 yds, 1 TD"
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Justin Jefferson",
+       "nfl": "MIN",
+       "matchup": "MIN 0 vs WAS 0",
+       "when": "Sat 8:00 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "15:00 - 1st"
       },
       {
        "slot": "RB-WR-TE",
@@ -2309,24 +2331,6 @@
       }
      ],
      "left_rows": [
-      {
-       "slot": "RB",
-       "name": "Aaron Jones",
-       "nfl": "MIN",
-       "opp": "vs WAS",
-       "window": "Sat",
-       "when": "Sat 8:00 PM ET",
-       "proj": 12.1
-      },
-      {
-       "slot": "WR-TE",
-       "name": "Justin Jefferson",
-       "nfl": "MIN",
-       "opp": "vs WAS",
-       "window": "Sat",
-       "when": "Sat 8:00 PM ET",
-       "proj": 26.5
-      },
       {
        "slot": "RB",
        "name": "Chuba Hubbard",
