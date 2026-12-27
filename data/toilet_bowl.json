@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 6:54 PM ET",
+ "as_of": "Sat Dec 26, 7:01 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -79,7 +79,7 @@
      "window": "Sat",
      "matchup": "CIN 34 @ IND 16",
      "stat": "15/19, 105 pass yds · 3 pass TD",
-     "clock": "0:50 - 3rd",
+     "clock": "12:55 - 4th",
      "slot": "QB"
     },
     {
@@ -309,7 +309,7 @@
      "window": "Sat",
      "matchup": "IND 16 vs CIN 34",
      "stat": "FG 1/1 · (31 yd) · XP 1/2",
-     "clock": "0:50 - 3rd"
+     "clock": "12:55 - 4th"
     },
     {
      "name": "Bills",
@@ -358,10 +358,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 68.0,
+    "16": 73.0,
     "17": null
    },
-   "total": 298.0,
+   "total": 303.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -409,6 +409,24 @@
      "slot": "RB"
     },
     {
+     "name": "Tyler Warren",
+     "cbs_name": "Tyler Warren",
+     "pos": "TE",
+     "grp": "WRTE",
+     "nfl": "IND",
+     "state": "live",
+     "pts": 14.0,
+     "proj": 15.3,
+     "roster_section": "starter",
+     "opp": "vs CIN",
+     "when": "Sat 4:30 PM ET",
+     "window": "Sat",
+     "matchup": "IND 16 vs CIN 34",
+     "stat": "5 rec, 7 tgt, 47 yds",
+     "clock": "12:55 - 4th",
+     "slot": "WR/TE"
+    },
+    {
      "name": "Jaylen Waddle",
      "cbs_name": "Jaylen Waddle",
      "pos": "WR",
@@ -440,24 +458,6 @@
      "window": "Thu",
      "matchup": "PHI 13 vs HOU 17",
      "stat": "3 rec, 7 tgt, 44 yds",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Tyler Warren",
-     "cbs_name": "Tyler Warren",
-     "pos": "TE",
-     "grp": "WRTE",
-     "nfl": "IND",
-     "state": "live",
-     "pts": 9.0,
-     "proj": 15.3,
-     "roster_section": "starter",
-     "opp": "vs CIN",
-     "when": "Sat 4:30 PM ET",
-     "window": "Sat",
-     "matchup": "IND 16 vs CIN 34",
-     "stat": "4 rec, 6 tgt, 35 yds",
-     "clock": "0:50 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -831,7 +831,7 @@
      "window": "Sat",
      "matchup": "CIN 34 @ IND 16",
      "stat": "no stats recorded",
-     "clock": "0:50 - 3rd"
+     "clock": "12:55 - 4th"
     },
     {
      "name": "Hunter Henry",
@@ -1246,7 +1246,7 @@
      "window": "Sat",
      "matchup": "CIN 34 @ IND 16",
      "stat": "17 rush, 131 yds, 1 TD · 2 rec, 3 tgt, 26 yds",
-     "clock": "0:50 - 3rd",
+     "clock": "12:55 - 4th",
      "slot": "RB"
     },
     {
@@ -1578,8 +1578,8 @@
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
      "matchup": "IND 16 vs CIN 34",
-     "stat": "3 rush, 6 yds · 1 rec, 1 tgt, 10 yds",
-     "clock": "0:50 - 3rd",
+     "stat": "3 rush, 6 yds · 1 rec, 2 tgt, 10 yds",
+     "clock": "12:55 - 4th",
      "slot": "RB"
     },
     {
@@ -1925,7 +1925,7 @@
      "window": "Sat",
      "matchup": "CIN 34 @ IND 16",
      "stat": "5 rec, 5 tgt, 30 yds, 1 TD",
-     "clock": "0:50 - 3rd",
+     "clock": "12:55 - 4th",
      "slot": "WR/TE"
     },
     {
