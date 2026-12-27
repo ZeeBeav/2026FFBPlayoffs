@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 27.5,
-    "champ": 16.9,
-    "second": 10.6,
-    "third": 36.0,
-    "ev": 251,
+    "final": 25.9,
+    "champ": 15.8,
+    "second": 10.2,
+    "third": 38.3,
+    "ev": 243,
     "rs": 165,
-    "ev_total": 416
+    "ev_total": 408
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 26.5,
-    "champ": 18.1,
-    "second": 8.3,
-    "third": 45.2,
-    "ev": 266,
+    "final": 35.0,
+    "champ": 24.0,
+    "second": 11.0,
+    "third": 40.0,
+    "ev": 319,
     "rs": 0,
-    "ev_total": 266
+    "ev_total": 319
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 73.3,
-    "champ": 34.2,
-    "second": 39.2,
-    "third": 9.7,
-    "ev": 492,
+    "final": 70.8,
+    "champ": 32.0,
+    "second": 38.8,
+    "third": 10.9,
+    "ev": 474,
     "rs": 0,
-    "ev_total": 492
+    "ev_total": 474
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 72.7,
-    "champ": 30.8,
-    "second": 41.9,
-    "third": 9.1,
-    "ev": 476,
+    "final": 68.3,
+    "champ": 28.2,
+    "second": 40.0,
+    "third": 10.8,
+    "ev": 449,
     "rs": 0,
-    "ev_total": 476
+    "ev_total": 449
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 5:11 PM ET",
+  "as_of": "Sun Dec 27, 5:18 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,47 +1864,47 @@
   },
   "odds": {
    "Whole": {
-    "final": 27.5,
-    "champ": 16.9,
-    "second": 10.6,
-    "third": 36.0,
-    "ev": 251,
+    "final": 25.9,
+    "champ": 15.8,
+    "second": 10.2,
+    "third": 38.3,
+    "ev": 243,
     "rs": 165,
-    "ev_total": 416
+    "ev_total": 408
    },
    "Easy": {
-    "final": 26.5,
-    "champ": 18.1,
-    "second": 8.3,
-    "third": 45.2,
-    "ev": 266,
+    "final": 35.0,
+    "champ": 24.0,
+    "second": 11.0,
+    "third": 40.0,
+    "ev": 319,
     "rs": 0,
-    "ev_total": 266
+    "ev_total": 319
    },
    "EBris": {
-    "final": 73.3,
-    "champ": 34.2,
-    "second": 39.2,
-    "third": 9.7,
-    "ev": 492,
+    "final": 70.8,
+    "champ": 32.0,
+    "second": 38.8,
+    "third": 10.9,
+    "ev": 474,
     "rs": 0,
-    "ev_total": 492
+    "ev_total": 474
    },
    "Coolers": {
-    "final": 72.7,
-    "champ": 30.8,
-    "second": 41.9,
-    "third": 9.1,
-    "ev": 476,
+    "final": 68.3,
+    "champ": 28.2,
+    "second": 40.0,
+    "third": 10.8,
+    "ev": 449,
     "rs": 0,
-    "ev_total": 476
+    "ev_total": 449
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
    "Whole": 138.0,
-   "Easy": 86.0,
-   "Coolers": 171.0,
+   "Easy": 95.0,
+   "Coolers": 172.0,
    "EBris": 157.0
   },
   "kickoff": {
@@ -2040,7 +2040,7 @@
      "day": "Sun Dec 27",
      "window": "Sun 4p",
      "state": "in",
-     "score": "SF 3, KC 3"
+     "score": "SF 6, KC 3"
     },
     {
      "game": "JAX @ DAL",
@@ -2066,7 +2066,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 5:11 PM ET",
+   "as_of": "Sun Dec 27, 5:18 PM ET",
    "teams": {
     "Whole": {
      "pts": 138.0,
@@ -2172,7 +2172,7 @@
      ]
     },
     "Easy": {
-     "pts": 86.0,
+     "pts": 95.0,
      "proj": 198.7,
      "starters": 9,
      "played": 5,
@@ -2201,18 +2201,18 @@
        "state": "live",
        "pts": 2,
        "stat": "8 rush, 22 yds",
-       "clock": "2:02 - 2nd"
+       "clock": "0:26 - 2nd"
       },
       {
        "slot": "WR-TE",
        "name": "Keenan Allen",
        "nfl": "SF",
-       "matchup": "SF 3 @ KC 3",
+       "matchup": "SF 6 @ KC 3",
        "when": "Sun 4:25 PM",
        "state": "live",
-       "pts": 3.0,
-       "stat": "1 rec, 1 tgt, 13 yds",
-       "clock": "11:13 - 2nd"
+       "pts": 12.0,
+       "stat": "3 rec, 3 tgt, 41 yds",
+       "clock": "8:12 - 2nd"
       },
       {
        "slot": "WR-TE",
@@ -2277,7 +2277,7 @@
      ]
     },
     "Coolers": {
-     "pts": 171.0,
+     "pts": 172.0,
      "proj": 186.2,
      "starters": 9,
      "played": 7,
@@ -2292,9 +2292,9 @@
        "matchup": "LV 10 vs TEN 0",
        "when": "Sun 4:05 PM",
        "state": "live",
-       "pts": 9,
-       "stat": "14/15, 107 pass yds \u00b7 1 rush, 2 yds",
-       "clock": "2:02 - 2nd"
+       "pts": 10,
+       "stat": "18/19, 129 pass yds \u00b7 1 rush, 2 yds",
+       "clock": "0:26 - 2nd"
       },
       {
        "slot": "RB",
@@ -2340,12 +2340,12 @@
        "slot": "WR-TE",
        "name": "Travis Kelce",
        "nfl": "KC",
-       "matchup": "KC 3 vs SF 3",
+       "matchup": "KC 3 vs SF 6",
        "when": "Sun 4:25 PM",
        "state": "live",
        "pts": 5.0,
        "stat": "2 rec, 3 tgt, 31 yds",
-       "clock": "11:13 - 2nd"
+       "clock": "8:12 - 2nd"
       },
       {
        "slot": "RB-WR-TE",
@@ -2491,8 +2491,8 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.235,
-   "Easy": 0.46,
-   "Coolers": 0.149,
+   "Easy": 0.453,
+   "Coolers": 0.14,
    "EBris": 0.245
   },
   "odds_model": "v2"
