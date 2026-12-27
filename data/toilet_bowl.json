@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 9:00 PM ET",
+ "as_of": "Sat Dec 26, 9:07 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -34,8 +34,8 @@
   "left": 10
  },
  "order": [
-  "Cajun",
   "Franco",
+  "Cajun",
   "Calmer",
   "Achane",
   "Camp",
@@ -356,10 +356,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 97.0,
+    "16": 103.0,
     "17": null
    },
-   "total": 327.0,
+   "total": 333.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -368,15 +368,15 @@
      "grp": "QB",
      "nfl": "WAS",
      "state": "live",
-     "pts": 1,
+     "pts": 2,
      "proj": 27.3,
      "roster_section": "bench",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 10",
-     "stat": "5/7, 61 pass yds · 1 rush, 6 yds",
-     "clock": "7:28 - 2nd",
+     "stat": "6/8, 77 pass yds · 1 rush, 6 yds",
+     "clock": "3:35 - 2nd",
      "slot": "QB"
     },
     {
@@ -386,15 +386,15 @@
      "grp": "RB",
      "nfl": "MIN",
      "state": "live",
-     "pts": 6.0,
+     "pts": 11.0,
      "proj": 8.6,
      "roster_section": "bench",
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 0",
-     "stat": "5 rush, 15 yds · 2 rec, 2 tgt, 13 yds",
-     "clock": "7:28 - 2nd",
+     "stat": "7 rush, 33 yds · 2 rec, 2 tgt, 13 yds",
+     "clock": "3:35 - 2nd",
      "slot": "RB"
     },
     {
@@ -478,7 +478,7 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 0",
      "stat": "1 rush, -2 yds · 1 rec, 1 tgt, 6 yds",
-     "clock": "7:28 - 2nd",
+     "clock": "3:35 - 2nd",
      "slot": "FLEX"
     },
     {
@@ -629,7 +629,7 @@
     "left": 8
    },
    "w16_roster_players": 16,
-   "rank": 2
+   "rank": 1
   },
   "Twitchy": {
    "name": "Twitchy",
@@ -747,7 +747,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 10",
      "stat": "1 rec, 1 tgt, 7 yds",
-     "clock": "7:28 - 2nd",
+     "clock": "3:35 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1012,7 +1012,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 10",
      "stat": "2 rec, 2 tgt, 22 yds",
-     "clock": "7:28 - 2nd",
+     "clock": "3:35 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1337,8 +1337,8 @@
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 10",
-     "stat": "5 rush, 34 yds",
-     "clock": "7:28 - 2nd",
+     "stat": "5 rush, 35 yds",
+     "clock": "3:35 - 2nd",
      "slot": "FLEX"
     },
     {
@@ -1521,7 +1521,7 @@
     "left": 9
    },
    "w16_roster_players": 18,
-   "rank": 1
+   "rank": 2
   },
   "Bijan": {
    "name": "To Infinity and Bijan",
@@ -1984,7 +1984,7 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 0",
      "stat": "FG 1/1 · (55 yd) · XP 1/1",
-     "clock": "7:28 - 2nd",
+     "clock": "3:35 - 2nd",
      "slot": "K"
     },
     {
@@ -2119,7 +2119,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 10",
      "stat": "no stats recorded",
-     "clock": "7:28 - 2nd"
+     "clock": "3:35 - 2nd"
     },
     {
      "name": "Christian Kirk",
@@ -2247,7 +2247,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 10",
      "stat": "1 rec, 1 tgt, 13 yds",
-     "clock": "7:28 - 2nd",
+     "clock": "3:35 - 2nd",
      "slot": "WR/TE"
     },
     {
