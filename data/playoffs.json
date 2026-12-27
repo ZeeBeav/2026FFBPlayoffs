@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 28.7,
-    "champ": 15.9,
-    "second": 12.7,
-    "third": 42.7,
-    "ev": 265,
+    "final": 30.1,
+    "champ": 16.7,
+    "second": 13.4,
+    "third": 41.9,
+    "ev": 273,
     "rs": 165,
-    "ev_total": 430
+    "ev_total": 438
    }
   },
   "Easy": {
@@ -182,9 +182,9 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 68.5,
+    "final": 68.6,
     "champ": 45.6,
-    "second": 22.9,
+    "second": 23.0,
     "third": 19.5,
     "ev": 522,
     "rs": 0,
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 53.2,
-    "champ": 17.5,
-    "second": 35.8,
-    "third": 16.1,
-    "ev": 348,
+    "final": 52.7,
+    "champ": 17.2,
+    "second": 35.5,
+    "third": 16.4,
+    "ev": 344,
     "rs": 0,
-    "ev_total": 348
+    "ev_total": 344
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 49.6,
-    "champ": 21.0,
-    "second": 28.6,
-    "third": 21.7,
-    "ev": 351,
+    "final": 48.6,
+    "champ": 20.5,
+    "second": 28.1,
+    "third": 22.2,
+    "ev": 345,
     "rs": 0,
-    "ev_total": 351
+    "ev_total": 345
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sat Dec 26, 7:22 PM ET",
+  "as_of": "Sat Dec 26, 7:29 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 28.7,
-    "champ": 15.9,
-    "second": 12.7,
-    "third": 42.7,
-    "ev": 265,
+    "final": 30.1,
+    "champ": 16.7,
+    "second": 13.4,
+    "third": 41.9,
+    "ev": 273,
     "rs": 165,
-    "ev_total": 430
+    "ev_total": 438
    },
    "Easy": {
-    "final": 68.5,
+    "final": 68.6,
     "champ": 45.6,
-    "second": 22.9,
+    "second": 23.0,
     "third": 19.5,
     "ev": 522,
     "rs": 0,
     "ev_total": 522
    },
    "EBris": {
-    "final": 53.2,
-    "champ": 17.5,
-    "second": 35.8,
-    "third": 16.1,
-    "ev": 348,
+    "final": 52.7,
+    "champ": 17.2,
+    "second": 35.5,
+    "third": 16.4,
+    "ev": 344,
     "rs": 0,
-    "ev_total": 348
+    "ev_total": 344
    },
    "Coolers": {
-    "final": 49.6,
-    "champ": 21.0,
-    "second": 28.6,
-    "third": 21.7,
-    "ev": 351,
+    "final": 48.6,
+    "champ": 20.5,
+    "second": 28.1,
+    "third": 22.2,
+    "ev": 345,
     "rs": 0,
-    "ev_total": 351
+    "ev_total": 345
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1971,7 +1971,7 @@
      "day": "Sat Dec 26",
      "window": "Sat",
      "state": "in",
-     "score": "CIN 41, IND 16"
+     "score": "CIN 41, IND 23"
     },
     {
      "game": "WSH @ MIN",
@@ -2060,7 +2060,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sat Dec 26, 7:22 PM ET",
+   "as_of": "Sat Dec 26, 7:29 PM ET",
    "teams": {
     "Whole": {
      "pts": 78.0,
@@ -2191,12 +2191,12 @@
        "slot": "K",
        "name": "Evan McPherson",
        "nfl": "CIN",
-       "matchup": "CIN 41 @ IND 16",
+       "matchup": "CIN 41 @ IND 23",
        "when": "Sat 4:30 PM",
        "state": "live",
        "pts": 21.0,
        "stat": "FG 2/2 \u00b7 (35, 56 yd) \u00b7 XP 5/5",
-       "clock": "7:51 - 4th"
+       "clock": "3:37 - 4th"
       }
      ],
      "left_rows": [
@@ -2282,12 +2282,12 @@
        "slot": "WR-TE",
        "name": "Tee Higgins",
        "nfl": "CIN",
-       "matchup": "CIN 41 @ IND 16",
+       "matchup": "CIN 41 @ IND 23",
        "when": "Sat 4:30 PM",
        "state": "live",
        "pts": 8.0,
        "stat": "1 rec, 2 tgt, 3 yds, 1 TD",
-       "clock": "7:51 - 4th"
+       "clock": "3:37 - 4th"
       },
       {
        "slot": "RB-WR-TE",
@@ -2394,12 +2394,12 @@
        "slot": "RB",
        "name": "Jonathan Taylor",
        "nfl": "IND",
-       "matchup": "IND 16 vs CIN 41",
+       "matchup": "IND 23 vs CIN 41",
        "when": "Sat 4:30 PM",
        "state": "live",
        "pts": 18.0,
-       "stat": "12 rush, 55 yds, 1 TD \u00b7 1 rec, 2 tgt, 3 yds",
-       "clock": "7:51 - 4th"
+       "stat": "13 rush, 62 yds, 1 TD \u00b7 1 rec, 2 tgt, 3 yds",
+       "clock": "3:37 - 4th"
       },
       {
        "slot": "WR-TE",
@@ -2479,9 +2479,9 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.516,
-   "Easy": 0.795,
-   "Coolers": 0.711,
-   "EBris": 0.392
+   "Easy": 0.788,
+   "Coolers": 0.701,
+   "EBris": 0.385
   },
   "odds_model": "v2"
  }
