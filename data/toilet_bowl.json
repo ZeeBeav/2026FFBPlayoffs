@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 8:32 PM ET",
+ "as_of": "Sat Dec 26, 8:39 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -375,8 +375,8 @@
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
-     "stat": "2/2, 16 pass yds",
-     "clock": "3:44 - 1st",
+     "stat": "3/3, 28 pass yds",
+     "clock": "1:03 - 1st",
      "slot": "QB"
     },
     {
@@ -393,8 +393,8 @@
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "MIN 7 vs WAS 0",
-     "stat": "4 rush, 15 yds · 1 rec, 1 tgt, 8 yds",
-     "clock": "3:44 - 1st",
+     "stat": "5 rush, 15 yds · 1 rec, 1 tgt, 8 yds",
+     "clock": "1:03 - 1st",
      "slot": "RB"
     },
     {
@@ -478,7 +478,7 @@
      "window": "Sat",
      "matchup": "MIN 7 vs WAS 0",
      "stat": "no stats recorded",
-     "clock": "3:44 - 1st",
+     "clock": "1:03 - 1st",
      "slot": "FLEX"
     },
     {
@@ -747,7 +747,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
      "stat": "1 rec, 1 tgt, 7 yds",
-     "clock": "3:44 - 1st",
+     "clock": "1:03 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -928,10 +928,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 45.0,
+    "16": 48.0,
     "17": null
    },
-   "total": 257.0,
+   "total": 260.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -1004,15 +1004,15 @@
      "grp": "WRTE",
      "nfl": "WAS",
      "state": "live",
-     "pts": 2.0,
+     "pts": 5.0,
      "proj": 12.4,
      "roster_section": "bench",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
-     "stat": "1 rec, 1 tgt, 9 yds",
-     "clock": "3:44 - 1st",
+     "stat": "2 rec, 2 tgt, 21 yds",
+     "clock": "1:03 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -1417,7 +1417,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
      "stat": "2 rush, 3 yds",
-     "clock": "3:44 - 1st"
+     "clock": "1:03 - 1st"
     },
     {
      "name": "Jawhar Jordan",
@@ -1984,7 +1984,7 @@
      "window": "Sat",
      "matchup": "MIN 7 vs WAS 0",
      "stat": "FG 0/0 · XP 1/1",
-     "clock": "3:44 - 1st",
+     "clock": "1:03 - 1st",
      "slot": "K"
     },
     {
@@ -2119,7 +2119,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
      "stat": "no stats recorded",
-     "clock": "3:44 - 1st"
+     "clock": "1:03 - 1st"
     },
     {
      "name": "Christian Kirk",
@@ -2423,7 +2423,7 @@
      "window": "Sat",
      "matchup": "WAS 0 @ MIN 7",
      "stat": "no stats recorded",
-     "clock": "3:44 - 1st"
+     "clock": "1:03 - 1st"
     }
    ],
    "optimal_counts": {
