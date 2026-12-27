@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 2:58 PM ET",
+ "as_of": "Sun Dec 27, 3:05 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 80.0,
+    "16": 84.0,
     "17": null
    },
-   "total": 289.0,
+   "total": 293.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -88,15 +88,15 @@
      "grp": "RB",
      "nfl": "CLE",
      "state": "live",
-     "pts": 3,
+     "pts": 5.0,
      "proj": 7.6,
      "roster_section": "starter",
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "CLE 6 @ BAL 13",
-     "stat": "5 rush, 20 yds",
-     "clock": "7:07 - 3rd",
+     "matchup": "CLE 6 @ BAL 20",
+     "stat": "5 rush, 20 yds · 1 rec, 1 tgt, 4 yds",
+     "clock": "5:01 - 3rd",
      "slot": "RB"
     },
     {
@@ -127,9 +127,9 @@
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "CLE 6 @ BAL 13",
-     "stat": "2 rec, 4 tgt, 28 yds",
-     "clock": "7:07 - 3rd",
+     "matchup": "CLE 6 @ BAL 20",
+     "stat": "2 rec, 5 tgt, 28 yds",
+     "clock": "5:01 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -139,15 +139,15 @@
      "grp": "WRTE",
      "nfl": "ATL",
      "state": "live",
-     "pts": 3.0,
+     "pts": 5.0,
      "proj": 14.5,
      "roster_section": "bench",
      "opp": "vs TB",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "ATL 6 vs TB 23",
-     "stat": "1 rec, 2 tgt, 13 yds",
-     "clock": "8:32 - 3rd",
+     "stat": "2 rec, 3 tgt, 16 yds",
+     "clock": "3:39 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -365,10 +365,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 148.0,
+    "16": 145.0,
     "17": null
    },
-   "total": 378.0,
+   "total": 375.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -411,15 +411,15 @@
      "grp": "RB",
      "nfl": "LAC",
      "state": "live",
-     "pts": 6.0,
+     "pts": 8.0,
      "proj": 15.5,
      "roster_section": "starter",
      "opp": "@ MIA",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "LAC 12 @ MIA 7",
-     "stat": "13 rush, 49 yds · 1 rec, 1 tgt, 8 yds",
-     "clock": "8:45 - 3rd",
+     "matchup": "LAC 12 @ MIA 10",
+     "stat": "15 rush, 52 yds · 1 rec, 1 tgt, 8 yds",
+     "clock": "6:23 - 3rd",
      "slot": "RB"
     },
     {
@@ -514,15 +514,15 @@
      "grp": "DEF",
      "nfl": "PIT",
      "state": "live",
-     "pts": 34.0,
+     "pts": 29.0,
      "proj": 13.6,
      "roster_section": "starter",
      "opp": "vs CAR",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "PIT 0 vs CAR 7",
-     "stat": "3 sacks · 0 INT · 1 FF · 7 PA · 125 yds allowed",
-     "clock": "9:57 - 3rd",
+     "stat": "3 sacks · 0 INT · 1 FF · 7 PA · 171 yds allowed",
+     "clock": "4:52 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -534,15 +534,15 @@
      "grp": "QB",
      "nfl": "CAR",
      "state": "live",
-     "pts": 3,
+     "pts": 5,
      "proj": 22.0,
      "roster_section": "starter",
      "opp": "@ PIT",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "CAR 7 @ PIT 0",
-     "stat": "9/19, 87 pass yds · 4 rush, 25 yds",
-     "clock": "9:57 - 3rd"
+     "stat": "12/24, 116 pass yds · 4 rush, 25 yds",
+     "clock": "4:52 - 3rd"
     },
     {
      "name": "Christian McCaffrey",
@@ -572,8 +572,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "CAR 7 @ PIT 0",
-     "stat": "no stats recorded",
-     "clock": "9:57 - 3rd"
+     "stat": "1 rush, 4 yds",
+     "clock": "4:52 - 3rd"
     },
     {
      "name": "Kaytron Allen",
@@ -588,9 +588,9 @@
      "opp": "vs LAC",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "MIA 7 vs LAC 12",
+     "matchup": "MIA 10 vs LAC 12",
      "stat": "2 rush, -1 yds",
-     "clock": "8:45 - 3rd"
+     "clock": "6:23 - 3rd"
     },
     {
      "name": "Kaelon Black",
@@ -620,8 +620,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "NO 21 vs ARI 16",
-     "stat": "2 rec, 3 tgt, 16 yds",
-     "clock": "11:18 - 3rd"
+     "stat": "2 rec, 2 tgt, 16 yds",
+     "clock": "8:30 - 3rd"
     },
     {
      "name": "Texans",
@@ -707,7 +707,7 @@
      "window": "Sun 1p",
      "matchup": "PIT 0 vs CAR 7",
      "stat": "10 rush, 18 yds · 1 rec, 1 tgt, 8 yds",
-     "clock": "9:57 - 3rd",
+     "clock": "4:52 - 3rd",
      "slot": "RB"
     },
     {
@@ -725,7 +725,7 @@
      "window": "Sun 1p",
      "matchup": "NYJ 24 vs NE 0",
      "stat": "11 rush, 41 yds · 1 rec, 2 tgt, 8 yds · 1 fumble lost",
-     "clock": "10:04 - 3rd",
+     "clock": "6:58 - 3rd",
      "slot": "RB"
     },
     {
@@ -743,7 +743,7 @@
      "window": "Sun 1p",
      "matchup": "NYJ 24 vs NE 0",
      "stat": "4 rec, 5 tgt, 58 yds, 1 TD",
-     "clock": "10:04 - 3rd",
+     "clock": "6:58 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -776,9 +776,9 @@
      "opp": "vs CLE",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "BAL 13 vs CLE 6",
+     "matchup": "BAL 20 vs CLE 6",
      "stat": "3 rec, 4 tgt, 24 yds",
-     "clock": "7:07 - 3rd",
+     "clock": "5:01 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -795,8 +795,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "NE 0 @ NYJ 24",
-     "stat": "2 rec, 2 tgt, 17 yds",
-     "clock": "10:04 - 3rd",
+     "stat": "2 rec, 3 tgt, 17 yds",
+     "clock": "6:58 - 3rd",
      "slot": "FLEX"
     },
     {
@@ -812,9 +812,9 @@
      "opp": "@ MIA",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "LAC 12 @ MIA 7",
+     "matchup": "LAC 12 @ MIA 10",
      "stat": "FG 2/3 · (26, 27 yd) · XP 0/0",
-     "clock": "8:45 - 3rd",
+     "clock": "6:23 - 3rd",
      "slot": "K"
     },
     {
@@ -925,7 +925,7 @@
      "window": "Sun 1p",
      "matchup": "NE 0 @ NYJ 24",
      "stat": "no stats recorded",
-     "clock": "10:04 - 3rd"
+     "clock": "6:58 - 3rd"
     },
     {
      "name": "Deebo Samuel Sr.",
@@ -972,10 +972,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 144.0,
+    "16": 137.0,
     "17": null
    },
-   "total": 356.0,
+   "total": 349.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -1024,7 +1024,7 @@
      "window": "Sun 1p",
      "matchup": "NO 21 vs ARI 16",
      "stat": "9 rush, 37 yds · 1 rec, 1 tgt, 2 yds",
-     "clock": "11:18 - 3rd",
+     "clock": "8:30 - 3rd",
      "slot": "RB"
     },
     {
@@ -1076,7 +1076,7 @@
      "window": "Sun 1p",
      "matchup": "NYJ 24 vs NE 0",
      "stat": "3 rec, 3 tgt, 51 yds",
-     "clock": "10:04 - 3rd",
+     "clock": "6:58 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1094,7 +1094,7 @@
      "window": "Sun 1p",
      "matchup": "TB 23 @ ATL 6",
      "stat": "3 rec, 4 tgt, 33 yds",
-     "clock": "8:32 - 3rd",
+     "clock": "3:39 - 3rd",
      "slot": "FLEX"
     },
     {
@@ -1119,15 +1119,15 @@
      "grp": "DEF",
      "nfl": "TB",
      "state": "live",
-     "pts": 35.0,
+     "pts": 28.0,
      "proj": 21.1,
      "roster_section": "starter",
      "opp": "@ ATL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "TB 23 @ ATL 6",
-     "stat": "1 sacks · 0 INT · 6 PA · 94 yds allowed",
-     "clock": "8:32 - 3rd",
+     "stat": "1 sacks · 0 INT · 6 PA · 144 yds allowed",
+     "clock": "3:39 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -1175,7 +1175,7 @@
      "window": "Sun 1p",
      "matchup": "NE 0 @ NYJ 24",
      "stat": "4 rush, 10 yds",
-     "clock": "10:04 - 3rd"
+     "clock": "6:58 - 3rd"
     },
     {
      "name": "Brock Bowers",
@@ -1232,9 +1232,9 @@
      "opp": "@ MIA",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "LAC 12 @ MIA 7",
+     "matchup": "LAC 12 @ MIA 10",
      "stat": "no stats recorded",
-     "clock": "8:45 - 3rd"
+     "clock": "6:23 - 3rd"
     },
     {
      "name": "Malik Washington",
@@ -1249,9 +1249,9 @@
      "opp": "vs LAC",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "MIA 7 vs LAC 12",
+     "matchup": "MIA 10 vs LAC 12",
      "stat": "no stats recorded",
-     "clock": "8:45 - 3rd"
+     "clock": "6:23 - 3rd"
     }
    ],
    "optimal_counts": {
@@ -1284,10 +1284,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 202.0,
+    "16": 205.0,
     "17": null
    },
-   "total": 423.0,
+   "total": 426.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1355,7 +1355,7 @@
      "window": "Sun 1p",
      "matchup": "TB 23 @ ATL 6",
      "stat": "7 rec, 8 tgt, 83 yds, 1 TD",
-     "clock": "8:32 - 3rd",
+     "clock": "3:39 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1389,8 +1389,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "NO 21 vs ARI 16",
-     "stat": "4 rec, 6 tgt, 66 yds",
-     "clock": "11:18 - 3rd",
+     "stat": "4 rec, 7 tgt, 66 yds",
+     "clock": "8:30 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1400,15 +1400,15 @@
      "grp": "RB",
      "nfl": "NYJ",
      "state": "live",
-     "pts": 16.0,
+     "pts": 21.0,
      "proj": 15.1,
      "roster_section": "bench",
      "opp": "vs NE",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "NYJ 24 vs NE 0",
-     "stat": "8 rush, 38 yds, 1 TD · 1 rec, 1 tgt, 25 yds",
-     "clock": "10:04 - 3rd",
+     "stat": "12 rush, 61 yds, 1 TD · 1 rec, 1 tgt, 25 yds",
+     "clock": "6:58 - 3rd",
      "slot": "FLEX"
     },
     {
@@ -1435,15 +1435,15 @@
      "grp": "DEF",
      "nfl": "CLE",
      "state": "live",
-     "pts": 21.0,
+     "pts": 19.0,
      "proj": 15.3,
      "roster_section": "starter",
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "CLE 6 @ BAL 13",
-     "stat": "2 sacks · 0 INT · 13 PA · 205 yds allowed",
-     "clock": "7:07 - 3rd",
+     "matchup": "CLE 6 @ BAL 20",
+     "stat": "2 sacks · 0 INT · 20 PA · 225 yds allowed",
+     "clock": "5:01 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -1553,7 +1553,7 @@
      "window": "Sun 1p",
      "matchup": "ARI 16 @ NO 21",
      "stat": "no stats recorded",
-     "clock": "11:18 - 3rd"
+     "clock": "8:30 - 3rd"
     },
     {
      "name": "Puka Nacua",
@@ -1616,10 +1616,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 105.0,
+    "16": 101.0,
     "17": null
    },
-   "total": 269.0,
+   "total": 265.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1662,15 +1662,15 @@
      "grp": "RB",
      "nfl": "CLE",
      "state": "live",
-     "pts": 8.0,
+     "pts": 6.0,
      "proj": 5.5,
      "roster_section": "bench",
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "CLE 6 @ BAL 13",
-     "stat": "6 rush, 28 yds · 1 rec, 1 tgt, 4 yds",
-     "clock": "7:07 - 3rd",
+     "matchup": "CLE 6 @ BAL 20",
+     "stat": "7 rush, 29 yds · 1 rec, 1 tgt, 4 yds",
+     "clock": "5:01 - 3rd",
      "slot": "RB"
     },
     {
@@ -1688,7 +1688,7 @@
      "window": "Sun 1p",
      "matchup": "NO 21 vs ARI 16",
      "stat": "1 rec, 1 tgt, 42 yds, 1 TD",
-     "clock": "11:18 - 3rd",
+     "clock": "8:30 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1705,8 +1705,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "ARI 16 @ NO 21",
-     "stat": "2 rec, 5 tgt, 22 yds",
-     "clock": "11:18 - 3rd",
+     "stat": "2 rec, 6 tgt, 22 yds",
+     "clock": "8:30 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1722,27 +1722,26 @@
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "CLE 6 @ BAL 13",
+     "matchup": "CLE 6 @ BAL 20",
      "stat": "2 rec, 4 tgt, 11 yds",
-     "clock": "7:07 - 3rd",
+     "clock": "5:01 - 3rd",
      "slot": "WR/TE"
     },
     {
-     "name": "Brian Robinson Jr.",
-     "cbs_name": "Brian Robinson Jr.",
+     "name": "Seth McGowan",
+     "cbs_name": "Seth McGowan",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "ATL",
-     "state": "live",
-     "pts": 7.0,
-     "proj": 13.7,
+     "nfl": "IND",
+     "state": "final",
+     "pts": 5.0,
+     "proj": 5.0,
      "roster_section": "bench",
-     "opp": "vs TB",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
-     "matchup": "ATL 6 vs TB 23",
-     "stat": "5 rush, 25 yds · 1 rec, 1 tgt, -2 yds",
-     "clock": "8:32 - 3rd",
+     "opp": "vs CIN",
+     "when": "Sat 4:30 PM ET",
+     "window": "Sat",
+     "matchup": "IND 23 vs CIN 41",
+     "stat": "5 rush, 21 yds · 1 rec, 1 tgt, 10 yds",
      "slot": "FLEX"
     },
     {
@@ -1760,7 +1759,7 @@
      "window": "Sun 1p",
      "matchup": "CAR 7 @ PIT 0",
      "stat": "FG 0/0 · XP 1/1",
-     "clock": "9:57 - 3rd",
+     "clock": "4:52 - 3rd",
      "slot": "K"
     },
     {
@@ -1797,23 +1796,24 @@
      "window": "Sun 1p",
      "matchup": "TB 23 @ ATL 6",
      "stat": "18/22, 174 pass yds · 1 pass TD · 3 rush, 16 yds",
-     "clock": "8:32 - 3rd"
+     "clock": "3:39 - 3rd"
     },
     {
-     "name": "Seth McGowan",
-     "cbs_name": "Seth McGowan",
+     "name": "Brian Robinson Jr.",
+     "cbs_name": "Brian Robinson Jr.",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "IND",
-     "state": "final",
-     "pts": 5.0,
-     "proj": 5.0,
+     "nfl": "ATL",
+     "state": "live",
+     "pts": 4.0,
+     "proj": 13.7,
      "roster_section": "bench",
-     "opp": "vs CIN",
-     "when": "Sat 4:30 PM ET",
-     "window": "Sat",
-     "matchup": "IND 23 vs CIN 41",
-     "stat": "5 rush, 21 yds · 1 rec, 1 tgt, 10 yds"
+     "opp": "vs TB",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p",
+     "matchup": "ATL 6 vs TB 23",
+     "stat": "8 rush, 29 yds · 1 rec, 1 tgt, -2 yds",
+     "clock": "3:39 - 3rd"
     },
     {
      "name": "TreVeyon Henderson",
@@ -1830,7 +1830,7 @@
      "window": "Sun 1p",
      "matchup": "NE 0 @ NYJ 24",
      "stat": "no stats recorded",
-     "clock": "10:04 - 3rd"
+     "clock": "6:58 - 3rd"
     },
     {
      "name": "Bijan Robinson",
@@ -1847,7 +1847,7 @@
      "window": "Sun 1p",
      "matchup": "ATL 6 vs TB 23",
      "stat": "no stats recorded",
-     "clock": "8:32 - 3rd"
+     "clock": "3:39 - 3rd"
     },
     {
      "name": "DeMario Douglas",
@@ -1864,7 +1864,7 @@
      "window": "Sun 1p",
      "matchup": "NE 0 @ NYJ 24",
      "stat": "1 rec, 1 tgt, 3 yds",
-     "clock": "10:04 - 3rd"
+     "clock": "6:58 - 3rd"
     },
     {
      "name": "Courtland Sutton",
@@ -1929,8 +1929,8 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 3,
-    "live": 6,
+    "played": 4,
+    "live": 5,
     "left": 0
    },
    "roster_counts": {
@@ -1994,7 +1994,7 @@
      "window": "Sun 1p",
      "matchup": "ARI 16 @ NO 21",
      "stat": "6 rush, 34 yds, 1 TD · 1 rec, 1 tgt, 3 yds",
-     "clock": "11:18 - 3rd",
+     "clock": "8:30 - 3rd",
      "slot": "RB"
     },
     {
@@ -2063,7 +2063,7 @@
      "window": "Sun 1p",
      "matchup": "PIT 0 vs CAR 7",
      "stat": "2 rec, 7 tgt, 23 yds",
-     "clock": "9:57 - 3rd",
+     "clock": "4:52 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -2115,7 +2115,7 @@
      "window": "Sun 1p",
      "matchup": "NYJ 24 vs NE 0",
      "stat": "3 sacks · 0 INT · 1 FF · 0 PA · 61 yds allowed",
-     "clock": "10:04 - 3rd",
+     "clock": "6:58 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -2127,15 +2127,15 @@
      "grp": "QB",
      "nfl": "MIA",
      "state": "live",
-     "pts": 5.0,
+     "pts": 4.0,
      "proj": 25.6,
      "roster_section": "bench",
      "opp": "vs LAC",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "MIA 7 vs LAC 12",
-     "stat": "11/16, 110 pass yds · 1 INT",
-     "clock": "8:45 - 3rd"
+     "matchup": "MIA 10 vs LAC 12",
+     "stat": "11/17, 110 pass yds · 1 INT",
+     "clock": "6:23 - 3rd"
     },
     {
      "name": "Lamar Jackson",
@@ -2150,9 +2150,9 @@
      "opp": "vs CLE",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "BAL 13 vs CLE 6",
+     "matchup": "BAL 20 vs CLE 6",
      "stat": "0/0, 0 pass yds",
-     "clock": "7:07 - 3rd"
+     "clock": "5:01 - 3rd"
     },
     {
      "name": "Deshaun Watson",
@@ -2167,9 +2167,9 @@
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "CLE 6 @ BAL 13",
+     "matchup": "CLE 6 @ BAL 20",
      "stat": "0/0, 0 pass yds",
-     "clock": "7:07 - 3rd"
+     "clock": "5:01 - 3rd"
     },
     {
      "name": "Ollie Gordon II",
@@ -2178,15 +2178,15 @@
      "grp": "RB",
      "nfl": "MIA",
      "state": "live",
-     "pts": 12.0,
+     "pts": 14.0,
      "proj": 10.9,
      "roster_section": "bench",
      "opp": "vs LAC",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "MIA 7 vs LAC 12",
-     "stat": "10 rush, 33 yds, 1 TD · 2 rec, 3 tgt, 8 yds",
-     "clock": "8:45 - 3rd"
+     "matchup": "MIA 10 vs LAC 12",
+     "stat": "11 rush, 39 yds, 1 TD · 2 rec, 3 tgt, 8 yds",
+     "clock": "6:23 - 3rd"
     },
     {
      "name": "Javonte Williams",
@@ -2217,7 +2217,7 @@
      "window": "Sun 1p",
      "matchup": "NO 21 vs ARI 16",
      "stat": "1 rec, 3 tgt, 9 yds",
-     "clock": "11:18 - 3rd"
+     "clock": "8:30 - 3rd"
     },
     {
      "name": "George Kittle",
@@ -2345,7 +2345,7 @@
      "window": "Sun 1p",
      "matchup": "TB 23 @ ATL 6",
      "stat": "16 rush, 80 yds, 1 TD · 2 rec, 3 tgt, 2 yds",
-     "clock": "8:32 - 3rd",
+     "clock": "3:39 - 3rd",
      "slot": "RB"
     },
     {
@@ -2378,9 +2378,9 @@
      "opp": "vs LAC",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "MIA 7 vs LAC 12",
+     "matchup": "MIA 10 vs LAC 12",
      "stat": "4 rec, 7 tgt, 63 yds",
-     "clock": "8:45 - 3rd",
+     "clock": "6:23 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -2396,9 +2396,9 @@
      "opp": "vs CLE",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "BAL 13 vs CLE 6",
+     "matchup": "BAL 20 vs CLE 6",
      "stat": "4 rec, 6 tgt, 50 yds",
-     "clock": "7:07 - 3rd",
+     "clock": "5:01 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -2414,9 +2414,9 @@
      "opp": "@ MIA",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "LAC 12 @ MIA 7",
+     "matchup": "LAC 12 @ MIA 10",
      "stat": "3 rec, 4 tgt, 34 yds",
-     "clock": "8:45 - 3rd",
+     "clock": "6:23 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -2432,9 +2432,9 @@
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
-     "matchup": "CLE 6 @ BAL 13",
+     "matchup": "CLE 6 @ BAL 20",
      "stat": "2 rec, 2 tgt, 50 yds",
-     "clock": "7:07 - 3rd",
+     "clock": "5:01 - 3rd",
      "slot": "FLEX"
     },
     {
@@ -2452,7 +2452,7 @@
      "window": "Sun 1p",
      "matchup": "NYJ 24 vs NE 0",
      "stat": "FG 1/1 · (33 yd) · XP 3/3",
-     "clock": "10:04 - 3rd",
+     "clock": "6:58 - 3rd",
      "slot": "K"
     },
     {
