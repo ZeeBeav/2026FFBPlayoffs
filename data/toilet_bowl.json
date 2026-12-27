@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 9:21 PM ET",
+ "as_of": "Sat Dec 26, 9:28 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -356,10 +356,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 109.0,
+    "16": 111.0,
     "17": null
    },
-   "total": 339.0,
+   "total": 341.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -376,7 +376,7 @@
      "window": "Sat",
      "matchup": "WAS 3 @ MIN 10",
      "stat": "8/10, 137 pass yds · 1 rush, 6 yds",
-     "clock": "1:43 - 2nd",
+     "clock": "Halftime",
      "slot": "QB"
     },
     {
@@ -394,7 +394,7 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 3",
      "stat": "7 rush, 33 yds · 2 rec, 2 tgt, 13 yds",
-     "clock": "1:43 - 2nd",
+     "clock": "Halftime",
      "slot": "RB"
     },
     {
@@ -470,15 +470,15 @@
      "grp": "WRTE",
      "nfl": "MIN",
      "state": "live",
-     "pts": 2.0,
+     "pts": 4.0,
      "proj": 15.9,
      "roster_section": "starter",
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 3",
-     "stat": "1 rush, -2 yds · 1 rec, 1 tgt, 6 yds",
-     "clock": "1:43 - 2nd",
+     "stat": "1 rush, -2 yds · 2 rec, 3 tgt, 7 yds",
+     "clock": "Halftime",
      "slot": "FLEX"
     },
     {
@@ -747,7 +747,7 @@
      "window": "Sat",
      "matchup": "WAS 3 @ MIN 10",
      "stat": "1 rec, 1 tgt, 7 yds",
-     "clock": "1:43 - 2nd",
+     "clock": "Halftime",
      "slot": "WR/TE"
     },
     {
@@ -1012,7 +1012,7 @@
      "window": "Sat",
      "matchup": "WAS 3 @ MIN 10",
      "stat": "3 rec, 3 tgt, 69 yds",
-     "clock": "1:43 - 2nd",
+     "clock": "Halftime",
      "slot": "WR/TE"
     },
     {
@@ -1220,10 +1220,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 106.0,
+    "16": 109.0,
     "17": null
    },
-   "total": 327.0,
+   "total": 330.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1330,15 +1330,15 @@
      "grp": "RB",
      "nfl": "WAS",
      "state": "live",
-     "pts": 10,
+     "pts": 13,
      "proj": 9.0,
      "roster_section": "starter",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
      "matchup": "WAS 3 @ MIN 10",
-     "stat": "6 rush, 34 yds",
-     "clock": "1:43 - 2nd",
+     "stat": "7 rush, 46 yds",
+     "clock": "Halftime",
      "slot": "FLEX"
     },
     {
@@ -1984,7 +1984,7 @@
      "window": "Sat",
      "matchup": "MIN 10 vs WAS 3",
      "stat": "FG 1/1 · (55 yd) · XP 1/1",
-     "clock": "1:43 - 2nd",
+     "clock": "Halftime",
      "slot": "K"
     },
     {
@@ -2119,7 +2119,7 @@
      "window": "Sat",
      "matchup": "WAS 3 @ MIN 10",
      "stat": "no stats recorded",
-     "clock": "1:43 - 2nd"
+     "clock": "Halftime"
     },
     {
      "name": "Christian Kirk",
@@ -2247,7 +2247,7 @@
      "window": "Sat",
      "matchup": "WAS 3 @ MIN 10",
      "stat": "2 rec, 2 tgt, 26 yds",
-     "clock": "1:43 - 2nd",
+     "clock": "Halftime",
      "slot": "WR/TE"
     },
     {
