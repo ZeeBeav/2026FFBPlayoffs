@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sat Dec 26, 9:14 PM ET",
+ "as_of": "Sat Dec 26, 9:21 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -356,10 +356,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 104.0,
+    "16": 109.0,
     "17": null
    },
-   "total": 334.0,
+   "total": 339.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -368,15 +368,15 @@
      "grp": "QB",
      "nfl": "WAS",
      "state": "live",
-     "pts": 3,
+     "pts": 8,
      "proj": 27.3,
      "roster_section": "bench",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 10",
-     "stat": "7/9, 124 pass yds · 1 rush, 6 yds",
-     "clock": "2:00 - 2nd",
+     "matchup": "WAS 3 @ MIN 10",
+     "stat": "8/10, 137 pass yds · 1 rush, 6 yds",
+     "clock": "1:43 - 2nd",
      "slot": "QB"
     },
     {
@@ -392,9 +392,9 @@
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "MIN 10 vs WAS 0",
+     "matchup": "MIN 10 vs WAS 3",
      "stat": "7 rush, 33 yds · 2 rec, 2 tgt, 13 yds",
-     "clock": "2:00 - 2nd",
+     "clock": "1:43 - 2nd",
      "slot": "RB"
     },
     {
@@ -476,9 +476,9 @@
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "MIN 10 vs WAS 0",
+     "matchup": "MIN 10 vs WAS 3",
      "stat": "1 rush, -2 yds · 1 rec, 1 tgt, 6 yds",
-     "clock": "2:00 - 2nd",
+     "clock": "1:43 - 2nd",
      "slot": "FLEX"
     },
     {
@@ -745,9 +745,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 10",
+     "matchup": "WAS 3 @ MIN 10",
      "stat": "1 rec, 1 tgt, 7 yds",
-     "clock": "2:00 - 2nd",
+     "clock": "1:43 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1010,9 +1010,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 10",
+     "matchup": "WAS 3 @ MIN 10",
      "stat": "3 rec, 3 tgt, 69 yds",
-     "clock": "2:00 - 2nd",
+     "clock": "1:43 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1220,10 +1220,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 107.0,
+    "16": 106.0,
     "17": null
    },
-   "total": 328.0,
+   "total": 327.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1330,15 +1330,15 @@
      "grp": "RB",
      "nfl": "WAS",
      "state": "live",
-     "pts": 11,
+     "pts": 10,
      "proj": 9.0,
      "roster_section": "starter",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 10",
-     "stat": "5 rush, 35 yds",
-     "clock": "2:00 - 2nd",
+     "matchup": "WAS 3 @ MIN 10",
+     "stat": "6 rush, 34 yds",
+     "clock": "1:43 - 2nd",
      "slot": "FLEX"
     },
     {
@@ -1982,9 +1982,9 @@
      "opp": "vs WAS",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "MIN 10 vs WAS 0",
+     "matchup": "MIN 10 vs WAS 3",
      "stat": "FG 1/1 · (55 yd) · XP 1/1",
-     "clock": "2:00 - 2nd",
+     "clock": "1:43 - 2nd",
      "slot": "K"
     },
     {
@@ -2117,9 +2117,9 @@
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 10",
+     "matchup": "WAS 3 @ MIN 10",
      "stat": "no stats recorded",
-     "clock": "2:00 - 2nd"
+     "clock": "1:43 - 2nd"
     },
     {
      "name": "Christian Kirk",
@@ -2180,10 +2180,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 25.0,
+    "16": 27.0,
     "17": null
    },
-   "total": 187.0,
+   "total": 189.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2239,15 +2239,15 @@
      "grp": "WRTE",
      "nfl": "WAS",
      "state": "live",
-     "pts": 3.0,
+     "pts": 5.0,
      "proj": 10.1,
      "roster_section": "bench",
      "opp": "@ MIN",
      "when": "Sat 8:00 PM ET",
      "window": "Sat",
-     "matchup": "WAS 0 @ MIN 10",
-     "stat": "1 rec, 1 tgt, 13 yds",
-     "clock": "2:00 - 2nd",
+     "matchup": "WAS 3 @ MIN 10",
+     "stat": "2 rec, 2 tgt, 26 yds",
+     "clock": "1:43 - 2nd",
      "slot": "WR/TE"
     },
     {
