@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 2:37 PM ET",
+ "as_of": "Sun Dec 27, 2:44 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -96,7 +96,7 @@
      "window": "Sun 1p",
      "matchup": "CLE 6 @ BAL 13",
      "stat": "5 rush, 20 yds",
-     "clock": "Halftime",
+     "clock": "13:20 - 3rd",
      "slot": "RB"
     },
     {
@@ -129,7 +129,7 @@
      "window": "Sun 1p",
      "matchup": "CLE 6 @ BAL 13",
      "stat": "2 rec, 4 tgt, 28 yds",
-     "clock": "Halftime",
+     "clock": "13:20 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -146,8 +146,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "ATL 6 vs TB 20",
-     "stat": "1 rec, 1 tgt, 13 yds",
-     "clock": "Halftime",
+     "stat": "1 rec, 2 tgt, 13 yds",
+     "clock": "14:04 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -419,7 +419,7 @@
      "window": "Sun 1p",
      "matchup": "LAC 12 @ MIA 7",
      "stat": "10 rush, 43 yds · 1 rec, 1 tgt, 8 yds",
-     "clock": "Halftime",
+     "clock": "14:18 - 3rd",
      "slot": "RB"
     },
     {
@@ -521,8 +521,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "PIT 0 vs CAR 7",
-     "stat": "3 sacks · 0 INT · 1 FF · 7 PA · 85 yds allowed",
-     "clock": "Halftime",
+     "stat": "3 sacks · 0 INT · 1 FF · 7 PA · 97 yds allowed",
+     "clock": "14:32 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -541,8 +541,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "CAR 7 @ PIT 0",
-     "stat": "6/13, 55 pass yds · 3 rush, 21 yds",
-     "clock": "Halftime"
+     "stat": "7/14, 67 pass yds · 3 rush, 21 yds",
+     "clock": "14:32 - 3rd"
     },
     {
      "name": "Christian McCaffrey",
@@ -573,7 +573,7 @@
      "window": "Sun 1p",
      "matchup": "CAR 7 @ PIT 0",
      "stat": "no stats recorded",
-     "clock": "Halftime"
+     "clock": "14:32 - 3rd"
     },
     {
      "name": "Kaytron Allen",
@@ -590,7 +590,7 @@
      "window": "Sun 1p",
      "matchup": "MIA 7 vs LAC 12",
      "stat": "2 rush, -1 yds",
-     "clock": "Halftime"
+     "clock": "14:18 - 3rd"
     },
     {
      "name": "Kaelon Black",
@@ -707,7 +707,7 @@
      "window": "Sun 1p",
      "matchup": "PIT 0 vs CAR 7",
      "stat": "10 rush, 18 yds · 1 rec, 1 tgt, 8 yds",
-     "clock": "Halftime",
+     "clock": "14:32 - 3rd",
      "slot": "RB"
     },
     {
@@ -778,7 +778,7 @@
      "window": "Sun 1p",
      "matchup": "BAL 13 vs CLE 6",
      "stat": "3 rec, 4 tgt, 24 yds",
-     "clock": "Halftime",
+     "clock": "13:20 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -813,7 +813,7 @@
      "window": "Sun 1p",
      "matchup": "LAC 12 @ MIA 7",
      "stat": "FG 2/2 · (26, 27 yd) · XP 0/0",
-     "clock": "Halftime",
+     "clock": "14:18 - 3rd",
      "slot": "K"
     },
     {
@@ -1076,7 +1076,7 @@
      "window": "Sun 1p",
      "matchup": "TB 20 @ ATL 6",
      "stat": "3 rec, 3 tgt, 33 yds",
-     "clock": "Halftime",
+     "clock": "14:04 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1126,8 +1126,8 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "TB 20 @ ATL 6",
-     "stat": "1 sacks · 0 INT · 6 PA · 88 yds allowed",
-     "clock": "Halftime",
+     "stat": "1 sacks · 0 INT · 6 PA · 86 yds allowed",
+     "clock": "14:04 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -1234,7 +1234,7 @@
      "window": "Sun 1p",
      "matchup": "LAC 12 @ MIA 7",
      "stat": "no stats recorded",
-     "clock": "Halftime"
+     "clock": "14:18 - 3rd"
     },
     {
      "name": "Malik Washington",
@@ -1251,7 +1251,7 @@
      "window": "Sun 1p",
      "matchup": "MIA 7 vs LAC 12",
      "stat": "no stats recorded",
-     "clock": "Halftime"
+     "clock": "14:18 - 3rd"
     }
    ],
    "optimal_counts": {
@@ -1284,10 +1284,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 188.0,
+    "16": 190.0,
     "17": null
    },
-   "total": 409.0,
+   "total": 411.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1390,7 +1390,7 @@
      "window": "Sun 1p",
      "matchup": "TB 20 @ ATL 6",
      "stat": "5 rec, 6 tgt, 32 yds, 1 TD",
-     "clock": "Halftime",
+     "clock": "14:04 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1434,15 +1434,15 @@
      "grp": "DEF",
      "nfl": "CLE",
      "state": "live",
-     "pts": 21.0,
+     "pts": 23.0,
      "proj": 15.3,
      "roster_section": "starter",
      "opp": "@ BAL",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "CLE 6 @ BAL 13",
-     "stat": "1 sacks · 0 INT · 13 PA · 163 yds allowed",
-     "clock": "Halftime",
+     "stat": "2 sacks · 0 INT · 13 PA · 160 yds allowed",
+     "clock": "13:20 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -1616,10 +1616,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 104.0,
+    "16": 106.0,
     "17": null
    },
-   "total": 268.0,
+   "total": 270.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1670,7 +1670,7 @@
      "window": "Sun 1p",
      "matchup": "CLE 6 @ BAL 13",
      "stat": "5 rush, 26 yds · 1 rec, 1 tgt, 4 yds",
-     "clock": "Halftime",
+     "clock": "13:20 - 3rd",
      "slot": "RB"
     },
     {
@@ -1724,7 +1724,7 @@
      "window": "Sun 1p",
      "matchup": "CLE 6 @ BAL 13",
      "stat": "2 rec, 4 tgt, 11 yds",
-     "clock": "Halftime",
+     "clock": "13:20 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1734,15 +1734,15 @@
      "grp": "RB",
      "nfl": "ATL",
      "state": "live",
-     "pts": 5,
+     "pts": 7.0,
      "proj": 13.7,
      "roster_section": "bench",
      "opp": "vs TB",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "ATL 6 vs TB 20",
-     "stat": "5 rush, 25 yds",
-     "clock": "Halftime",
+     "stat": "5 rush, 25 yds · 1 rec, 1 tgt, -2 yds",
+     "clock": "14:04 - 3rd",
      "slot": "FLEX"
     },
     {
@@ -1760,7 +1760,7 @@
      "window": "Sun 1p",
      "matchup": "CAR 7 @ PIT 0",
      "stat": "FG 0/0 · XP 1/1",
-     "clock": "Halftime",
+     "clock": "14:32 - 3rd",
      "slot": "K"
     },
     {
@@ -1797,7 +1797,7 @@
      "window": "Sun 1p",
      "matchup": "TB 20 @ ATL 6",
      "stat": "15/17, 106 pass yds · 1 pass TD · 3 rush, 16 yds",
-     "clock": "Halftime"
+     "clock": "14:04 - 3rd"
     },
     {
      "name": "Seth McGowan",
@@ -1847,7 +1847,7 @@
      "window": "Sun 1p",
      "matchup": "ATL 6 vs TB 20",
      "stat": "no stats recorded",
-     "clock": "Halftime"
+     "clock": "14:04 - 3rd"
     },
     {
      "name": "DeMario Douglas",
@@ -1957,10 +1957,10 @@
    "w15_playoff_pts": 167.0,
    "weeks": {
     "15": 194.0,
-    "16": 181.0,
+    "16": 180.0,
     "17": null
    },
-   "total": 375.0,
+   "total": 374.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -2063,25 +2063,24 @@
      "window": "Sun 1p",
      "matchup": "PIT 0 vs CAR 7",
      "stat": "2 rec, 7 tgt, 23 yds",
-     "clock": "Halftime",
+     "clock": "14:32 - 3rd",
      "slot": "WR/TE"
     },
     {
-     "name": "Ollie Gordon II",
-     "cbs_name": "Ollie Gordon II",
+     "name": "Woody Marks",
+     "cbs_name": "Woody Marks",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "MIA",
-     "state": "live",
-     "pts": 15.0,
-     "proj": 10.9,
+     "nfl": "HOU",
+     "state": "final",
+     "pts": 14.0,
+     "proj": 13.1,
      "roster_section": "bench",
-     "opp": "vs LAC",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
-     "matchup": "MIA 7 vs LAC 12",
-     "stat": "9 rush, 36 yds, 1 TD · 2 rec, 3 tgt, 8 yds",
-     "clock": "Halftime",
+     "opp": "@ PHI",
+     "when": "Thu 8:15 PM ET",
+     "window": "Thu",
+     "matchup": "HOU 17 @ PHI 13",
+     "stat": "17 rush, 68 yds · 2 rec, 2 tgt, 11 yds",
      "slot": "FLEX"
     },
     {
@@ -2128,15 +2127,15 @@
      "grp": "QB",
      "nfl": "MIA",
      "state": "live",
-     "pts": 4.0,
+     "pts": 5.0,
      "proj": 25.6,
      "roster_section": "bench",
      "opp": "vs LAC",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "matchup": "MIA 7 vs LAC 12",
-     "stat": "9/12, 76 pass yds · 1 INT",
-     "clock": "Halftime"
+     "stat": "10/13, 87 pass yds · 1 INT",
+     "clock": "14:18 - 3rd"
     },
     {
      "name": "Lamar Jackson",
@@ -2153,7 +2152,7 @@
      "window": "Sun 1p",
      "matchup": "BAL 13 vs CLE 6",
      "stat": "0/0, 0 pass yds",
-     "clock": "Halftime"
+     "clock": "13:20 - 3rd"
     },
     {
      "name": "Deshaun Watson",
@@ -2170,23 +2169,24 @@
      "window": "Sun 1p",
      "matchup": "CLE 6 @ BAL 13",
      "stat": "0/0, 0 pass yds",
-     "clock": "Halftime"
+     "clock": "13:20 - 3rd"
     },
     {
-     "name": "Woody Marks",
-     "cbs_name": "Woody Marks",
+     "name": "Ollie Gordon II",
+     "cbs_name": "Ollie Gordon II",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "HOU",
-     "state": "final",
-     "pts": 14.0,
-     "proj": 13.1,
+     "nfl": "MIA",
+     "state": "live",
+     "pts": 12.0,
+     "proj": 10.9,
      "roster_section": "bench",
-     "opp": "@ PHI",
-     "when": "Thu 8:15 PM ET",
-     "window": "Thu",
-     "matchup": "HOU 17 @ PHI 13",
-     "stat": "17 rush, 68 yds · 2 rec, 2 tgt, 11 yds"
+     "opp": "vs LAC",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p",
+     "matchup": "MIA 7 vs LAC 12",
+     "stat": "10 rush, 32 yds, 1 TD · 2 rec, 3 tgt, 8 yds",
+     "clock": "14:18 - 3rd"
     },
     {
      "name": "Javonte Williams",
@@ -2282,8 +2282,8 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 5,
-    "live": 4,
+    "played": 6,
+    "live": 3,
     "left": 0
    },
    "roster_counts": {
@@ -2345,7 +2345,7 @@
      "window": "Sun 1p",
      "matchup": "TB 20 @ ATL 6",
      "stat": "13 rush, 73 yds, 1 TD · 2 rec, 2 tgt, 2 yds",
-     "clock": "Halftime",
+     "clock": "14:04 - 3rd",
      "slot": "RB"
     },
     {
@@ -2380,7 +2380,7 @@
      "window": "Sun 1p",
      "matchup": "MIA 7 vs LAC 12",
      "stat": "3 rec, 5 tgt, 39 yds",
-     "clock": "Halftime",
+     "clock": "14:18 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -2398,7 +2398,7 @@
      "window": "Sun 1p",
      "matchup": "BAL 13 vs CLE 6",
      "stat": "3 rec, 5 tgt, 27 yds",
-     "clock": "Halftime",
+     "clock": "13:20 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -2416,7 +2416,7 @@
      "window": "Sun 1p",
      "matchup": "CLE 6 @ BAL 13",
      "stat": "2 rec, 2 tgt, 50 yds",
-     "clock": "Halftime",
+     "clock": "13:20 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -2434,7 +2434,7 @@
      "window": "Sun 1p",
      "matchup": "LAC 12 @ MIA 7",
      "stat": "2 rec, 3 tgt, 29 yds",
-     "clock": "Halftime",
+     "clock": "14:18 - 3rd",
      "slot": "FLEX"
     },
     {
