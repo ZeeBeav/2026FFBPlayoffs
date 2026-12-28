@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 9:30 PM ET",
+ "as_of": "Sun Dec 27, 9:37 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -264,7 +264,7 @@
      "window": "SNF",
      "matchup": "JAX 14 @ DAL 10",
      "stat": "no stats recorded",
-     "clock": "6:50 - 2nd"
+     "clock": "3:12 - 2nd"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -295,7 +295,7 @@
      "window": "SNF",
      "matchup": "JAX 14 @ DAL 10",
      "stat": "no stats recorded",
-     "clock": "6:50 - 2nd"
+     "clock": "3:12 - 2nd"
     },
     {
      "name": "Wan'Dale Robinson",
@@ -867,8 +867,8 @@
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "JAX 14 @ DAL 10",
-     "stat": "no stats recorded",
-     "clock": "6:50 - 2nd"
+     "stat": "1 rush, 2 yds",
+     "clock": "3:12 - 2nd"
     },
     {
      "name": "Chase Brown",
@@ -1001,7 +1001,7 @@
      "window": "SNF",
      "matchup": "DAL 10 vs JAX 14",
      "stat": "9/13, 104 pass yds · 1 pass TD · 1 INT",
-     "clock": "6:50 - 2nd",
+     "clock": "3:12 - 2nd",
      "slot": "QB"
     },
     {
@@ -1478,15 +1478,15 @@
      "grp": "RB",
      "nfl": "JAX",
      "state": "live",
-     "pts": 9.0,
+     "pts": 10.0,
      "proj": 20.1,
      "roster_section": "starter",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "JAX 14 @ DAL 10",
-     "stat": "5 rush, 22 yds, 1 TD",
-     "clock": "6:50 - 2nd"
+     "stat": "7 rush, 31 yds, 1 TD",
+     "clock": "3:12 - 2nd"
     },
     {
      "name": "Josh Jacobs",
@@ -1535,7 +1535,7 @@
      "window": "SNF",
      "matchup": "DAL 10 vs JAX 14",
      "stat": "4 rec, 4 tgt, 30 yds, 1 TD",
-     "clock": "6:50 - 2nd"
+     "clock": "3:12 - 2nd"
     },
     {
      "name": "Carnell Tate",
@@ -1600,7 +1600,7 @@
      "window": "SNF",
      "matchup": "JAX 14 @ DAL 10",
      "stat": "1 sacks · 1 INT · 10 PA · 133 yds allowed",
-     "clock": "6:50 - 2nd"
+     "clock": "3:12 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -1633,10 +1633,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 113.0,
+    "16": 118.0,
     "17": null
    },
-   "total": 277.0,
+   "total": 282.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1696,15 +1696,15 @@
      "grp": "WRTE",
      "nfl": "JAX",
      "state": "live",
-     "pts": 11.0,
+     "pts": 16.0,
      "proj": 13.9,
      "roster_section": "starter",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "JAX 14 @ DAL 10",
-     "stat": "2 rec, 2 tgt, 24 yds, 1 TD",
-     "clock": "6:50 - 2nd",
+     "stat": "3 rec, 3 tgt, 36 yds, 1 TD",
+     "clock": "3:12 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -2208,7 +2208,7 @@
      "window": "SNF",
      "matchup": "DAL 10 vs JAX 14",
      "stat": "5 rush, 12 yds",
-     "clock": "6:50 - 2nd"
+     "clock": "3:12 - 2nd"
     },
     {
      "name": "DK Metcalf",
@@ -2482,6 +2482,23 @@
    ],
    "not_counting": [
     {
+     "name": "J.K. Dobbins",
+     "cbs_name": "J.K. Dobbins",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "JAX",
+     "state": "live",
+     "pts": 9,
+     "proj": 8.5,
+     "roster_section": "bench",
+     "opp": "@ DAL",
+     "when": "Sun 8:20 PM ET",
+     "window": "SNF",
+     "matchup": "JAX 14 @ DAL 10",
+     "stat": "5 rush, 28 yds",
+     "clock": "3:12 - 2nd"
+    },
+    {
      "name": "Emmett Johnson",
      "cbs_name": "Emmett Johnson",
      "pos": "RB",
@@ -2496,23 +2513,6 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "4 rush, 24 yds · 2 rec, 2 tgt, 9 yds"
-    },
-    {
-     "name": "J.K. Dobbins",
-     "cbs_name": "J.K. Dobbins",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "JAX",
-     "state": "live",
-     "pts": 1,
-     "proj": 8.5,
-     "roster_section": "bench",
-     "opp": "@ DAL",
-     "when": "Sun 8:20 PM ET",
-     "window": "SNF",
-     "matchup": "JAX 14 @ DAL 10",
-     "stat": "4 rush, 26 yds",
-     "clock": "6:50 - 2nd"
     },
     {
      "name": "Tyrone Tracy Jr.",
@@ -2543,7 +2543,7 @@
      "window": "SNF",
      "matchup": "DAL 10 vs JAX 14",
      "stat": "2 rec, 5 tgt, 52 yds",
-     "clock": "6:50 - 2nd"
+     "clock": "3:12 - 2nd"
     },
     {
      "name": "Chig Okonkwo",
@@ -2576,7 +2576,7 @@
      "window": "SNF",
      "matchup": "JAX 14 @ DAL 10",
      "stat": "1 rec, 2 tgt, 4 yds",
-     "clock": "6:50 - 2nd"
+     "clock": "3:12 - 2nd"
     },
     {
      "name": "Isaiah Likely",
