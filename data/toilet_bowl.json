@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 8:48 PM ET",
+ "as_of": "Sun Dec 27, 8:55 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -262,9 +262,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 7 @ DAL 0",
+     "matchup": "JAX 14 @ DAL 0",
      "stat": "no stats recorded",
-     "clock": "8:36 - 1st"
+     "clock": "4:45 - 1st"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -293,9 +293,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 7 @ DAL 0",
+     "matchup": "JAX 14 @ DAL 0",
      "stat": "no stats recorded",
-     "clock": "8:36 - 1st"
+     "clock": "4:45 - 1st"
     },
     {
      "name": "Wan'Dale Robinson",
@@ -866,9 +866,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 7 @ DAL 0",
+     "matchup": "JAX 14 @ DAL 0",
      "stat": "no stats recorded",
-     "clock": "8:36 - 1st"
+     "clock": "4:45 - 1st"
     },
     {
      "name": "Chase Brown",
@@ -1152,9 +1152,9 @@
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "DAL 0 vs JAX 7",
+     "matchup": "DAL 0 vs JAX 14",
      "stat": "1/2, 8 pass yds · 1 INT",
-     "clock": "8:36 - 1st"
+     "clock": "4:45 - 1st"
     },
     {
      "name": "Travis Etienne Jr.",
@@ -1449,9 +1449,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 7 @ DAL 0",
+     "matchup": "JAX 14 @ DAL 0",
      "stat": "0 sacks · 1 INT · 0 PA · 13 yds allowed",
-     "clock": "8:36 - 1st",
+     "clock": "4:45 - 1st",
      "slot": "DEF"
     }
    ],
@@ -1501,9 +1501,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 7 @ DAL 0",
-     "stat": "2 rush, 24 yds, 1 TD",
-     "clock": "8:36 - 1st"
+     "matchup": "JAX 14 @ DAL 0",
+     "stat": "4 rush, 28 yds, 1 TD",
+     "clock": "4:45 - 1st"
     },
     {
      "name": "Jawhar Jordan",
@@ -1534,9 +1534,9 @@
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "DAL 0 vs JAX 7",
+     "matchup": "DAL 0 vs JAX 14",
      "stat": "no stats recorded",
-     "clock": "8:36 - 1st"
+     "clock": "4:45 - 1st"
     },
     {
      "name": "Carnell Tate",
@@ -1633,10 +1633,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 107.0,
+    "16": 113.0,
     "17": null
    },
-   "total": 271.0,
+   "total": 277.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1690,6 +1690,24 @@
      "slot": "RB"
     },
     {
+     "name": "Jakobi Meyers",
+     "cbs_name": "Jakobi Meyers",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "JAX",
+     "state": "live",
+     "pts": 11.0,
+     "proj": 13.9,
+     "roster_section": "starter",
+     "opp": "@ DAL",
+     "when": "Sun 8:20 PM ET",
+     "window": "SNF",
+     "matchup": "JAX 14 @ DAL 0",
+     "stat": "2 rec, 2 tgt, 24 yds, 1 TD",
+     "clock": "4:45 - 1st",
+     "slot": "WR/TE"
+    },
+    {
      "name": "Juwan Johnson",
      "cbs_name": "Juwan Johnson",
      "pos": "TE",
@@ -1721,23 +1739,6 @@
      "window": "Sun 1p",
      "matchup": "CLE 20 @ BAL 23",
      "stat": "3 rec, 7 tgt, 25 yds",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Trey McBride",
-     "cbs_name": "Trey McBride",
-     "pos": "TE",
-     "grp": "WRTE",
-     "nfl": "ARI",
-     "state": "final",
-     "pts": 5.0,
-     "proj": 22.3,
-     "roster_section": "bench",
-     "opp": "@ NO",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
-     "matchup": "ARI 16 @ NO 41",
-     "stat": "2 rec, 9 tgt, 22 yds",
      "slot": "WR/TE"
     },
     {
@@ -1858,21 +1859,20 @@
      "stat": "no stats recorded"
     },
     {
-     "name": "Jakobi Meyers",
-     "cbs_name": "Jakobi Meyers",
-     "pos": "WR",
+     "name": "Trey McBride",
+     "cbs_name": "Trey McBride",
+     "pos": "TE",
      "grp": "WRTE",
-     "nfl": "JAX",
-     "state": "live",
-     "pts": 3.0,
-     "proj": 13.9,
-     "roster_section": "starter",
-     "opp": "@ DAL",
-     "when": "Sun 8:20 PM ET",
-     "window": "SNF",
-     "matchup": "JAX 7 @ DAL 0",
-     "stat": "1 rec, 1 tgt, 19 yds",
-     "clock": "8:36 - 1st"
+     "nfl": "ARI",
+     "state": "final",
+     "pts": 5.0,
+     "proj": 22.3,
+     "roster_section": "bench",
+     "opp": "@ NO",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p",
+     "matchup": "ARI 16 @ NO 41",
+     "stat": "2 rec, 9 tgt, 22 yds"
     },
     {
      "name": "Tre Tucker",
@@ -1941,8 +1941,8 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 9,
-    "live": 0,
+    "played": 8,
+    "live": 1,
     "left": 0
    },
    "roster_counts": {
@@ -2206,9 +2206,9 @@
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "DAL 0 vs JAX 7",
+     "matchup": "DAL 0 vs JAX 14",
      "stat": "1 rush, 5 yds",
-     "clock": "8:36 - 1st"
+     "clock": "4:45 - 1st"
     },
     {
      "name": "DK Metcalf",
@@ -2510,9 +2510,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 7 @ DAL 0",
-     "stat": "3 rush, 22 yds",
-     "clock": "8:36 - 1st"
+     "matchup": "JAX 14 @ DAL 0",
+     "stat": "4 rush, 26 yds",
+     "clock": "4:45 - 1st"
     },
     {
      "name": "Tyrone Tracy Jr.",
@@ -2557,9 +2557,9 @@
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "DAL 0 vs JAX 7",
+     "matchup": "DAL 0 vs JAX 14",
      "stat": "1 rec, 2 tgt, 8 yds",
-     "clock": "8:36 - 1st"
+     "clock": "4:45 - 1st"
     },
     {
      "name": "Parker Washington",
@@ -2574,9 +2574,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 7 @ DAL 0",
+     "matchup": "JAX 14 @ DAL 0",
      "stat": "no stats recorded",
-     "clock": "8:36 - 1st"
+     "clock": "4:45 - 1st"
     },
     {
      "name": "Isaiah Likely",
