@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 11:29 PM ET",
+  "as_of": "Sun Dec 27, 11:36 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -2066,7 +2066,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 11:29 PM ET",
+   "as_of": "Sun Dec 27, 11:36 PM ET",
    "teams": {
     "Whole": {
      "pts": 168.0,
@@ -2085,8 +2085,8 @@
        "when": "Sun 8:20 PM",
        "state": "live",
        "pts": 15.0,
-       "stat": "12/24, 141 pass yds \u00b7 2 pass TD \u00b7 1 INT \u00b7 2 rush, 21 yds",
-       "clock": "3:10 - 4th"
+       "stat": "12/24, 141 pass yds \u00b7 2 pass TD \u00b7 1 INT \u00b7 4 rush, 20 yds",
+       "clock": "0:32 - 4th"
       },
       {
        "slot": "RB",
@@ -2157,7 +2157,7 @@
        "state": "live",
        "pts": 15.0,
        "stat": "FG 1/1 \u00b7 (53 yd) \u00b7 XP 3/3",
-       "clock": "3:10 - 4th"
+       "clock": "0:32 - 4th"
       },
       {
        "slot": "DST",
@@ -2457,7 +2457,7 @@
        "state": "live",
        "pts": 37.0,
        "stat": "FG 3/3 \u00b7 (55, 50, 54 yd) \u00b7 XP 3/3",
-       "clock": "3:10 - 4th"
+       "clock": "0:32 - 4th"
       },
       {
        "slot": "DST",
@@ -2488,10 +2488,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.012,
+   "Whole": 0.002,
    "Easy": 0.331,
    "Coolers": 0.0,
-   "EBris": 0.151
+   "EBris": 0.147
   },
   "odds_model": "v2"
  }
