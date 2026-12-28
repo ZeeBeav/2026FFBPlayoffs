@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 7:24 PM ET",
+ "as_of": "Sun Dec 27, 8:27 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -30,8 +30,8 @@
  "nfl_w16": {
   "total": 16,
   "final": 14,
-  "live": 0,
-  "left": 2
+  "live": 1,
+  "left": 1
  },
  "order": [
   "Cajun",
@@ -255,13 +255,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "JAX",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 1.2,
      "roster_section": "bench",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "window": "SNF",
+     "matchup": "JAX 0 @ DAL 0",
+     "stat": "no stats recorded",
+     "clock": "13:48 - 1st"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -283,13 +286,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "JAX",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 5.7,
      "roster_section": "bench",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "window": "SNF",
+     "matchup": "JAX 0 @ DAL 0",
+     "stat": "no stats recorded",
+     "clock": "13:48 - 1st"
     },
     {
      "name": "Wan'Dale Robinson",
@@ -349,8 +355,8 @@
    "roster_counts": {
     "total": 17,
     "played": 13,
-    "live": 0,
-    "left": 4
+    "live": 2,
+    "left": 2
    },
    "w16_roster_players": 17,
    "rank": 4
@@ -853,13 +859,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "JAX",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 2.8,
      "roster_section": "bench",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "window": "SNF",
+     "matchup": "JAX 0 @ DAL 0",
+     "stat": "no stats recorded",
+     "clock": "13:48 - 1st"
     },
     {
      "name": "Chase Brown",
@@ -951,8 +960,8 @@
    "roster_counts": {
     "total": 16,
     "played": 14,
-    "live": 0,
-    "left": 2
+    "live": 1,
+    "left": 1
    },
    "w16_roster_players": 16,
    "rank": 7
@@ -1136,13 +1145,16 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "DAL",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 29.3,
      "roster_section": "bench",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "window": "SNF",
+     "matchup": "DAL 0 vs JAX 0",
+     "stat": "0/0, 0 pass yds",
+     "clock": "13:48 - 1st"
     },
     {
      "name": "Travis Etienne Jr.",
@@ -1262,8 +1274,8 @@
    "roster_counts": {
     "total": 17,
     "played": 13,
-    "live": 0,
-    "left": 4
+    "live": 1,
+    "left": 3
    },
    "w16_roster_players": 17,
    "rank": 3
@@ -1283,10 +1295,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 233.0,
+    "16": 243.0,
     "17": null
    },
-   "total": 454.0,
+   "total": 464.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1425,20 +1437,21 @@
      "slot": "K"
     },
     {
-     "name": "Browns",
-     "cbs_name": "Browns",
+     "name": "Jaguars",
+     "cbs_name": "Jaguars",
      "pos": "DEF",
      "grp": "DEF",
-     "nfl": "CLE",
-     "state": "final",
-     "pts": 33.0,
-     "proj": 15.3,
-     "roster_section": "starter",
-     "opp": "@ BAL",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
-     "matchup": "CLE 20 @ BAL 23",
-     "stat": "7 sacks · 1 INT · 2 FF · 1 def TD · 23 PA · 313 yds allowed",
+     "nfl": "JAX",
+     "state": "live",
+     "pts": 43.0,
+     "proj": 13.3,
+     "roster_section": "bench",
+     "opp": "@ DAL",
+     "when": "Sun 8:20 PM ET",
+     "window": "SNF",
+     "matchup": "JAX 0 @ DAL 0",
+     "stat": "0 sacks · 0 INT · 0 PA · 0 yds allowed",
+     "clock": "13:48 - 1st",
      "slot": "DEF"
     }
    ],
@@ -1481,13 +1494,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "JAX",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 20.1,
      "roster_section": "starter",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "window": "SNF",
+     "matchup": "JAX 0 @ DAL 0",
+     "stat": "1 rush, 6 yds",
+     "clock": "13:48 - 1st"
     },
     {
      "name": "Jawhar Jordan",
@@ -1511,13 +1527,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "DAL",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 22.6,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "window": "SNF",
+     "matchup": "DAL 0 vs JAX 0",
+     "stat": "no stats recorded",
+     "clock": "13:48 - 1st"
     },
     {
      "name": "Carnell Tate",
@@ -1568,31 +1587,33 @@
      "stat": "no stats recorded"
     },
     {
-     "name": "Jaguars",
-     "cbs_name": "Jaguars",
+     "name": "Browns",
+     "cbs_name": "Browns",
      "pos": "DEF",
      "grp": "DEF",
-     "nfl": "JAX",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 13.3,
-     "roster_section": "bench",
-     "opp": "@ DAL",
-     "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "nfl": "CLE",
+     "state": "final",
+     "pts": 33.0,
+     "proj": 15.3,
+     "roster_section": "starter",
+     "opp": "@ BAL",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p",
+     "matchup": "CLE 20 @ BAL 23",
+     "stat": "7 sacks · 1 INT · 2 FF · 1 def TD · 23 PA · 313 yds allowed"
     }
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 9,
-    "live": 0,
+    "played": 8,
+    "live": 1,
     "left": 0
    },
    "roster_counts": {
     "total": 18,
     "played": 15,
-    "live": 0,
-    "left": 3
+    "live": 3,
+    "left": 0
    },
    "w16_roster_players": 18,
    "rank": 1
@@ -1890,13 +1911,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "JAX",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 13.9,
      "roster_section": "starter",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "window": "SNF",
+     "matchup": "JAX 0 @ DAL 0",
+     "stat": "no stats recorded",
+     "clock": "13:48 - 1st"
     },
     {
      "name": "Davante Adams",
@@ -1924,8 +1948,8 @@
    "roster_counts": {
     "total": 18,
     "played": 17,
-    "live": 0,
-    "left": 1
+    "live": 1,
+    "left": 0
    },
    "w16_roster_players": 18,
    "rank": 8
@@ -2175,13 +2199,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "DAL",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 18.0,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "window": "SNF",
+     "matchup": "DAL 0 vs JAX 0",
+     "stat": "no stats recorded",
+     "clock": "13:48 - 1st"
     },
     {
      "name": "DK Metcalf",
@@ -2273,8 +2300,8 @@
    "roster_counts": {
     "total": 19,
     "played": 18,
-    "live": 0,
-    "left": 1
+    "live": 1,
+    "left": 0
    },
    "w16_roster_players": 19,
    "rank": 2
@@ -2490,13 +2517,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "JAX",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 8.5,
      "roster_section": "bench",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "window": "SNF",
+     "matchup": "JAX 0 @ DAL 0",
+     "stat": "no stats recorded",
+     "clock": "13:48 - 1st"
     },
     {
      "name": "Chig Okonkwo",
@@ -2520,13 +2550,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "DAL",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 28.8,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "window": "SNF",
+     "matchup": "DAL 0 vs JAX 0",
+     "stat": "no stats recorded",
+     "clock": "13:48 - 1st"
     },
     {
      "name": "Parker Washington",
@@ -2534,13 +2567,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "JAX",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 26.4,
      "roster_section": "bench",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
-     "window": "SNF"
+     "window": "SNF",
+     "matchup": "JAX 0 @ DAL 0",
+     "stat": "no stats recorded",
+     "clock": "13:48 - 1st"
     },
     {
      "name": "Isaiah Likely",
@@ -2566,8 +2602,8 @@
    "roster_counts": {
     "total": 16,
     "played": 11,
-    "live": 0,
-    "left": 5
+    "live": 3,
+    "left": 2
    },
    "w16_roster_players": 16,
    "rank": 6
