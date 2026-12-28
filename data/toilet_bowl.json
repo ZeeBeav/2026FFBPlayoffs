@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 10:12 PM ET",
+ "as_of": "Sun Dec 27, 10:19 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -264,7 +264,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 17",
      "stat": "no stats recorded",
-     "clock": "Halftime"
+     "clock": "12:16 - 3rd"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -295,7 +295,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 17",
      "stat": "no stats recorded",
-     "clock": "Halftime"
+     "clock": "12:16 - 3rd"
     },
     {
      "name": "Wan'Dale Robinson",
@@ -868,7 +868,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 17",
      "stat": "1 rush, 3 yds",
-     "clock": "Halftime"
+     "clock": "12:16 - 3rd"
     },
     {
      "name": "Chase Brown",
@@ -981,10 +981,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 195.0,
+    "16": 199.0,
     "17": null
    },
-   "total": 407.0,
+   "total": 411.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -993,15 +993,15 @@
      "grp": "QB",
      "nfl": "DAL",
      "state": "live",
-     "pts": 18.0,
+     "pts": 22.0,
      "proj": 29.3,
      "roster_section": "bench",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "DAL 17 vs JAX 20",
-     "stat": "12/17, 136 pass yds · 2 pass TD · 1 INT",
-     "clock": "Halftime",
+     "stat": "16/21, 181 pass yds · 2 pass TD · 1 INT",
+     "clock": "12:16 - 3rd",
      "slot": "QB"
     },
     {
@@ -1295,10 +1295,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 221.0,
-    "16": 239.0,
+    "16": 245.0,
     "17": null
    },
-   "total": 460.0,
+   "total": 466.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1352,6 +1352,24 @@
      "slot": "RB"
     },
     {
+     "name": "George Pickens",
+     "cbs_name": "George Pickens",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "DAL",
+     "state": "live",
+     "pts": 32.0,
+     "proj": 22.6,
+     "roster_section": "starter",
+     "opp": "vs JAX",
+     "when": "Sun 8:20 PM ET",
+     "window": "SNF",
+     "matchup": "DAL 17 vs JAX 20",
+     "stat": "8 rec, 8 tgt, 63 yds, 2 TD",
+     "clock": "12:16 - 3rd",
+     "slot": "WR/TE"
+    },
+    {
      "name": "Emeka Egbuka",
      "cbs_name": "Emeka Egbuka",
      "pos": "WR",
@@ -1366,24 +1384,6 @@
      "window": "Sun 1p",
      "matchup": "TB 26 @ ATL 9",
      "stat": "8 rec, 9 tgt, 89 yds, 1 TD",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "George Pickens",
-     "cbs_name": "George Pickens",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "DAL",
-     "state": "live",
-     "pts": 26.0,
-     "proj": 22.6,
-     "roster_section": "starter",
-     "opp": "vs JAX",
-     "when": "Sun 8:20 PM ET",
-     "window": "SNF",
-     "matchup": "DAL 17 vs JAX 20",
-     "stat": "6 rec, 6 tgt, 49 yds, 2 TD",
-     "clock": "Halftime",
      "slot": "WR/TE"
     },
     {
@@ -1487,7 +1487,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 17",
      "stat": "9 rush, 36 yds, 1 TD",
-     "clock": "Halftime"
+     "clock": "12:16 - 3rd"
     },
     {
      "name": "Josh Jacobs",
@@ -1592,15 +1592,15 @@
      "grp": "DEF",
      "nfl": "JAX",
      "state": "live",
-     "pts": 21.0,
+     "pts": 19.0,
      "proj": 13.3,
      "roster_section": "bench",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 17",
-     "stat": "1 sacks · 1 INT · 17 PA · 194 yds allowed",
-     "clock": "Halftime"
+     "stat": "1 sacks · 1 INT · 17 PA · 245 yds allowed",
+     "clock": "12:16 - 3rd"
     }
    ],
    "optimal_counts": {
@@ -1704,7 +1704,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 17",
      "stat": "4 rec, 4 tgt, 41 yds, 1 TD",
-     "clock": "Halftime",
+     "clock": "12:16 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -2200,15 +2200,15 @@
      "grp": "RB",
      "nfl": "DAL",
      "state": "live",
-     "pts": 6,
+     "pts": 9,
      "proj": 18.0,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "DAL 17 vs JAX 20",
-     "stat": "6 rush, 30 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "Halftime"
+     "stat": "7 rush, 36 yds · 0 rec, 1 tgt, 0 yds",
+     "clock": "12:16 - 3rd"
     },
     {
      "name": "DK Metcalf",
@@ -2426,7 +2426,7 @@
      "window": "SNF",
      "matchup": "DAL 17 vs JAX 20",
      "stat": "3 rec, 6 tgt, 65 yds",
-     "clock": "Halftime",
+     "clock": "12:16 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -2497,7 +2497,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 17",
      "stat": "5 rush, 28 yds",
-     "clock": "Halftime"
+     "clock": "12:16 - 3rd"
     },
     {
      "name": "Emmett Johnson",
@@ -2576,7 +2576,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 17",
      "stat": "1 rec, 5 tgt, 4 yds",
-     "clock": "Halftime"
+     "clock": "12:16 - 3rd"
     },
     {
      "name": "Isaiah Likely",
