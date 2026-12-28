@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 9:44 PM ET",
+ "as_of": "Sun Dec 27, 9:51 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -262,9 +262,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 14 @ DAL 10",
+     "matchup": "JAX 17 @ DAL 10",
      "stat": "no stats recorded",
-     "clock": "1:37 - 2nd"
+     "clock": "0:27 - 2nd"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -293,9 +293,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 14 @ DAL 10",
+     "matchup": "JAX 17 @ DAL 10",
      "stat": "no stats recorded",
-     "clock": "1:37 - 2nd"
+     "clock": "0:27 - 2nd"
     },
     {
      "name": "Wan'Dale Robinson",
@@ -866,9 +866,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 14 @ DAL 10",
-     "stat": "1 rush, 2 yds",
-     "clock": "1:37 - 2nd"
+     "matchup": "JAX 17 @ DAL 10",
+     "stat": "1 rush, 3 yds",
+     "clock": "0:27 - 2nd"
     },
     {
      "name": "Chase Brown",
@@ -981,10 +981,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 187.0,
+    "16": 188.0,
     "17": null
    },
-   "total": 399.0,
+   "total": 400.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -993,15 +993,15 @@
      "grp": "QB",
      "nfl": "DAL",
      "state": "live",
-     "pts": 10.0,
+     "pts": 11.0,
      "proj": 29.3,
      "roster_section": "bench",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "DAL 10 vs JAX 14",
-     "stat": "9/13, 104 pass yds · 1 pass TD · 1 INT",
-     "clock": "1:37 - 2nd",
+     "matchup": "DAL 10 vs JAX 17",
+     "stat": "11/16, 123 pass yds · 1 pass TD · 1 INT",
+     "clock": "0:27 - 2nd",
      "slot": "QB"
     },
     {
@@ -1484,9 +1484,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 14 @ DAL 10",
+     "matchup": "JAX 17 @ DAL 10",
      "stat": "9 rush, 36 yds, 1 TD",
-     "clock": "1:37 - 2nd"
+     "clock": "0:27 - 2nd"
     },
     {
      "name": "Josh Jacobs",
@@ -1527,15 +1527,15 @@
      "grp": "WRTE",
      "nfl": "DAL",
      "state": "live",
-     "pts": 15.0,
+     "pts": 18.0,
      "proj": 22.6,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "DAL 10 vs JAX 14",
-     "stat": "4 rec, 4 tgt, 30 yds, 1 TD",
-     "clock": "1:37 - 2nd"
+     "matchup": "DAL 10 vs JAX 17",
+     "stat": "5 rec, 5 tgt, 36 yds, 1 TD",
+     "clock": "0:27 - 2nd"
     },
     {
      "name": "Carnell Tate",
@@ -1592,15 +1592,15 @@
      "grp": "DEF",
      "nfl": "JAX",
      "state": "live",
-     "pts": 28.0,
+     "pts": 23.0,
      "proj": 13.3,
      "roster_section": "bench",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 14 @ DAL 10",
-     "stat": "1 sacks · 1 INT · 10 PA · 133 yds allowed",
-     "clock": "1:37 - 2nd"
+     "matchup": "JAX 17 @ DAL 10",
+     "stat": "1 sacks · 1 INT · 10 PA · 181 yds allowed",
+     "clock": "0:27 - 2nd"
     }
    ],
    "optimal_counts": {
@@ -1702,9 +1702,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 14 @ DAL 10",
-     "stat": "4 rec, 4 tgt, 42 yds, 1 TD",
-     "clock": "1:37 - 2nd",
+     "matchup": "JAX 17 @ DAL 10",
+     "stat": "4 rec, 4 tgt, 41 yds, 1 TD",
+     "clock": "0:27 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -2200,15 +2200,15 @@
      "grp": "RB",
      "nfl": "DAL",
      "state": "live",
-     "pts": 1,
+     "pts": 6,
      "proj": 18.0,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "DAL 10 vs JAX 14",
-     "stat": "5 rush, 12 yds",
-     "clock": "1:37 - 2nd"
+     "matchup": "DAL 10 vs JAX 17",
+     "stat": "6 rush, 30 yds · 0 rec, 1 tgt, 0 yds",
+     "clock": "0:27 - 2nd"
     },
     {
      "name": "DK Metcalf",
@@ -2321,10 +2321,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 195.0,
+    "16": 197.0,
     "17": null
    },
-   "total": 357.0,
+   "total": 359.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2412,6 +2412,24 @@
      "slot": "WR/TE"
     },
     {
+     "name": "CeeDee Lamb",
+     "cbs_name": "CeeDee Lamb",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "DAL",
+     "state": "live",
+     "pts": 18.0,
+     "proj": 28.8,
+     "roster_section": "starter",
+     "opp": "vs JAX",
+     "when": "Sun 8:20 PM ET",
+     "window": "SNF",
+     "matchup": "DAL 10 vs JAX 17",
+     "stat": "3 rec, 6 tgt, 65 yds",
+     "clock": "0:27 - 2nd",
+     "slot": "WR/TE"
+    },
+    {
      "name": "Zay Flowers",
      "cbs_name": "Zay Flowers",
      "pos": "WR",
@@ -2426,23 +2444,6 @@
      "window": "Sun 1p",
      "matchup": "BAL 23 vs CLE 20",
      "stat": "5 rec, 10 tgt, 59 yds",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Ladd McConkey",
-     "cbs_name": "Ladd McConkey",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "LAC",
-     "state": "final",
-     "pts": 16.0,
-     "proj": 22.2,
-     "roster_section": "starter",
-     "opp": "@ MIA",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
-     "matchup": "LAC 22 @ MIA 20",
-     "stat": "5 rec, 6 tgt, 52 yds",
      "slot": "FLEX"
     },
     {
@@ -2494,9 +2495,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 14 @ DAL 10",
+     "matchup": "JAX 17 @ DAL 10",
      "stat": "5 rush, 28 yds",
-     "clock": "1:37 - 2nd"
+     "clock": "0:27 - 2nd"
     },
     {
      "name": "Emmett Johnson",
@@ -2529,21 +2530,20 @@
      "window": "MNF"
     },
     {
-     "name": "CeeDee Lamb",
-     "cbs_name": "CeeDee Lamb",
+     "name": "Ladd McConkey",
+     "cbs_name": "Ladd McConkey",
      "pos": "WR",
      "grp": "WRTE",
-     "nfl": "DAL",
-     "state": "live",
-     "pts": 8.0,
-     "proj": 28.8,
+     "nfl": "LAC",
+     "state": "final",
+     "pts": 16.0,
+     "proj": 22.2,
      "roster_section": "starter",
-     "opp": "vs JAX",
-     "when": "Sun 8:20 PM ET",
-     "window": "SNF",
-     "matchup": "DAL 10 vs JAX 14",
-     "stat": "2 rec, 5 tgt, 52 yds",
-     "clock": "1:37 - 2nd"
+     "opp": "@ MIA",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p",
+     "matchup": "LAC 22 @ MIA 20",
+     "stat": "5 rec, 6 tgt, 52 yds"
     },
     {
      "name": "Chig Okonkwo",
@@ -2574,9 +2574,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 14 @ DAL 10",
+     "matchup": "JAX 17 @ DAL 10",
      "stat": "1 rec, 4 tgt, 4 yds",
-     "clock": "1:37 - 2nd"
+     "clock": "0:27 - 2nd"
     },
     {
      "name": "Isaiah Likely",
@@ -2595,8 +2595,8 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 9,
-    "live": 0,
+    "played": 8,
+    "live": 1,
     "left": 0
    },
    "roster_counts": {
