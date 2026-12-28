@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 7:06 PM ET",
+ "as_of": "Sun Dec 27, 7:10 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -130,7 +130,7 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "8 rec, 9 tgt, 56 yds, 1 TD",
-     "clock": "3:28 - 4th",
+     "clock": "3:02 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -479,20 +479,21 @@
      "slot": "WR/TE"
     },
     {
-     "name": "Jordan Addison",
-     "cbs_name": "Jordan Addison",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "MIN",
-     "state": "final",
+     "name": "Christian McCaffrey",
+     "cbs_name": "Christian McCaffrey",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "SF",
+     "state": "live",
      "pts": 11.0,
-     "proj": 15.9,
+     "proj": 21.0,
      "roster_section": "starter",
-     "opp": "vs WAS",
-     "when": "Sat 8:00 PM ET",
-     "window": "Sat",
-     "matchup": "MIN 10 vs WAS 17",
-     "stat": "1 rush, -2 yds · 5 rec, 7 tgt, 24 yds",
+     "opp": "@ KC",
+     "when": "Sun 4:25 PM ET",
+     "window": "Sun 4p",
+     "matchup": "SF 9 @ KC 20",
+     "stat": "10 rush, 20 yds · 4 rec, 6 tgt, 22 yds",
+     "clock": "3:02 - 4th",
      "slot": "FLEX"
     },
     {
@@ -548,23 +549,6 @@
      "stat": "18/34, 172 pass yds · 1 pass TD · 5 rush, 24 yds"
     },
     {
-     "name": "Christian McCaffrey",
-     "cbs_name": "Christian McCaffrey",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "SF",
-     "state": "live",
-     "pts": 9.0,
-     "proj": 21.1,
-     "roster_section": "starter",
-     "opp": "@ KC",
-     "when": "Sun 4:25 PM ET",
-     "window": "Sun 4p",
-     "matchup": "SF 9 @ KC 20",
-     "stat": "10 rush, 20 yds · 3 rec, 5 tgt, 12 yds",
-     "clock": "3:28 - 4th"
-    },
-    {
      "name": "Kaytron Allen",
      "cbs_name": "Kaytron Allen",
      "pos": "RB",
@@ -611,7 +595,23 @@
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
      "stat": "3 rush, 10 yds",
-     "clock": "3:28 - 4th"
+     "clock": "3:02 - 4th"
+    },
+    {
+     "name": "Jordan Addison",
+     "cbs_name": "Jordan Addison",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "MIN",
+     "state": "final",
+     "pts": 11.0,
+     "proj": 15.9,
+     "roster_section": "starter",
+     "opp": "vs WAS",
+     "when": "Sat 8:00 PM ET",
+     "window": "Sat",
+     "matchup": "MIN 10 vs WAS 17",
+     "stat": "1 rush, -2 yds · 5 rec, 7 tgt, 24 yds"
     },
     {
      "name": "Devaughn Vele",
@@ -648,8 +648,8 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 9,
-    "live": 0,
+    "played": 8,
+    "live": 1,
     "left": 0
    },
    "roster_counts": {
@@ -696,7 +696,7 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "23/35, 196 pass yds · 2 pass TD · 1 INT · 2 rush, 3 yds",
-     "clock": "3:28 - 4th",
+     "clock": "3:02 - 4th",
      "slot": "QB"
     },
     {
@@ -944,7 +944,7 @@
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
      "stat": "no stats recorded",
-     "clock": "3:28 - 4th"
+     "clock": "3:02 - 4th"
     }
    ],
    "optimal_counts": {
@@ -1014,7 +1014,7 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "20 rush, 65 yds · 3 rec, 4 tgt, 16 yds, 1 TD",
-     "clock": "3:28 - 4th",
+     "clock": "3:02 - 4th",
      "slot": "RB"
     },
     {
@@ -1144,7 +1144,7 @@
      "nfl": "DAL",
      "state": "pre",
      "pts": 0.0,
-     "proj": 29.2,
+     "proj": 29.3,
      "roster_section": "bench",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
@@ -1519,7 +1519,7 @@
      "nfl": "DAL",
      "state": "pre",
      "pts": 0.0,
-     "proj": 22.5,
+     "proj": 22.6,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
@@ -2183,7 +2183,7 @@
      "nfl": "DAL",
      "state": "pre",
      "pts": 0.0,
-     "proj": 17.9,
+     "proj": 18.0,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
@@ -2220,7 +2220,7 @@
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
      "stat": "2 rec, 4 tgt, 27 yds",
-     "clock": "3:28 - 4th"
+     "clock": "3:02 - 4th"
     },
     {
      "name": "Brandon Aiyuk",
@@ -2253,7 +2253,7 @@
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
      "stat": "no stats recorded",
-     "clock": "3:28 - 4th"
+     "clock": "3:02 - 4th"
     },
     {
      "name": "Rams",
@@ -2302,10 +2302,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 190.0,
+    "16": 193.0,
     "17": null
    },
-   "total": 352.0,
+   "total": 355.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2314,15 +2314,15 @@
      "grp": "QB",
      "nfl": "SF",
      "state": "live",
-     "pts": 4.0,
-     "proj": 28.3,
+     "pts": 7.0,
+     "proj": 28.0,
      "roster_section": "starter",
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
-     "stat": "17/30, 185 pass yds · 2 INT · 2 rush, 4 yds",
-     "clock": "3:28 - 4th",
+     "stat": "19/32, 201 pass yds · 2 INT · 2 rush, 4 yds",
+     "clock": "3:02 - 4th",
      "slot": "QB"
     },
     {
@@ -2452,14 +2452,14 @@
      "nfl": "SF",
      "state": "live",
      "pts": 13.0,
-     "proj": 12.8,
+     "proj": 12.7,
      "roster_section": "starter",
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
      "stat": "1 sacks · 1 INT · 20 PA · 302 yds allowed",
-     "clock": "3:28 - 4th",
+     "clock": "3:02 - 4th",
      "slot": "DEF"
     }
    ],
@@ -2479,7 +2479,7 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "4 rush, 24 yds · 2 rec, 2 tgt, 9 yds",
-     "clock": "3:28 - 4th"
+     "clock": "3:02 - 4th"
     },
     {
      "name": "Tyrone Tracy Jr.",
@@ -2533,7 +2533,7 @@
      "nfl": "DAL",
      "state": "pre",
      "pts": 0.0,
-     "proj": 28.7,
+     "proj": 28.8,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
@@ -2547,7 +2547,7 @@
      "nfl": "JAX",
      "state": "pre",
      "pts": 0.0,
-     "proj": 26.3,
+     "proj": 26.4,
      "roster_section": "bench",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
