@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 7:10 PM ET",
+ "as_of": "Sun Dec 27, 7:17 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -130,7 +130,7 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "8 rec, 9 tgt, 56 yds, 1 TD",
-     "clock": "3:02 - 4th",
+     "clock": "1:56 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -371,10 +371,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 230.0,
-    "16": 146.0,
+    "16": 148.0,
     "17": null
    },
-   "total": 376.0,
+   "total": 378.0,
    "optimal": [
     {
      "name": "Jayden Daniels",
@@ -411,20 +411,21 @@
      "slot": "RB"
     },
     {
-     "name": "Omarion Hampton",
-     "cbs_name": "Omarion Hampton",
+     "name": "Christian McCaffrey",
+     "cbs_name": "Christian McCaffrey",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "LAC",
-     "state": "final",
+     "nfl": "SF",
+     "state": "live",
      "pts": 13.0,
-     "proj": 15.5,
+     "proj": 21.0,
      "roster_section": "starter",
-     "opp": "@ MIA",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
-     "matchup": "LAC 22 @ MIA 20",
-     "stat": "23 rush, 73 yds · 2 rec, 2 tgt, 15 yds",
+     "opp": "@ KC",
+     "when": "Sun 4:25 PM ET",
+     "window": "Sun 4p",
+     "matchup": "SF 9 @ KC 20",
+     "stat": "10 rush, 20 yds · 5 rec, 7 tgt, 27 yds",
+     "clock": "1:56 - 4th",
      "slot": "RB"
     },
     {
@@ -479,21 +480,20 @@
      "slot": "WR/TE"
     },
     {
-     "name": "Christian McCaffrey",
-     "cbs_name": "Christian McCaffrey",
+     "name": "Omarion Hampton",
+     "cbs_name": "Omarion Hampton",
      "pos": "RB",
      "grp": "RB",
-     "nfl": "SF",
-     "state": "live",
-     "pts": 11.0,
-     "proj": 21.0,
+     "nfl": "LAC",
+     "state": "final",
+     "pts": 13.0,
+     "proj": 15.5,
      "roster_section": "starter",
-     "opp": "@ KC",
-     "when": "Sun 4:25 PM ET",
-     "window": "Sun 4p",
-     "matchup": "SF 9 @ KC 20",
-     "stat": "10 rush, 20 yds · 4 rec, 6 tgt, 22 yds",
-     "clock": "3:02 - 4th",
+     "opp": "@ MIA",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p",
+     "matchup": "LAC 22 @ MIA 20",
+     "stat": "23 rush, 73 yds · 2 rec, 2 tgt, 15 yds",
      "slot": "FLEX"
     },
     {
@@ -595,7 +595,7 @@
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
      "stat": "3 rush, 10 yds",
-     "clock": "3:02 - 4th"
+     "clock": "1:56 - 4th"
     },
     {
      "name": "Jordan Addison",
@@ -696,7 +696,7 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "23/35, 196 pass yds · 2 pass TD · 1 INT · 2 rush, 3 yds",
-     "clock": "3:02 - 4th",
+     "clock": "1:56 - 4th",
      "slot": "QB"
     },
     {
@@ -944,7 +944,7 @@
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
      "stat": "no stats recorded",
-     "clock": "3:02 - 4th"
+     "clock": "1:56 - 4th"
     }
    ],
    "optimal_counts": {
@@ -1014,7 +1014,7 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "20 rush, 65 yds · 3 rec, 4 tgt, 16 yds, 1 TD",
-     "clock": "3:02 - 4th",
+     "clock": "1:56 - 4th",
      "slot": "RB"
     },
     {
@@ -2220,7 +2220,7 @@
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
      "stat": "2 rec, 4 tgt, 27 yds",
-     "clock": "3:02 - 4th"
+     "clock": "1:56 - 4th"
     },
     {
      "name": "Brandon Aiyuk",
@@ -2253,7 +2253,7 @@
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
      "stat": "no stats recorded",
-     "clock": "3:02 - 4th"
+     "clock": "1:56 - 4th"
     },
     {
      "name": "Rams",
@@ -2302,10 +2302,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 193.0,
+    "16": 192.0,
     "17": null
    },
-   "total": 355.0,
+   "total": 354.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2314,15 +2314,15 @@
      "grp": "QB",
      "nfl": "SF",
      "state": "live",
-     "pts": 7.0,
+     "pts": 6.0,
      "proj": 28.0,
      "roster_section": "starter",
      "opp": "@ KC",
      "when": "Sun 4:25 PM ET",
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
-     "stat": "19/32, 201 pass yds · 2 INT · 2 rush, 4 yds",
-     "clock": "3:02 - 4th",
+     "stat": "20/33, 206 pass yds · 2 INT · 2 rush, 4 yds · 1 fumble lost",
+     "clock": "1:56 - 4th",
      "slot": "QB"
     },
     {
@@ -2459,7 +2459,7 @@
      "window": "Sun 4p",
      "matchup": "SF 9 @ KC 20",
      "stat": "1 sacks · 1 INT · 20 PA · 302 yds allowed",
-     "clock": "3:02 - 4th",
+     "clock": "1:56 - 4th",
      "slot": "DEF"
     }
    ],
@@ -2479,7 +2479,7 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "4 rush, 24 yds · 2 rec, 2 tgt, 9 yds",
-     "clock": "3:02 - 4th"
+     "clock": "1:56 - 4th"
     },
     {
      "name": "Tyrone Tracy Jr.",
