@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 23.6,
-    "champ": 13.2,
-    "second": 10.5,
-    "third": 39.4,
-    "ev": 225,
+    "final": 22.2,
+    "champ": 12.4,
+    "second": 9.8,
+    "third": 40.1,
+    "ev": 217,
     "rs": 165,
-    "ev_total": 390
+    "ev_total": 382
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 47.5,
-    "champ": 32.1,
-    "second": 15.3,
-    "third": 33.0,
-    "ev": 396,
+    "final": 47.8,
+    "champ": 32.4,
+    "second": 15.4,
+    "third": 32.7,
+    "ev": 398,
     "rs": 0,
-    "ev_total": 396
+    "ev_total": 398
    }
   },
   "EBris": {
@@ -262,9 +262,9 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 68.2,
-    "champ": 29.7,
-    "second": 38.4,
+    "final": 68.1,
+    "champ": 29.8,
+    "second": 38.3,
     "third": 12.9,
     "ev": 457,
     "rs": 0,
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 60.7,
-    "champ": 25.0,
-    "second": 35.8,
-    "third": 14.7,
-    "ev": 407,
+    "final": 61.9,
+    "champ": 25.4,
+    "second": 36.5,
+    "third": 14.3,
+    "ev": 414,
     "rs": 0,
-    "ev_total": 407
+    "ev_total": 414
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 8:09 PM ET",
+  "as_of": "Sun Dec 27, 8:27 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,40 +1864,40 @@
   },
   "odds": {
    "Whole": {
-    "final": 23.6,
-    "champ": 13.2,
-    "second": 10.5,
-    "third": 39.4,
-    "ev": 225,
+    "final": 22.2,
+    "champ": 12.4,
+    "second": 9.8,
+    "third": 40.1,
+    "ev": 217,
     "rs": 165,
-    "ev_total": 390
+    "ev_total": 382
    },
    "Easy": {
-    "final": 47.5,
-    "champ": 32.1,
-    "second": 15.3,
-    "third": 33.0,
-    "ev": 396,
+    "final": 47.8,
+    "champ": 32.4,
+    "second": 15.4,
+    "third": 32.7,
+    "ev": 398,
     "rs": 0,
-    "ev_total": 396
+    "ev_total": 398
    },
    "EBris": {
-    "final": 68.2,
-    "champ": 29.7,
-    "second": 38.4,
+    "final": 68.1,
+    "champ": 29.8,
+    "second": 38.3,
     "third": 12.9,
     "ev": 457,
     "rs": 0,
     "ev_total": 457
    },
    "Coolers": {
-    "final": 60.7,
-    "champ": 25.0,
-    "second": 35.8,
-    "third": 14.7,
-    "ev": 407,
+    "final": 61.9,
+    "champ": 25.4,
+    "second": 36.5,
+    "third": 14.3,
+    "ev": 414,
     "rs": 0,
-    "ev_total": 407
+    "ev_total": 414
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1914,10 +1914,9 @@
   "slate": {
    "total": 16,
    "final": 14,
-   "live": 0,
-   "left": 2,
+   "live": 1,
+   "left": 1,
    "by_window": {
-    "SNF": 1,
     "MNF": 1
    },
    "windows": [
@@ -2047,7 +2046,8 @@
      "when": "Sun 8:20 PM ET",
      "day": "Sun Dec 27",
      "window": "SNF",
-     "state": "pre"
+     "state": "in",
+     "score": "JAX 0, DAL 0"
     },
     {
      "game": "NYG @ DET",
@@ -2061,24 +2061,33 @@
   "starters": {
    "total": 36,
    "played": 30,
-   "live": 0,
-   "left": 6
+   "live": 3,
+   "left": 3
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 8:09 PM ET",
+   "as_of": "Sun Dec 27, 8:27 PM ET",
    "teams": {
     "Whole": {
      "pts": 138.0,
      "proj": 203.7,
      "starters": 9,
      "played": 7,
-     "live": 0,
-     "left": 2,
-     "left_by_window": {
-      "SNF": 2
-     },
+     "live": 2,
+     "left": 0,
+     "left_by_window": {},
      "played_rows": [
+      {
+       "slot": "QB",
+       "name": "Trevor Lawrence",
+       "nfl": "JAX",
+       "matchup": "JAX 0 @ DAL 0",
+       "when": "Sun 8:20 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "0/0, 0 pass yds \u00b7 1 rush, 2 yds",
+       "clock": "13:48 - 1st"
+      },
       {
        "slot": "RB",
        "name": "Jonah Coleman",
@@ -2140,6 +2149,17 @@
        "stat": "1 rush, 8 yds \u00b7 4 rec, 7 tgt, 42 yds"
       },
       {
+       "slot": "K",
+       "name": "Brandon Aubrey",
+       "nfl": "DAL",
+       "matchup": "DAL 0 vs JAX 0",
+       "when": "Sun 8:20 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "FG 0/0 \u00b7 XP 0/0",
+       "clock": "13:48 - 1st"
+      },
+      {
        "slot": "DST",
        "name": "Vikings",
        "nfl": "MIN",
@@ -2150,26 +2170,7 @@
        "stat": "4 sacks \u00b7 0 INT \u00b7 17 PA \u00b7 336 yds allowed"
       }
      ],
-     "left_rows": [
-      {
-       "slot": "QB",
-       "name": "Trevor Lawrence",
-       "nfl": "JAX",
-       "opp": "@ DAL",
-       "window": "SNF",
-       "when": "Sun 8:20 PM ET",
-       "proj": 30.3
-      },
-      {
-       "slot": "K",
-       "name": "Brandon Aubrey",
-       "nfl": "DAL",
-       "opp": "vs JAX",
-       "window": "SNF",
-       "when": "Sun 8:20 PM ET",
-       "proj": 17.6
-      }
-     ]
+     "left_rows": []
     },
     "Easy": {
      "pts": 129.0,
@@ -2381,11 +2382,10 @@
      "proj": 190.1,
      "starters": 9,
      "played": 7,
-     "live": 0,
-     "left": 2,
+     "live": 1,
+     "left": 1,
      "left_by_window": {
-      "MNF": 1,
-      "SNF": 1
+      "MNF": 1
      },
      "played_rows": [
       {
@@ -2449,6 +2449,17 @@
        "stat": "10 rec, 11 tgt, 131 yds, 1 TD \u00b7 1 fumble lost"
       },
       {
+       "slot": "K",
+       "name": "Cam Little",
+       "nfl": "JAX",
+       "matchup": "JAX 0 @ DAL 0",
+       "when": "Sun 8:20 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "FG 0/0 \u00b7 XP 0/0",
+       "clock": "13:48 - 1st"
+      },
+      {
        "slot": "DST",
        "name": "Seahawks",
        "nfl": "SEA",
@@ -2460,15 +2471,6 @@
       }
      ],
      "left_rows": [
-      {
-       "slot": "K",
-       "name": "Cam Little",
-       "nfl": "JAX",
-       "opp": "@ DAL",
-       "window": "SNF",
-       "when": "Sun 8:20 PM ET",
-       "proj": 19.1
-      },
       {
        "slot": "QB",
        "name": "Jared Goff",
@@ -2486,10 +2488,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.235,
+   "Whole": 0.231,
    "Easy": 0.331,
    "Coolers": 0.0,
-   "EBris": 0.245
+   "EBris": 0.243
   },
   "odds_model": "v2"
  }
