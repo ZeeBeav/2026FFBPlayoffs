@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 10:54 PM ET",
+ "as_of": "Sun Dec 27, 11:01 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -264,7 +264,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 24",
      "stat": "no stats recorded",
-     "clock": "1:20 - 3rd"
+     "clock": "12:46 - 4th"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -295,7 +295,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 24",
      "stat": "no stats recorded",
-     "clock": "1:20 - 3rd"
+     "clock": "12:46 - 4th"
     },
     {
      "name": "Wan'Dale Robinson",
@@ -868,7 +868,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 24",
      "stat": "1 rush, 3 yds",
-     "clock": "1:20 - 3rd"
+     "clock": "12:46 - 4th"
     },
     {
      "name": "Chase Brown",
@@ -1001,7 +1001,7 @@
      "window": "SNF",
      "matchup": "DAL 24 vs JAX 20",
      "stat": "21/29, 208 pass yds · 3 pass TD · 1 INT · 1 rush, 4 yds",
-     "clock": "1:20 - 3rd",
+     "clock": "12:46 - 4th",
      "slot": "QB"
     },
     {
@@ -1366,7 +1366,7 @@
      "window": "SNF",
      "matchup": "DAL 24 vs JAX 20",
      "stat": "8 rec, 10 tgt, 63 yds, 2 TD",
-     "clock": "1:20 - 3rd",
+     "clock": "12:46 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1457,23 +1457,6 @@
    ],
    "not_counting": [
     {
-     "name": "Bhayshul Tuten",
-     "cbs_name": "Bhayshul Tuten",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "JAX",
-     "state": "live",
-     "pts": 14.0,
-     "proj": 20.2,
-     "roster_section": "starter",
-     "opp": "@ DAL",
-     "when": "Sun 8:20 PM ET",
-     "window": "SNF",
-     "matchup": "JAX 20 @ DAL 24",
-     "stat": "13 rush, 53 yds, 1 TD",
-     "clock": "1:20 - 3rd"
-    },
-    {
      "name": "Kyren Williams",
      "cbs_name": "Kyren Williams",
      "pos": "RB",
@@ -1488,6 +1471,23 @@
      "window": "Fri",
      "matchup": "LAR 13 @ SEA 20",
      "stat": "4 rush, 14 yds · 6 rec, 9 tgt, 32 yds"
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "cbs_name": "Bhayshul Tuten",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "JAX",
+     "state": "live",
+     "pts": 12.0,
+     "proj": 20.2,
+     "roster_section": "starter",
+     "opp": "@ DAL",
+     "when": "Sun 8:20 PM ET",
+     "window": "SNF",
+     "matchup": "JAX 20 @ DAL 24",
+     "stat": "14 rush, 53 yds, 1 TD",
+     "clock": "12:46 - 4th"
     },
     {
      "name": "Josh Jacobs",
@@ -1600,7 +1600,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 24",
      "stat": "1 sacks · 1 INT · 24 PA · 277 yds allowed",
-     "clock": "1:20 - 3rd"
+     "clock": "12:46 - 4th"
     }
    ],
    "optimal_counts": {
@@ -1633,10 +1633,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 164.0,
-    "16": 120.0,
+    "16": 121.0,
     "17": null
    },
-   "total": 284.0,
+   "total": 285.0,
    "optimal": [
     {
      "name": "Josh Allen",
@@ -1696,15 +1696,15 @@
      "grp": "WRTE",
      "nfl": "JAX",
      "state": "live",
-     "pts": 18.0,
+     "pts": 19.0,
      "proj": 14.0,
      "roster_section": "starter",
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 24",
-     "stat": "1 rush, 0 yds · 4 rec, 4 tgt, 41 yds, 1 TD",
-     "clock": "1:20 - 3rd",
+     "stat": "1 rush, 15 yds · 4 rec, 4 tgt, 41 yds, 1 TD",
+     "clock": "12:46 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2208,7 +2208,7 @@
      "window": "SNF",
      "matchup": "DAL 24 vs JAX 20",
      "stat": "8 rush, 37 yds · 1 rec, 2 tgt, 7 yds",
-     "clock": "1:20 - 3rd"
+     "clock": "12:46 - 4th"
     },
     {
      "name": "DK Metcalf",
@@ -2321,10 +2321,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 197.0,
+    "16": 198.0,
     "17": null
    },
-   "total": 359.0,
+   "total": 360.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2426,24 +2426,25 @@
      "window": "SNF",
      "matchup": "DAL 24 vs JAX 20",
      "stat": "4 rec, 7 tgt, 72 yds",
-     "clock": "1:20 - 3rd",
+     "clock": "12:46 - 4th",
      "slot": "WR/TE"
     },
     {
-     "name": "Zay Flowers",
-     "cbs_name": "Zay Flowers",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "BAL",
-     "state": "final",
-     "pts": 16.0,
-     "proj": 26.3,
-     "roster_section": "starter",
-     "opp": "vs CLE",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
-     "matchup": "BAL 23 vs CLE 20",
-     "stat": "5 rec, 10 tgt, 59 yds",
+     "name": "J.K. Dobbins",
+     "cbs_name": "J.K. Dobbins",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "JAX",
+     "state": "live",
+     "pts": 17.0,
+     "proj": 8.5,
+     "roster_section": "bench",
+     "opp": "@ DAL",
+     "when": "Sun 8:20 PM ET",
+     "window": "SNF",
+     "matchup": "JAX 20 @ DAL 24",
+     "stat": "10 rush, 61 yds · 1 rec, 1 tgt, 10 yds",
+     "clock": "12:46 - 4th",
      "slot": "FLEX"
     },
     {
@@ -2483,23 +2484,6 @@
    ],
    "not_counting": [
     {
-     "name": "J.K. Dobbins",
-     "cbs_name": "J.K. Dobbins",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "JAX",
-     "state": "live",
-     "pts": 6,
-     "proj": 8.5,
-     "roster_section": "bench",
-     "opp": "@ DAL",
-     "when": "Sun 8:20 PM ET",
-     "window": "SNF",
-     "matchup": "JAX 20 @ DAL 24",
-     "stat": "6 rush, 30 yds",
-     "clock": "1:20 - 3rd"
-    },
-    {
      "name": "Emmett Johnson",
      "cbs_name": "Emmett Johnson",
      "pos": "RB",
@@ -2528,6 +2512,22 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF"
+    },
+    {
+     "name": "Zay Flowers",
+     "cbs_name": "Zay Flowers",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "BAL",
+     "state": "final",
+     "pts": 16.0,
+     "proj": 26.3,
+     "roster_section": "starter",
+     "opp": "vs CLE",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p",
+     "matchup": "BAL 23 vs CLE 20",
+     "stat": "5 rec, 10 tgt, 59 yds"
     },
     {
      "name": "Ladd McConkey",
@@ -2576,7 +2576,7 @@
      "window": "SNF",
      "matchup": "JAX 20 @ DAL 24",
      "stat": "1 rec, 7 tgt, 4 yds",
-     "clock": "1:20 - 3rd"
+     "clock": "12:46 - 4th"
     },
     {
      "name": "Isaiah Likely",
@@ -2595,8 +2595,8 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 8,
-    "live": 1,
+    "played": 7,
+    "live": 2,
     "left": 0
    },
    "roster_counts": {
