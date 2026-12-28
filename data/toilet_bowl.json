@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 11:36 PM ET",
+ "as_of": "Sun Dec 27, 11:43 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -29,8 +29,8 @@
  },
  "nfl_w16": {
   "total": 16,
-  "final": 14,
-  "live": 1,
+  "final": 15,
+  "live": 0,
   "left": 1
  },
  "order": [
@@ -241,7 +241,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "JAX",
-     "state": "live",
+     "state": "final",
      "pts": 8.0,
      "proj": 1.2,
      "roster_section": "bench",
@@ -249,8 +249,7 @@
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "JAX 30 @ DAL 24",
-     "stat": "1 rec, 1 tgt, 7 yds, 1 TD",
-     "clock": "0:32 - 4th"
+     "stat": "1 rec, 1 tgt, 7 yds, 1 TD"
     },
     {
      "name": "Cam Skattebo",
@@ -286,7 +285,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "JAX",
-     "state": "live",
+     "state": "final",
      "pts": 0,
      "proj": 5.8,
      "roster_section": "bench",
@@ -294,8 +293,7 @@
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "JAX 30 @ DAL 24",
-     "stat": "no stats recorded",
-     "clock": "0:32 - 4th"
+     "stat": "no stats recorded"
     },
     {
      "name": "Wan'Dale Robinson",
@@ -354,8 +352,8 @@
    },
    "roster_counts": {
     "total": 17,
-    "played": 13,
-    "live": 2,
+    "played": 15,
+    "live": 0,
     "left": 2
    },
    "w16_roster_players": 17,
@@ -859,7 +857,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "JAX",
-     "state": "live",
+     "state": "final",
      "pts": 0,
      "proj": 2.9,
      "roster_section": "bench",
@@ -867,8 +865,7 @@
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "JAX 30 @ DAL 24",
-     "stat": "1 rush, 3 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "0:32 - 4th"
+     "stat": "1 rush, 3 yds · 0 rec, 1 tgt, 0 yds"
     },
     {
      "name": "Chase Brown",
@@ -959,8 +956,8 @@
    },
    "roster_counts": {
     "total": 16,
-    "played": 14,
-    "live": 1,
+    "played": 15,
+    "live": 0,
     "left": 1
    },
    "w16_roster_players": 16,
@@ -992,7 +989,7 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "DAL",
-     "state": "live",
+     "state": "final",
      "pts": 31.0,
      "proj": 29.3,
      "roster_section": "bench",
@@ -1001,7 +998,6 @@
      "window": "SNF",
      "matchup": "DAL 24 vs JAX 30",
      "stat": "26/41, 287 pass yds · 3 pass TD · 2 INT · 1 rush, 4 yds",
-     "clock": "0:32 - 4th",
      "slot": "QB"
     },
     {
@@ -1267,14 +1263,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 7,
-    "live": 1,
+    "played": 8,
+    "live": 0,
     "left": 1
    },
    "roster_counts": {
     "total": 17,
-    "played": 13,
-    "live": 1,
+    "played": 14,
+    "live": 0,
     "left": 3
    },
    "w16_roster_players": 17,
@@ -1357,7 +1353,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "DAL",
-     "state": "live",
+     "state": "final",
      "pts": 41.0,
      "proj": 22.6,
      "roster_section": "starter",
@@ -1366,7 +1362,6 @@
      "window": "SNF",
      "matchup": "DAL 24 vs JAX 30",
      "stat": "10 rec, 15 tgt, 93 yds, 2 TD",
-     "clock": "0:32 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1478,7 +1473,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "JAX",
-     "state": "live",
+     "state": "final",
      "pts": 12.0,
      "proj": 20.2,
      "roster_section": "starter",
@@ -1486,8 +1481,7 @@
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "JAX 30 @ DAL 24",
-     "stat": "15 rush, 55 yds, 1 TD",
-     "clock": "0:32 - 4th"
+     "stat": "15 rush, 55 yds, 1 TD"
     },
     {
      "name": "Josh Jacobs",
@@ -1591,7 +1585,7 @@
      "pos": "DEF",
      "grp": "DEF",
      "nfl": "JAX",
-     "state": "live",
+     "state": "final",
      "pts": 13.0,
      "proj": 13.3,
      "roster_section": "bench",
@@ -1599,20 +1593,19 @@
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "JAX 30 @ DAL 24",
-     "stat": "2 sacks · 2 INT · 24 PA · 355 yds allowed",
-     "clock": "0:32 - 4th"
+     "stat": "2 sacks · 2 INT · 24 PA · 355 yds allowed"
     }
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 8,
-    "live": 1,
+    "played": 9,
+    "live": 0,
     "left": 0
    },
    "roster_counts": {
     "total": 18,
-    "played": 15,
-    "live": 3,
+    "played": 18,
+    "live": 0,
     "left": 0
    },
    "w16_roster_players": 18,
@@ -1695,7 +1688,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "JAX",
-     "state": "live",
+     "state": "final",
      "pts": 19.0,
      "proj": 14.0,
      "roster_section": "starter",
@@ -1704,7 +1697,6 @@
      "window": "SNF",
      "matchup": "JAX 30 @ DAL 24",
      "stat": "1 rush, 15 yds · 4 rec, 4 tgt, 41 yds, 1 TD",
-     "clock": "0:32 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1941,14 +1933,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 8,
-    "live": 1,
+    "played": 9,
+    "live": 0,
     "left": 0
    },
    "roster_counts": {
     "total": 18,
-    "played": 17,
-    "live": 1,
+    "played": 18,
+    "live": 0,
     "left": 0
    },
    "w16_roster_players": 18,
@@ -2199,7 +2191,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "DAL",
-     "state": "live",
+     "state": "final",
      "pts": 6.0,
      "proj": 18.0,
      "roster_section": "starter",
@@ -2207,8 +2199,7 @@
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "DAL 24 vs JAX 30",
-     "stat": "11 rush, 42 yds · 1 rec, 2 tgt, 7 yds",
-     "clock": "0:32 - 4th"
+     "stat": "11 rush, 42 yds · 1 rec, 2 tgt, 7 yds"
     },
     {
      "name": "DK Metcalf",
@@ -2299,8 +2290,8 @@
    },
    "roster_counts": {
     "total": 19,
-    "played": 18,
-    "live": 1,
+    "played": 19,
+    "live": 0,
     "left": 0
    },
    "w16_roster_players": 19,
@@ -2417,7 +2408,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "DAL",
-     "state": "live",
+     "state": "final",
      "pts": 18.0,
      "proj": 28.8,
      "roster_section": "starter",
@@ -2426,7 +2417,6 @@
      "window": "SNF",
      "matchup": "DAL 24 vs JAX 30",
      "stat": "4 rec, 8 tgt, 72 yds",
-     "clock": "0:32 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2435,7 +2425,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "JAX",
-     "state": "live",
+     "state": "final",
      "pts": 21.0,
      "proj": 8.5,
      "roster_section": "bench",
@@ -2444,7 +2434,6 @@
      "window": "SNF",
      "matchup": "JAX 30 @ DAL 24",
      "stat": "13 rush, 79 yds · 1 rec, 1 tgt, 10 yds",
-     "clock": "0:32 - 4th",
      "slot": "FLEX"
     },
     {
@@ -2567,7 +2556,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "JAX",
-     "state": "live",
+     "state": "final",
      "pts": 2.0,
      "proj": 26.4,
      "roster_section": "bench",
@@ -2575,8 +2564,7 @@
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
      "matchup": "JAX 30 @ DAL 24",
-     "stat": "1 rec, 7 tgt, 4 yds",
-     "clock": "0:32 - 4th"
+     "stat": "1 rec, 7 tgt, 4 yds"
     },
     {
      "name": "Isaiah Likely",
@@ -2595,14 +2583,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 7,
-    "live": 2,
+    "played": 9,
+    "live": 0,
     "left": 0
    },
    "roster_counts": {
     "total": 16,
-    "played": 11,
-    "live": 3,
+    "played": 14,
+    "live": 0,
     "left": 2
    },
    "w16_roster_players": 16,
