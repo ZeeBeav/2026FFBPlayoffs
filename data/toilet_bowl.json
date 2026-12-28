@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Sun Dec 27, 11:22 PM ET",
+ "as_of": "Sun Dec 27, 11:29 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -248,9 +248,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 27 @ DAL 24",
+     "matchup": "JAX 30 @ DAL 24",
      "stat": "1 rec, 1 tgt, 7 yds, 1 TD",
-     "clock": "5:29 - 4th"
+     "clock": "3:10 - 4th"
     },
     {
      "name": "Cam Skattebo",
@@ -293,9 +293,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 27 @ DAL 24",
+     "matchup": "JAX 30 @ DAL 24",
      "stat": "no stats recorded",
-     "clock": "5:29 - 4th"
+     "clock": "3:10 - 4th"
     },
     {
      "name": "Wan'Dale Robinson",
@@ -866,9 +866,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 27 @ DAL 24",
-     "stat": "1 rush, 3 yds",
-     "clock": "5:29 - 4th"
+     "matchup": "JAX 30 @ DAL 24",
+     "stat": "1 rush, 3 yds · 0 rec, 1 tgt, 0 yds",
+     "clock": "3:10 - 4th"
     },
     {
      "name": "Chase Brown",
@@ -981,10 +981,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 205.0,
+    "16": 204.0,
     "17": null
    },
-   "total": 417.0,
+   "total": 416.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -993,15 +993,15 @@
      "grp": "QB",
      "nfl": "DAL",
      "state": "live",
-     "pts": 28.0,
+     "pts": 27.0,
      "proj": 29.3,
      "roster_section": "bench",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "DAL 24 vs JAX 27",
-     "stat": "23/35, 249 pass yds · 3 pass TD · 2 INT · 1 rush, 4 yds",
-     "clock": "5:29 - 4th",
+     "matchup": "DAL 24 vs JAX 30",
+     "stat": "23/36, 249 pass yds · 3 pass TD · 2 INT · 1 rush, 4 yds",
+     "clock": "3:10 - 4th",
      "slot": "QB"
     },
     {
@@ -1364,9 +1364,9 @@
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "DAL 24 vs JAX 27",
+     "matchup": "DAL 24 vs JAX 30",
      "stat": "8 rec, 13 tgt, 63 yds, 2 TD",
-     "clock": "5:29 - 4th",
+     "clock": "3:10 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1485,9 +1485,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 27 @ DAL 24",
+     "matchup": "JAX 30 @ DAL 24",
      "stat": "15 rush, 55 yds, 1 TD",
-     "clock": "5:29 - 4th"
+     "clock": "3:10 - 4th"
     },
     {
      "name": "Josh Jacobs",
@@ -1598,9 +1598,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 27 @ DAL 24",
-     "stat": "1 sacks · 2 INT · 24 PA · 315 yds allowed",
-     "clock": "5:29 - 4th"
+     "matchup": "JAX 30 @ DAL 24",
+     "stat": "1 sacks · 2 INT · 24 PA · 323 yds allowed",
+     "clock": "3:10 - 4th"
     }
    ],
    "optimal_counts": {
@@ -1702,9 +1702,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 27 @ DAL 24",
+     "matchup": "JAX 30 @ DAL 24",
      "stat": "1 rush, 15 yds · 4 rec, 4 tgt, 41 yds, 1 TD",
-     "clock": "5:29 - 4th",
+     "clock": "3:10 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2200,15 +2200,15 @@
      "grp": "RB",
      "nfl": "DAL",
      "state": "live",
-     "pts": 4.0,
+     "pts": 6.0,
      "proj": 18.0,
      "roster_section": "starter",
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "DAL 24 vs JAX 27",
-     "stat": "9 rush, 34 yds · 1 rec, 2 tgt, 7 yds",
-     "clock": "5:29 - 4th"
+     "matchup": "DAL 24 vs JAX 30",
+     "stat": "11 rush, 42 yds · 1 rec, 2 tgt, 7 yds",
+     "clock": "3:10 - 4th"
     },
     {
      "name": "DK Metcalf",
@@ -2424,9 +2424,9 @@
      "opp": "vs JAX",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "DAL 24 vs JAX 27",
-     "stat": "4 rec, 7 tgt, 72 yds",
-     "clock": "5:29 - 4th",
+     "matchup": "DAL 24 vs JAX 30",
+     "stat": "4 rec, 8 tgt, 72 yds",
+     "clock": "3:10 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2442,9 +2442,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 27 @ DAL 24",
+     "matchup": "JAX 30 @ DAL 24",
      "stat": "13 rush, 79 yds · 1 rec, 1 tgt, 10 yds",
-     "clock": "5:29 - 4th",
+     "clock": "3:10 - 4th",
      "slot": "FLEX"
     },
     {
@@ -2574,9 +2574,9 @@
      "opp": "@ DAL",
      "when": "Sun 8:20 PM ET",
      "window": "SNF",
-     "matchup": "JAX 27 @ DAL 24",
+     "matchup": "JAX 30 @ DAL 24",
      "stat": "1 rec, 7 tgt, 4 yds",
-     "clock": "5:29 - 4th"
+     "clock": "3:10 - 4th"
     },
     {
      "name": "Isaiah Likely",
