@@ -96,13 +96,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 15.8,
-    "champ": 8.9,
-    "second": 7.0,
-    "third": 43.2,
-    "ev": 179,
+    "final": 21.3,
+    "champ": 11.9,
+    "second": 9.4,
+    "third": 40.6,
+    "ev": 212,
     "rs": 165,
-    "ev_total": 344
+    "ev_total": 377
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 49.1,
-    "champ": 33.5,
-    "second": 15.6,
-    "third": 31.4,
-    "ev": 405,
+    "final": 47.9,
+    "champ": 32.6,
+    "second": 15.4,
+    "third": 32.5,
+    "ev": 398,
     "rs": 0,
-    "ev_total": 405
+    "ev_total": 398
    }
   },
   "EBris": {
@@ -262,13 +262,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 69.6,
-    "champ": 30.7,
-    "second": 38.8,
-    "third": 12.3,
-    "ev": 466,
+    "final": 68.2,
+    "champ": 29.8,
+    "second": 38.3,
+    "third": 12.8,
+    "ev": 457,
     "rs": 0,
-    "ev_total": 466
+    "ev_total": 457
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 65.5,
-    "champ": 26.9,
-    "second": 38.6,
-    "third": 13.1,
-    "ev": 435,
+    "final": 62.6,
+    "champ": 25.7,
+    "second": 36.9,
+    "third": 14.1,
+    "ev": 418,
     "rs": 0,
-    "ev_total": 435
+    "ev_total": 418
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 8:48 PM ET",
+  "as_of": "Sun Dec 27, 8:55 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1864,48 +1864,48 @@
   },
   "odds": {
    "Whole": {
-    "final": 15.8,
-    "champ": 8.9,
-    "second": 7.0,
-    "third": 43.2,
-    "ev": 179,
+    "final": 21.3,
+    "champ": 11.9,
+    "second": 9.4,
+    "third": 40.6,
+    "ev": 212,
     "rs": 165,
-    "ev_total": 344
+    "ev_total": 377
    },
    "Easy": {
-    "final": 49.1,
-    "champ": 33.5,
-    "second": 15.6,
-    "third": 31.4,
-    "ev": 405,
+    "final": 47.9,
+    "champ": 32.6,
+    "second": 15.4,
+    "third": 32.5,
+    "ev": 398,
     "rs": 0,
-    "ev_total": 405
+    "ev_total": 398
    },
    "EBris": {
-    "final": 69.6,
-    "champ": 30.7,
-    "second": 38.8,
-    "third": 12.3,
-    "ev": 466,
+    "final": 68.2,
+    "champ": 29.8,
+    "second": 38.3,
+    "third": 12.8,
+    "ev": 457,
     "rs": 0,
-    "ev_total": 466
+    "ev_total": 457
    },
    "Coolers": {
-    "final": 65.5,
-    "champ": 26.9,
-    "second": 38.6,
-    "third": 13.1,
-    "ev": 435,
+    "final": 62.6,
+    "champ": 25.7,
+    "second": 36.9,
+    "third": 14.1,
+    "ev": 418,
     "rs": 0,
-    "ev_total": 435
+    "ev_total": 418
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
   "points": {
-   "Whole": 138.0,
+   "Whole": 145.0,
    "Easy": 129.0,
    "Coolers": 194.0,
-   "EBris": 158.0
+   "EBris": 159.0
   },
   "kickoff": {
    "et": "Thu Dec 24, 8:15 PM ET",
@@ -2047,7 +2047,7 @@
      "day": "Sun Dec 27",
      "window": "SNF",
      "state": "in",
-     "score": "JAX 7, DAL 0"
+     "score": "JAX 14, DAL 0"
     },
     {
      "game": "NYG @ DET",
@@ -2066,10 +2066,10 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 8:48 PM ET",
+   "as_of": "Sun Dec 27, 8:55 PM ET",
    "teams": {
     "Whole": {
-     "pts": 138.0,
+     "pts": 145.0,
      "proj": 203.7,
      "starters": 9,
      "played": 7,
@@ -2081,12 +2081,12 @@
        "slot": "QB",
        "name": "Trevor Lawrence",
        "nfl": "JAX",
-       "matchup": "JAX 7 @ DAL 0",
+       "matchup": "JAX 14 @ DAL 0",
        "when": "Sun 8:20 PM",
        "state": "live",
-       "pts": 0,
-       "stat": "2/4, 31 pass yds \u00b7 1 rush, 2 yds",
-       "clock": "8:36 - 1st"
+       "pts": 7.0,
+       "stat": "4/6, 61 pass yds \u00b7 1 pass TD \u00b7 1 rush, 2 yds",
+       "clock": "4:45 - 1st"
       },
       {
        "slot": "RB",
@@ -2152,12 +2152,12 @@
        "slot": "K",
        "name": "Brandon Aubrey",
        "nfl": "DAL",
-       "matchup": "DAL 0 vs JAX 7",
+       "matchup": "DAL 0 vs JAX 14",
        "when": "Sun 8:20 PM",
        "state": "live",
        "pts": 0,
        "stat": "FG 0/0 \u00b7 XP 0/0",
-       "clock": "8:36 - 1st"
+       "clock": "4:45 - 1st"
       },
       {
        "slot": "DST",
@@ -2378,7 +2378,7 @@
      "left_rows": []
     },
     "EBris": {
-     "pts": 158.0,
+     "pts": 159.0,
      "proj": 190.1,
      "starters": 9,
      "played": 7,
@@ -2452,12 +2452,12 @@
        "slot": "K",
        "name": "Cam Little",
        "nfl": "JAX",
-       "matchup": "JAX 7 @ DAL 0",
+       "matchup": "JAX 14 @ DAL 0",
        "when": "Sun 8:20 PM",
        "state": "live",
-       "pts": 1.0,
-       "stat": "FG 0/0 \u00b7 XP 1/1",
-       "clock": "8:36 - 1st"
+       "pts": 2.0,
+       "stat": "FG 0/0 \u00b7 XP 2/2",
+       "clock": "4:45 - 1st"
       },
       {
        "slot": "DST",
@@ -2488,10 +2488,10 @@
   },
   "problems": [],
   "remaining_share": {
-   "Whole": 0.21,
+   "Whole": 0.195,
    "Easy": 0.331,
    "Coolers": 0.0,
-   "EBris": 0.235
+   "EBris": 0.228
   },
   "odds_model": "v2"
  }
