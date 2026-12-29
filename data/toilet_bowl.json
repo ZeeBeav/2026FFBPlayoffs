@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 10:35 PM ET",
+ "as_of": "Mon Dec 28, 10:42 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -145,9 +145,9 @@
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 14 vs NYG 0",
-     "stat": "3 rec, 4 tgt, 70 yds",
-     "clock": "15:00 - 4th",
+     "matchup": "DET 14 vs NYG 7",
+     "stat": "3 rec, 5 tgt, 70 yds",
+     "clock": "14:01 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -265,9 +265,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 0 @ DET 14",
+     "matchup": "NYG 7 @ DET 14",
      "stat": "5 rush, 16 yds · 2 rec, 2 tgt, 7 yds",
-     "clock": "15:00 - 4th"
+     "clock": "14:01 - 4th"
     },
     {
      "name": "Xavier Restrepo",
@@ -683,10 +683,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 141.0,
+    "16": 134.0,
     "17": null
    },
-   "total": 321.0,
+   "total": 314.0,
    "optimal": [
     {
      "name": "Patrick Mahomes",
@@ -831,15 +831,15 @@
      "grp": "DEF",
      "nfl": "DET",
      "state": "live",
-     "pts": 28.0,
+     "pts": 21.0,
      "proj": 15.1,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 14 vs NYG 0",
-     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 189 yds allowed",
-     "clock": "15:00 - 4th",
+     "matchup": "DET 14 vs NYG 7",
+     "stat": "0 sacks · 0 INT · 1 FF · 7 PA · 229 yds allowed",
+     "clock": "14:01 - 4th",
      "slot": "DEF"
     }
    ],
@@ -1124,9 +1124,9 @@
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 14 vs NYG 0",
+     "matchup": "DET 14 vs NYG 7",
      "stat": "FG 0/1 · XP 2/2",
-     "clock": "15:00 - 4th",
+     "clock": "14:01 - 4th",
      "slot": "K"
     },
     {
@@ -1209,9 +1209,9 @@
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 14 vs NYG 0",
+     "matchup": "DET 14 vs NYG 7",
      "stat": "4 rec, 4 tgt, 69 yds",
-     "clock": "15:00 - 4th"
+     "clock": "14:01 - 4th"
     },
     {
      "name": "Ted Hurst III",
@@ -1242,9 +1242,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 0 @ DET 14",
+     "matchup": "NYG 7 @ DET 14",
      "stat": "1 rec, 3 tgt, 9 yds",
-     "clock": "15:00 - 4th"
+     "clock": "14:01 - 4th"
     },
     {
      "name": "Tre' Harris",
@@ -2330,10 +2330,10 @@
    "w15_playoff_pts": 145.0,
    "weeks": {
     "15": 162.0,
-    "16": 202.0,
+    "16": 208.0,
     "17": null
    },
-   "total": 364.0,
+   "total": 370.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2421,20 +2421,21 @@
      "slot": "WR/TE"
     },
     {
-     "name": "CeeDee Lamb",
-     "cbs_name": "CeeDee Lamb",
-     "pos": "WR",
+     "name": "Isaiah Likely",
+     "cbs_name": "Isaiah Likely",
+     "pos": "TE",
      "grp": "WRTE",
-     "nfl": "DAL",
-     "state": "final",
-     "pts": 18.0,
-     "proj": 28.8,
+     "nfl": "NYG",
+     "state": "live",
+     "pts": 24.0,
+     "proj": 20.4,
      "roster_section": "starter",
-     "opp": "vs JAX",
-     "when": "Sun 8:20 PM ET",
-     "window": "SNF",
-     "matchup": "DAL 24 vs JAX 30",
-     "stat": "4 rec, 8 tgt, 72 yds",
+     "opp": "@ DET",
+     "when": "Mon 8:15 PM ET",
+     "window": "MNF",
+     "matchup": "NYG 7 @ DET 14",
+     "stat": "4 rec, 6 tgt, 62 yds, 1 TD",
+     "clock": "14:01 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2503,9 +2504,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 0 @ DET 14",
+     "matchup": "NYG 7 @ DET 14",
      "stat": "8 rush, 30 yds · 2 rec, 2 tgt, 14 yds",
-     "clock": "15:00 - 4th"
+     "clock": "14:01 - 4th"
     },
     {
      "name": "Emmett Johnson",
@@ -2522,6 +2523,22 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "4 rush, 24 yds · 2 rec, 2 tgt, 9 yds"
+    },
+    {
+     "name": "CeeDee Lamb",
+     "cbs_name": "CeeDee Lamb",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "DAL",
+     "state": "final",
+     "pts": 18.0,
+     "proj": 28.8,
+     "roster_section": "starter",
+     "opp": "vs JAX",
+     "when": "Sun 8:20 PM ET",
+     "window": "SNF",
+     "matchup": "DAL 24 vs JAX 30",
+     "stat": "4 rec, 8 tgt, 72 yds"
     },
     {
      "name": "Zay Flowers",
@@ -2554,23 +2571,6 @@
      "window": "Sun 1p",
      "matchup": "LAC 22 @ MIA 20",
      "stat": "5 rec, 6 tgt, 52 yds"
-    },
-    {
-     "name": "Isaiah Likely",
-     "cbs_name": "Isaiah Likely",
-     "pos": "TE",
-     "grp": "WRTE",
-     "nfl": "NYG",
-     "state": "live",
-     "pts": 7.0,
-     "proj": 20.4,
-     "roster_section": "starter",
-     "opp": "@ DET",
-     "when": "Mon 8:15 PM ET",
-     "window": "MNF",
-     "matchup": "NYG 0 @ DET 14",
-     "stat": "3 rec, 5 tgt, 22 yds",
-     "clock": "15:00 - 4th"
     },
     {
      "name": "Chig Okonkwo",
@@ -2607,8 +2607,8 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 9,
-    "live": 0,
+    "played": 8,
+    "live": 1,
     "left": 0
    },
    "roster_counts": {
