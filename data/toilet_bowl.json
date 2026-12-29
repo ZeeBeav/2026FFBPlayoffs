@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 9:18 PM ET",
+ "as_of": "Mon Dec 28, 9:25 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -266,7 +266,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 7",
      "stat": "4 rush, 13 yds · 1 rec, 1 tgt, 2 yds",
-     "clock": "7:31 - 2nd"
+     "clock": "3:53 - 2nd"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -283,7 +283,7 @@
      "window": "MNF",
      "matchup": "DET 7 vs NYG 0",
      "stat": "2 rec, 3 tgt, 40 yds",
-     "clock": "7:31 - 2nd"
+     "clock": "3:53 - 2nd"
     },
     {
      "name": "Josh Cameron",
@@ -838,8 +838,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "DET 7 vs NYG 0",
-     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 54 yds allowed",
-     "clock": "7:31 - 2nd",
+     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 89 yds allowed",
+     "clock": "3:53 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -1126,7 +1126,7 @@
      "window": "MNF",
      "matchup": "DET 7 vs NYG 0",
      "stat": "FG 0/1 · XP 1/1",
-     "clock": "7:31 - 2nd",
+     "clock": "3:53 - 2nd",
      "slot": "K"
     },
     {
@@ -1211,7 +1211,7 @@
      "window": "MNF",
      "matchup": "DET 7 vs NYG 0",
      "stat": "3 rec, 3 tgt, 54 yds",
-     "clock": "7:31 - 2nd"
+     "clock": "3:53 - 2nd"
     },
     {
      "name": "Ted Hurst III",
@@ -1243,8 +1243,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 0 @ DET 7",
-     "stat": "0 rec, 1 tgt, 0 yds",
-     "clock": "7:31 - 2nd"
+     "stat": "0 rec, 2 tgt, 0 yds",
+     "clock": "3:53 - 2nd"
     },
     {
      "name": "Tre' Harris",
@@ -2497,15 +2497,15 @@
      "grp": "RB",
      "nfl": "NYG",
      "state": "live",
-     "pts": 5.0,
+     "pts": 7.0,
      "proj": 10.3,
      "roster_section": "bench",
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 0 @ DET 7",
-     "stat": "3 rush, 8 yds · 2 rec, 2 tgt, 14 yds",
-     "clock": "7:31 - 2nd"
+     "stat": "6 rush, 23 yds · 2 rec, 2 tgt, 14 yds",
+     "clock": "3:53 - 2nd"
     },
     {
      "name": "Emmett Johnson",
@@ -2556,6 +2556,23 @@
      "stat": "5 rec, 6 tgt, 52 yds"
     },
     {
+     "name": "Isaiah Likely",
+     "cbs_name": "Isaiah Likely",
+     "pos": "TE",
+     "grp": "WRTE",
+     "nfl": "NYG",
+     "state": "live",
+     "pts": 7.0,
+     "proj": 20.4,
+     "roster_section": "starter",
+     "opp": "@ DET",
+     "when": "Mon 8:15 PM ET",
+     "window": "MNF",
+     "matchup": "NYG 0 @ DET 7",
+     "stat": "3 rec, 4 tgt, 21 yds",
+     "clock": "3:53 - 2nd"
+    },
+    {
      "name": "Chig Okonkwo",
      "cbs_name": "Chigoziem Okonkwo",
      "pos": "TE",
@@ -2586,23 +2603,6 @@
      "window": "SNF",
      "matchup": "JAX 30 @ DAL 24",
      "stat": "1 rec, 7 tgt, 4 yds"
-    },
-    {
-     "name": "Isaiah Likely",
-     "cbs_name": "Isaiah Likely",
-     "pos": "TE",
-     "grp": "WRTE",
-     "nfl": "NYG",
-     "state": "live",
-     "pts": 2.0,
-     "proj": 20.4,
-     "roster_section": "starter",
-     "opp": "@ DET",
-     "when": "Mon 8:15 PM ET",
-     "window": "MNF",
-     "matchup": "NYG 0 @ DET 7",
-     "stat": "1 rec, 2 tgt, 3 yds",
-     "clock": "7:31 - 2nd"
     }
    ],
    "optimal_counts": {
