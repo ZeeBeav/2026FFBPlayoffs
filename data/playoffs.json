@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Mon Dec 28, 11:10 PM ET",
+  "as_of": "Mon Dec 28, 11:17 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1905,7 +1905,7 @@
    "Whole": 168.0,
    "Easy": 167.0,
    "Coolers": 194.0,
-   "EBris": 217.0
+   "EBris": 216.0
   },
   "kickoff": {
    "et": "Thu Dec 24, 8:15 PM ET",
@@ -2065,7 +2065,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Mon Dec 28, 11:10 PM ET",
+   "as_of": "Mon Dec 28, 11:17 PM ET",
    "teams": {
     "Whole": {
      "pts": 168.0,
@@ -2196,8 +2196,8 @@
        "when": "Mon 8:15 PM",
        "state": "live",
        "pts": 29.0,
-       "stat": "24 rush, 94 yds, 1 TD \u00b7 4 rec, 6 tgt, 10 yds, 1 TD \u00b7 1 fumble lost",
-       "clock": "1:44 - 4th"
+       "stat": "25 rush, 94 yds, 1 TD \u00b7 4 rec, 6 tgt, 10 yds, 1 TD \u00b7 1 fumble lost",
+       "clock": "0:28 - 4th"
       },
       {
        "slot": "RB",
@@ -2237,8 +2237,8 @@
        "when": "Mon 8:15 PM",
        "state": "live",
        "pts": 9.0,
-       "stat": "1 rush, 2 yds \u00b7 3 rec, 7 tgt, 34 yds",
-       "clock": "1:44 - 4th"
+       "stat": "1 rush, 2 yds \u00b7 3 rec, 8 tgt, 34 yds",
+       "clock": "0:28 - 4th"
       },
       {
        "slot": "RB-WR-TE",
@@ -2376,7 +2376,7 @@
      "left_rows": []
     },
     "EBris": {
-     "pts": 217.0,
+     "pts": 216.0,
      "proj": 190.5,
      "starters": 9,
      "played": 8,
@@ -2391,9 +2391,9 @@
        "matchup": "DET 17 vs NYG 10",
        "when": "Mon 8:15 PM",
        "state": "live",
-       "pts": 23.0,
-       "stat": "24/31, 275 pass yds \u00b7 1 pass TD \u00b7 1 fumble lost",
-       "clock": "1:44 - 4th"
+       "pts": 22.0,
+       "stat": "24/32, 275 pass yds \u00b7 1 pass TD \u00b7 1 fumble lost",
+       "clock": "0:28 - 4th"
       },
       {
        "slot": "RB",
@@ -2485,9 +2485,9 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.0,
-   "Easy": 0.01,
+   "Easy": 0.003,
    "Coolers": 0.0,
-   "EBris": 0.004
+   "EBris": 0.001
   },
   "odds_model": "v2"
  }
