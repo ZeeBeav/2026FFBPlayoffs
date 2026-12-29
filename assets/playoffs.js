@@ -135,7 +135,7 @@
         replyingEl.hidden = true;
         replyingTxt.textContent = '';
         btn.textContent = 'Post';
-        ta.placeholder = 'Drop your Week 16 trash talk\u2026';
+        ta.placeholder = 'Drop your Week 17 trash talk\u2026';
       }
     }
     cancelBtn.addEventListener('click', function () { setReply(null); ta.focus(); });
@@ -469,11 +469,96 @@
     return h;
   }
 
+
+  /* ===== Week 17 championship mockup: head-to-head final + Week 16 final strip ===== */
+  function renderW17(D) {
+    var T = D.teams, W = D.w17, F = D.w16_final, TR = W.tracker, h = '';
+    var fin = W.slate.final > 0 || W.slate.live > 0;
+    var nick = W.nicknames || {};
+    if (F && F.results) {
+      var grp = function (outcome, cls, tag) {
+        return '<span class="po-w15s-g ' + cls + '"><span class="po-w15s-tag">' + tag + '</span>' + F.results.filter(function (r) { return r.outcome === outcome; }).map(function (r) {
+          return '<span class="po-w15s-t">' + esc(T[r.key].name) + ' <b>' + Number(r.pts).toFixed(1) + '</b></span>';
+        }).join('<span class="po-w15s-dot" aria-hidden="true">&middot;</span>') + '</span>';
+      };
+      h += '<section class="po-w15s" id="w16-final" aria-label="Week 16 final four results">' +
+        '<span class="po-w15s-lbl" id="po-w16f-h">WK 16 FINAL</span>' +
+        grp('final', 'adv', 'To the final') + grp('third_place', 'out', '3rd-place game') +
+        '</section>';
+    }
+    var SL = W.slate;
+    var wl = SL.windows.filter(function (w) { return SL.by_window[w]; }).map(function (w) { return '<span><b>' + SL.by_window[w] + '</b> ' + w + '</span>'; }).join('');
+    var sides = W.finalists.slice().sort(function (a, b) { return W.odds[b].champ - W.odds[a].champ; });
+    function side(k) {
+      var t = T[k], x = TR.teams[k] || {}, p = W.odds[k].champ;
+      var pts = (W.points && W.points[k] != null) ? Number(W.points[k]) : 0;
+      var cls = k === 'EBris' ? 'dyn' : 'cool';
+      return '<div class="w17-side ' + cls + '">' + logo(t, 'po-logo') +
+        '<div class="w17-nick">' + esc(nick[k] || t.name) + '</div>' +
+        '<div class="w17-team">' + esc(t.name) + ' &middot; ' + t.seed + ' seed</div>' +
+        '<div class="w17-pct">' + pc(p) + '</div><div class="w17-pctlbl">to win the title</div>' +
+        '<div class="w17-bar"><i style="width:' + Math.min(100, Math.max(0, p)).toFixed(1) + '%"></i></div>' +
+        '<div class="w17-stats"><div><b>' + pts.toFixed(1) + '</b><span>' + (fin ? 'pts so far' : 'Week 17 pts') + '</span></div>' +
+        '<div><b>' + Number(x.proj || 0).toFixed(1) + '</b><span>proj</span></div>' +
+        '<div><b>' + x.played + '/' + x.starters + '</b><span>played</span></div></div>' +
+      '</div>';
+    }
+    h += '<section class="po-top2" id="w15-odds" aria-labelledby="po-top2-h">' +
+      '<div class="po-top2-head">' +
+        '<div class="po-top2-h" id="po-top2-h">' + icon('odds') + ' Week 17 &middot; Championship &middot; Title odds</div>' +
+        '<div class="po-top2-sub">Head-to-head final &middot; ' + esc(nick[sides[0]] || T[sides[0]].name) + ' vs. ' + esc(nick[sides[1]] || T[sides[1]].name) + ' &middot; ' + money(D.pay.champ) + ' / ' + money(D.pay.second) + '</div>' +
+      '</div>' +
+      '<div class="w17-mu">' + side(sides[0]) + '<div class="w17-vs" aria-hidden="true">VS</div>' + side(sides[1]) + '</div>' +
+      '<div class="po-slate">' +
+        '<div class="po-slate-top"><span class="po-slate-h">Week 17 slate</span><span class="po-slate-as">' + esc(W.as_of) + '</span></div>' +
+        '<div class="po-slate-row"><span class="po-slate-k">NFL games</span><span class="po-slate-v"><b class="g">' + SL.final + '</b> of ' + SL.total + ' final' + (SL.live ? ' &middot; <b>' + SL.live + '</b> in progress' : '') + ' &middot; <b>' + SL.left + '</b> left</span>' +
+          (wl ? '<span class="po-slate-w"><i>' + (SL.final ? 'Left:' : 'Schedule:') + '</i>' + wl + '</span>' : '') + '</div>' +
+        '<div class="po-slate-row"><span class="po-slate-k">First kickoff</span><span class="po-slate-v">' + esc(W.kickoff.et) + ' &middot; ' + esc(W.kickoff.game) + '</span></div>' +
+        '<div class="po-slate-row"><span class="po-slate-k">Final starters</span><span class="po-slate-v"><b class="g">' + W.starters.played + '</b> of ' + W.starters.total + ' played' + (W.starters.live ? ' &middot; <b>' + W.starters.live + '</b> in progress' : '') + ' &middot; <b>' + W.starters.left + '</b> left</span></div>' +
+        '<div class="w16-games">' + SL.games.map(function (g) { return '<span class="w16-g"><b>' + esc(g.game) + '</b> ' + esc(g.when) + (g.score ? ' &middot; ' + esc(g.score) : '') + '</span>'; }).join('') + '</div>' +
+      '</div>' +
+      (W.third_place && W.third_place.length === 2 ? '<div class="w17-third"><b>3rd-place game:</b> ' + esc(T[W.third_place[0]].name) + ' vs. ' + esc(T[W.third_place[1]].name) + ' for ' + money(D.pay.third) + '</div>' : '') +
+      '<div class="po-top2-foot">' + esc(W.odds_note) + ' ' + esc(W.proj_note) + ' <a href="./odds-chart.html">Live odds chart</a> &middot; <a href="./dynasty-vs-coolers.html">The Dynasty vs. The Coolers preview</a></div>' +
+    '</section>';
+    var order = W.finalists.slice().sort(function (a, b) { var x = TR.teams[a], y = TR.teams[b]; return fin ? ((y ? y.pts : 0) - (x ? x.pts : 0)) : ((y ? y.proj : 0) - (x ? x.proj : 0)); });
+    h += '<section class="po-trk" id="w15-tracker" aria-labelledby="po-trk-h">' +
+      '<div class="po-trk-head"><h2 class="po-trk-h" id="po-trk-h">' + icon('cal') + ' Who&rsquo;s played &amp; who&rsquo;s left</h2>' +
+      '<div class="po-trk-sub">Week 17 &middot; Championship starters &middot; <span>as of ' + esc(TR.as_of) + '</span></div></div>' +
+      '<div class="po-trk-grid">' + order.map(function (k, i) {
+        var t = T[k], x = TR.teams[k]; if (!x) return '';
+        function isLive(p) { return p.state === 'live' || p.state === 'in_progress' || p.state === 'in'; }
+        function prow(p) {
+          var lv = isLive(p);
+          return '<li class="po-trk-p' + (lv ? ' live' : '') + '"><span class="po-trk-sl">' + esc(p.slot) + '</span><div class="po-trk-m"><div class="po-trk-l1"><b>' + esc(p.name) + '</b><span class="po-trk-mu">' + esc(p.matchup) + '</span>' +
+            (lv ? '<span class="po-trk-live">LIVE' + (p.clock ? ' &middot; ' + esc(p.clock) : '') + '</span>' : '') + '</div>' +
+            '<div class="po-trk-st">' + esc(p.stat) + '</div></div><span class="po-trk-pt' + (lv ? ' live' : '') + '">' + Number(p.pts).toFixed(1) + '</span></li>';
+        }
+        var doneRows = (x.played_rows || []).filter(function (p) { return !isLive(p); });
+        var liveRows = (x.played_rows || []).filter(isLive);
+        var lr = (x.left_rows || []).map(function (p) {
+          return '<li class="po-trk-p left"><span class="po-trk-sl">' + esc(p.slot) + '</span><div class="po-trk-m"><div class="po-trk-l1"><b>' + esc(p.name) + '</b><span class="po-trk-mu">' + esc(p.nfl) + ' ' + esc(p.opp) + '</span></div>' +
+            '<div class="po-trk-st">' + esc(p.when) + (p.proj != null ? ' &middot; proj ' + Number(p.proj).toFixed(1) : '') + '</div></div><span class="po-trk-pt proj">' + (p.proj != null ? Number(p.proj).toFixed(1) : '') + '</span></li>';
+        }).join('');
+        return '<article class="po-trk-c"><div class="po-trk-ch">' + logo(t, 'po-logo') + '<div class="po-trk-cn"><h3>' + esc(t.name) + '</h3>' +
+          '<div class="po-trk-ct"><b>' + x.played + '/' + x.starters + '</b> played' + (x.live ? ' &middot; <b>' + x.live + '</b> live' : '') + ' &middot; <b>' + x.left + '</b> left</div></div>' +
+          '<div class="po-trk-tot"><b>' + (fin ? Number(x.pts).toFixed(1) : Number(x.proj).toFixed(1)) + '</b><span>' + (fin ? 'pts' : 'proj') + '</span><em>#' + (i + 1) + '</em></div></div>' +
+          (liveRows.length ? '<div class="po-trk-sh live">In progress <span>' + liveRows.length + '</span></div><ul class="po-trk-l">' + liveRows.map(prow).join('') + '</ul>' : '') +
+          (doneRows.length ? '<div class="po-trk-sh done">Played <span>' + doneRows.length + '</span></div><ul class="po-trk-l">' + doneRows.map(prow).join('') + '</ul>' : '') +
+          (lr ? '<div class="po-trk-sh">Still to play <span>' + x.left_rows.length + '</span></div><ul class="po-trk-l">' + lr + '</ul>' : '') +
+        '</article>';
+      }).join('') + '</div>' +
+      '<p class="po-trk-foot">' + esc(TR.lineups) + ' ' + esc(TR.scoring) + (fin ? ' Teams ordered by points so far.' : ' Teams ordered by projected points.') + '</p>' +
+    '</section>';
+    return h;
+  }
+
   function render(D) {
     if (tbHost) return renderTB(D);
     var T = D.teams, S = D.seeds, P = D.pay, h = '';
+    var W17MODE = !!D.w17;
     var W16MODE = !!(D.w16 && D.w15_final);
-    if (W16MODE) h += renderW16(D);
+    if (W17MODE) h += renderW17(D);
+    else if (W16MODE) h += renderW16(D);
     /* Toilet Bowl: only a small golden toilet icon (links to toilet-bowl.html), centered between the odds and Who's played & who's left */
     var tbLink = '<div class="po-tb-link"><a class="po-tb-ico" href="./toilet-bowl.html" title="Toilet Bowl" aria-label="Toilet Bowl">' + TB_SVG + '</a></div>';
     var rs = T[D.rs_winner];
@@ -577,7 +662,7 @@
         '<div class="po-tt-fld">' +
           '<div class="po-tt-replying" id="tt-replying" hidden><span class="po-tt-replying-t" id="tt-replying-t"></span><button type="button" class="po-tt-cancel" id="tt-reply-cancel">Cancel</button></div>' +
           '<label for="tt-text">Message</label>' +
-          '<textarea class="po-tt-ta" id="tt-text" rows="2" maxlength="280" placeholder="Drop your Week 16 trash talk&hellip;" required></textarea>' +
+          '<textarea class="po-tt-ta" id="tt-text" rows="2" maxlength="280" placeholder="Drop your Week 17 trash talk&hellip;" required></textarea>' +
         '</div>' +
         '<div class="po-tt-bar">' +
           '<div class="po-tt-left">' +
@@ -601,8 +686,8 @@
     function slot(k, extra) { var t = T[k]; return '<div class="po-slot"><span class="po-sd">' + t.seed + '</span>' + logo(t) + '<b>' + esc(t.name) + '</b>' + (extra ? '<i>' + extra + '</i>' : '') + '</div>'; }
     h += '<section class="po-sec" id="bracket"><h2>' + icon('board') + ' The bracket</h2><div class="po-br">' +
       '<div class="po-rd"><h3>Week 15 &middot; Round 1' + (W16MODE ? ' &middot; Final' : '') + '</h3>' + (W16MODE ? D.w15_final.results.map(function (r) { return slot(r.key, Number(r.pts).toFixed(1) + ' &middot; ' + (r.outcome === 'advanced' ? 'Advanced' : 'Eliminated')); }).join('') : S.slice(2).map(function (k) { return slot(k, pc(T[k].odds.r1) + ' to advance'); }).join('')) + '<p>One all-play among seeds 3&ndash;6. The top two scores advance.</p></div>' +
-      '<div class="po-rd"><h3>Week 16 &middot; Final four</h3>' + (W16MODE ? D.w16.teams.map(function (k) { return slot(k, esc(D.w16.via[k]) + ' &middot; ' + pc(D.w16.odds[k].final) + ' to reach the final'); }).join('') : S.slice(0, 2).map(function (k) { return slot(k, 'Bye'); }).join('') + '<div class="po-tbd">+ the two Week 15 survivors</div>') + '<p>Another all-play. The top two scores reach the final.</p></div>' +
-      '<div class="po-rd"><h3>Week 17 &middot; Championship</h3><div class="po-tbd">Head-to-head final for ' + money(P.champ) + ' / ' + money(P.second) + '</div><div class="po-tbd">3rd-place game: the other two Week 16 teams, for ' + money(P.third) + '</div><p>' + esc(D.format[2]) + '</p></div>' +
+      '<div class="po-rd"><h3>Week 16 &middot; Final four' + (W17MODE ? ' &middot; Final' : '') + '</h3>' + (W17MODE && D.w16_final ? D.w16_final.results.map(function (r) { return slot(r.key, Number(r.pts).toFixed(1) + ' &middot; ' + (r.outcome === 'final' ? 'To the final' : '3rd-place game')); }).join('') : W16MODE ? D.w16.teams.map(function (k) { return slot(k, esc(D.w16.via[k]) + ' &middot; ' + pc(D.w16.odds[k].final) + ' to reach the final'); }).join('') : S.slice(0, 2).map(function (k) { return slot(k, 'Bye'); }).join('') + '<div class="po-tbd">+ the two Week 15 survivors</div>') + '<p>Another all-play. The top two scores reach the final.</p></div>' +
+      '<div class="po-rd"><h3>Week 17 &middot; Championship</h3>' + (W17MODE ? D.w17.finalists.map(function (k) { return slot(k, 'Week 16: ' + Number(D.w16.points[k]).toFixed(1) + ' &middot; ' + pc(D.w17.odds[k].champ) + ' to win the title'); }).join('') + '<div class="po-tbd">3rd-place game: ' + D.w17.third_place.map(function (k) { return esc(T[k].name); }).join(' vs. ') + ', for ' + money(P.third) + '</div>' : '<div class="po-tbd">Head-to-head final for ' + money(P.champ) + ' / ' + money(P.second) + '</div><div class="po-tbd">3rd-place game: the other two Week 16 teams, for ' + money(P.third) + '</div>') + '<p>' + esc(D.format[2]) + '</p></div>' +
       '</div></section>';
     /* power rankings */
     h += '<section class="po-sec" id="rankings"><h2>' + icon('trophy') + ' Power rankings</h2><p class="po-note">Power score: 60% season all-play win rate + 40% all-play win rate over the last four weeks.</p><div class="po-cards">';

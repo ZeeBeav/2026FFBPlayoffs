@@ -1784,7 +1784,7 @@
    }
   ]
  },
- "week": 16,
+ "week": 17,
  "w15_final": {
   "week": 15,
   "status": "Final",
@@ -2488,5 +2488,435 @@
   },
   "odds_model": "v2",
   "status": "Final"
+ },
+ "w17": {
+  "week": 17,
+  "round": "Championship",
+  "status": "Preview",
+  "as_of": "Week 16 final Mon Dec 28, 11:24 PM ET",
+  "finalists": [
+   "EBris",
+   "Coolers"
+  ],
+  "nicknames": {
+   "EBris": "The Dynasty",
+   "Coolers": "The Coolers"
+  },
+  "third_place": [
+   "Whole",
+   "Easy"
+  ],
+  "odds": {
+   "EBris": {
+    "champ": 55.6,
+    "second": 44.4
+   },
+   "Coolers": {
+    "champ": 44.4,
+    "second": 55.6
+   }
+  },
+  "odds_model": "v2",
+  "odds_note": "Title odds carried over from the Week 16 final (200,000-run sim from each team\u2019s starters, projections and injury status). They update live once Week 17 kicks off.",
+  "proj": {
+   "EBris": 179.7,
+   "Coolers": 174.1
+  },
+  "proj_note": "Week 17 projection = Sleeper projections scored with league scoring for the starters in the CBS lineups saved Mon Dec 28, 8:06 PM ET. Week 17 lineups can still change.",
+  "points": {
+   "EBris": 0.0,
+   "Coolers": 0.0
+  },
+  "kickoff": {
+   "et": "Thu Dec 31, 8:15 PM ET",
+   "game": "BAL @ CIN"
+  },
+  "slate": {
+   "total": 16,
+   "final": 0,
+   "live": 0,
+   "left": 16,
+   "by_window": {
+    "Thu": 1,
+    "Sat": 2,
+    "Sun 1p": 8,
+    "Sun 4p": 3,
+    "SNF": 1,
+    "MNF": 1
+   },
+   "windows": [
+    "Thu",
+    "Sat",
+    "Sun 1p",
+    "Sun 4p",
+    "SNF",
+    "MNF"
+   ],
+   "games": [
+    {
+     "game": "BAL @ CIN",
+     "when": "Thu 8:15 PM ET",
+     "day": "Thu Dec 31",
+     "window": "Thu",
+     "state": "pre"
+    },
+    {
+     "game": "WSH @ JAX",
+     "when": "Sat 4:30 PM ET",
+     "day": "Sat Jan 2",
+     "window": "Sat",
+     "state": "pre"
+    },
+    {
+     "game": "KC @ LAC",
+     "when": "Sat 8:00 PM ET",
+     "day": "Sat Jan 2",
+     "window": "Sat",
+     "state": "pre"
+    },
+    {
+     "game": "NO @ ATL",
+     "when": "Sun 1:00 PM ET",
+     "day": "Sun Jan 3",
+     "window": "Sun 1p",
+     "state": "pre"
+    },
+    {
+     "game": "IND @ CLE",
+     "when": "Sun 1:00 PM ET",
+     "day": "Sun Jan 3",
+     "window": "Sun 1p",
+     "state": "pre"
+    },
+    {
+     "game": "NYG @ DAL",
+     "when": "Sun 1:00 PM ET",
+     "day": "Sun Jan 3",
+     "window": "Sun 1p",
+     "state": "pre"
+    },
+    {
+     "game": "PIT @ TEN",
+     "when": "Sun 1:00 PM ET",
+     "day": "Sun Jan 3",
+     "window": "Sun 1p",
+     "state": "pre"
+    },
+    {
+     "game": "BUF @ MIA",
+     "when": "Sun 1:00 PM ET",
+     "day": "Sun Jan 3",
+     "window": "Sun 1p",
+     "state": "pre"
+    },
+    {
+     "game": "MIN @ NYJ",
+     "when": "Sun 1:00 PM ET",
+     "day": "Sun Jan 3",
+     "window": "Sun 1p",
+     "state": "pre"
+    },
+    {
+     "game": "LAR @ TB",
+     "when": "Sun 1:00 PM ET",
+     "day": "Sun Jan 3",
+     "window": "Sun 1p",
+     "state": "pre"
+    },
+    {
+     "game": "SEA @ CAR",
+     "when": "Sun 1:00 PM ET",
+     "day": "Sun Jan 3",
+     "window": "Sun 1p",
+     "state": "pre"
+    },
+    {
+     "game": "LV @ ARI",
+     "when": "Sun 4:05 PM ET",
+     "day": "Sun Jan 3",
+     "window": "Sun 4p",
+     "state": "pre"
+    },
+    {
+     "game": "DET @ CHI",
+     "when": "Sun 4:25 PM ET",
+     "day": "Sun Jan 3",
+     "window": "Sun 4p",
+     "state": "pre"
+    },
+    {
+     "game": "PHI @ SF",
+     "when": "Sun 4:25 PM ET",
+     "day": "Sun Jan 3",
+     "window": "Sun 4p",
+     "state": "pre"
+    },
+    {
+     "game": "DEN @ NE",
+     "when": "Sun 8:20 PM ET",
+     "day": "Sun Jan 3",
+     "window": "SNF",
+     "state": "pre"
+    },
+    {
+     "game": "HOU @ GB",
+     "when": "Mon 8:15 PM ET",
+     "day": "Mon Jan 4",
+     "window": "MNF",
+     "state": "pre"
+    }
+   ]
+  },
+  "starters": {
+   "total": 18,
+   "played": 0,
+   "live": 0,
+   "left": 18
+  },
+  "tracker": {
+   "week": 17,
+   "as_of": "Lineups saved Mon Dec 28, 8:06 PM ET",
+   "teams": {
+    "EBris": {
+     "pts": 0.0,
+     "proj": 179.7,
+     "starters": 9,
+     "played": 0,
+     "live": 0,
+     "left": 9,
+     "left_by_window": {
+      "Sat": 1,
+      "Sun 1p": 3,
+      "Sun 4p": 2,
+      "SNF": 1,
+      "MNF": 2
+     },
+     "played_rows": [],
+     "left_rows": [
+      {
+       "slot": "K",
+       "name": "Cam Little",
+       "nfl": "JAX",
+       "opp": "vs WSH",
+       "window": "Sat",
+       "when": "Sat 4:30 PM ET",
+       "proj": 16.6
+      },
+      {
+       "slot": "RB",
+       "name": "Jonathan Taylor",
+       "nfl": "IND",
+       "opp": "@ CLE",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 18.9
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Tetairoa McMillan",
+       "nfl": "CAR",
+       "opp": "vs SEA",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 20.2
+      },
+      {
+       "slot": "DST",
+       "name": "Seahawks",
+       "nfl": "SEA",
+       "opp": "@ CAR",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 17.3
+      },
+      {
+       "slot": "QB",
+       "name": "Jared Goff",
+       "nfl": "DET",
+       "opp": "@ CHI",
+       "window": "Sun 4p",
+       "when": "Sun 4:25 PM ET",
+       "proj": 24.0
+      },
+      {
+       "slot": "RB",
+       "name": "D'Andre Swift",
+       "nfl": "CHI",
+       "opp": "vs DET",
+       "window": "Sun 4p",
+       "when": "Sun 4:25 PM ET",
+       "proj": 19.0
+      },
+      {
+       "slot": "RB-WR-TE",
+       "name": "Pat Bryant",
+       "nfl": "DEN",
+       "opp": "@ NE",
+       "window": "SNF",
+       "when": "Sun 8:20 PM ET",
+       "proj": 19.3
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Christian Watson",
+       "nfl": "GB",
+       "opp": "vs HOU",
+       "window": "MNF",
+       "when": "Mon 8:15 PM ET",
+       "proj": 24.6
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Nico Collins",
+       "nfl": "HOU",
+       "opp": "@ GB",
+       "window": "MNF",
+       "when": "Mon 8:15 PM ET",
+       "proj": 19.8
+      }
+     ]
+    },
+    "Coolers": {
+     "pts": 0.0,
+     "proj": 174.1,
+     "starters": 9,
+     "played": 0,
+     "live": 0,
+     "left": 9,
+     "left_by_window": {
+      "Thu": 2,
+      "Sat": 1,
+      "Sun 1p": 5,
+      "Sun 4p": 1
+     },
+     "played_rows": [],
+     "left_rows": [
+      {
+       "slot": "WR-TE",
+       "name": "Tee Higgins",
+       "nfl": "CIN",
+       "opp": "vs BAL",
+       "window": "Thu",
+       "when": "Thu 8:15 PM ET",
+       "proj": 27.3
+      },
+      {
+       "slot": "DST",
+       "name": "Ravens",
+       "nfl": "BAL",
+       "opp": "@ CIN",
+       "window": "Thu",
+       "when": "Thu 8:15 PM ET",
+       "proj": 6.6
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Travis Kelce",
+       "nfl": "KC",
+       "opp": "@ LAC",
+       "window": "Sat",
+       "when": "Sat 8:00 PM ET",
+       "proj": 18.8
+      },
+      {
+       "slot": "RB",
+       "name": "Chuba Hubbard",
+       "nfl": "CAR",
+       "opp": "vs SEA",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 18.9
+      },
+      {
+       "slot": "RB",
+       "name": "Aaron Jones",
+       "nfl": "MIN",
+       "opp": "@ NYJ",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 15.3
+      },
+      {
+       "slot": "WR-TE",
+       "name": "Justin Jefferson",
+       "nfl": "MIN",
+       "opp": "@ NYJ",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 25.7
+      },
+      {
+       "slot": "RB-WR-TE",
+       "name": "Khalil Shakir",
+       "nfl": "BUF",
+       "opp": "@ MIA",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 17.7
+      },
+      {
+       "slot": "K",
+       "name": "Jason Myers",
+       "nfl": "SEA",
+       "opp": "@ CAR",
+       "window": "Sun 1p",
+       "when": "Sun 1:00 PM ET",
+       "proj": 14.0
+      },
+      {
+       "slot": "QB",
+       "name": "Fernando Mendoza",
+       "nfl": "LV",
+       "opp": "@ ARI",
+       "window": "Sun 4p",
+       "when": "Sun 4:05 PM ET",
+       "proj": 29.8
+      }
+     ]
+    }
+   },
+   "lineups": "Projected starters from the CBS Week 16 lineups saved Mon Dec 28, 8:06 PM ET (Week 17 lineups can still change before kickoff).",
+   "scoring": "Proj = league-scored Sleeper projection. Kickoff times ET."
+  },
+  "problems": []
+ },
+ "w16_final": {
+  "week": 16,
+  "status": "Final",
+  "as_of": "Mon Dec 28, 11:24 PM ET",
+  "results": [
+   {
+    "key": "EBris",
+    "name": "EBrisingUP",
+    "seed": 3,
+    "pts": 216.0,
+    "rank": 1,
+    "outcome": "final"
+   },
+   {
+    "key": "Coolers",
+    "name": "Coleman Coolers",
+    "seed": 6,
+    "pts": 194.0,
+    "rank": 2,
+    "outcome": "final"
+   },
+   {
+    "key": "Whole",
+    "name": "Whole lotta Love",
+    "seed": 1,
+    "pts": 168.0,
+    "rank": 3,
+    "outcome": "third_place"
+   },
+   {
+    "key": "Easy",
+    "name": "Easy Drake Oven",
+    "seed": 2,
+    "pts": 167.0,
+    "rank": 4,
+    "outcome": "third_place"
+   }
+  ]
  }
 }

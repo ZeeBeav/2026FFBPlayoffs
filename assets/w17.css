@@ -1,0 +1,144 @@
+/* Week 17 championship mockup: board hero promo, Week 17 matchup, article "The Dynasty vs. The Coolers". */
+@font-face{font-family:'ZBTBS';src:url('./fonts/ZeeBeavTagBoldStreet-Regular.woff2') format('woff2'),url('./fonts/ZeeBeavTagBoldStreet-Regular.otf') format('opentype');font-weight:400;font-style:normal;font-display:swap}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;clip-path:inset(50%)}
+
+/* ---- board hero ---- */
+.po-hero h1.w17-h1{font-family:'ZBTBS',sans-serif;font-weight:400;letter-spacing:.02em;text-transform:none;font-size:clamp(40px,9vw,76px);line-height:1.08;margin:10px 0 12px}
+.w17-promo{display:grid;grid-template-columns:auto 1fr auto;gap:14px 18px;align-items:center;margin:16px 0 0;padding:16px 18px;border-radius:16px;border:2px solid var(--gold);background:linear-gradient(120deg,#1a2f55 0%,#0f1d33 55%,#2a1d05 100%);text-decoration:none;color:var(--text)}
+.w17-promo:hover{border-color:#ffd166}
+.w17-promo:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.w17-promo-logos{display:flex;align-items:center;gap:6px}
+.w17-promo-logos img{width:54px;height:54px;object-fit:contain;border-radius:10px;background:#0b1730}
+.w17-promo-logos span{font-weight:900;color:var(--gold);font-size:14px;padding:0 2px}
+.w17-promo-txt{min-width:0;display:block}
+.w17-promo-k,.w17-promo-h,.w17-promo-p,.w17-promo-logos,.w17-promo-cta{display:block}
+.w17-promo-logos{display:flex}
+.w17-promo-k{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:12.5px;line-height:1.3}
+.w17-promo-h{font-family:'ZBTBS',sans-serif;font-weight:400;font-size:clamp(30px,4.6vw,46px);line-height:1.3;margin:6px 0 8px;color:#fff;overflow-wrap:anywhere}
+.w17-promo-p{color:#d6e2f3;font-weight:600;font-size:14.5px;line-height:1.4}
+.w17-promo-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:10px;background:var(--gold);color:#1d1400;font-weight:900;white-space:nowrap}
+@media (max-width:760px){
+ .w17-promo{grid-template-columns:1fr;justify-items:start}
+ .w17-promo-cta{width:100%}
+}
+
+/* ---- Week 17 matchup on the board ---- */
+.w17-mu{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin-top:12px}
+.w17-side{background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center;min-width:0}
+.w17-side.dyn{border-top:4px solid #ff6b6f}
+.w17-side.cool{border-top:4px solid #ffb81c}
+.w17-side img{width:64px;height:64px;object-fit:contain}
+.w17-nick{font-family:'ZBTBS',sans-serif;font-size:clamp(26px,3.4vw,36px);line-height:1.35;margin-top:6px;padding-bottom:4px}
+.w17-team{color:var(--mute);font-weight:700;font-size:13.5px;margin-top:2px}
+.w17-pct{font-size:clamp(34px,5vw,48px);font-weight:900;line-height:1.05;margin-top:8px;color:var(--gold)}
+.w17-pctlbl{color:var(--mute);font-weight:700;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em}
+.w17-bar{height:8px;border-radius:99px;background:#0b1730;margin:8px 0 10px;overflow:hidden}
+.w17-bar i{display:block;height:100%;background:var(--gold)}
+.w17-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.w17-stats div{background:#0b1730;border-radius:8px;padding:6px 4px}
+.w17-stats b{display:block;font-size:18px;font-weight:900;line-height:1.2;margin-bottom:3px}
+.w17-stats span{display:block;font-size:11.5px;color:var(--mute);font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.w17-vs{align-self:center;font-family:'ZBTBS',sans-serif;font-size:34px;color:var(--gold);padding:0 2px}
+.w17-third{margin-top:12px;padding:10px 12px;border-radius:12px;background:var(--panel2);border:1px solid var(--line);font-weight:600}
+.w17-third b{color:var(--text)}
+@media (max-width:640px){
+ .w17-mu{grid-template-columns:1fr;gap:8px}
+ .w17-vs{justify-self:center;font-size:28px;line-height:1}
+}
+
+/* ---- article ---- */
+.art-back{display:inline-block;margin:4px 0 6px}
+.art-hero{padding:18px 0 6px;text-align:center}
+.art-h1{font-family:'ZBTBS',sans-serif;font-weight:400;text-transform:none;letter-spacing:.02em;font-size:clamp(46px,11vw,104px);line-height:1.06;margin:12px 0 14px;overflow-wrap:anywhere}
+.art-h1 span{display:inline-block;padding:0 .12em}
+.art-h1 em{font-style:normal;color:var(--gold);display:inline-block;padding:.1em .3em}
+.art-h1 span:first-child{color:#ff8a8e}
+.art-h1 span:last-child{color:#ffd166}
+.art-deck{max-width:760px;margin:0 auto;font-size:clamp(16px,2.2vw,20px);line-height:1.45;font-weight:600;color:#d6e2f3}
+.art-when{margin-top:12px;color:var(--mute);font-weight:700;font-size:14px}
+.art-when b{color:var(--text)}
+.art-mu{display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:stretch;margin-top:20px}
+.art-side{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;text-align:center;min-width:0}
+.art-side.dyn{border-top:5px solid #ff6b6f}
+.art-side.cool{border-top:5px solid #ffb81c}
+.art-side img{width:72px;height:72px;object-fit:contain}
+.art-nick{font-family:'ZBTBS',sans-serif;font-size:clamp(30px,4vw,44px);line-height:1.35;margin-top:6px;padding-bottom:4px}
+.art-team{color:var(--mute);font-weight:700;font-size:14px}
+.art-odds{margin-top:10px}
+.art-odds b{display:block;font-size:clamp(38px,6vw,56px);font-weight:900;line-height:1;color:var(--gold)}
+.art-odds span{display:block;color:var(--mute);font-weight:700;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;margin-top:4px}
+.art-kv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 0}
+.art-kv div{background:#0b1730;border-radius:10px;padding:8px 4px}
+.art-kv dt{color:var(--mute);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em}
+.art-kv dd{margin:2px 0 0;font-size:22px;font-weight:900}
+.art-vs{align-self:center;font-family:'ZBTBS',sans-serif;font-size:40px;color:var(--gold)}
+.art-sec{margin-top:26px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.art-sec h2{font-family:'ZBTBS',sans-serif;font-weight:400;text-transform:none;letter-spacing:.02em;font-size:clamp(28px,4vw,38px);line-height:1.15;color:var(--gold);margin:0 0 12px}
+.art-sec p{font-size:16.5px;line-height:1.55;margin:0 0 12px}
+.art-sec p:last-child{margin-bottom:0}
+.art-sec a{color:var(--blue);font-weight:700}
+.art-two{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:none;border:0;padding:0}
+.art-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}
+.art-card.dyn{border-top:5px solid #ff6b6f}
+.art-card.cool{border-top:5px solid #ffb81c}
+.art-card h2{font-family:'ZBTBS',sans-serif;font-weight:400;text-transform:none;letter-spacing:.02em;font-size:clamp(26px,3.4vw,34px);line-height:1.15;color:var(--gold);margin:0 0 12px}
+.art-card p{font-size:16.5px;line-height:1.55;margin:0 0 12px}
+.art-card p:last-child{margin-bottom:0}
+.art-tape-wrap,.art-h2h-wrap,.art-tb-wrap{overflow-x:auto}
+table.art-tape,table.art-h2h,table.art-tb{width:100%;border-collapse:collapse;font-size:15px}
+.art-tape th,.art-tape td,.art-h2h th,.art-h2h td,.art-tb th,.art-tb td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:center;vertical-align:middle}
+.art-tape thead th{font-family:'ZBTBS',sans-serif;font-weight:400;font-size:24px;color:var(--text)}
+.art-tape thead th:first-child{color:#ff8a8e}
+.art-tape thead th:last-child{color:#ffd166}
+.art-tape td{font-weight:800;font-size:17px;width:30%}
+.art-tape tbody th{color:var(--mute);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.03em}
+.art-tape td.gold{color:var(--gold);font-size:20px}
+.art-h2h caption{caption-side:top;text-align:left;color:var(--mute);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em;padding:0 0 6px}
+.art-h2h thead th,.art-tb thead th{color:var(--mute);font-size:12.5px;text-transform:uppercase;letter-spacing:.03em}
+.art-h2h td:last-child{font-weight:800}
+.art-tb .l,.art-h2h .l{text-align:left}
+.art-tb td.l{font-weight:700}
+.art-tb td.tot{font-weight:900;color:var(--gold)}
+.art-tb tr.lead td{background:#1d2c12}
+.art-road{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.art-rd{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px}
+.art-rd.now{border-color:var(--gold)}
+.art-rd h3{font-size:13px;font-weight:900;text-transform:uppercase;letter-spacing:.04em;color:var(--blue);margin:0 0 6px}
+.art-rd p{font-size:14.5px;line-height:1.45;margin:0}
+.art-proj{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:4px 0 12px}
+.art-pc{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0}
+.art-pc.dyn{border-top:4px solid #ff6b6f}
+.art-pc.cool{border-top:4px solid #ffb81c}
+.art-pc h3{font-size:14px;font-weight:900;text-transform:uppercase;letter-spacing:.03em;margin:0 0 8px}
+.art-pc ul{list-style:none;margin:0;padding:0}
+.art-pc li{display:grid;grid-template-columns:46px 1fr auto auto;gap:8px;align-items:baseline;padding:6px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.art-pc li:last-child{border-bottom:0}
+.art-pc li span{color:var(--blue);font-weight:800;font-size:12px}
+.art-pc li i{font-style:normal;color:var(--mute);font-size:13px;white-space:nowrap}
+.art-pc li em{font-style:normal;font-weight:900;min-width:40px;text-align:right}
+.art-note{color:var(--mute);font-size:13.5px!important}
+@media (max-width:760px){
+ .art-two,.art-road,.art-proj{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+ .art-h1 span,.art-h1 em{display:block}
+ .art-h1 em{padding:.05em 0}
+ .art-mu{grid-template-columns:1fr;gap:8px}
+ .art-vs{justify-self:center;font-size:30px;line-height:1}
+ .art-pc li{grid-template-columns:42px 1fr auto}
+ .art-pc li i{grid-column:2;grid-row:2}
+ .art-pc li em{grid-column:3;grid-row:1 / span 2;align-self:center}
+ .art-tape td{font-size:15px}
+ .art-tape tbody th{font-size:11.5px}
+}
+
+/* fixes after QC */
+.art-h1{line-height:1.32}
+.art-h1 span,.art-h1 em{padding-top:.08em;padding-bottom:.08em}
+.w17-pctlbl{margin-top:7px}
+.art-th-nick{font-family:'ZBTBS',sans-serif;font-weight:400;font-size:18px;line-height:1.3;color:var(--gold);text-transform:none;letter-spacing:.02em}
+@media (max-width:480px){
+ .art-h2h th,.art-h2h td{padding:8px 4px;font-size:14px}
+ .art-h2h thead th{font-size:11px}
+ .art-th-nick{font-size:15px}
+}

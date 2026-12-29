@@ -77,43 +77,40 @@ button:focus-visible,a:focus-visible,.oc-plot:focus-visible{outline:3px solid va
 <nav class="oc-nav" aria-label="Playoff pages"><a href="./">&larr; Playoff Board</a><a href="./toilet-bowl.html">Toilet Bowl</a></nav>
 <header class="po-hero">
 <div class="kicker">2026 Return of the RB &middot; 12-team league &middot; Playoffs</div>
-<h1>Week 16 &middot; Live Odds Chart</h1>
-<div class="sub">The Final Four &middot; From the 12:52 PM ET pre-kickoff baseline &middot; All times ET</div>
+<h1>Week 17 &middot; Live Title Odds Chart</h1>
+<div class="sub">The Championship &middot; EBrisingUP vs. Coleman Coolers &middot; From the Week 16 final &middot; All times ET</div>
 </header>
 
 <div class="oc-bar">
 <div class="oc-upd" id="oc-upd"><span class="oc-live" aria-hidden="true"></span>Last updated <b>&hellip;</b></div>
 <div class="seg" role="group" aria-label="Odds shown">
 <span class="seglbl">Show</span>
-<button type="button" id="oc-final" aria-pressed="true">Make Finals %</button>
-<button type="button" id="oc-title" aria-pressed="false">Win Title %</button>
+<button type="button" id="oc-title" aria-pressed="true">Win Title %</button>
 </div>
 </div>
 
 <section class="oc-cards" id="oc-cards" aria-label="Current odds by team"></section>
 
 <section class="oc-chart" aria-labelledby="oc-chart-h">
-<div class="oc-chart-h"><h2 id="oc-chart-h">Make Finals %</h2><span>Hover or tap the chart for each pull</span></div>
-<div class="oc-plot" id="oc-plot" tabindex="0" role="img" aria-label="Line chart of Week 16 odds over time"><div class="oc-tip" id="oc-tip" hidden></div></div>
+<div class="oc-chart-h"><h2 id="oc-chart-h">Win Title %</h2><span>Hover or tap the chart for each pull</span></div>
+<div class="oc-plot" id="oc-plot" tabindex="0" role="img" aria-label="Line chart of Week 17 title odds over time"><div class="oc-tip" id="oc-tip" hidden></div></div>
 <div class="oc-legend" id="oc-legend"></div>
 <p class="oc-note" id="oc-note"></p>
 </section>
 <div class="oc-err" id="oc-err" hidden>The odds history could not be loaded. It will retry automatically.</div>
 
-<footer class="po-foot"><a href="./">&larr; Playoff Board</a> &middot; <a href="./toilet-bowl.html">Toilet Bowl</a> &middot; <a href="./odds-chart.html" aria-current="page">Live Odds Chart</a></footer>
+<footer class="po-foot"><a href="./">&larr; Playoff Board</a> &middot; <a href="./toilet-bowl.html">Toilet Bowl</a> &middot; <a href="./odds-chart.html" aria-current="page">Live Odds Chart</a> &middot; <a href="./archive/odds-chart-w16.html">Week 16 Odds Chart</a> &middot; <a href="./dynasty-vs-coolers.html">The Dynasty vs. The Coolers</a></footer>
 </div>
 <script src="./assets/z.js?v=20261215a" defer></script>
 <script>
 (function () {
   'use strict';
   var TEAMS = [
-    { name: 'Coleman Coolers', color: '#ffb81c', logo: './assets/logos/Coolers.gif' },
-    { name: 'Easy Drake Oven', color: '#7cc4ff', logo: './assets/logos/Easy.png' },
-    { name: 'Whole lotta Love', color: '#3ddc84', logo: './assets/logos/Whole.png' },
-    { name: 'EBrisingUP', color: '#ff6b6f', logo: './assets/logos/EBris.png' }
+    { name: 'EBrisingUP', color: '#ff6b6f', logo: './assets/logos/EBris.png' },
+    { name: 'Coleman Coolers', color: '#ffb81c', logo: './assets/logos/Coolers.gif' }
   ];
   var ET = 'America/New_York';
-  var metric = 'make_finals';
+  var metric = 'win_title';
   var H = null, sel = null, pinned = false;
   var plot = document.getElementById('oc-plot'), tip = document.getElementById('oc-tip');
 
@@ -131,7 +128,14 @@ button:focus-visible,a:focus-visible,.oc-plot:focus-visible{outline:3px solid va
   function pct(v) { return (v == null || isNaN(v)) ? '&ndash;' : Number(v).toFixed(1) + '%'; }
   function num(v) { return (v == null || isNaN(v)) ? '&ndash;' : (Math.round(Number(v) * 10) / 10).toFixed(1); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function label() { return metric === 'make_finals' ? 'Make Finals %' : 'Win Title %'; }
+  function dayShort(ms) { return new Intl.DateTimeFormat('en-US', { timeZone: ET, weekday: 'short' }).format(new Date(ms)); }
+  function tickLabel(h, i, step) {
+    var t = fmtET(new Date(h).toISOString());
+    var prev = h - step * 3600000;
+    if (i === 0 || dayShort(h) !== dayShort(prev)) t = dayShort(h) + ' ' + t;
+    return t;
+  }
+  function label() { return 'Win Title %'; }
 
   function snaps() {
     if (!H || !H.snapshots) return [];
@@ -197,7 +201,7 @@ button:focus-visible,a:focus-visible,.oc-plot:focus-visible{outline:3px solid va
       var x = X(h);
       s += '<line x1="' + x + '" x2="' + x + '" y1="' + (m.t + ih) + '" y2="' + (m.t + ih + 4) + '" stroke="#9bb0cc" stroke-width="1"/>';
       var anchor = x < m.l + 14 ? 'start' : (x > m.l + iw - 14 ? 'end' : 'middle');
-      s += '<text x="' + x + '" y="' + (m.t + ih + 20) + '" text-anchor="' + anchor + '" fill="#9bb0cc" font-size="' + fs + '">' + esc(fmtET(new Date(h).toISOString())) + '</text>';
+      s += '<text x="' + x + '" y="' + (m.t + ih + 20) + '" text-anchor="' + anchor + '" fill="#9bb0cc" font-size="' + fs + '">' + esc(tickLabel(h, i, step)) + '</text>';
     });
     s += '<text x="' + (m.l + iw) + '" y="' + (Hh - 2) + '" text-anchor="end" fill="#6f86a6" font-size="10">ET</text>';
     // kickoff marker
@@ -280,14 +284,13 @@ button:focus-visible,a:focus-visible,.oc-plot:focus-visible{outline:3px solid va
     renderCards(S);
     renderChart(S);
     document.getElementById('oc-chart-h').textContent = label();
-    document.getElementById('oc-final').setAttribute('aria-pressed', metric === 'make_finals' ? 'true' : 'false');
     document.getElementById('oc-title').setAttribute('aria-pressed', metric === 'win_title' ? 'true' : 'false');
     document.getElementById('oc-legend').innerHTML = TEAMS.map(function (t) { return '<span><i style="background:' + t.color + '"></i>' + esc(t.name) + '</span>'; }).join('');
     if (S.length) {
       var last = S[S.length - 1];
-      document.getElementById('oc-upd').innerHTML = '<span class="oc-live" aria-hidden="true"></span>Last updated <b>' + esc(fmtETfull(last.t)) + '</b> &middot; ' + S.length + ' pulls since ' + esc(fmtET(S[0].t)) + ' ET';
-      document.getElementById('oc-note').textContent = 'Make Finals % = chance of a top-2 Week 16 score among the final four. Change is measured from the ' + fmtET(S[0].t) + ' ET baseline. Scores are Week 16 points so far. Refreshes every 60 seconds.';
-      plot.setAttribute('aria-label', label() + ' line chart for the final four, ' + fmtET(S[0].t) + ' ET to ' + fmtET(last.t) + ' ET');
+      document.getElementById('oc-upd').innerHTML = '<span class="oc-live" aria-hidden="true"></span>Last updated <b>' + esc(fmtETfull(last.t)) + '</b> &middot; ' + S.length + (S.length === 1 ? ' point' : ' pulls') + ' since the Week 16 final (' + esc(fmtETfull(S[0].t)) + ')';
+      document.getElementById('oc-note').textContent = 'Win Title % = chance of winning the Week 17 head-to-head championship. Change is measured from the Week 16 final (' + fmtETfull(S[0].t) + '). Scores are Week 17 points so far. Refreshes every 60 seconds.';
+      plot.setAttribute('aria-label', label() + ' line chart for the championship, ' + fmtET(S[0].t) + ' ET to ' + fmtET(last.t) + ' ET');
     }
   }
 
@@ -297,7 +300,6 @@ button:focus-visible,a:focus-visible,.oc-plot:focus-visible{outline:3px solid va
       .then(function (j) { H = j; document.getElementById('oc-err').hidden = true; renderAll(); })
       .catch(function () { if (!H) document.getElementById('oc-err').hidden = false; });
   }
-  document.getElementById('oc-final').addEventListener('click', function () { metric = 'make_finals'; renderAll(); });
   document.getElementById('oc-title').addEventListener('click', function () { metric = 'win_title'; renderAll(); });
   var rt = null;
   window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { if (H) renderChart(snaps()); }, 120); });

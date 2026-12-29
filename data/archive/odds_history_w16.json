@@ -1,0 +1,7644 @@
+{
+ "week": 16,
+ "timezone": "America/New_York",
+ "baseline": "2026-12-25T12:52:00-05:00",
+ "baseline_et": "12:52 PM ET",
+ "kickoff": "2026-12-25T13:00:00-05:00",
+ "kickoff_et": "1:00 PM ET",
+ "teams": [
+  "Coleman Coolers",
+  "Easy Drake Oven",
+  "Whole lotta Love",
+  "EBrisingUP"
+ ],
+ "fields": {
+  "make_finals": "Make Finals % (top-2 Week 16 score)",
+  "win_title": "Win Title %",
+  "score": "Week 16 points so far",
+  "proj": "Projected Week 16 points"
+ },
+ "updated": "2026-12-28T23:24:02-05:00",
+ "updated_et": "11:24 PM ET",
+ "snapshots": [
+  {
+   "t": "2026-12-25T12:52:16-05:00",
+   "et": "12:52 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 42.9,
+     "win_title": 16.8,
+     "score": 0.0,
+     "proj": 186.3
+    },
+    "Easy Drake Oven": {
+     "make_finals": 66.3,
+     "win_title": 41.3,
+     "score": 0.0,
+     "proj": 202.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 60.0,
+     "win_title": 32.2,
+     "score": 0.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 30.8,
+     "win_title": 9.7,
+     "score": 6.0,
+     "proj": 189.6
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T13:02:06-05:00",
+   "et": "1:02 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 42.9,
+     "win_title": 16.8,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 66.2,
+     "win_title": 41.2,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 59.8,
+     "win_title": 32.1,
+     "score": 0.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 31.1,
+     "win_title": 9.9,
+     "score": 6.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T13:09:05-05:00",
+   "et": "1:09 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 44.1,
+     "win_title": 17.1,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 67.2,
+     "win_title": 41.9,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 58.5,
+     "win_title": 31.4,
+     "score": 0.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 30.2,
+     "win_title": 9.6,
+     "score": 6.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T13:16:06-05:00",
+   "et": "1:16 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 45.1,
+     "win_title": 17.5,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.1,
+     "win_title": 42.6,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 56.9,
+     "win_title": 30.4,
+     "score": 0.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 29.9,
+     "win_title": 9.5,
+     "score": 7.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T13:23:06-05:00",
+   "et": "1:23 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.0,
+     "win_title": 17.8,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.8,
+     "win_title": 43.1,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 56.0,
+     "win_title": 29.9,
+     "score": 0.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 29.2,
+     "win_title": 9.2,
+     "score": 7.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T13:30:06-05:00",
+   "et": "1:30 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.5,
+     "win_title": 18.1,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.2,
+     "win_title": 43.6,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 53.2,
+     "win_title": 28.4,
+     "score": 0.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 31.1,
+     "win_title": 9.9,
+     "score": 11.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T13:37:06-05:00",
+   "et": "1:37 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.3,
+     "win_title": 18.1,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.9,
+     "win_title": 43.7,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 51.7,
+     "win_title": 27.7,
+     "score": 0.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 33.1,
+     "win_title": 10.5,
+     "score": 14.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T13:44:06-05:00",
+   "et": "1:44 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 45.4,
+     "win_title": 17.8,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.2,
+     "win_title": 43.2,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 52.5,
+     "win_title": 28.2,
+     "score": 3.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 33.9,
+     "win_title": 10.8,
+     "score": 17.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T13:51:06-05:00",
+   "et": "1:51 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.6,
+     "win_title": 18.2,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.2,
+     "win_title": 43.9,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 51.3,
+     "win_title": 27.5,
+     "score": 3.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 32.9,
+     "win_title": 10.4,
+     "score": 17.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T13:58:06-05:00",
+   "et": "1:58 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 48.4,
+     "win_title": 18.7,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.7,
+     "win_title": 44.9,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 50.0,
+     "win_title": 26.6,
+     "score": 3.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 30.9,
+     "win_title": 9.8,
+     "score": 16.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T14:05:06-05:00",
+   "et": "2:05 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 48.4,
+     "win_title": 18.8,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.6,
+     "win_title": 45.0,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 48.2,
+     "win_title": 25.8,
+     "score": 3.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 32.8,
+     "win_title": 10.4,
+     "score": 19.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T14:12:05-05:00",
+   "et": "2:12 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.4,
+     "win_title": 18.0,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.2,
+     "win_title": 43.4,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 54.8,
+     "win_title": 29.2,
+     "score": 11.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 29.6,
+     "win_title": 9.4,
+     "score": 19.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T14:19:06-05:00",
+   "et": "2:19 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.1,
+     "win_title": 18.2,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.7,
+     "win_title": 43.8,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 54.1,
+     "win_title": 28.8,
+     "score": 11.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 29.1,
+     "win_title": 9.2,
+     "score": 19.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T14:26:05-05:00",
+   "et": "2:26 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 48.5,
+     "win_title": 18.6,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.8,
+     "win_title": 44.6,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 52.7,
+     "win_title": 27.9,
+     "score": 11.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 28.0,
+     "win_title": 8.9,
+     "score": 19.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T14:33:05-05:00",
+   "et": "2:33 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 45.3,
+     "win_title": 17.3,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.6,
+     "win_title": 42.5,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 60.8,
+     "win_title": 32.2,
+     "score": 20.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 25.3,
+     "win_title": 8.0,
+     "score": 19.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T14:47:06-05:00",
+   "et": "2:47 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.8,
+     "win_title": 17.8,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.8,
+     "win_title": 43.2,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 59.2,
+     "win_title": 31.3,
+     "score": 20.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 24.2,
+     "win_title": 7.7,
+     "score": 19.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T14:54:05-05:00",
+   "et": "2:54 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 48.2,
+     "win_title": 18.2,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.9,
+     "win_title": 44.1,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 57.8,
+     "win_title": 30.4,
+     "score": 20.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 23.1,
+     "win_title": 7.3,
+     "score": 19.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T15:01:05-05:00",
+   "et": "3:01 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 49.8,
+     "win_title": 18.7,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 72.2,
+     "win_title": 45.0,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 56.1,
+     "win_title": 29.4,
+     "score": 20.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 21.9,
+     "win_title": 6.9,
+     "score": 19.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T15:08:06-05:00",
+   "et": "3:08 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.1,
+     "win_title": 18.0,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.0,
+     "win_title": 43.6,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 57.3,
+     "win_title": 30.3,
+     "score": 24.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 25.6,
+     "win_title": 8.1,
+     "score": 26.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T15:15:06-05:00",
+   "et": "3:15 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 48.1,
+     "win_title": 18.3,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.8,
+     "win_title": 44.2,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 56.3,
+     "win_title": 29.7,
+     "score": 24.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 24.8,
+     "win_title": 7.8,
+     "score": 26.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T15:17:19-05:00",
+   "et": "3:17 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 48.5,
+     "win_title": 18.4,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 71.0,
+     "win_title": 44.4,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 55.9,
+     "win_title": 29.5,
+     "score": 24.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 24.6,
+     "win_title": 7.7,
+     "score": 26.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T15:22:06-05:00",
+   "et": "3:22 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.9,
+     "win_title": 18.2,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.7,
+     "win_title": 43.9,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 58.1,
+     "win_title": 30.6,
+     "score": 27.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 23.3,
+     "win_title": 7.3,
+     "score": 26.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T15:29:06-05:00",
+   "et": "3:29 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 45.6,
+     "win_title": 17.6,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.6,
+     "win_title": 42.9,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 57.1,
+     "win_title": 30.5,
+     "score": 31.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 28.7,
+     "win_title": 9.0,
+     "score": 36.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T15:36:06-05:00",
+   "et": "3:36 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.3,
+     "win_title": 17.8,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.3,
+     "win_title": 43.3,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 56.3,
+     "win_title": 30.0,
+     "score": 31.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 28.1,
+     "win_title": 8.9,
+     "score": 36.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T15:43:06-05:00",
+   "et": "3:43 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.7,
+     "win_title": 18.3,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.4,
+     "win_title": 44.1,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 54.9,
+     "win_title": 29.1,
+     "score": 31.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 27.0,
+     "win_title": 8.5,
+     "score": 36.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T15:50:06-05:00",
+   "et": "3:50 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 48.6,
+     "win_title": 18.5,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 71.0,
+     "win_title": 44.6,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 54.0,
+     "win_title": 28.6,
+     "score": 31.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 26.4,
+     "win_title": 8.3,
+     "score": 36.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T15:57:06-05:00",
+   "et": "3:57 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 48.8,
+     "win_title": 18.6,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 71.2,
+     "win_title": 44.7,
+     "score": 0.0,
+     "proj": 202.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 53.8,
+     "win_title": 28.4,
+     "score": 31.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 26.2,
+     "win_title": 8.3,
+     "score": 36.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T16:04:06-05:00",
+   "et": "4:04 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 52.0,
+     "win_title": 21.6,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 51.8,
+     "win_title": 32.9,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 55.7,
+     "win_title": 32.0,
+     "score": 31.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 40.5,
+     "win_title": 13.5,
+     "score": 46.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T16:11:06-05:00",
+   "et": "4:11 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 52.6,
+     "win_title": 21.7,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 52.3,
+     "win_title": 33.3,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 55.1,
+     "win_title": 31.6,
+     "score": 31.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 40.0,
+     "win_title": 13.4,
+     "score": 46.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T16:16:19-05:00",
+   "et": "4:16 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 49.5,
+     "win_title": 19.9,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 65.5,
+     "win_title": 41.5,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 49.9,
+     "win_title": 27.1,
+     "score": 31.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 35.1,
+     "win_title": 11.5,
+     "score": 46.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T16:46:06-05:00",
+   "et": "4:46 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 49.6,
+     "win_title": 20.0,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 65.5,
+     "win_title": 41.4,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 49.9,
+     "win_title": 27.1,
+     "score": 31.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 35.0,
+     "win_title": 11.5,
+     "score": 46.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T16:53:06-05:00",
+   "et": "4:53 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 49.8,
+     "win_title": 20.0,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 65.5,
+     "win_title": 41.4,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 49.9,
+     "win_title": 27.2,
+     "score": 31.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 34.8,
+     "win_title": 11.4,
+     "score": 46.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T17:00:06-05:00",
+   "et": "5:00 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 50.0,
+     "win_title": 20.1,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 65.4,
+     "win_title": 41.4,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 50.1,
+     "win_title": 27.2,
+     "score": 31.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 34.5,
+     "win_title": 11.3,
+     "score": 46.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T17:07:06-05:00",
+   "et": "5:07 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.3,
+     "win_title": 19.2,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 63.1,
+     "win_title": 39.6,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 54.2,
+     "win_title": 29.6,
+     "score": 36.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 35.4,
+     "win_title": 11.6,
+     "score": 49.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T17:14:06-05:00",
+   "et": "5:14 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.4,
+     "win_title": 19.2,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 63.0,
+     "win_title": 39.6,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 54.2,
+     "win_title": 29.6,
+     "score": 36.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 35.4,
+     "win_title": 11.6,
+     "score": 49.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T17:21:06-05:00",
+   "et": "5:21 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.5,
+     "win_title": 19.2,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 63.0,
+     "win_title": 39.6,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 54.2,
+     "win_title": 29.6,
+     "score": 36.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 35.3,
+     "win_title": 11.6,
+     "score": 49.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T17:28:06-05:00",
+   "et": "5:28 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.0,
+     "win_title": 19.1,
+     "score": 0.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 62.4,
+     "win_title": 39.3,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 53.5,
+     "win_title": 29.4,
+     "score": 36.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 37.1,
+     "win_title": 12.2,
+     "score": 51.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T17:35:06-05:00",
+   "et": "5:35 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 50.0,
+     "win_title": 20.3,
+     "score": 3.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 61.5,
+     "win_title": 38.7,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 52.5,
+     "win_title": 29.0,
+     "score": 36.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 36.0,
+     "win_title": 12.0,
+     "score": 51.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T17:42:06-05:00",
+   "et": "5:42 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 50.2,
+     "win_title": 20.4,
+     "score": 3.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 61.4,
+     "win_title": 38.7,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 52.6,
+     "win_title": 29.0,
+     "score": 36.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 35.8,
+     "win_title": 11.9,
+     "score": 51.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T17:49:06-05:00",
+   "et": "5:49 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 49.9,
+     "win_title": 20.2,
+     "score": 3.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 61.1,
+     "win_title": 38.4,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 53.7,
+     "win_title": 29.6,
+     "score": 37.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 35.3,
+     "win_title": 11.8,
+     "score": 51.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T17:56:06-05:00",
+   "et": "5:56 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 50.0,
+     "win_title": 20.3,
+     "score": 3.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 61.1,
+     "win_title": 38.4,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 53.7,
+     "win_title": 29.6,
+     "score": 37.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 35.2,
+     "win_title": 11.7,
+     "score": 51.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T18:03:06-05:00",
+   "et": "6:03 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.6,
+     "win_title": 19.8,
+     "score": 3.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 58.9,
+     "win_title": 37.5,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 51.1,
+     "win_title": 28.6,
+     "score": 37.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 42.4,
+     "win_title": 14.1,
+     "score": 58.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T18:10:06-05:00",
+   "et": "6:10 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 49.6,
+     "win_title": 20.7,
+     "score": 5.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 58.3,
+     "win_title": 37.1,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 50.4,
+     "win_title": 28.3,
+     "score": 37.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 41.7,
+     "win_title": 13.9,
+     "score": 58.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T18:17:06-05:00",
+   "et": "6:17 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 49.6,
+     "win_title": 20.7,
+     "score": 5.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 58.3,
+     "win_title": 37.1,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 50.4,
+     "win_title": 28.3,
+     "score": 37.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 41.7,
+     "win_title": 13.9,
+     "score": 58.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T18:24:06-05:00",
+   "et": "6:24 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.4,
+     "win_title": 25.2,
+     "score": 16.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 55.1,
+     "win_title": 35.2,
+     "score": 0.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 46.7,
+     "win_title": 26.5,
+     "score": 37.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 37.8,
+     "win_title": 13.1,
+     "score": 58.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T18:31:06-05:00",
+   "et": "6:31 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.3,
+     "win_title": 25.0,
+     "score": 16.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 56.0,
+     "win_title": 35.8,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 46.4,
+     "win_title": 26.3,
+     "score": 37.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 37.3,
+     "win_title": 12.9,
+     "score": 58.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T18:38:06-05:00",
+   "et": "6:38 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 59.6,
+     "win_title": 24.7,
+     "score": 16.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 54.9,
+     "win_title": 34.8,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 49.5,
+     "win_title": 28.0,
+     "score": 40.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 36.0,
+     "win_title": 12.5,
+     "score": 58.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T18:45:06-05:00",
+   "et": "6:45 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 58.4,
+     "win_title": 24.6,
+     "score": 16.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 53.5,
+     "win_title": 34.2,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 48.1,
+     "win_title": 27.4,
+     "score": 40.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 40.0,
+     "win_title": 13.8,
+     "score": 62.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T18:52:06-05:00",
+   "et": "6:52 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 58.6,
+     "win_title": 24.6,
+     "score": 16.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 53.4,
+     "win_title": 34.1,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 48.1,
+     "win_title": 27.5,
+     "score": 40.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 39.9,
+     "win_title": 13.8,
+     "score": 62.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T18:59:06-05:00",
+   "et": "6:59 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 56.1,
+     "win_title": 24.4,
+     "score": 16.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 51.0,
+     "win_title": 32.9,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 45.4,
+     "win_title": 26.3,
+     "score": 40.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 47.5,
+     "win_title": 16.4,
+     "score": 69.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T19:03:19-05:00",
+   "et": "7:03 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 51.4,
+     "win_title": 23.9,
+     "score": 16.0,
+     "proj": 186.4
+    },
+    "Easy Drake Oven": {
+     "make_finals": 46.3,
+     "win_title": 30.6,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 40.2,
+     "win_title": 24.0,
+     "score": 40.0,
+     "proj": 202.9
+    },
+    "EBrisingUP": {
+     "make_finals": 62.1,
+     "win_title": 21.5,
+     "score": 82.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T19:06:07-05:00",
+   "et": "7:06 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 51.6,
+     "win_title": 23.8,
+     "score": 16.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 46.1,
+     "win_title": 29.0,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 40.3,
+     "win_title": 23.3,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 62.0,
+     "win_title": 23.9,
+     "score": 82.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T19:13:07-05:00",
+   "et": "7:13 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 53.8,
+     "win_title": 24.8,
+     "score": 18.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.4,
+     "win_title": 28.6,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 39.6,
+     "win_title": 22.8,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 61.2,
+     "win_title": 23.8,
+     "score": 82.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T19:20:07-05:00",
+   "et": "7:20 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 69.5,
+     "win_title": 31.8,
+     "score": 34.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 40.7,
+     "win_title": 25.7,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 34.5,
+     "win_title": 20.0,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 55.3,
+     "win_title": 22.5,
+     "score": 82.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T19:27:07-05:00",
+   "et": "7:27 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 69.5,
+     "win_title": 31.9,
+     "score": 34.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 40.7,
+     "win_title": 25.6,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 34.5,
+     "win_title": 20.0,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 55.3,
+     "win_title": 22.5,
+     "score": 82.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T19:34:06-05:00",
+   "et": "7:34 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 69.6,
+     "win_title": 31.9,
+     "score": 34.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 40.7,
+     "win_title": 25.6,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 34.5,
+     "win_title": 20.0,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 55.2,
+     "win_title": 22.5,
+     "score": 82.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T19:41:06-05:00",
+   "et": "7:41 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 69.6,
+     "win_title": 31.9,
+     "score": 34.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 40.6,
+     "win_title": 25.6,
+     "score": 1.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 34.5,
+     "win_title": 20.0,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 55.3,
+     "win_title": 22.5,
+     "score": 82.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T19:48:06-05:00",
+   "et": "7:48 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 62.9,
+     "win_title": 27.5,
+     "score": 34.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 59.8,
+     "win_title": 37.7,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 28.1,
+     "win_title": 15.7,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 49.2,
+     "win_title": 19.1,
+     "score": 84.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T19:55:06-05:00",
+   "et": "7:55 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.9,
+     "win_title": 27.2,
+     "score": 34.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 57.8,
+     "win_title": 36.7,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 26.5,
+     "win_title": 14.9,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 54.8,
+     "win_title": 21.2,
+     "score": 89.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T20:02:06-05:00",
+   "et": "8:02 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.9,
+     "win_title": 27.2,
+     "score": 34.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 57.8,
+     "win_title": 36.7,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 26.5,
+     "win_title": 14.9,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 54.8,
+     "win_title": 21.2,
+     "score": 89.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T20:06:18-05:00",
+   "et": "8:06 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.9,
+     "win_title": 27.2,
+     "score": 34.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 57.8,
+     "win_title": 36.7,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 26.5,
+     "win_title": 14.9,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 54.8,
+     "win_title": 21.2,
+     "score": 89.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T20:23:06-05:00",
+   "et": "8:23 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.3,
+     "win_title": 24.7,
+     "score": 34.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 46.0,
+     "win_title": 30.5,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 15.3,
+     "win_title": 9.5,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 91.4,
+     "win_title": 35.3,
+     "score": 132.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T20:30:06-05:00",
+   "et": "8:30 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 49.3,
+     "win_title": 25.1,
+     "score": 34.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 48.9,
+     "win_title": 32.2,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 16.0,
+     "win_title": 9.6,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 85.8,
+     "win_title": 33.1,
+     "score": 122.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T20:37:06-05:00",
+   "et": "8:37 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 49.4,
+     "win_title": 25.1,
+     "score": 34.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 49.3,
+     "win_title": 32.4,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 15.6,
+     "win_title": 9.4,
+     "score": 40.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 85.7,
+     "win_title": 33.1,
+     "score": 122.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T20:51:01-05:00",
+   "et": "8:51 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.4,
+     "win_title": 30.3,
+     "score": 46.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.0,
+     "win_title": 29.5,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 13.0,
+     "win_title": 7.7,
+     "score": 43.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 81.6,
+     "win_title": 32.5,
+     "score": 122.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T20:58:01-05:00",
+   "et": "8:58 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.4,
+     "win_title": 30.3,
+     "score": 46.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.3,
+     "win_title": 29.6,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 12.8,
+     "win_title": 7.6,
+     "score": 43.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 81.5,
+     "win_title": 32.5,
+     "score": 122.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T21:05:01-05:00",
+   "et": "9:05 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.4,
+     "win_title": 30.2,
+     "score": 46.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 46.5,
+     "win_title": 30.4,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 11.8,
+     "win_title": 7.1,
+     "score": 43.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 81.3,
+     "win_title": 32.3,
+     "score": 122.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T21:12:01-05:00",
+   "et": "9:12 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 59.9,
+     "win_title": 30.1,
+     "score": 46.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 46.3,
+     "win_title": 30.4,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 11.1,
+     "win_title": 6.7,
+     "score": 43.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 82.7,
+     "win_title": 32.8,
+     "score": 124.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T21:19:01-05:00",
+   "et": "9:19 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 59.5,
+     "win_title": 29.8,
+     "score": 46.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 47.5,
+     "win_title": 31.1,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 10.9,
+     "win_title": 6.6,
+     "score": 45.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 82.1,
+     "win_title": 32.5,
+     "score": 124.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T21:26:01-05:00",
+   "et": "9:26 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.5,
+     "win_title": 30.3,
+     "score": 47.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 47.3,
+     "win_title": 31.0,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 10.5,
+     "win_title": 6.3,
+     "score": 45.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 81.7,
+     "win_title": 32.4,
+     "score": 124.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T21:33:01-05:00",
+   "et": "9:33 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 62.8,
+     "win_title": 30.6,
+     "score": 47.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 50.1,
+     "win_title": 32.7,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 11.4,
+     "win_title": 6.7,
+     "score": 45.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 75.7,
+     "win_title": 30.0,
+     "score": 117.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T21:40:01-05:00",
+   "et": "9:40 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 64.7,
+     "win_title": 30.9,
+     "score": 47.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 52.2,
+     "win_title": 33.9,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 12.2,
+     "win_title": 7.1,
+     "score": 45.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 70.9,
+     "win_title": 28.1,
+     "score": 112.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T21:47:01-05:00",
+   "et": "9:47 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 65.5,
+     "win_title": 31.0,
+     "score": 47.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 53.1,
+     "win_title": 34.4,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 12.6,
+     "win_title": 7.3,
+     "score": 45.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 68.8,
+     "win_title": 27.3,
+     "score": 110.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T22:01:01-05:00",
+   "et": "10:01 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 64.2,
+     "win_title": 30.1,
+     "score": 47.0,
+     "proj": 186.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 52.9,
+     "win_title": 34.1,
+     "score": 22.0,
+     "proj": 176.0
+    },
+    "Whole lotta Love": {
+     "make_finals": 16.0,
+     "win_title": 9.3,
+     "score": 52.0,
+     "proj": 203.0
+    },
+    "EBrisingUP": {
+     "make_finals": 66.9,
+     "win_title": 26.5,
+     "score": 110.0,
+     "proj": 190.0
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T22:08:01-05:00",
+   "et": "10:08 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 64.3,
+     "win_title": 30.0,
+     "score": 47.0,
+     "proj": 186.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 53.7,
+     "win_title": 34.7,
+     "score": 22.0,
+     "proj": 176.1
+    },
+    "Whole lotta Love": {
+     "make_finals": 15.3,
+     "win_title": 9.1,
+     "score": 52.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 66.7,
+     "win_title": 26.2,
+     "score": 110.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T22:15:01-05:00",
+   "et": "10:15 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 64.4,
+     "win_title": 30.0,
+     "score": 47.0,
+     "proj": 186.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 54.4,
+     "win_title": 35.3,
+     "score": 22.0,
+     "proj": 176.1
+    },
+    "Whole lotta Love": {
+     "make_finals": 14.7,
+     "win_title": 8.7,
+     "score": 52.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 66.5,
+     "win_title": 26.0,
+     "score": 110.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T22:22:01-05:00",
+   "et": "10:22 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 63.3,
+     "win_title": 29.2,
+     "score": 47.0,
+     "proj": 186.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 54.7,
+     "win_title": 35.2,
+     "score": 22.0,
+     "proj": 176.1
+    },
+    "Whole lotta Love": {
+     "make_finals": 17.5,
+     "win_title": 10.4,
+     "score": 58.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 64.5,
+     "win_title": 25.2,
+     "score": 110.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T22:29:01-05:00",
+   "et": "10:29 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 63.4,
+     "win_title": 29.2,
+     "score": 47.0,
+     "proj": 186.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 55.3,
+     "win_title": 35.7,
+     "score": 22.0,
+     "proj": 176.1
+    },
+    "Whole lotta Love": {
+     "make_finals": 16.9,
+     "win_title": 10.0,
+     "score": 58.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 64.4,
+     "win_title": 25.1,
+     "score": 110.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T22:36:01-05:00",
+   "et": "10:36 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 61.1,
+     "win_title": 27.6,
+     "score": 48.0,
+     "proj": 186.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 52.5,
+     "win_title": 33.4,
+     "score": 22.0,
+     "proj": 176.1
+    },
+    "Whole lotta Love": {
+     "make_finals": 26.9,
+     "win_title": 15.9,
+     "score": 71.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 59.5,
+     "win_title": 23.1,
+     "score": 110.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T22:43:01-05:00",
+   "et": "10:43 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 61.3,
+     "win_title": 27.7,
+     "score": 48.0,
+     "proj": 186.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 53.2,
+     "win_title": 33.9,
+     "score": 22.0,
+     "proj": 176.1
+    },
+    "Whole lotta Love": {
+     "make_finals": 26.1,
+     "win_title": 15.4,
+     "score": 71.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 59.4,
+     "win_title": 23.0,
+     "score": 110.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T22:50:01-05:00",
+   "et": "10:50 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 61.4,
+     "win_title": 27.7,
+     "score": 48.0,
+     "proj": 186.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 53.9,
+     "win_title": 34.4,
+     "score": 22.0,
+     "proj": 176.1
+    },
+    "Whole lotta Love": {
+     "make_finals": 25.4,
+     "win_title": 15.0,
+     "score": 71.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 59.3,
+     "win_title": 22.9,
+     "score": 110.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T22:57:01-05:00",
+   "et": "10:57 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 61.6,
+     "win_title": 27.7,
+     "score": 48.0,
+     "proj": 186.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 55.0,
+     "win_title": 35.1,
+     "score": 22.0,
+     "proj": 176.1
+    },
+    "Whole lotta Love": {
+     "make_finals": 24.3,
+     "win_title": 14.3,
+     "score": 71.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 59.1,
+     "win_title": 22.9,
+     "score": 110.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T23:04:01-05:00",
+   "et": "11:04 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 65.7,
+     "win_title": 29.2,
+     "score": 54.0,
+     "proj": 186.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 52.1,
+     "win_title": 32.9,
+     "score": 22.0,
+     "proj": 176.1
+    },
+    "Whole lotta Love": {
+     "make_finals": 28.4,
+     "win_title": 16.8,
+     "score": 78.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 53.8,
+     "win_title": 21.1,
+     "score": 110.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T23:11:01-05:00",
+   "et": "11:11 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 65.8,
+     "win_title": 29.2,
+     "score": 54.0,
+     "proj": 186.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 52.4,
+     "win_title": 33.2,
+     "score": 22.0,
+     "proj": 176.1
+    },
+    "Whole lotta Love": {
+     "make_finals": 28.0,
+     "win_title": 16.6,
+     "score": 78.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 53.8,
+     "win_title": 21.0,
+     "score": 110.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-25T23:18:01-05:00",
+   "et": "11:18 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 66.9,
+     "win_title": 29.3,
+     "score": 54.0,
+     "proj": 186.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 54.8,
+     "win_title": 34.6,
+     "score": 22.0,
+     "proj": 176.1
+    },
+    "Whole lotta Love": {
+     "make_finals": 28.1,
+     "win_title": 16.5,
+     "score": 78.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 50.2,
+     "win_title": 19.6,
+     "score": 107.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T16:34:01-05:00",
+   "et": "4:34 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 66.1,
+     "win_title": 28.9,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 56.1,
+     "win_title": 37.2,
+     "score": 22.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.9,
+     "win_title": 16.1,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 49.9,
+     "win_title": 17.8,
+     "score": 107.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T16:41:01-05:00",
+   "et": "4:41 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 65.2,
+     "win_title": 28.4,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 57.1,
+     "win_title": 37.8,
+     "score": 23.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 28.7,
+     "win_title": 16.5,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 49.0,
+     "win_title": 17.3,
+     "score": 107.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T16:48:01-05:00",
+   "et": "4:48 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 64.4,
+     "win_title": 27.9,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 57.2,
+     "win_title": 37.8,
+     "score": 23.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 30.1,
+     "win_title": 17.3,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 48.3,
+     "win_title": 17.0,
+     "score": 107.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T16:55:01-05:00",
+   "et": "4:55 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.8,
+     "win_title": 27.3,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 54.4,
+     "win_title": 36.3,
+     "score": 23.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 28.3,
+     "win_title": 16.6,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 56.5,
+     "win_title": 19.8,
+     "score": 114.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T17:02:01-05:00",
+   "et": "5:02 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 59.9,
+     "win_title": 26.8,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 54.5,
+     "win_title": 36.2,
+     "score": 23.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 29.7,
+     "win_title": 17.4,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 55.9,
+     "win_title": 19.6,
+     "score": 114.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T17:09:01-05:00",
+   "et": "5:09 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 59.4,
+     "win_title": 26.5,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 54.5,
+     "win_title": 36.2,
+     "score": 23.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 30.6,
+     "win_title": 17.9,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 55.5,
+     "win_title": 19.4,
+     "score": 114.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T17:16:01-05:00",
+   "et": "5:16 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 53.5,
+     "win_title": 24.8,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 55.2,
+     "win_title": 37.3,
+     "score": 27.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 26.8,
+     "win_title": 15.8,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 64.5,
+     "win_title": 22.1,
+     "score": 123.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T17:23:01-05:00",
+   "et": "5:23 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 52.7,
+     "win_title": 24.4,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 55.3,
+     "win_title": 37.2,
+     "score": 27.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.9,
+     "win_title": 16.5,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 64.1,
+     "win_title": 21.9,
+     "score": 123.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T17:30:01-05:00",
+   "et": "5:30 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 52.1,
+     "win_title": 24.0,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 55.3,
+     "win_title": 37.2,
+     "score": 27.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 28.8,
+     "win_title": 17.0,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 63.8,
+     "win_title": 21.8,
+     "score": 123.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T17:37:01-05:00",
+   "et": "5:37 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 51.5,
+     "win_title": 23.7,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 56.4,
+     "win_title": 37.9,
+     "score": 28.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 28.8,
+     "win_title": 16.9,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 63.3,
+     "win_title": 21.5,
+     "score": 123.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T17:44:01-05:00",
+   "et": "5:44 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 51.8,
+     "win_title": 23.6,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 56.8,
+     "win_title": 38.1,
+     "score": 28.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 29.5,
+     "win_title": 17.3,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 61.9,
+     "win_title": 21.0,
+     "score": 122.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T17:51:01-05:00",
+   "et": "5:51 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.9,
+     "win_title": 20.7,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.6,
+     "win_title": 46.0,
+     "score": 40.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 26.1,
+     "win_title": 14.6,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 57.4,
+     "win_title": 18.7,
+     "score": 122.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T17:58:01-05:00",
+   "et": "5:58 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.7,
+     "win_title": 20.4,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 67.9,
+     "win_title": 45.7,
+     "score": 40.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 25.5,
+     "win_title": 14.4,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 59.9,
+     "win_title": 19.5,
+     "score": 124.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T18:12:01-05:00",
+   "et": "6:12 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.7,
+     "win_title": 20.4,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 67.9,
+     "win_title": 45.7,
+     "score": 40.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 25.5,
+     "win_title": 14.4,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 59.9,
+     "win_title": 19.5,
+     "score": 124.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T18:19:01-05:00",
+   "et": "6:19 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.5,
+     "win_title": 19.9,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.6,
+     "win_title": 46.6,
+     "score": 41.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.4,
+     "win_title": 15.2,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 56.5,
+     "win_title": 18.3,
+     "score": 122.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T18:26:01-05:00",
+   "et": "6:26 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.3,
+     "win_title": 19.8,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.7,
+     "win_title": 46.6,
+     "score": 41.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.7,
+     "win_title": 15.4,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 56.3,
+     "win_title": 18.2,
+     "score": 122.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T18:33:01-05:00",
+   "et": "6:33 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 45.5,
+     "win_title": 19.3,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.7,
+     "win_title": 46.6,
+     "score": 41.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 28.9,
+     "win_title": 16.1,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 55.9,
+     "win_title": 18.0,
+     "score": 122.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T18:40:01-05:00",
+   "et": "6:40 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.0,
+     "win_title": 19.3,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.6,
+     "win_title": 46.8,
+     "score": 41.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 30.5,
+     "win_title": 16.8,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 52.9,
+     "win_title": 17.1,
+     "score": 120.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T18:47:01-05:00",
+   "et": "6:47 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 45.7,
+     "win_title": 19.1,
+     "score": 54.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.6,
+     "win_title": 46.8,
+     "score": 41.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 31.0,
+     "win_title": 17.1,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 52.7,
+     "win_title": 17.0,
+     "score": 120.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T18:54:01-05:00",
+   "et": "6:54 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 51.1,
+     "win_title": 22.0,
+     "score": 62.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 67.0,
+     "win_title": 44.9,
+     "score": 42.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 26.0,
+     "win_title": 14.6,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 55.9,
+     "win_title": 18.5,
+     "score": 126.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T19:01:01-05:00",
+   "et": "7:01 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 51.0,
+     "win_title": 21.8,
+     "score": 62.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 67.4,
+     "win_title": 45.0,
+     "score": 42.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.3,
+     "win_title": 15.3,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 54.3,
+     "win_title": 17.9,
+     "score": 125.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T19:08:01-05:00",
+   "et": "7:08 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 50.6,
+     "win_title": 21.6,
+     "score": 62.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 67.4,
+     "win_title": 45.0,
+     "score": 42.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.9,
+     "win_title": 15.6,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 54.1,
+     "win_title": 17.8,
+     "score": 125.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T19:15:01-05:00",
+   "et": "7:15 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 50.3,
+     "win_title": 21.5,
+     "score": 62.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 67.5,
+     "win_title": 45.0,
+     "score": 42.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 28.3,
+     "win_title": 15.8,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 53.9,
+     "win_title": 17.7,
+     "score": 125.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T19:22:01-05:00",
+   "et": "7:22 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 49.6,
+     "win_title": 21.0,
+     "score": 62.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.5,
+     "win_title": 45.6,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 28.7,
+     "win_title": 15.9,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 53.2,
+     "win_title": 17.5,
+     "score": 125.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T19:29:01-05:00",
+   "et": "7:29 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 48.6,
+     "win_title": 20.5,
+     "score": 62.0,
+     "proj": 185.8
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.6,
+     "win_title": 45.6,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 30.1,
+     "win_title": 16.7,
+     "score": 78.0,
+     "proj": 202.8
+    },
+    "EBrisingUP": {
+     "make_finals": 52.7,
+     "win_title": 17.2,
+     "score": 125.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T19:36:01-05:00",
+   "et": "7:36 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 48.1,
+     "win_title": 20.3,
+     "score": 62.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.7,
+     "win_title": 45.4,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 31.0,
+     "win_title": 17.2,
+     "score": 78.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 52.2,
+     "win_title": 17.1,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T19:43:01-05:00",
+   "et": "7:43 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.5,
+     "win_title": 20.0,
+     "score": 62.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.7,
+     "win_title": 45.4,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 32.0,
+     "win_title": 17.7,
+     "score": 78.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 51.8,
+     "win_title": 16.9,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T20:11:01-05:00",
+   "et": "8:11 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 31.7,
+     "win_title": 12.6,
+     "score": 62.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 55.0,
+     "win_title": 32.3,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 82.1,
+     "win_title": 45.2,
+     "score": 121.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 31.2,
+     "win_title": 9.9,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T20:18:01-05:00",
+   "et": "8:18 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 35.5,
+     "win_title": 14.2,
+     "score": 69.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 54.2,
+     "win_title": 32.0,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 79.6,
+     "win_title": 43.9,
+     "score": 121.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 30.7,
+     "win_title": 9.9,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T20:25:01-05:00",
+   "et": "8:25 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 34.4,
+     "win_title": 13.8,
+     "score": 69.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 54.8,
+     "win_title": 32.4,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 79.5,
+     "win_title": 43.8,
+     "score": 121.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 31.3,
+     "win_title": 10.0,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T20:32:01-05:00",
+   "et": "8:32 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 31.6,
+     "win_title": 12.6,
+     "score": 69.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 55.5,
+     "win_title": 32.7,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 81.1,
+     "win_title": 44.5,
+     "score": 123.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 31.8,
+     "win_title": 10.2,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T20:39:01-05:00",
+   "et": "8:39 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 30.0,
+     "win_title": 12.0,
+     "score": 69.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 56.3,
+     "win_title": 33.2,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 80.9,
+     "win_title": 44.4,
+     "score": 123.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 32.8,
+     "win_title": 10.4,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T20:46:01-05:00",
+   "et": "8:46 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 30.0,
+     "win_title": 12.1,
+     "score": 69.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 58.5,
+     "win_title": 35.0,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 75.7,
+     "win_title": 41.5,
+     "score": 118.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 35.8,
+     "win_title": 11.4,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T20:53:01-05:00",
+   "et": "8:53 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 43.5,
+     "win_title": 17.6,
+     "score": 83.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 54.7,
+     "win_title": 33.1,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 70.2,
+     "win_title": 39.0,
+     "score": 118.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 31.6,
+     "win_title": 10.3,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T21:00:01-05:00",
+   "et": "9:00 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 41.9,
+     "win_title": 17.0,
+     "score": 83.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 55.5,
+     "win_title": 33.6,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 70.0,
+     "win_title": 38.8,
+     "score": 118.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 32.6,
+     "win_title": 10.6,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T21:07:01-05:00",
+   "et": "9:07 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 41.6,
+     "win_title": 17.0,
+     "score": 83.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 58.4,
+     "win_title": 35.9,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 63.6,
+     "win_title": 35.2,
+     "score": 113.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 36.4,
+     "win_title": 11.9,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T21:14:01-05:00",
+   "et": "9:14 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 42.8,
+     "win_title": 17.6,
+     "score": 83.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 60.6,
+     "win_title": 37.9,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 57.0,
+     "win_title": 31.5,
+     "score": 108.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 39.6,
+     "win_title": 13.0,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T21:21:01-05:00",
+   "et": "9:21 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 44.9,
+     "win_title": 18.6,
+     "score": 83.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 62.4,
+     "win_title": 39.6,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 50.4,
+     "win_title": 27.9,
+     "score": 103.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 42.3,
+     "win_title": 13.9,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T21:28:01-05:00",
+   "et": "9:28 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.3,
+     "win_title": 19.2,
+     "score": 85.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 62.3,
+     "win_title": 39.6,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 49.3,
+     "win_title": 27.3,
+     "score": 103.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 42.1,
+     "win_title": 13.9,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T21:42:01-05:00",
+   "et": "9:42 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.0,
+     "win_title": 19.1,
+     "score": 85.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 62.5,
+     "win_title": 39.7,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 49.2,
+     "win_title": 27.3,
+     "score": 103.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 42.3,
+     "win_title": 13.9,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T21:49:01-05:00",
+   "et": "9:49 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 45.0,
+     "win_title": 18.8,
+     "score": 85.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 64.1,
+     "win_title": 41.1,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 46.1,
+     "win_title": 25.5,
+     "score": 101.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 44.8,
+     "win_title": 14.6,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T21:56:01-05:00",
+   "et": "9:56 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 45.4,
+     "win_title": 19.0,
+     "score": 85.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 65.0,
+     "win_title": 41.9,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 43.4,
+     "win_title": 24.0,
+     "score": 99.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 46.2,
+     "win_title": 15.1,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T22:03:01-05:00",
+   "et": "10:03 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 43.5,
+     "win_title": 18.2,
+     "score": 86.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 66.3,
+     "win_title": 42.9,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 42.1,
+     "win_title": 23.3,
+     "score": 99.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 48.1,
+     "win_title": 15.6,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T22:10:01-05:00",
+   "et": "10:10 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 42.6,
+     "win_title": 17.9,
+     "score": 86.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 66.7,
+     "win_title": 43.2,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 42.0,
+     "win_title": 23.1,
+     "score": 99.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 48.7,
+     "win_title": 15.8,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T22:17:01-05:00",
+   "et": "10:17 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 43.5,
+     "win_title": 18.2,
+     "score": 90.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 65.2,
+     "win_title": 41.9,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 44.9,
+     "win_title": 24.8,
+     "score": 103.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 46.4,
+     "win_title": 15.1,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T22:24:01-05:00",
+   "et": "10:24 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 42.8,
+     "win_title": 17.9,
+     "score": 90.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 65.5,
+     "win_title": 42.1,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 44.8,
+     "win_title": 24.7,
+     "score": 103.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 46.9,
+     "win_title": 15.3,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T22:31:01-05:00",
+   "et": "10:31 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 43.6,
+     "win_title": 18.3,
+     "score": 92.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 65.7,
+     "win_title": 42.4,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 43.5,
+     "win_title": 23.9,
+     "score": 103.0,
+     "proj": 202.7
+    },
+    "EBrisingUP": {
+     "make_finals": 47.2,
+     "win_title": 15.4,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T22:38:01-05:00",
+   "et": "10:38 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 43.8,
+     "win_title": 18.9,
+     "score": 92.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.8,
+     "win_title": 46.6,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 32.7,
+     "win_title": 16.9,
+     "score": 95.0,
+     "proj": 202.5
+    },
+    "EBrisingUP": {
+     "make_finals": 53.7,
+     "win_title": 17.6,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T22:45:01-05:00",
+   "et": "10:45 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 46.7,
+     "win_title": 20.1,
+     "score": 95.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.2,
+     "win_title": 46.2,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 31.3,
+     "win_title": 16.3,
+     "score": 95.0,
+     "proj": 202.5
+    },
+    "EBrisingUP": {
+     "make_finals": 52.8,
+     "win_title": 17.4,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T22:52:01-05:00",
+   "et": "10:52 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 42.6,
+     "win_title": 18.4,
+     "score": 93.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.5,
+     "win_title": 47.2,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 31.9,
+     "win_title": 16.5,
+     "score": 95.0,
+     "proj": 202.5
+    },
+    "EBrisingUP": {
+     "make_finals": 55.0,
+     "win_title": 17.9,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T22:59:01-05:00",
+   "et": "10:59 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 49.8,
+     "win_title": 21.4,
+     "score": 99.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.8,
+     "win_title": 46.0,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 29.3,
+     "win_title": 15.3,
+     "score": 95.0,
+     "proj": 202.5
+    },
+    "EBrisingUP": {
+     "make_finals": 52.1,
+     "win_title": 17.3,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-26T23:06:01-05:00",
+   "et": "11:06 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.0,
+     "win_title": 20.3,
+     "score": 99.0,
+     "proj": 185.7
+    },
+    "Easy Drake Oven": {
+     "make_finals": 69.9,
+     "win_title": 46.8,
+     "score": 43.0,
+     "proj": 178.3
+    },
+    "Whole lotta Love": {
+     "make_finals": 29.2,
+     "win_title": 15.2,
+     "score": 95.0,
+     "proj": 202.5
+    },
+    "EBrisingUP": {
+     "make_finals": 53.9,
+     "win_title": 17.7,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T13:06:01-05:00",
+   "et": "1:06 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 88.7,
+     "win_title": 28.6,
+     "score": 142.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 84.5,
+     "win_title": 58.8,
+     "score": 87.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 8.6,
+     "win_title": 4.9,
+     "score": 95.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 18.2,
+     "win_title": 7.7,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T13:13:01-05:00",
+   "et": "1:13 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 87.2,
+     "win_title": 28.2,
+     "score": 140.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 84.1,
+     "win_title": 58.5,
+     "score": 87.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 8.8,
+     "win_title": 5.0,
+     "score": 95.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 19.9,
+     "win_title": 8.3,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T13:20:01-05:00",
+   "et": "1:20 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 87.3,
+     "win_title": 29.7,
+     "score": 140.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 72.3,
+     "win_title": 50.1,
+     "score": 77.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 15.9,
+     "win_title": 9.5,
+     "score": 102.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 24.5,
+     "win_title": 10.7,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T13:27:01-05:00",
+   "et": "1:27 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 82.5,
+     "win_title": 27.8,
+     "score": 135.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 74.9,
+     "win_title": 51.6,
+     "score": 81.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 16.4,
+     "win_title": 9.5,
+     "score": 102.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 26.2,
+     "win_title": 11.1,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T13:34:01-05:00",
+   "et": "1:34 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 76.9,
+     "win_title": 25.9,
+     "score": 130.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 76.2,
+     "win_title": 52.2,
+     "score": 81.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 18.3,
+     "win_title": 10.3,
+     "score": 102.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 28.6,
+     "win_title": 11.6,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T13:41:01-05:00",
+   "et": "1:41 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 71.8,
+     "win_title": 25.2,
+     "score": 125.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 68.6,
+     "win_title": 46.7,
+     "score": 74.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 23.8,
+     "win_title": 13.6,
+     "score": 104.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 35.8,
+     "win_title": 14.5,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T13:48:01-05:00",
+   "et": "1:48 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 70.9,
+     "win_title": 24.7,
+     "score": 125.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 70.5,
+     "win_title": 48.0,
+     "score": 77.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 22.9,
+     "win_title": 12.9,
+     "score": 104.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 35.7,
+     "win_title": 14.4,
+     "score": 125.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T13:55:01-05:00",
+   "et": "1:55 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 68.9,
+     "win_title": 24.1,
+     "score": 126.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 71.5,
+     "win_title": 48.7,
+     "score": 80.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 20.7,
+     "win_title": 11.7,
+     "score": 104.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 38.9,
+     "win_title": 15.5,
+     "score": 128.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T14:02:01-05:00",
+   "et": "2:02 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 78.2,
+     "win_title": 28.1,
+     "score": 135.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 64.4,
+     "win_title": 44.2,
+     "score": 78.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 19.6,
+     "win_title": 11.6,
+     "score": 107.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 37.8,
+     "win_title": 16.1,
+     "score": 130.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T14:09:01-05:00",
+   "et": "2:09 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 78.9,
+     "win_title": 28.8,
+     "score": 135.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 60.8,
+     "win_title": 41.7,
+     "score": 76.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 20.6,
+     "win_title": 12.3,
+     "score": 107.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 39.7,
+     "win_title": 17.2,
+     "score": 130.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T14:16:01-05:00",
+   "et": "2:16 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 76.8,
+     "win_title": 27.8,
+     "score": 137.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 57.3,
+     "win_title": 38.8,
+     "score": 76.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 30.6,
+     "win_title": 18.2,
+     "score": 117.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 35.3,
+     "win_title": 15.2,
+     "score": 130.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T14:23:01-05:00",
+   "et": "2:23 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 76.4,
+     "win_title": 27.3,
+     "score": 137.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 63.4,
+     "win_title": 43.2,
+     "score": 80.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 24.7,
+     "win_title": 14.4,
+     "score": 114.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 35.5,
+     "win_title": 15.1,
+     "score": 130.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T14:30:01-05:00",
+   "et": "2:30 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 76.1,
+     "win_title": 27.3,
+     "score": 138.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 59.4,
+     "win_title": 40.2,
+     "score": 79.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 30.6,
+     "win_title": 18.1,
+     "score": 119.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 33.9,
+     "win_title": 14.4,
+     "score": 130.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T14:37:01-05:00",
+   "et": "2:37 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 76.2,
+     "win_title": 27.3,
+     "score": 138.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 59.3,
+     "win_title": 40.2,
+     "score": 79.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 30.5,
+     "win_title": 18.0,
+     "score": 119.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 34.0,
+     "win_title": 14.5,
+     "score": 130.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T14:44:01-05:00",
+   "et": "2:44 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 72.1,
+     "win_title": 27.1,
+     "score": 138.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 55.7,
+     "win_title": 37.8,
+     "score": 79.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.0,
+     "win_title": 16.0,
+     "score": 119.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 45.2,
+     "win_title": 19.1,
+     "score": 137.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T14:51:01-05:00",
+   "et": "2:51 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 78.0,
+     "win_title": 29.8,
+     "score": 142.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 49.3,
+     "win_title": 33.7,
+     "score": 76.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.0,
+     "win_title": 16.4,
+     "score": 119.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 45.7,
+     "win_title": 20.1,
+     "score": 137.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T14:58:01-05:00",
+   "et": "2:58 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 75.7,
+     "win_title": 29.4,
+     "score": 142.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 47.2,
+     "win_title": 32.2,
+     "score": 77.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.4,
+     "win_title": 16.6,
+     "score": 121.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 49.7,
+     "win_title": 21.8,
+     "score": 139.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T15:05:01-05:00",
+   "et": "3:05 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 67.7,
+     "win_title": 26.8,
+     "score": 144.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 49.9,
+     "win_title": 33.9,
+     "score": 85.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 24.9,
+     "win_title": 15.0,
+     "score": 125.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 57.5,
+     "win_title": 24.3,
+     "score": 148.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T15:12:01-05:00",
+   "et": "3:12 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 70.0,
+     "win_title": 28.6,
+     "score": 144.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 42.1,
+     "win_title": 28.6,
+     "score": 80.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 25.7,
+     "win_title": 15.7,
+     "score": 125.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 62.2,
+     "win_title": 27.1,
+     "score": 148.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T15:19:01-05:00",
+   "et": "3:19 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 89.0,
+     "win_title": 36.6,
+     "score": 160.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 31.7,
+     "win_title": 21.9,
+     "score": 77.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 22.4,
+     "win_title": 14.3,
+     "score": 127.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 56.9,
+     "win_title": 27.2,
+     "score": 148.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T15:26:01-05:00",
+   "et": "3:26 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 89.2,
+     "win_title": 37.1,
+     "score": 160.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 29.6,
+     "win_title": 20.5,
+     "score": 77.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 22.4,
+     "win_title": 14.3,
+     "score": 128.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 58.8,
+     "win_title": 28.1,
+     "score": 148.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T15:33:01-05:00",
+   "et": "3:33 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 92.8,
+     "win_title": 39.6,
+     "score": 165.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 26.4,
+     "win_title": 18.3,
+     "score": 77.0,
+     "proj": 181.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 16.8,
+     "win_title": 10.8,
+     "score": 126.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 64.0,
+     "win_title": 31.3,
+     "score": 150.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T15:34:01-05:00",
+   "et": "3:34 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 88.8,
+     "win_title": 35.3,
+     "score": 165.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.9,
+     "win_title": 31.9,
+     "score": 77.0,
+     "proj": 198.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 13.1,
+     "win_title": 8.3,
+     "score": 126.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 52.2,
+     "win_title": 24.5,
+     "score": 150.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T15:35:06-05:00",
+   "et": "3:35 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 88.8,
+     "win_title": 35.3,
+     "score": 165.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.9,
+     "win_title": 31.9,
+     "score": 77.0,
+     "proj": 198.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 13.1,
+     "win_title": 8.3,
+     "score": 126.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 52.2,
+     "win_title": 24.5,
+     "score": 150.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T15:40:01-05:00",
+   "et": "3:40 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 86.9,
+     "win_title": 35.3,
+     "score": 164.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 43.9,
+     "win_title": 30.5,
+     "score": 77.0,
+     "proj": 198.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 11.8,
+     "win_title": 7.4,
+     "score": 126.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 57.4,
+     "win_title": 26.8,
+     "score": 152.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T15:47:01-05:00",
+   "et": "3:47 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 86.3,
+     "win_title": 36.2,
+     "score": 162.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 37.8,
+     "win_title": 26.1,
+     "score": 74.0,
+     "proj": 198.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 12.8,
+     "win_title": 8.2,
+     "score": 126.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 63.1,
+     "win_title": 29.5,
+     "score": 152.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T15:54:01-05:00",
+   "et": "3:54 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 83.0,
+     "win_title": 34.5,
+     "score": 160.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 38.7,
+     "win_title": 26.7,
+     "score": 76.0,
+     "proj": 198.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 16.3,
+     "win_title": 10.3,
+     "score": 129.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 62.0,
+     "win_title": 28.5,
+     "score": 152.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T15:56:15-05:00",
+   "et": "3:56 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 82.0,
+     "win_title": 34.2,
+     "score": 159.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 38.6,
+     "win_title": 26.6,
+     "score": 76.0,
+     "proj": 198.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 16.5,
+     "win_title": 10.4,
+     "score": 129.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 62.9,
+     "win_title": 28.8,
+     "score": 152.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T16:01:01-05:00",
+   "et": "4:01 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 77.0,
+     "win_title": 33.3,
+     "score": 157.0,
+     "proj": 186.1
+    },
+    "Easy Drake Oven": {
+     "make_finals": 37.1,
+     "win_title": 25.5,
+     "score": 77.0,
+     "proj": 198.5
+    },
+    "Whole lotta Love": {
+     "make_finals": 13.8,
+     "win_title": 8.7,
+     "score": 129.0,
+     "proj": 203.1
+    },
+    "EBrisingUP": {
+     "make_finals": 72.1,
+     "win_title": 32.5,
+     "score": 157.0,
+     "proj": 189.8
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T16:08:01-05:00",
+   "et": "4:08 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 77.9,
+     "win_title": 32.4,
+     "score": 158.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 36.2,
+     "win_title": 25.1,
+     "score": 76.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 13.8,
+     "win_title": 8.6,
+     "score": 129.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 72.1,
+     "win_title": 33.9,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T16:15:01-05:00",
+   "et": "4:15 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 76.4,
+     "win_title": 31.9,
+     "score": 158.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 35.8,
+     "win_title": 24.8,
+     "score": 76.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 14.7,
+     "win_title": 9.1,
+     "score": 129.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 73.1,
+     "win_title": 34.2,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T16:22:01-05:00",
+   "et": "4:22 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 72.4,
+     "win_title": 30.0,
+     "score": 158.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 34.9,
+     "win_title": 24.1,
+     "score": 77.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 21.4,
+     "win_title": 13.1,
+     "score": 134.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 71.3,
+     "win_title": 32.8,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T16:29:01-05:00",
+   "et": "4:29 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 75.8,
+     "win_title": 30.9,
+     "score": 164.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 34.1,
+     "win_title": 23.5,
+     "score": 81.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 24.4,
+     "win_title": 15.0,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 65.7,
+     "win_title": 30.6,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T16:36:01-05:00",
+   "et": "4:36 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 73.3,
+     "win_title": 30.4,
+     "score": 164.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 31.7,
+     "win_title": 21.8,
+     "score": 81.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 25.1,
+     "win_title": 15.4,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 69.9,
+     "win_title": 32.4,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T16:43:01-05:00",
+   "et": "4:43 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 70.8,
+     "win_title": 29.2,
+     "score": 164.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 34.2,
+     "win_title": 23.5,
+     "score": 84.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 25.2,
+     "win_title": 15.4,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 69.8,
+     "win_title": 31.9,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T16:50:01-05:00",
+   "et": "4:50 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 76.8,
+     "win_title": 31.9,
+     "score": 169.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 30.2,
+     "win_title": 20.8,
+     "score": 84.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 24.0,
+     "win_title": 14.8,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 69.0,
+     "win_title": 32.5,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T16:57:01-05:00",
+   "et": "4:57 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 74.1,
+     "win_title": 31.0,
+     "score": 169.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 29.4,
+     "win_title": 20.2,
+     "score": 85.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 25.6,
+     "win_title": 15.7,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 70.9,
+     "win_title": 33.1,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T17:04:01-05:00",
+   "et": "5:04 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 75.6,
+     "win_title": 31.8,
+     "score": 171.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 27.2,
+     "win_title": 18.7,
+     "score": 85.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 25.8,
+     "win_title": 15.9,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 71.4,
+     "win_title": 33.6,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T17:11:01-05:00",
+   "et": "5:11 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 72.7,
+     "win_title": 30.8,
+     "score": 171.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 26.5,
+     "win_title": 18.1,
+     "score": 86.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.5,
+     "win_title": 16.9,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 73.3,
+     "win_title": 34.2,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T17:18:01-05:00",
+   "et": "5:18 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 68.3,
+     "win_title": 28.2,
+     "score": 172.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 35.0,
+     "win_title": 24.0,
+     "score": 95.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 25.9,
+     "win_title": 15.8,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 70.8,
+     "win_title": 32.0,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T17:25:01-05:00",
+   "et": "5:25 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 79.3,
+     "win_title": 32.8,
+     "score": 179.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 30.4,
+     "win_title": 21.0,
+     "score": 95.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 22.5,
+     "win_title": 14.0,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 67.8,
+     "win_title": 32.2,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T17:32:01-05:00",
+   "et": "5:32 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 78.9,
+     "win_title": 32.7,
+     "score": 179.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 29.9,
+     "win_title": 20.7,
+     "score": 95.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 22.9,
+     "win_title": 14.2,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 68.3,
+     "win_title": 32.4,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T17:39:01-05:00",
+   "et": "5:39 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 83.9,
+     "win_title": 34.8,
+     "score": 183.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 27.3,
+     "win_title": 19.0,
+     "score": 95.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 21.6,
+     "win_title": 13.5,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 67.2,
+     "win_title": 32.7,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T17:46:02-05:00",
+   "et": "5:46 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 87.2,
+     "win_title": 36.2,
+     "score": 186.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 25.5,
+     "win_title": 17.8,
+     "score": 95.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 20.8,
+     "win_title": 13.1,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 66.5,
+     "win_title": 32.9,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T17:53:02-05:00",
+   "et": "5:53 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 86.9,
+     "win_title": 36.1,
+     "score": 186.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 24.9,
+     "win_title": 17.4,
+     "score": 95.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 21.1,
+     "win_title": 13.3,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 67.1,
+     "win_title": 33.2,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T18:00:02-05:00",
+   "et": "6:00 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 86.8,
+     "win_title": 36.1,
+     "score": 188.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 25.2,
+     "win_title": 17.6,
+     "score": 98.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 21.0,
+     "win_title": 13.3,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 67.0,
+     "win_title": 33.0,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T18:07:02-05:00",
+   "et": "6:07 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 85.6,
+     "win_title": 35.9,
+     "score": 188.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 23.4,
+     "win_title": 16.3,
+     "score": 98.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 22.2,
+     "win_title": 14.0,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 68.8,
+     "win_title": 33.8,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T18:14:02-05:00",
+   "et": "6:14 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 79.9,
+     "win_title": 32.9,
+     "score": 188.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 31.7,
+     "win_title": 22.0,
+     "score": 107.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 21.6,
+     "win_title": 13.4,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 66.8,
+     "win_title": 31.7,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T18:21:02-05:00",
+   "et": "6:21 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 78.8,
+     "win_title": 32.6,
+     "score": 188.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 30.7,
+     "win_title": 21.2,
+     "score": 107.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 22.5,
+     "win_title": 13.9,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 68.0,
+     "win_title": 32.3,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T18:28:02-05:00",
+   "et": "6:28 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 74.6,
+     "win_title": 30.8,
+     "score": 188.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 34.1,
+     "win_title": 23.5,
+     "score": 111.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 23.0,
+     "win_title": 14.1,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 68.3,
+     "win_title": 31.6,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T18:35:01-05:00",
+   "et": "6:35 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 81.3,
+     "win_title": 33.4,
+     "score": 192.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 31.0,
+     "win_title": 21.5,
+     "score": 111.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 21.2,
+     "win_title": 13.2,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 66.5,
+     "win_title": 31.9,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T18:42:01-05:00",
+   "et": "6:42 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 72.7,
+     "win_title": 29.0,
+     "score": 192.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 42.9,
+     "win_title": 29.7,
+     "score": 121.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 20.4,
+     "win_title": 12.3,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 64.0,
+     "win_title": 29.0,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T18:49:01-05:00",
+   "et": "6:49 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 65.2,
+     "win_title": 25.3,
+     "score": 193.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 52.4,
+     "win_title": 36.1,
+     "score": 129.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 19.7,
+     "win_title": 11.5,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 62.7,
+     "win_title": 27.1,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T18:56:01-05:00",
+   "et": "6:56 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 63.2,
+     "win_title": 24.8,
+     "score": 193.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 51.2,
+     "win_title": 35.2,
+     "score": 129.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 21.0,
+     "win_title": 12.3,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 64.6,
+     "win_title": 27.7,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T19:03:01-05:00",
+   "et": "7:03 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 63.3,
+     "win_title": 25.1,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 49.0,
+     "win_title": 33.6,
+     "score": 129.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 21.9,
+     "win_title": 12.9,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 65.8,
+     "win_title": 28.4,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T19:06:17-05:00",
+   "et": "7:06 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 63.3,
+     "win_title": 25.1,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 49.0,
+     "win_title": 33.6,
+     "score": 129.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 21.8,
+     "win_title": 12.9,
+     "score": 138.0,
+     "proj": 203.5
+    },
+    "EBrisingUP": {
+     "make_finals": 65.9,
+     "win_title": 28.4,
+     "score": 157.0,
+     "proj": 189.9
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T19:10:01-05:00",
+   "et": "7:10 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 63.0,
+     "win_title": 25.6,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 48.8,
+     "win_title": 33.1,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 22.1,
+     "win_title": 12.3,
+     "score": 138.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 66.1,
+     "win_title": 29.0,
+     "score": 157.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T19:17:01-05:00",
+   "et": "7:17 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 62.4,
+     "win_title": 25.5,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 48.4,
+     "win_title": 32.8,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 22.5,
+     "win_title": 12.5,
+     "score": 138.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 66.7,
+     "win_title": 29.2,
+     "score": 157.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T19:24:01-05:00",
+   "et": "7:24 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.7,
+     "win_title": 25.0,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 47.5,
+     "win_title": 32.1,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 23.6,
+     "win_title": 13.2,
+     "score": 138.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 68.2,
+     "win_title": 29.7,
+     "score": 157.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T20:09:15-05:00",
+   "et": "8:09 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 60.7,
+     "win_title": 25.0,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 47.5,
+     "win_title": 32.1,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 23.6,
+     "win_title": 13.2,
+     "score": 138.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 68.2,
+     "win_title": 29.7,
+     "score": 157.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T20:27:01-05:00",
+   "et": "8:27 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 61.9,
+     "win_title": 25.4,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 47.8,
+     "win_title": 32.4,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 22.2,
+     "win_title": 12.4,
+     "score": 138.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 68.1,
+     "win_title": 29.8,
+     "score": 157.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T20:34:01-05:00",
+   "et": "8:34 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 63.5,
+     "win_title": 26.0,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 48.4,
+     "win_title": 32.9,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 20.2,
+     "win_title": 11.3,
+     "score": 138.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 67.9,
+     "win_title": 29.8,
+     "score": 157.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T20:41:01-05:00",
+   "et": "8:41 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 63.9,
+     "win_title": 26.3,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 48.5,
+     "win_title": 33.0,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 17.8,
+     "win_title": 10.0,
+     "score": 138.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 69.8,
+     "win_title": 30.7,
+     "score": 158.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T20:48:01-05:00",
+   "et": "8:48 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 65.5,
+     "win_title": 26.9,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 49.1,
+     "win_title": 33.5,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 15.8,
+     "win_title": 8.9,
+     "score": 138.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 69.6,
+     "win_title": 30.7,
+     "score": 158.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T20:55:01-05:00",
+   "et": "8:55 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 62.6,
+     "win_title": 25.7,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 47.9,
+     "win_title": 32.6,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 21.3,
+     "win_title": 11.9,
+     "score": 145.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 68.2,
+     "win_title": 29.8,
+     "score": 159.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T21:02:01-05:00",
+   "et": "9:02 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 64.9,
+     "win_title": 26.6,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 48.8,
+     "win_title": 33.2,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 18.3,
+     "win_title": 10.3,
+     "score": 145.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 68.0,
+     "win_title": 29.9,
+     "score": 159.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T21:09:01-05:00",
+   "et": "9:09 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 54.2,
+     "win_title": 21.9,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.2,
+     "win_title": 30.2,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 39.5,
+     "win_title": 21.8,
+     "score": 157.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 61.1,
+     "win_title": 26.1,
+     "score": 159.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T21:16:01-05:00",
+   "et": "9:16 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 56.2,
+     "win_title": 22.6,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.8,
+     "win_title": 30.7,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 37.0,
+     "win_title": 20.5,
+     "score": 157.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 61.0,
+     "win_title": 26.2,
+     "score": 159.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T21:23:01-05:00",
+   "et": "9:23 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 63.2,
+     "win_title": 25.4,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 48.1,
+     "win_title": 32.5,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.6,
+     "win_title": 15.4,
+     "score": 157.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 61.1,
+     "win_title": 26.7,
+     "score": 159.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T21:30:01-05:00",
+   "et": "9:30 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 64.0,
+     "win_title": 25.6,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 48.4,
+     "win_title": 32.8,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 27.2,
+     "win_title": 15.2,
+     "score": 158.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 60.4,
+     "win_title": 26.4,
+     "score": 159.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T21:37:01-05:00",
+   "et": "9:37 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 67.3,
+     "win_title": 26.8,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 49.4,
+     "win_title": 33.6,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 23.5,
+     "win_title": 13.2,
+     "score": 159.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 59.8,
+     "win_title": 26.4,
+     "score": 159.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T21:44:01-05:00",
+   "et": "9:44 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 68.2,
+     "win_title": 27.1,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 49.7,
+     "win_title": 33.8,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 23.0,
+     "win_title": 13.0,
+     "score": 160.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 59.1,
+     "win_title": 26.1,
+     "score": 159.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T21:51:01-05:00",
+   "et": "9:51 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 56.0,
+     "win_title": 24.6,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.2,
+     "win_title": 30.7,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 14.6,
+     "win_title": 8.2,
+     "score": 160.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 84.2,
+     "win_title": 36.5,
+     "score": 171.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T21:58:01-05:00",
+   "et": "9:58 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 55.3,
+     "win_title": 24.2,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.1,
+     "win_title": 30.6,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 15.9,
+     "win_title": 8.9,
+     "score": 161.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 83.7,
+     "win_title": 36.3,
+     "score": 171.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T22:05:01-05:00",
+   "et": "10:05 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.5,
+     "win_title": 22.0,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 43.0,
+     "win_title": 29.1,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 14.3,
+     "win_title": 8.3,
+     "score": 162.0,
+     "proj": 203.7
+    },
+    "EBrisingUP": {
+     "make_finals": 95.2,
+     "win_title": 40.6,
+     "score": 181.0,
+     "proj": 190.1
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T22:12:01-05:00",
+   "et": "10:12 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 47.4,
+     "win_title": 22.4,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 42.9,
+     "win_title": 28.1,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 14.5,
+     "win_title": 9.2,
+     "score": 162.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 95.2,
+     "win_title": 40.3,
+     "score": 181.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T22:19:01-05:00",
+   "et": "10:19 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 50.4,
+     "win_title": 23.9,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 43.6,
+     "win_title": 28.6,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 10.6,
+     "win_title": 6.8,
+     "score": 162.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 95.4,
+     "win_title": 40.7,
+     "score": 181.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T22:26:01-05:00",
+   "et": "10:26 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 50.6,
+     "win_title": 24.0,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 43.7,
+     "win_title": 28.6,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 10.4,
+     "win_title": 6.6,
+     "score": 163.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 95.3,
+     "win_title": 40.8,
+     "score": 181.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T22:33:01-05:00",
+   "et": "10:33 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 54.1,
+     "win_title": 25.7,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 44.4,
+     "win_title": 29.1,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 6.2,
+     "win_title": 3.9,
+     "score": 164.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 95.3,
+     "win_title": 41.3,
+     "score": 181.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T22:40:01-05:00",
+   "et": "10:40 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 55.9,
+     "win_title": 26.5,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 44.6,
+     "win_title": 29.3,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 4.1,
+     "win_title": 2.6,
+     "score": 164.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 95.4,
+     "win_title": 41.6,
+     "score": 181.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T22:47:01-05:00",
+   "et": "10:47 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 57.7,
+     "win_title": 27.4,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 44.9,
+     "win_title": 29.6,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 1.7,
+     "win_title": 1.1,
+     "score": 161.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 95.7,
+     "win_title": 41.9,
+     "score": 181.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T22:54:01-05:00",
+   "et": "10:54 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 58.5,
+     "win_title": 27.8,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.0,
+     "win_title": 29.6,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.8,
+     "win_title": 0.5,
+     "score": 161.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 95.7,
+     "win_title": 42.1,
+     "score": 181.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T23:01:01-05:00",
+   "et": "11:01 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 59.2,
+     "win_title": 28.1,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.1,
+     "win_title": 29.7,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.2,
+     "win_title": 0.1,
+     "score": 161.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 95.5,
+     "win_title": 42.1,
+     "score": 181.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T23:08:01-05:00",
+   "et": "11:08 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 58.5,
+     "win_title": 27.8,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 44.9,
+     "win_title": 29.6,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.8,
+     "win_title": 0.5,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 95.8,
+     "win_title": 42.1,
+     "score": 182.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T23:15:01-05:00",
+   "et": "11:15 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 59.2,
+     "win_title": 28.1,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.1,
+     "win_title": 29.7,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.1,
+     "win_title": 0.1,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 95.6,
+     "win_title": 42.1,
+     "score": 182.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T23:22:01-05:00",
+   "et": "11:22 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 59.4,
+     "win_title": 28.2,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.2,
+     "win_title": 29.7,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 95.4,
+     "win_title": 42.1,
+     "score": 182.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T23:29:01-05:00",
+   "et": "11:29 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 56.0,
+     "win_title": 27.2,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 44.3,
+     "win_title": 29.1,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 99.7,
+     "win_title": 43.7,
+     "score": 194.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T23:36:01-05:00",
+   "et": "11:36 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 56.0,
+     "win_title": 27.2,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 44.3,
+     "win_title": 29.1,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 99.7,
+     "win_title": 43.7,
+     "score": 194.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-27T23:43:01-05:00",
+   "et": "11:43 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 55.7,
+     "win_title": 27.1,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 44.3,
+     "win_title": 29.1,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 43.8,
+     "score": 194.0,
+     "proj": 190.2
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T19:06:17-05:00",
+   "et": "7:06 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 55.7,
+     "win_title": 24.8,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 44.3,
+     "win_title": 29.9,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 45.3,
+     "score": 194.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T20:06:15-05:00",
+   "et": "8:06 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 55.7,
+     "win_title": 24.8,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 44.3,
+     "win_title": 29.9,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 45.3,
+     "score": 194.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T20:22:01-05:00",
+   "et": "8:22 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 59.9,
+     "win_title": 26.8,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 40.1,
+     "win_title": 27.0,
+     "score": 129.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 46.2,
+     "score": 194.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T20:29:01-05:00",
+   "et": "8:29 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 64.9,
+     "win_title": 29.0,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 35.1,
+     "win_title": 23.7,
+     "score": 130.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 47.3,
+     "score": 194.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T20:36:01-05:00",
+   "et": "8:36 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 57.5,
+     "win_title": 25.6,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 42.5,
+     "win_title": 28.7,
+     "score": 138.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 45.7,
+     "score": 194.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T20:43:01-05:00",
+   "et": "8:43 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 66.0,
+     "win_title": 29.5,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 34.0,
+     "win_title": 22.9,
+     "score": 138.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 47.6,
+     "score": 194.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T20:50:01-05:00",
+   "et": "8:50 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 70.6,
+     "win_title": 31.5,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 29.4,
+     "win_title": 19.9,
+     "score": 137.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 48.6,
+     "score": 195.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T20:57:01-05:00",
+   "et": "8:57 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 72.0,
+     "win_title": 32.1,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 28.0,
+     "win_title": 19.0,
+     "score": 137.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 48.9,
+     "score": 195.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T21:04:01-05:00",
+   "et": "9:04 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 67.3,
+     "win_title": 30.1,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 32.7,
+     "win_title": 22.0,
+     "score": 143.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 47.9,
+     "score": 207.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T21:11:01-05:00",
+   "et": "9:11 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 70.9,
+     "win_title": 31.6,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 29.1,
+     "win_title": 19.7,
+     "score": 143.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 48.7,
+     "score": 207.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T21:18:01-05:00",
+   "et": "9:18 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 71.5,
+     "win_title": 31.9,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 28.5,
+     "win_title": 19.3,
+     "score": 145.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 48.8,
+     "score": 209.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T21:25:01-05:00",
+   "et": "9:25 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 78.4,
+     "win_title": 35.0,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 21.6,
+     "win_title": 14.6,
+     "score": 145.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 50.4,
+     "score": 209.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T21:32:01-05:00",
+   "et": "9:32 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 58.4,
+     "win_title": 26.1,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 41.6,
+     "win_title": 28.0,
+     "score": 159.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 45.9,
+     "score": 211.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T21:39:01-05:00",
+   "et": "9:39 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 54.3,
+     "win_title": 24.2,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.7,
+     "win_title": 30.8,
+     "score": 162.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 45.0,
+     "score": 211.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T21:46:01-05:00",
+   "et": "9:46 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 54.4,
+     "win_title": 24.2,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 45.6,
+     "win_title": 30.8,
+     "score": 162.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 45.0,
+     "score": 211.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T22:00:01-05:00",
+   "et": "10:00 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 61.7,
+     "win_title": 27.6,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 38.3,
+     "win_title": 25.8,
+     "score": 160.0,
+     "proj": 198.6
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 46.6,
+     "score": 210.0,
+     "proj": 190.3
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T22:07:01-05:00",
+   "et": "10:07 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 56.6,
+     "win_title": 25.2,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 43.4,
+     "win_title": 28.4,
+     "score": 164.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 46.4,
+     "score": 210.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T22:14:01-05:00",
+   "et": "10:14 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 66.7,
+     "win_title": 29.7,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 33.3,
+     "win_title": 21.8,
+     "score": 165.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 48.5,
+     "score": 212.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T22:21:01-05:00",
+   "et": "10:21 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 76.6,
+     "win_title": 34.1,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 23.4,
+     "win_title": 15.4,
+     "score": 165.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 50.5,
+     "score": 212.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T22:28:01-05:00",
+   "et": "10:28 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 83.4,
+     "win_title": 37.1,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 16.6,
+     "win_title": 10.9,
+     "score": 165.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 52.0,
+     "score": 215.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T22:35:01-05:00",
+   "et": "10:35 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 89.0,
+     "win_title": 39.6,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 11.0,
+     "win_title": 7.2,
+     "score": 163.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 53.2,
+     "score": 215.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T22:42:01-05:00",
+   "et": "10:42 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 85.5,
+     "win_title": 38.0,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 14.5,
+     "win_title": 9.6,
+     "score": 167.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 52.4,
+     "score": 214.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T22:49:01-05:00",
+   "et": "10:49 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 91.5,
+     "win_title": 40.7,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 8.5,
+     "win_title": 5.6,
+     "score": 169.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 53.7,
+     "score": 213.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T22:56:01-05:00",
+   "et": "10:56 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 93.6,
+     "win_title": 41.6,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 6.4,
+     "win_title": 4.2,
+     "score": 169.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 54.2,
+     "score": 212.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T23:03:02-05:00",
+   "et": "11:03 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 99.9,
+     "win_title": 44.4,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 0.1,
+     "win_title": 0.1,
+     "score": 167.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 55.5,
+     "score": 217.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T23:10:02-05:00",
+   "et": "11:10 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 100.0,
+     "win_title": 44.4,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 167.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 55.6,
+     "score": 217.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T23:17:02-05:00",
+   "et": "11:17 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 100.0,
+     "win_title": 44.4,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 167.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 55.6,
+     "score": 216.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2026-12-28T23:24:02-05:00",
+   "et": "11:24 PM ET",
+   "teams": {
+    "Coleman Coolers": {
+     "make_finals": 100.0,
+     "win_title": 44.4,
+     "score": 194.0,
+     "proj": 186.2
+    },
+    "Easy Drake Oven": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 167.0,
+     "proj": 198.7
+    },
+    "Whole lotta Love": {
+     "make_finals": 0.0,
+     "win_title": 0.0,
+     "score": 168.0,
+     "proj": 204.0
+    },
+    "EBrisingUP": {
+     "make_finals": 100.0,
+     "win_title": 55.6,
+     "score": 216.0,
+     "proj": 190.5
+    }
+   }
+  }
+ ]
+}
