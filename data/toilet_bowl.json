@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 10:21 PM ET",
+ "as_of": "Mon Dec 28, 10:28 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -147,7 +147,7 @@
      "window": "MNF",
      "matchup": "DET 14 vs NYG 0",
      "stat": "3 rec, 4 tgt, 70 yds",
-     "clock": "3:59 - 3rd",
+     "clock": "1:14 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -259,15 +259,15 @@
      "grp": "RB",
      "nfl": "NYG",
      "state": "live",
-     "pts": 3.0,
+     "pts": 5.0,
      "proj": 11.1,
      "roster_section": "starter",
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 0 @ DET 14",
-     "stat": "5 rush, 16 yds · 1 rec, 1 tgt, 2 yds",
-     "clock": "3:59 - 3rd"
+     "stat": "5 rush, 16 yds · 2 rec, 2 tgt, 7 yds",
+     "clock": "1:14 - 3rd"
     },
     {
      "name": "Xavier Restrepo",
@@ -838,8 +838,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "DET 14 vs NYG 0",
-     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 171 yds allowed",
-     "clock": "3:59 - 3rd",
+     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 176 yds allowed",
+     "clock": "1:14 - 3rd",
      "slot": "DEF"
     }
    ],
@@ -1126,7 +1126,7 @@
      "window": "MNF",
      "matchup": "DET 14 vs NYG 0",
      "stat": "FG 0/1 · XP 2/2",
-     "clock": "3:59 - 3rd",
+     "clock": "1:14 - 3rd",
      "slot": "K"
     },
     {
@@ -1211,7 +1211,7 @@
      "window": "MNF",
      "matchup": "DET 14 vs NYG 0",
      "stat": "4 rec, 4 tgt, 69 yds",
-     "clock": "3:59 - 3rd"
+     "clock": "1:14 - 3rd"
     },
     {
      "name": "Ted Hurst III",
@@ -1243,8 +1243,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 0 @ DET 14",
-     "stat": "1 rec, 2 tgt, 9 yds",
-     "clock": "3:59 - 3rd"
+     "stat": "1 rec, 3 tgt, 9 yds",
+     "clock": "1:14 - 3rd"
     },
     {
      "name": "Tre' Harris",
@@ -2505,7 +2505,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 14",
      "stat": "7 rush, 25 yds · 2 rec, 2 tgt, 14 yds",
-     "clock": "3:59 - 3rd"
+     "clock": "1:14 - 3rd"
     },
     {
      "name": "Emmett Johnson",
@@ -2570,7 +2570,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 14",
      "stat": "3 rec, 5 tgt, 22 yds",
-     "clock": "3:59 - 3rd"
+     "clock": "1:14 - 3rd"
     },
     {
      "name": "Chig Okonkwo",
