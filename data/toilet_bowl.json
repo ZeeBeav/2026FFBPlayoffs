@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 10:49 PM ET",
+ "as_of": "Mon Dec 28, 10:56 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -145,9 +145,9 @@
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 14 vs NYG 7",
-     "stat": "3 rec, 5 tgt, 70 yds",
-     "clock": "10:07 - 4th",
+     "matchup": "DET 14 vs NYG 10",
+     "stat": "3 rec, 6 tgt, 70 yds",
+     "clock": "9:06 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -265,9 +265,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 7 @ DET 14",
+     "matchup": "NYG 10 @ DET 14",
      "stat": "5 rush, 16 yds · 2 rec, 2 tgt, 7 yds",
-     "clock": "10:07 - 4th"
+     "clock": "9:06 - 4th"
     },
     {
      "name": "Xavier Restrepo",
@@ -837,9 +837,9 @@
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 14 vs NYG 7",
-     "stat": "0 sacks · 0 INT · 1 FF · 7 PA · 233 yds allowed",
-     "clock": "10:07 - 4th",
+     "matchup": "DET 14 vs NYG 10",
+     "stat": "0 sacks · 0 INT · 2 FF · 10 PA · 233 yds allowed",
+     "clock": "9:06 - 4th",
      "slot": "DEF"
     }
    ],
@@ -987,10 +987,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 207.0,
+    "16": 208.0,
     "17": null
    },
-   "total": 419.0,
+   "total": 420.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -1078,6 +1078,24 @@
      "slot": "WR/TE"
     },
     {
+     "name": "Jameson Williams",
+     "cbs_name": "Jameson Williams",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "DET",
+     "state": "live",
+     "pts": 25.0,
+     "proj": 20.9,
+     "roster_section": "starter",
+     "opp": "vs NYG",
+     "when": "Mon 8:15 PM ET",
+     "window": "MNF",
+     "matchup": "DET 14 vs NYG 10",
+     "stat": "6 rec, 6 tgt, 94 yds",
+     "clock": "9:06 - 4th",
+     "slot": "WR/TE"
+    },
+    {
      "name": "Omar Cooper Jr.",
      "cbs_name": "Omar Cooper Jr.",
      "pos": "WR",
@@ -1092,23 +1110,6 @@
      "window": "Sun 1p",
      "matchup": "NYJ 34 vs NE 0",
      "stat": "4 rec, 4 tgt, 62 yds, 1 TD",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Dalton Kincaid",
-     "cbs_name": "Dalton Kincaid",
-     "pos": "TE",
-     "grp": "WRTE",
-     "nfl": "BUF",
-     "state": "final",
-     "pts": 24.0,
-     "proj": 13.2,
-     "roster_section": "bench",
-     "opp": "@ DEN",
-     "when": "Fri 4:30 PM ET",
-     "window": "Fri",
-     "matchup": "BUF 24 @ DEN 20",
-     "stat": "7 rec, 8 tgt, 51 yds, 1 TD",
      "slot": "FLEX"
     },
     {
@@ -1124,9 +1125,9 @@
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 14 vs NYG 7",
+     "matchup": "DET 14 vs NYG 10",
      "stat": "FG 0/1 · XP 2/2",
-     "clock": "10:07 - 4th",
+     "clock": "9:06 - 4th",
      "slot": "K"
     },
     {
@@ -1197,21 +1198,20 @@
      "stat": "9 rush, 24 yds"
     },
     {
-     "name": "Jameson Williams",
-     "cbs_name": "Jameson Williams",
-     "pos": "WR",
+     "name": "Dalton Kincaid",
+     "cbs_name": "Dalton Kincaid",
+     "pos": "TE",
      "grp": "WRTE",
-     "nfl": "DET",
-     "state": "live",
-     "pts": 23.0,
-     "proj": 20.9,
-     "roster_section": "starter",
-     "opp": "vs NYG",
-     "when": "Mon 8:15 PM ET",
-     "window": "MNF",
-     "matchup": "DET 14 vs NYG 7",
-     "stat": "5 rec, 5 tgt, 80 yds",
-     "clock": "10:07 - 4th"
+     "nfl": "BUF",
+     "state": "final",
+     "pts": 24.0,
+     "proj": 13.2,
+     "roster_section": "bench",
+     "opp": "@ DEN",
+     "when": "Fri 4:30 PM ET",
+     "window": "Fri",
+     "matchup": "BUF 24 @ DEN 20",
+     "stat": "7 rec, 8 tgt, 51 yds, 1 TD"
     },
     {
      "name": "Ted Hurst III",
@@ -1242,9 +1242,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 7 @ DET 14",
+     "matchup": "NYG 10 @ DET 14",
      "stat": "1 rec, 4 tgt, 9 yds",
-     "clock": "10:07 - 4th"
+     "clock": "9:06 - 4th"
     },
     {
      "name": "Tre' Harris",
@@ -1281,8 +1281,8 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 8,
-    "live": 1,
+    "played": 7,
+    "live": 2,
     "left": 0
    },
    "roster_counts": {
@@ -2433,9 +2433,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 7 @ DET 14",
+     "matchup": "NYG 10 @ DET 14",
      "stat": "4 rec, 7 tgt, 62 yds, 1 TD",
-     "clock": "10:07 - 4th",
+     "clock": "9:06 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2504,9 +2504,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 7 @ DET 14",
+     "matchup": "NYG 10 @ DET 14",
      "stat": "9 rush, 32 yds · 2 rec, 2 tgt, 14 yds",
-     "clock": "10:07 - 4th"
+     "clock": "9:06 - 4th"
     },
     {
      "name": "Emmett Johnson",
