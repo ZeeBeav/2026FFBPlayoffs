@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Mon Dec 28, 11:17 PM ET",
+  "as_of": "Mon Dec 28, 11:24 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1913,8 +1913,8 @@
   },
   "slate": {
    "total": 16,
-   "final": 15,
-   "live": 1,
+   "final": 16,
+   "live": 0,
    "left": 0,
    "by_window": {},
    "windows": [
@@ -2052,20 +2052,20 @@
      "when": "Mon 8:15 PM ET",
      "day": "Mon Dec 28",
      "window": "MNF",
-     "state": "in",
+     "state": "post",
      "score": "NYG 10, DET 17"
     }
    ]
   },
   "starters": {
    "total": 36,
-   "played": 33,
-   "live": 3,
+   "played": 36,
+   "live": 0,
    "left": 0
   },
   "tracker": {
    "week": 16,
-   "as_of": "Mon Dec 28, 11:17 PM ET",
+   "as_of": "Mon Dec 28, 11:24 PM ET",
    "teams": {
     "Whole": {
      "pts": 168.0,
@@ -2173,8 +2173,8 @@
      "pts": 167.0,
      "proj": 198.7,
      "starters": 9,
-     "played": 7,
-     "live": 2,
+     "played": 9,
+     "live": 0,
      "left": 0,
      "left_by_window": {},
      "played_rows": [
@@ -2194,10 +2194,9 @@
        "nfl": "DET",
        "matchup": "DET 17 vs NYG 10",
        "when": "Mon 8:15 PM",
-       "state": "live",
+       "state": "final",
        "pts": 29.0,
-       "stat": "25 rush, 94 yds, 1 TD \u00b7 4 rec, 6 tgt, 10 yds, 1 TD \u00b7 1 fumble lost",
-       "clock": "0:28 - 4th"
+       "stat": "25 rush, 94 yds, 1 TD \u00b7 4 rec, 6 tgt, 10 yds, 1 TD \u00b7 1 fumble lost"
       },
       {
        "slot": "RB",
@@ -2235,10 +2234,9 @@
        "nfl": "NYG",
        "matchup": "NYG 10 @ DET 17",
        "when": "Mon 8:15 PM",
-       "state": "live",
+       "state": "final",
        "pts": 9.0,
-       "stat": "1 rush, 2 yds \u00b7 3 rec, 8 tgt, 34 yds",
-       "clock": "0:28 - 4th"
+       "stat": "1 rush, 2 yds \u00b7 3 rec, 8 tgt, 34 yds"
       },
       {
        "slot": "RB-WR-TE",
@@ -2379,8 +2377,8 @@
      "pts": 216.0,
      "proj": 190.5,
      "starters": 9,
-     "played": 8,
-     "live": 1,
+     "played": 9,
+     "live": 0,
      "left": 0,
      "left_by_window": {},
      "played_rows": [
@@ -2390,10 +2388,9 @@
        "nfl": "DET",
        "matchup": "DET 17 vs NYG 10",
        "when": "Mon 8:15 PM",
-       "state": "live",
+       "state": "final",
        "pts": 22.0,
-       "stat": "24/32, 275 pass yds \u00b7 1 pass TD \u00b7 1 fumble lost",
-       "clock": "0:28 - 4th"
+       "stat": "24/32, 275 pass yds \u00b7 1 pass TD \u00b7 1 fumble lost"
       },
       {
        "slot": "RB",
@@ -2485,10 +2482,11 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.0,
-   "Easy": 0.003,
+   "Easy": 0.0,
    "Coolers": 0.0,
-   "EBris": 0.001
+   "EBris": 0.0
   },
-  "odds_model": "v2"
+  "odds_model": "v2",
+  "status": "Final"
  }
 }
