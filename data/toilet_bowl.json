@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 8:29 PM ET",
+ "as_of": "Mon Dec 28, 8:36 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -258,15 +258,15 @@
      "grp": "RB",
      "nfl": "NYG",
      "state": "live",
-     "pts": 2.0,
+     "pts": 0,
      "proj": 11.1,
      "roster_section": "starter",
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
-     "stat": "1 rush, 1 yds · 1 rec, 1 tgt, 9 yds",
-     "clock": "8:57 - 1st"
+     "stat": "1 rush, 1 yds",
+     "clock": "5:46 - 1st"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -283,7 +283,7 @@
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
      "stat": "0 rec, 1 tgt, 0 yds",
-     "clock": "8:57 - 1st"
+     "clock": "5:46 - 1st"
     },
     {
      "name": "Josh Cameron",
@@ -838,8 +838,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
-     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 18 yds allowed",
-     "clock": "8:57 - 1st",
+     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 28 yds allowed",
+     "clock": "5:46 - 1st",
      "slot": "DEF"
     }
    ],
@@ -987,10 +987,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 208.0,
+    "16": 205.0,
     "17": null
    },
-   "total": 420.0,
+   "total": 417.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -1118,15 +1118,15 @@
      "grp": "K",
      "nfl": "DET",
      "state": "live",
-     "pts": 0,
+     "pts": -3.0,
      "proj": 15.8,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
-     "stat": "FG 0/0 · XP 0/0",
-     "clock": "8:57 - 1st",
+     "stat": "FG 0/1 · XP 0/0",
+     "clock": "5:46 - 1st",
      "slot": "K"
     },
     {
@@ -1227,7 +1227,7 @@
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
      "stat": "1 rec, 1 tgt, 9 yds",
-     "clock": "8:57 - 1st"
+     "clock": "5:46 - 1st"
     },
     {
      "name": "Malachi Fields",
@@ -1244,7 +1244,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
      "stat": "no stats recorded",
-     "clock": "8:57 - 1st"
+     "clock": "5:46 - 1st"
     },
     {
      "name": "Tre' Harris",
@@ -2513,15 +2513,15 @@
      "grp": "RB",
      "nfl": "NYG",
      "state": "live",
-     "pts": 0,
+     "pts": 2.0,
      "proj": 10.3,
      "roster_section": "bench",
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
-     "stat": "1 rush, 8 yds",
-     "clock": "8:57 - 1st"
+     "stat": "1 rush, 8 yds · 1 rec, 1 tgt, 9 yds",
+     "clock": "5:46 - 1st"
     },
     {
      "name": "Zay Flowers",
@@ -2602,7 +2602,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
      "stat": "no stats recorded",
-     "clock": "8:57 - 1st"
+     "clock": "5:46 - 1st"
     }
    ],
    "optimal_counts": {
