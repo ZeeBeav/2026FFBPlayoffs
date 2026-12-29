@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 9:25 PM ET",
+ "as_of": "Mon Dec 28, 9:32 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 182.0,
+    "16": 191.0,
     "17": null
    },
-   "total": 391.0,
+   "total": 400.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -133,6 +133,24 @@
      "slot": "WR/TE"
     },
     {
+     "name": "Amon-Ra St. Brown",
+     "cbs_name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "DET",
+     "state": "live",
+     "pts": 18.0,
+     "proj": 27.2,
+     "roster_section": "starter",
+     "opp": "vs NYG",
+     "when": "Mon 8:15 PM ET",
+     "window": "MNF",
+     "matchup": "DET 14 vs NYG 0",
+     "stat": "3 rec, 4 tgt, 70 yds",
+     "clock": "1:10 - 2nd",
+     "slot": "WR/TE"
+    },
+    {
      "name": "Harold Fannin Jr.",
      "cbs_name": "Harold Fannin Jr.",
      "pos": "TE",
@@ -164,23 +182,6 @@
      "window": "Sun 1p",
      "matchup": "ATL 9 vs TB 26",
      "stat": "3 rec, 6 tgt, 36 yds",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Xavier Restrepo",
-     "cbs_name": "Xavier Restrepo",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "TEN",
-     "state": "final",
-     "pts": 9.0,
-     "proj": 14.9,
-     "roster_section": "starter",
-     "opp": "@ LV",
-     "when": "Sun 4:05 PM ET",
-     "window": "Sun 4p",
-     "matchup": "TEN 10 @ LV 16",
-     "stat": "4 rec, 9 tgt, 30 yds",
      "slot": "FLEX"
     },
     {
@@ -264,26 +265,25 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 0 @ DET 7",
+     "matchup": "NYG 0 @ DET 14",
      "stat": "4 rush, 13 yds · 1 rec, 1 tgt, 2 yds",
-     "clock": "3:53 - 2nd"
+     "clock": "1:10 - 2nd"
     },
     {
-     "name": "Amon-Ra St. Brown",
-     "cbs_name": "Amon-Ra St. Brown",
+     "name": "Xavier Restrepo",
+     "cbs_name": "Xavier Restrepo",
      "pos": "WR",
      "grp": "WRTE",
-     "nfl": "DET",
-     "state": "live",
-     "pts": 6.0,
-     "proj": 27.2,
+     "nfl": "TEN",
+     "state": "final",
+     "pts": 9.0,
+     "proj": 14.9,
      "roster_section": "starter",
-     "opp": "vs NYG",
-     "when": "Mon 8:15 PM ET",
-     "window": "MNF",
-     "matchup": "DET 7 vs NYG 0",
-     "stat": "2 rec, 3 tgt, 40 yds",
-     "clock": "3:53 - 2nd"
+     "opp": "@ LV",
+     "when": "Sun 4:05 PM ET",
+     "window": "Sun 4p",
+     "matchup": "TEN 10 @ LV 16",
+     "stat": "4 rec, 9 tgt, 30 yds"
     },
     {
      "name": "Josh Cameron",
@@ -352,8 +352,8 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 9,
-    "live": 0,
+    "played": 8,
+    "live": 1,
     "left": 0
    },
    "roster_counts": {
@@ -837,9 +837,9 @@
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 7 vs NYG 0",
-     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 89 yds allowed",
-     "clock": "3:53 - 2nd",
+     "matchup": "DET 14 vs NYG 0",
+     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 90 yds allowed",
+     "clock": "1:10 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -987,10 +987,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 206.0,
+    "16": 207.0,
     "17": null
    },
-   "total": 418.0,
+   "total": 419.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -1118,15 +1118,15 @@
      "grp": "K",
      "nfl": "DET",
      "state": "live",
-     "pts": -2.0,
+     "pts": -1.0,
      "proj": 15.8,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 7 vs NYG 0",
-     "stat": "FG 0/1 · XP 1/1",
-     "clock": "3:53 - 2nd",
+     "matchup": "DET 14 vs NYG 0",
+     "stat": "FG 0/1 · XP 2/2",
+     "clock": "1:10 - 2nd",
      "slot": "K"
     },
     {
@@ -1203,15 +1203,15 @@
      "grp": "WRTE",
      "nfl": "DET",
      "state": "live",
-     "pts": 16.0,
+     "pts": 18.0,
      "proj": 20.8,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 7 vs NYG 0",
-     "stat": "3 rec, 3 tgt, 54 yds",
-     "clock": "3:53 - 2nd"
+     "matchup": "DET 14 vs NYG 0",
+     "stat": "4 rec, 4 tgt, 69 yds",
+     "clock": "1:10 - 2nd"
     },
     {
      "name": "Ted Hurst III",
@@ -1242,9 +1242,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 0 @ DET 7",
-     "stat": "0 rec, 2 tgt, 0 yds",
-     "clock": "3:53 - 2nd"
+     "matchup": "NYG 0 @ DET 14",
+     "stat": "0 rec, 1 tgt, 0 yds",
+     "clock": "1:10 - 2nd"
     },
     {
      "name": "Tre' Harris",
@@ -2503,9 +2503,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 0 @ DET 7",
+     "matchup": "NYG 0 @ DET 14",
      "stat": "6 rush, 23 yds · 2 rec, 2 tgt, 14 yds",
-     "clock": "3:53 - 2nd"
+     "clock": "1:10 - 2nd"
     },
     {
      "name": "Emmett Johnson",
@@ -2568,9 +2568,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 0 @ DET 7",
-     "stat": "3 rec, 4 tgt, 21 yds",
-     "clock": "3:53 - 2nd"
+     "matchup": "NYG 0 @ DET 14",
+     "stat": "3 rec, 5 tgt, 22 yds",
+     "clock": "1:10 - 2nd"
     },
     {
      "name": "Chig Okonkwo",
