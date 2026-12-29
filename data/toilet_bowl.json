@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 8:57 PM ET",
+ "as_of": "Mon Dec 28, 9:04 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -264,9 +264,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 0 @ DET 0",
-     "stat": "4 rush, 12 yds · 1 rec, 1 tgt, 2 yds",
-     "clock": "14:00 - 2nd"
+     "matchup": "NYG 0 @ DET 7",
+     "stat": "4 rush, 13 yds · 1 rec, 1 tgt, 2 yds",
+     "clock": "11:19 - 2nd"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -275,15 +275,15 @@
      "grp": "WRTE",
      "nfl": "DET",
      "state": "live",
-     "pts": 2.0,
+     "pts": 6.0,
      "proj": 27.2,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 0 vs NYG 0",
-     "stat": "1 rec, 2 tgt, 10 yds",
-     "clock": "14:00 - 2nd"
+     "matchup": "DET 7 vs NYG 0",
+     "stat": "2 rec, 3 tgt, 40 yds",
+     "clock": "11:19 - 2nd"
     },
     {
      "name": "Josh Cameron",
@@ -837,9 +837,9 @@
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 0 vs NYG 0",
-     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 46 yds allowed",
-     "clock": "14:00 - 2nd",
+     "matchup": "DET 7 vs NYG 0",
+     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 47 yds allowed",
+     "clock": "11:19 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -987,10 +987,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 205.0,
+    "16": 206.0,
     "17": null
    },
-   "total": 417.0,
+   "total": 418.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -1118,15 +1118,15 @@
      "grp": "K",
      "nfl": "DET",
      "state": "live",
-     "pts": -3.0,
+     "pts": -2.0,
      "proj": 15.8,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 0 vs NYG 0",
-     "stat": "FG 0/1 · XP 0/0",
-     "clock": "14:00 - 2nd",
+     "matchup": "DET 7 vs NYG 0",
+     "stat": "FG 0/1 · XP 1/1",
+     "clock": "11:19 - 2nd",
      "slot": "K"
     },
     {
@@ -1219,15 +1219,15 @@
      "grp": "WRTE",
      "nfl": "DET",
      "state": "live",
-     "pts": 2.0,
+     "pts": 8.0,
      "proj": 20.8,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 0 vs NYG 0",
-     "stat": "1 rec, 1 tgt, 9 yds",
-     "clock": "14:00 - 2nd"
+     "matchup": "DET 7 vs NYG 0",
+     "stat": "2 rec, 2 tgt, 51 yds",
+     "clock": "11:19 - 2nd"
     },
     {
      "name": "Malachi Fields",
@@ -1242,9 +1242,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 0 @ DET 0",
+     "matchup": "NYG 0 @ DET 7",
      "stat": "0 rec, 1 tgt, 0 yds",
-     "clock": "14:00 - 2nd"
+     "clock": "11:19 - 2nd"
     },
     {
      "name": "Tre' Harris",
@@ -2503,9 +2503,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 0 @ DET 0",
+     "matchup": "NYG 0 @ DET 7",
      "stat": "3 rush, 8 yds · 2 rec, 2 tgt, 14 yds",
-     "clock": "14:00 - 2nd"
+     "clock": "11:19 - 2nd"
     },
     {
      "name": "Emmett Johnson",
@@ -2600,9 +2600,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 0 @ DET 0",
+     "matchup": "NYG 0 @ DET 7",
      "stat": "no stats recorded",
-     "clock": "14:00 - 2nd"
+     "clock": "11:19 - 2nd"
     }
    ],
    "optimal_counts": {
