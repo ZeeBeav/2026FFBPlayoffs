@@ -99,10 +99,10 @@
     "final": 0.0,
     "champ": 0.0,
     "second": 0.0,
-    "third": 55.1,
-    "ev": 91,
+    "third": 54.2,
+    "ev": 89,
     "rs": 165,
-    "ev_total": 256
+    "ev_total": 254
    }
   },
   "Easy": {
@@ -182,13 +182,13 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 44.3,
-    "champ": 29.9,
-    "second": 14.4,
-    "third": 30.5,
-    "ev": 368,
+    "final": 40.1,
+    "champ": 27.0,
+    "second": 13.0,
+    "third": 32.9,
+    "ev": 342,
     "rs": 0,
-    "ev_total": 368
+    "ev_total": 342
    }
   },
   "EBris": {
@@ -263,12 +263,12 @@
    "odds": {
     "r1": 100.0,
     "final": 100.0,
-    "champ": 45.3,
-    "second": 54.7,
+    "champ": 46.2,
+    "second": 53.8,
     "third": 0.0,
-    "ev": 645,
+    "ev": 648,
     "rs": 0,
-    "ev_total": 645
+    "ev_total": 648
    }
   },
   "Calmer": {
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 55.7,
-    "champ": 24.8,
-    "second": 30.9,
-    "third": 14.4,
-    "ev": 381,
+    "final": 59.9,
+    "champ": 26.8,
+    "second": 33.2,
+    "third": 12.9,
+    "ev": 407,
     "rs": 0,
-    "ev_total": 381
+    "ev_total": 407
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Mon Dec 28, 8:06 PM ET",
+  "as_of": "Mon Dec 28, 8:22 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1867,37 +1867,37 @@
     "final": 0.0,
     "champ": 0.0,
     "second": 0.0,
-    "third": 55.1,
-    "ev": 91,
+    "third": 54.2,
+    "ev": 89,
     "rs": 165,
-    "ev_total": 256
+    "ev_total": 254
    },
    "Easy": {
-    "final": 44.3,
-    "champ": 29.9,
-    "second": 14.4,
-    "third": 30.5,
-    "ev": 368,
+    "final": 40.1,
+    "champ": 27.0,
+    "second": 13.0,
+    "third": 32.9,
+    "ev": 342,
     "rs": 0,
-    "ev_total": 368
+    "ev_total": 342
    },
    "EBris": {
     "final": 100.0,
-    "champ": 45.3,
-    "second": 54.7,
+    "champ": 46.2,
+    "second": 53.8,
     "third": 0.0,
-    "ev": 645,
+    "ev": 648,
     "rs": 0,
-    "ev_total": 645
+    "ev_total": 648
    },
    "Coolers": {
-    "final": 55.7,
-    "champ": 24.8,
-    "second": 30.9,
-    "third": 14.4,
-    "ev": 381,
+    "final": 59.9,
+    "champ": 26.8,
+    "second": 33.2,
+    "third": 12.9,
+    "ev": 407,
     "rs": 0,
-    "ev_total": 381
+    "ev_total": 407
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -1914,11 +1914,9 @@
   "slate": {
    "total": 16,
    "final": 15,
-   "live": 0,
-   "left": 1,
-   "by_window": {
-    "MNF": 1
-   },
+   "live": 1,
+   "left": 0,
+   "by_window": {},
    "windows": [
     "Thu",
     "Fri",
@@ -2054,19 +2052,20 @@
      "when": "Mon 8:15 PM ET",
      "day": "Mon Dec 28",
      "window": "MNF",
-     "state": "pre"
+     "state": "in",
+     "score": "NYG 0, DET 0"
     }
    ]
   },
   "starters": {
    "total": 36,
    "played": 33,
-   "live": 0,
-   "left": 3
+   "live": 3,
+   "left": 0
   },
   "tracker": {
    "week": 16,
-   "as_of": "Mon Dec 28, 8:06 PM ET",
+   "as_of": "Mon Dec 28, 8:22 PM ET",
    "teams": {
     "Whole": {
      "pts": 168.0,
@@ -2175,11 +2174,9 @@
      "proj": 198.6,
      "starters": 9,
      "played": 7,
-     "live": 0,
-     "left": 2,
-     "left_by_window": {
-      "MNF": 2
-     },
+     "live": 2,
+     "left": 0,
+     "left_by_window": {},
      "played_rows": [
       {
        "slot": "QB",
@@ -2190,6 +2187,17 @@
        "state": "final",
        "pts": 19.0,
        "stat": "22/33, 217 pass yds \u00b7 1 pass TD \u00b7 1 INT \u00b7 4 rush, 13 yds"
+      },
+      {
+       "slot": "RB",
+       "name": "Jahmyr Gibbs",
+       "nfl": "DET",
+       "matchup": "DET 0 vs NYG 0",
+       "when": "Mon 8:15 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "12:38 - 1st"
       },
       {
        "slot": "RB",
@@ -2222,6 +2230,17 @@
        "stat": "3 rec, 4 tgt, 70 yds, 1 TD \u00b7 1 fumble lost"
       },
       {
+       "slot": "WR-TE",
+       "name": "Malik Nabers",
+       "nfl": "NYG",
+       "matchup": "NYG 0 @ DET 0",
+       "when": "Mon 8:15 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "no stats recorded",
+       "clock": "12:38 - 1st"
+      },
+      {
        "slot": "RB-WR-TE",
        "name": "Rhamondre Stevenson",
        "nfl": "NE",
@@ -2252,26 +2271,7 @@
        "stat": "2 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 34 PA \u00b7 450 yds allowed"
       }
      ],
-     "left_rows": [
-      {
-       "slot": "RB",
-       "name": "Jahmyr Gibbs",
-       "nfl": "DET",
-       "opp": "vs NYG",
-       "window": "MNF",
-       "when": "Mon 8:15 PM ET",
-       "proj": 40.2
-      },
-      {
-       "slot": "WR-TE",
-       "name": "Malik Nabers",
-       "nfl": "NYG",
-       "opp": "@ DET",
-       "window": "MNF",
-       "when": "Mon 8:15 PM ET",
-       "proj": 25.5
-      }
-     ]
+     "left_rows": []
     },
     "Coolers": {
      "pts": 194.0,
@@ -2380,12 +2380,21 @@
      "proj": 190.3,
      "starters": 9,
      "played": 8,
-     "live": 0,
-     "left": 1,
-     "left_by_window": {
-      "MNF": 1
-     },
+     "live": 1,
+     "left": 0,
+     "left_by_window": {},
      "played_rows": [
+      {
+       "slot": "QB",
+       "name": "Jared Goff",
+       "nfl": "DET",
+       "matchup": "DET 0 vs NYG 0",
+       "when": "Mon 8:15 PM",
+       "state": "live",
+       "pts": 0,
+       "stat": "1/1, 9 pass yds",
+       "clock": "12:38 - 1st"
+      },
       {
        "slot": "RB",
        "name": "D'Andre Swift",
@@ -2467,17 +2476,7 @@
        "stat": "0 sacks \u00b7 2 INT \u00b7 13 PA \u00b7 261 yds allowed"
       }
      ],
-     "left_rows": [
-      {
-       "slot": "QB",
-       "name": "Jared Goff",
-       "nfl": "DET",
-       "opp": "vs NYG",
-       "window": "MNF",
-       "when": "Mon 8:15 PM ET",
-       "proj": 27.8
-      }
-     ]
+     "left_rows": []
     }
    },
    "lineups": "Starters from the CBS Week 16 lineups saved Mon Dec 28, 8:05 PM ET (lineups can still change before each kickoff).",
@@ -2486,9 +2485,9 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.0,
-   "Easy": 0.331,
+   "Easy": 0.318,
    "Coolers": 0.0,
-   "EBris": 0.146
+   "EBris": 0.14
   },
   "odds_model": "v2"
  }
