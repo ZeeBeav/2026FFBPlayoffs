@@ -99,7 +99,7 @@
     "final": 0.0,
     "champ": 0.0,
     "second": 0.0,
-    "third": 55.5,
+    "third": 55.4,
     "ev": 91,
     "rs": 165,
     "ev_total": 256
@@ -182,10 +182,10 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 45.7,
+    "final": 45.6,
     "champ": 30.8,
     "second": 14.9,
-    "third": 29.7,
+    "third": 29.8,
     "ev": 377,
     "rs": 0,
     "ev_total": 377
@@ -506,7 +506,7 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 54.3,
+    "final": 54.4,
     "champ": 24.2,
     "second": 30.1,
     "third": 14.8,
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Mon Dec 28, 9:39 PM ET",
+  "as_of": "Mon Dec 28, 9:46 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1867,16 +1867,16 @@
     "final": 0.0,
     "champ": 0.0,
     "second": 0.0,
-    "third": 55.5,
+    "third": 55.4,
     "ev": 91,
     "rs": 165,
     "ev_total": 256
    },
    "Easy": {
-    "final": 45.7,
+    "final": 45.6,
     "champ": 30.8,
     "second": 14.9,
-    "third": 29.7,
+    "third": 29.8,
     "ev": 377,
     "rs": 0,
     "ev_total": 377
@@ -1891,7 +1891,7 @@
     "ev_total": 644
    },
    "Coolers": {
-    "final": 54.3,
+    "final": 54.4,
     "champ": 24.2,
     "second": 30.1,
     "third": 14.8,
@@ -2065,7 +2065,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Mon Dec 28, 9:39 PM ET",
+   "as_of": "Mon Dec 28, 9:46 PM ET",
    "teams": {
     "Whole": {
      "pts": 168.0,
@@ -2197,7 +2197,7 @@
        "state": "live",
        "pts": 28.0,
        "stat": "11 rush, 55 yds, 1 TD \u00b7 3 rec, 5 tgt, 2 yds, 1 TD",
-       "clock": "0:02 - 2nd"
+       "clock": "Halftime"
       },
       {
        "slot": "RB",
@@ -2238,7 +2238,7 @@
        "state": "live",
        "pts": 5.0,
        "stat": "1 rush, 2 yds \u00b7 2 rec, 5 tgt, 33 yds",
-       "clock": "0:02 - 2nd"
+       "clock": "Halftime"
       },
       {
        "slot": "RB-WR-TE",
@@ -2393,7 +2393,7 @@
        "state": "live",
        "pts": 17.0,
        "stat": "13/17, 159 pass yds \u00b7 1 pass TD",
-       "clock": "0:02 - 2nd"
+       "clock": "Halftime"
       },
       {
        "slot": "RB",
@@ -2485,7 +2485,7 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.0,
-   "Easy": 0.166,
+   "Easy": 0.165,
    "Coolers": 0.0,
    "EBris": 0.073
   },
