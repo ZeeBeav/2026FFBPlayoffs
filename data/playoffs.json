@@ -2508,21 +2508,21 @@
   ],
   "odds": {
    "EBris": {
-    "champ": 55.6,
-    "second": 44.4
+    "champ": 52.2,
+    "second": 47.8
    },
    "Coolers": {
-    "champ": 44.4,
-    "second": 55.6
+    "champ": 47.8,
+    "second": 52.2
    }
   },
   "odds_model": "v2",
-  "odds_note": "Title odds carried over from the Week 16 final (200,000-run sim from each team\u2019s starters, projections and injury status). They update live once Week 17 kicks off.",
+  "odds_note": "Title odds from a 200,000-run sim using each finalist\u2019s projected starters, current projections and injury status, refreshed Tue Dec 29. They update live once Week 17 kicks off.",
   "proj": {
-   "EBris": 179.7,
-   "Coolers": 174.1
+   "EBris": 178.6,
+   "Coolers": 176.5
   },
-  "proj_note": "Week 17 projection = Sleeper projections scored with league scoring for the starters in the CBS lineups saved Mon Dec 28, 8:06 PM ET. Week 17 lineups can still change.",
+  "proj_note": "Week 17 projection = current Sleeper projections scored with league scoring for the starters in the CBS lineups saved Mon Dec 28, 8:06 PM ET, refreshed Tue Dec 29. Week 17 lineups can still change.",
   "points": {
    "EBris": 0.0,
    "Coolers": 0.0
@@ -2679,7 +2679,7 @@
    "teams": {
     "EBris": {
      "pts": 0.0,
-     "proj": 179.7,
+     "proj": 178.6,
      "starters": 9,
      "played": 0,
      "live": 0,
@@ -2709,7 +2709,7 @@
        "opp": "@ CLE",
        "window": "Sun 1p",
        "when": "Sun 1:00 PM ET",
-       "proj": 18.9
+       "proj": 16.7
       },
       {
        "slot": "WR-TE",
@@ -2718,7 +2718,7 @@
        "opp": "vs SEA",
        "window": "Sun 1p",
        "when": "Sun 1:00 PM ET",
-       "proj": 20.2
+       "proj": 20.7
       },
       {
        "slot": "DST",
@@ -2736,7 +2736,7 @@
        "opp": "@ CHI",
        "window": "Sun 4p",
        "when": "Sun 4:25 PM ET",
-       "proj": 24.0
+       "proj": 24.1
       },
       {
        "slot": "RB",
@@ -2745,7 +2745,7 @@
        "opp": "vs DET",
        "window": "Sun 4p",
        "when": "Sun 4:25 PM ET",
-       "proj": 19.0
+       "proj": 19.2
       },
       {
        "slot": "RB-WR-TE",
@@ -2754,7 +2754,7 @@
        "opp": "@ NE",
        "window": "SNF",
        "when": "Sun 8:20 PM ET",
-       "proj": 19.3
+       "proj": 19.6
       },
       {
        "slot": "WR-TE",
@@ -2763,7 +2763,7 @@
        "opp": "vs HOU",
        "window": "MNF",
        "when": "Mon 8:15 PM ET",
-       "proj": 24.6
+       "proj": 24.5
       },
       {
        "slot": "WR-TE",
@@ -2772,13 +2772,13 @@
        "opp": "@ GB",
        "window": "MNF",
        "when": "Mon 8:15 PM ET",
-       "proj": 19.8
+       "proj": 19.9
       }
      ]
     },
     "Coolers": {
      "pts": 0.0,
-     "proj": 174.1,
+     "proj": 176.5,
      "starters": 9,
      "played": 0,
      "live": 0,
@@ -2798,7 +2798,7 @@
        "opp": "vs BAL",
        "window": "Thu",
        "when": "Thu 8:15 PM ET",
-       "proj": 27.3
+       "proj": 27.5
       },
       {
        "slot": "DST",
@@ -2816,7 +2816,7 @@
        "opp": "@ LAC",
        "window": "Sat",
        "when": "Sat 8:00 PM ET",
-       "proj": 18.8
+       "proj": 18.7
       },
       {
        "slot": "RB",
@@ -2825,7 +2825,7 @@
        "opp": "vs SEA",
        "window": "Sun 1p",
        "when": "Sun 1:00 PM ET",
-       "proj": 18.9
+       "proj": 21.8
       },
       {
        "slot": "RB",
@@ -2834,7 +2834,7 @@
        "opp": "@ NYJ",
        "window": "Sun 1p",
        "when": "Sun 1:00 PM ET",
-       "proj": 15.3
+       "proj": 15.2
       },
       {
        "slot": "WR-TE",
@@ -2843,7 +2843,7 @@
        "opp": "@ NYJ",
        "window": "Sun 1p",
        "when": "Sun 1:00 PM ET",
-       "proj": 25.7
+       "proj": 22.5
       },
       {
        "slot": "RB-WR-TE",
@@ -2852,7 +2852,7 @@
        "opp": "@ MIA",
        "window": "Sun 1p",
        "when": "Sun 1:00 PM ET",
-       "proj": 17.7
+       "proj": 20.2
       },
       {
        "slot": "K",
@@ -2870,7 +2870,7 @@
        "opp": "@ ARI",
        "window": "Sun 4p",
        "when": "Sun 4:05 PM ET",
-       "proj": 29.8
+       "proj": 30.0
       }
      ]
     }

@@ -552,6 +552,19 @@
     return h;
   }
 
+
+  function w17OddsFor(D, k) {
+    if (!(D.w17 && D.w17.odds && D.w17.odds[k])) return null;
+    var base = Object.assign({}, D.teams[k].odds || {}, (D.w16 && D.w16.odds && D.w16.odds[k]) || {});
+    var o = D.w17.odds[k];
+    base.champ = o.champ; base.second = o.second;
+    var pay = D.pay || {};
+    var ev = (pay.champ || 0) * o.champ / 100 + (pay.second || 0) * o.second / 100 + (base.third || 0) * (pay.third || 0) / 100;
+    base.ev = Math.round(ev);
+    base.ev_total = Math.round(ev) + (base.rs || 0);
+    return base;
+  }
+
   function render(D) {
     if (tbHost) return renderTB(D);
     var T = D.teams, S = D.seeds, P = D.pay, h = '';
@@ -693,7 +706,7 @@
     h += '<section class="po-sec" id="rankings"><h2>' + icon('trophy') + ' Power rankings</h2><p class="po-note">Power score: 60% season all-play win rate + 40% all-play win rate over the last four weeks.</p><div class="po-cards">';
     D.power.forEach(function (k, i) {
       var t = T[k];
-      h += '<article class="po-card' + (k === 'Coolers' ? ' me' : '') + '"><div class="po-ch"><div class="po-rk">' + (i + 1) + '</div>' + logo(t) + '<div><h3>' + esc(t.name) + '</h3><div class="po-meta">Seed ' + t.seed + ' &middot; ' + t.w + '-' + t.l + ' &middot; ' + pc(W16MODE && D.w16.odds[k] ? D.w16.odds[k].champ : t.odds.champ) + ' to win it all</div></div></div>' +
+      h += '<article class="po-card' + (k === 'Coolers' ? ' me' : '') + '"><div class="po-ch"><div class="po-rk">' + (i + 1) + '</div>' + logo(t) + '<div><h3>' + esc(t.name) + '</h3><div class="po-meta">Seed ' + t.seed + ' &middot; ' + t.w + '-' + t.l + ' &middot; ' + pc(w17OddsFor(D, k) ? w17OddsFor(D, k).champ : (W16MODE && D.w16.odds[k] ? D.w16.odds[k].champ : t.odds.champ)) + ' to win it all</div></div></div>' +
         '<p class="po-blurb">' + esc(t.blurb) + '</p><dl class="po-stats">' +
         '<div><dt>Points for</dt><dd>' + num(t.pf) + ' <small>' + ord(t.pf_rank) + '</small></dd></div>' +
         '<div><dt>All-play</dt><dd>' + num(t.ap_w) + '-' + num(t.ap_l) + ' <small>' + ord(t.ap_rank) + '</small></dd></div>' +
@@ -704,14 +717,14 @@
         '<div class="po-pl"><h4>Key players &middot; Week 15</h4><ul>' + t.players.map(function (p) { return '<li><b>' + esc(p.name) + '</b> <span>' + esc(p.pos) + ', ' + esc(p.nfl) + ' &middot; ' + num(p.ppg) + ' per game &middot; ' + esc(p.wk15) + (p.when ? ' (' + esc(p.when) + ')' : '') + '</span>' + inj(p.inj) + '</li>'; }).join('') + '</ul>' +
         '<div class="po-injline">' + (t.injured.length ? 'Injury watch: ' + t.injured.map(function (p) { return esc(p.name) + ' (' + esc(p.pos) + ', ' + esc(p.inj) + ')'; }).join(', ') : 'No injury tags on Week 14 starters.') + '</div></div>' +
         '<div class="po-hist"><h4>Franchise playoff history</h4>' + esc(t.history) + (t.last_berth ? ' &middot; last playoff trip before this year: ' + t.last_berth : ' &middot; first playoff trip') + '</div>' +
-        '<div class="po-ev"><span class="po-pill">Title <b>' + pc(t.odds.champ) + '</b></span><span class="po-pill">Expected winnings <b>' + money(t.odds.ev_total) + '</b></span>' + (t.odds.rs ? '<span class="po-pill">incl. ' + money(t.odds.rs) + ' banked</span>' : '') + '</div></article>';
+        '<div class="po-ev"><span class="po-pill">Title <b>' + pc((w17OddsFor(D, k) || t.odds).champ) + '</b></span><span class="po-pill">Expected winnings <b>' + money((w17OddsFor(D, k) || t.odds).ev_total) + '</b></span>' + (t.odds.rs ? '<span class="po-pill">incl. ' + money(t.odds.rs) + ' banked</span>' : '') + '</div></article>';
     });
     h += '</div></section>';
     /* odds */
-    var byOdds = S.slice().sort(function (a, b) { var ob = (W16MODE && D.w16.odds[b]) ? D.w16.odds[b].champ : T[b].odds.champ, oa = (W16MODE && D.w16.odds[a]) ? D.w16.odds[a].champ : T[a].odds.champ; return ob - oa; });
-    var mx = T[byOdds[0]].odds.champ;
+    var byOdds = S.slice().sort(function (a, b) { var ob = w17OddsFor(D, b) ? w17OddsFor(D, b).champ : ((W16MODE && D.w16.odds[b]) ? D.w16.odds[b].champ : T[b].odds.champ), oa = w17OddsFor(D, a) ? w17OddsFor(D, a).champ : ((W16MODE && D.w16.odds[a]) ? D.w16.odds[a].champ : T[a].odds.champ); return ob - oa; });
+    var mx = (w17OddsFor(D, byOdds[0]) || T[byOdds[0]].odds).champ;
     h += '<section class="po-sec" id="analysis"><h2>' + icon('odds') + ' Title odds &amp; expected winnings</h2><div class="po-tw"><table class="po-tbl"><thead><tr><th>Team</th><th>Seed</th><th>Wk 15</th><th>Final</th><th>Title</th><th>Exp. $</th></tr></thead><tbody>' +
-      byOdds.map(function (k) { var t = T[k], o = (W16MODE && D.w16.odds[k]) ? Object.assign({}, t.odds, D.w16.odds[k]) : t.odds; return '<tr><td>' + logo(t, '') + '<span>' + esc(t.name) + '</span></td><td>' + t.seed + '</td><td>' + (W16MODE && D.w15_final.dropped.indexOf(k) >= 0 ? 'Eliminated' : (t.seed <= 2 ? 'Bye' : pc(o.r1))) + '</td><td>' + pc(o.final) + '</td><td class="gold">' + pc(o.champ) + '<span class="po-bar"><i style="width:' + (100 * o.champ / mx).toFixed(1) + '%"></i></span></td><td>' + money(o.ev_total) + '</td></tr>'; }).join('') +
+      byOdds.map(function (k) { var t = T[k], o = w17OddsFor(D, k) || ((W16MODE && D.w16.odds[k]) ? Object.assign({}, t.odds, D.w16.odds[k]) : t.odds); return '<tr><td>' + logo(t, '') + '<span>' + esc(t.name) + '</span></td><td>' + t.seed + '</td><td>' + (W16MODE && D.w15_final.dropped.indexOf(k) >= 0 ? 'Eliminated' : (t.seed <= 2 ? 'Bye' : pc(o.r1))) + '</td><td>' + pc(o.final) + '</td><td class="gold">' + pc(o.champ) + '<span class="po-bar"><i style="width:' + (100 * o.champ / mx).toFixed(1) + '%"></i></span></td><td>' + money(o.ev_total) + '</td></tr>'; }).join('') +
       '</tbody></table></div><p class="po-model">' + icon('info') + ' ' + esc(D.model) + ' Expected winnings = chance of each finish &times; its payout' + (D.rs_winner ? ', plus the ' + money(P.rs) + ' already won by ' + esc(T[D.rs_winner].name) : '') + '.</p></section>';
     /* week 15 */
     if (!W16MODE)
