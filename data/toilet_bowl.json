@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 8:36 PM ET",
+ "as_of": "Mon Dec 28, 8:43 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -258,15 +258,15 @@
      "grp": "RB",
      "nfl": "NYG",
      "state": "live",
-     "pts": 0,
+     "pts": 2.0,
      "proj": 11.1,
      "roster_section": "starter",
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
-     "stat": "1 rush, 1 yds",
-     "clock": "5:46 - 1st"
+     "stat": "3 rush, 9 yds · 1 rec, 1 tgt, 2 yds",
+     "clock": "1:21 - 1st"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -283,7 +283,7 @@
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
      "stat": "0 rec, 1 tgt, 0 yds",
-     "clock": "5:46 - 1st"
+     "clock": "1:21 - 1st"
     },
     {
      "name": "Josh Cameron",
@@ -838,8 +838,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
-     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 28 yds allowed",
-     "clock": "5:46 - 1st",
+     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 43 yds allowed",
+     "clock": "1:21 - 1st",
      "slot": "DEF"
     }
    ],
@@ -1126,7 +1126,7 @@
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
      "stat": "FG 0/1 · XP 0/0",
-     "clock": "5:46 - 1st",
+     "clock": "1:21 - 1st",
      "slot": "K"
     },
     {
@@ -1227,7 +1227,7 @@
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
      "stat": "1 rec, 1 tgt, 9 yds",
-     "clock": "5:46 - 1st"
+     "clock": "1:21 - 1st"
     },
     {
      "name": "Malachi Fields",
@@ -1243,8 +1243,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
-     "stat": "no stats recorded",
-     "clock": "5:46 - 1st"
+     "stat": "0 rec, 1 tgt, 0 yds",
+     "clock": "1:21 - 1st"
     },
     {
      "name": "Tre' Harris",
@@ -2491,6 +2491,23 @@
    ],
    "not_counting": [
     {
+     "name": "Tyrone Tracy Jr.",
+     "cbs_name": "Tyrone Tracy Jr.",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "NYG",
+     "state": "live",
+     "pts": 5.0,
+     "proj": 10.3,
+     "roster_section": "bench",
+     "opp": "@ DET",
+     "when": "Mon 8:15 PM ET",
+     "window": "MNF",
+     "matchup": "NYG 0 @ DET 0",
+     "stat": "3 rush, 8 yds · 2 rec, 2 tgt, 14 yds",
+     "clock": "1:21 - 1st"
+    },
+    {
      "name": "Emmett Johnson",
      "cbs_name": "Emmett Johnson",
      "pos": "RB",
@@ -2505,23 +2522,6 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "4 rush, 24 yds · 2 rec, 2 tgt, 9 yds"
-    },
-    {
-     "name": "Tyrone Tracy Jr.",
-     "cbs_name": "Tyrone Tracy Jr.",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "NYG",
-     "state": "live",
-     "pts": 2.0,
-     "proj": 10.3,
-     "roster_section": "bench",
-     "opp": "@ DET",
-     "when": "Mon 8:15 PM ET",
-     "window": "MNF",
-     "matchup": "NYG 0 @ DET 0",
-     "stat": "1 rush, 8 yds · 1 rec, 1 tgt, 9 yds",
-     "clock": "5:46 - 1st"
     },
     {
      "name": "Zay Flowers",
@@ -2602,7 +2602,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
      "stat": "no stats recorded",
-     "clock": "5:46 - 1st"
+     "clock": "1:21 - 1st"
     }
    ],
    "optimal_counts": {
