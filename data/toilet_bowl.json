@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 9:04 PM ET",
+ "as_of": "Mon Dec 28, 9:11 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -266,7 +266,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 7",
      "stat": "4 rush, 13 yds · 1 rec, 1 tgt, 2 yds",
-     "clock": "11:19 - 2nd"
+     "clock": "9:31 - 2nd"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -283,7 +283,7 @@
      "window": "MNF",
      "matchup": "DET 7 vs NYG 0",
      "stat": "2 rec, 3 tgt, 40 yds",
-     "clock": "11:19 - 2nd"
+     "clock": "9:31 - 2nd"
     },
     {
      "name": "Josh Cameron",
@@ -683,10 +683,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 158.0,
+    "16": 153.0,
     "17": null
    },
-   "total": 338.0,
+   "total": 333.0,
    "optimal": [
     {
      "name": "Patrick Mahomes",
@@ -831,15 +831,15 @@
      "grp": "DEF",
      "nfl": "DET",
      "state": "live",
-     "pts": 45.0,
+     "pts": 40.0,
      "proj": 15.1,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "DET 7 vs NYG 0",
-     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 47 yds allowed",
-     "clock": "11:19 - 2nd",
+     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 54 yds allowed",
+     "clock": "9:31 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -1126,7 +1126,7 @@
      "window": "MNF",
      "matchup": "DET 7 vs NYG 0",
      "stat": "FG 0/1 · XP 1/1",
-     "clock": "11:19 - 2nd",
+     "clock": "9:31 - 2nd",
      "slot": "K"
     },
     {
@@ -1227,7 +1227,7 @@
      "window": "MNF",
      "matchup": "DET 7 vs NYG 0",
      "stat": "2 rec, 2 tgt, 51 yds",
-     "clock": "11:19 - 2nd"
+     "clock": "9:31 - 2nd"
     },
     {
      "name": "Malachi Fields",
@@ -1244,7 +1244,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 7",
      "stat": "0 rec, 1 tgt, 0 yds",
-     "clock": "11:19 - 2nd"
+     "clock": "9:31 - 2nd"
     },
     {
      "name": "Tre' Harris",
@@ -2505,7 +2505,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 7",
      "stat": "3 rush, 8 yds · 2 rec, 2 tgt, 14 yds",
-     "clock": "11:19 - 2nd"
+     "clock": "9:31 - 2nd"
     },
     {
      "name": "Emmett Johnson",
@@ -2594,15 +2594,15 @@
      "grp": "WRTE",
      "nfl": "NYG",
      "state": "live",
-     "pts": 0,
+     "pts": 2.0,
      "proj": 20.4,
      "roster_section": "starter",
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 0 @ DET 7",
-     "stat": "no stats recorded",
-     "clock": "11:19 - 2nd"
+     "stat": "1 rec, 2 tgt, 3 yds",
+     "clock": "9:31 - 2nd"
     }
    ],
    "optimal_counts": {
