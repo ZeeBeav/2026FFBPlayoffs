@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 10:56 PM ET",
+ "as_of": "Mon Dec 28, 11:03 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -36,8 +36,8 @@
  "order": [
   "Cajun",
   "Camp",
-  "Calmer",
   "Achane",
+  "Calmer",
   "Franco",
   "Kayvon",
   "Twitchy",
@@ -59,10 +59,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 209.0,
-    "16": 191.0,
+    "16": 201.0,
     "17": null
    },
-   "total": 400.0,
+   "total": 410.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -116,6 +116,24 @@
      "slot": "RB"
     },
     {
+     "name": "Amon-Ra St. Brown",
+     "cbs_name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "DET",
+     "state": "live",
+     "pts": 28.0,
+     "proj": 27.3,
+     "roster_section": "starter",
+     "opp": "vs NYG",
+     "when": "Mon 8:15 PM ET",
+     "window": "MNF",
+     "matchup": "DET 17 vs NYG 10",
+     "stat": "5 rec, 8 tgt, 105 yds",
+     "clock": "3:10 - 4th",
+     "slot": "WR/TE"
+    },
+    {
      "name": "Rashee Rice",
      "cbs_name": "Rashee Rice",
      "pos": "WR",
@@ -130,24 +148,6 @@
      "window": "Sun 4p",
      "matchup": "KC 20 vs SF 9",
      "stat": "8 rec, 9 tgt, 56 yds, 1 TD",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Amon-Ra St. Brown",
-     "cbs_name": "Amon-Ra St. Brown",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "DET",
-     "state": "live",
-     "pts": 18.0,
-     "proj": 27.3,
-     "roster_section": "starter",
-     "opp": "vs NYG",
-     "when": "Mon 8:15 PM ET",
-     "window": "MNF",
-     "matchup": "DET 14 vs NYG 10",
-     "stat": "3 rec, 6 tgt, 70 yds",
-     "clock": "9:06 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -265,9 +265,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 10 @ DET 14",
+     "matchup": "NYG 10 @ DET 17",
      "stat": "5 rush, 16 yds · 2 rec, 2 tgt, 7 yds",
-     "clock": "9:06 - 4th"
+     "clock": "3:10 - 4th"
     },
     {
      "name": "Xavier Restrepo",
@@ -363,7 +363,7 @@
     "left": 0
    },
    "w16_roster_players": 17,
-   "rank": 4
+   "rank": 3
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -837,9 +837,9 @@
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 14 vs NYG 10",
+     "matchup": "DET 17 vs NYG 10",
      "stat": "0 sacks · 0 INT · 2 FF · 10 PA · 233 yds allowed",
-     "clock": "9:06 - 4th",
+     "clock": "3:10 - 4th",
      "slot": "DEF"
     }
    ],
@@ -987,10 +987,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 212.0,
-    "16": 208.0,
+    "16": 212.0,
     "17": null
    },
-   "total": 420.0,
+   "total": 424.0,
    "optimal": [
     {
      "name": "Dak Prescott",
@@ -1090,9 +1090,9 @@
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 14 vs NYG 10",
-     "stat": "6 rec, 6 tgt, 94 yds",
-     "clock": "9:06 - 4th",
+     "matchup": "DET 17 vs NYG 10",
+     "stat": "1 rush, 6 yds · 6 rec, 6 tgt, 94 yds",
+     "clock": "3:10 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1119,15 +1119,15 @@
      "grp": "K",
      "nfl": "DET",
      "state": "live",
-     "pts": -1.0,
+     "pts": 3.0,
      "proj": 15.8,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "DET 14 vs NYG 10",
-     "stat": "FG 0/1 · XP 2/2",
-     "clock": "9:06 - 4th",
+     "matchup": "DET 17 vs NYG 10",
+     "stat": "FG 1/2 · (37 yd) · XP 2/2",
+     "clock": "3:10 - 4th",
      "slot": "K"
     },
     {
@@ -1242,9 +1242,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 10 @ DET 14",
+     "matchup": "NYG 10 @ DET 17",
      "stat": "1 rec, 4 tgt, 9 yds",
-     "clock": "9:06 - 4th"
+     "clock": "3:10 - 4th"
     },
     {
      "name": "Tre' Harris",
@@ -2313,7 +2313,7 @@
     "left": 0
    },
    "w16_roster_players": 19,
-   "rank": 3
+   "rank": 4
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
@@ -2433,9 +2433,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 10 @ DET 14",
+     "matchup": "NYG 10 @ DET 17",
      "stat": "4 rec, 7 tgt, 62 yds, 1 TD",
-     "clock": "9:06 - 4th",
+     "clock": "3:10 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2504,9 +2504,9 @@
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "matchup": "NYG 10 @ DET 14",
+     "matchup": "NYG 10 @ DET 17",
      "stat": "9 rush, 32 yds · 2 rec, 2 tgt, 14 yds",
-     "clock": "9:06 - 4th"
+     "clock": "3:10 - 4th"
     },
     {
      "name": "Emmett Johnson",
