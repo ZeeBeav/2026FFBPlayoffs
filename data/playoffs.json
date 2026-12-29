@@ -99,10 +99,10 @@
     "final": 0.0,
     "champ": 0.0,
     "second": 0.0,
-    "third": 56.3,
-    "ev": 93,
+    "third": 55.1,
+    "ev": 91,
     "rs": 165,
-    "ev_total": 258
+    "ev_total": 256
    }
   },
   "Easy": {
@@ -183,12 +183,12 @@
    "odds": {
     "r1": 100.0,
     "final": 44.3,
-    "champ": 29.1,
-    "second": 15.2,
-    "third": 28.7,
-    "ev": 363,
+    "champ": 29.9,
+    "second": 14.4,
+    "third": 30.5,
+    "ev": 368,
     "rs": 0,
-    "ev_total": 363
+    "ev_total": 368
    }
   },
   "EBris": {
@@ -263,12 +263,12 @@
    "odds": {
     "r1": 100.0,
     "final": 100.0,
-    "champ": 43.8,
-    "second": 56.2,
+    "champ": 45.3,
+    "second": 54.7,
     "third": 0.0,
-    "ev": 640,
+    "ev": 645,
     "rs": 0,
-    "ev_total": 640
+    "ev_total": 645
    }
   },
   "Calmer": {
@@ -507,12 +507,12 @@
    "odds": {
     "r1": 100.0,
     "final": 55.7,
-    "champ": 27.1,
-    "second": 28.6,
-    "third": 15.0,
-    "ev": 390,
+    "champ": 24.8,
+    "second": 30.9,
+    "third": 14.4,
+    "ev": 381,
     "rs": 0,
-    "ev_total": 390
+    "ev_total": 381
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Sun Dec 27, 11:43 PM ET",
+  "as_of": "Mon Dec 28, 7:06 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1867,37 +1867,37 @@
     "final": 0.0,
     "champ": 0.0,
     "second": 0.0,
-    "third": 56.3,
-    "ev": 93,
+    "third": 55.1,
+    "ev": 91,
     "rs": 165,
-    "ev_total": 258
+    "ev_total": 256
    },
    "Easy": {
     "final": 44.3,
-    "champ": 29.1,
-    "second": 15.2,
-    "third": 28.7,
-    "ev": 363,
+    "champ": 29.9,
+    "second": 14.4,
+    "third": 30.5,
+    "ev": 368,
     "rs": 0,
-    "ev_total": 363
+    "ev_total": 368
    },
    "EBris": {
     "final": 100.0,
-    "champ": 43.8,
-    "second": 56.2,
+    "champ": 45.3,
+    "second": 54.7,
     "third": 0.0,
-    "ev": 640,
+    "ev": 645,
     "rs": 0,
-    "ev_total": 640
+    "ev_total": 645
    },
    "Coolers": {
     "final": 55.7,
-    "champ": 27.1,
-    "second": 28.6,
-    "third": 15.0,
-    "ev": 390,
+    "champ": 24.8,
+    "second": 30.9,
+    "third": 14.4,
+    "ev": 381,
     "rs": 0,
-    "ev_total": 390
+    "ev_total": 381
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -2066,7 +2066,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Sun Dec 27, 11:43 PM ET",
+   "as_of": "Mon Dec 28, 7:06 PM ET",
    "teams": {
     "Whole": {
      "pts": 168.0,
@@ -2377,7 +2377,7 @@
     },
     "EBris": {
      "pts": 194.0,
-     "proj": 190.2,
+     "proj": 190.3,
      "starters": 9,
      "played": 8,
      "live": 0,
@@ -2475,12 +2475,12 @@
        "opp": "vs NYG",
        "window": "MNF",
        "when": "Mon 8:15 PM ET",
-       "proj": 27.7
+       "proj": 27.8
       }
      ]
     }
    },
-   "lineups": "Starters from the CBS Week 16 lineups saved Sun Dec 27, 8:08 PM ET (lineups can still change before each kickoff).",
+   "lineups": "Starters from the CBS Week 16 lineups saved Mon Dec 28, 7:05 PM ET (lineups can still change before each kickoff).",
    "scoring": "Proj = league-scored Sleeper projection. Kickoff times ET."
   },
   "problems": [],
