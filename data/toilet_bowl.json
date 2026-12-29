@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 7:06 PM ET",
+ "as_of": "Mon Dec 28, 8:22 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -30,8 +30,8 @@
  "nfl_w16": {
   "total": 16,
   "final": 15,
-  "live": 0,
-  "left": 1
+  "live": 1,
+  "left": 0
  },
  "order": [
   "Cajun",
@@ -257,13 +257,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "NYG",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 2.0,
      "proj": 11.1,
      "roster_section": "starter",
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
-     "window": "MNF"
+     "window": "MNF",
+     "matchup": "NYG 0 @ DET 0",
+     "stat": "1 rush, 1 yds · 1 rec, 1 tgt, 5 yds",
+     "clock": "12:38 - 1st"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -271,13 +274,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "DET",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 27.2,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
-     "window": "MNF"
+     "window": "MNF",
+     "matchup": "DET 0 vs NYG 0",
+     "stat": "no stats recorded",
+     "clock": "12:38 - 1st"
     },
     {
      "name": "Josh Cameron",
@@ -353,8 +359,8 @@
    "roster_counts": {
     "total": 17,
     "played": 15,
-    "live": 0,
-    "left": 2
+    "live": 2,
+    "left": 0
    },
    "w16_roster_players": 17,
    "rank": 4
@@ -677,10 +683,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 113.0,
+    "16": 158.0,
     "17": null
    },
-   "total": 293.0,
+   "total": 338.0,
    "optimal": [
     {
      "name": "Patrick Mahomes",
@@ -824,13 +830,16 @@
      "pos": "DEF",
      "grp": "DEF",
      "nfl": "DET",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 45.0,
      "proj": 15.1,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
+     "matchup": "DET 0 vs NYG 0",
+     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 14 yds allowed",
+     "clock": "12:38 - 1st",
      "slot": "DEF"
     }
    ],
@@ -951,14 +960,14 @@
    "optimal_counts": {
     "total": 9,
     "played": 8,
-    "live": 0,
-    "left": 1
+    "live": 1,
+    "left": 0
    },
    "roster_counts": {
     "total": 16,
     "played": 15,
-    "live": 0,
-    "left": 1
+    "live": 1,
+    "left": 0
    },
    "w16_roster_players": 16,
    "rank": 7
@@ -1108,13 +1117,16 @@
      "pos": "K",
      "grp": "K",
      "nfl": "DET",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 15.8,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
+     "matchup": "DET 0 vs NYG 0",
+     "stat": "FG 0/0 · XP 0/0",
+     "clock": "12:38 - 1st",
      "slot": "K"
     },
     {
@@ -1206,13 +1218,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "DET",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 2.0,
      "proj": 20.8,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
-     "window": "MNF"
+     "window": "MNF",
+     "matchup": "DET 0 vs NYG 0",
+     "stat": "1 rec, 1 tgt, 9 yds",
+     "clock": "12:38 - 1st"
     },
     {
      "name": "Malachi Fields",
@@ -1220,13 +1235,16 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "NYG",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 8.7,
      "roster_section": "bench",
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
-     "window": "MNF"
+     "window": "MNF",
+     "matchup": "NYG 0 @ DET 0",
+     "stat": "no stats recorded",
+     "clock": "12:38 - 1st"
     },
     {
      "name": "Tre' Harris",
@@ -1264,14 +1282,14 @@
    "optimal_counts": {
     "total": 9,
     "played": 8,
-    "live": 0,
-    "left": 1
+    "live": 1,
+    "left": 0
    },
    "roster_counts": {
     "total": 17,
     "played": 14,
-    "live": 0,
-    "left": 3
+    "live": 3,
+    "left": 0
    },
    "w16_roster_players": 17,
    "rank": 2
@@ -2494,13 +2512,16 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "NYG",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 10.3,
      "roster_section": "bench",
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
-     "window": "MNF"
+     "window": "MNF",
+     "matchup": "NYG 0 @ DET 0",
+     "stat": "1 rush, 8 yds",
+     "clock": "12:38 - 1st"
     },
     {
      "name": "Zay Flowers",
@@ -2572,13 +2593,16 @@
      "pos": "TE",
      "grp": "WRTE",
      "nfl": "NYG",
-     "state": "pre",
-     "pts": 0.0,
+     "state": "live",
+     "pts": 0,
      "proj": 20.4,
      "roster_section": "starter",
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
-     "window": "MNF"
+     "window": "MNF",
+     "matchup": "NYG 0 @ DET 0",
+     "stat": "no stats recorded",
+     "clock": "12:38 - 1st"
     }
    ],
    "optimal_counts": {
@@ -2590,8 +2614,8 @@
    "roster_counts": {
     "total": 16,
     "played": 14,
-    "live": 0,
-    "left": 2
+    "live": 2,
+    "left": 0
    },
    "w16_roster_players": 16,
    "rank": 6
