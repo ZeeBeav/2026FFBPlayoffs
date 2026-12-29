@@ -182,8 +182,8 @@
    ],
    "odds": {
     "r1": 100.0,
-    "final": 0.1,
-    "champ": 0.1,
+    "final": 0.0,
+    "champ": 0.0,
     "second": 0.0,
     "third": 52.7,
     "ev": 87,
@@ -263,8 +263,8 @@
    "odds": {
     "r1": 100.0,
     "final": 100.0,
-    "champ": 55.5,
-    "second": 44.5,
+    "champ": 55.6,
+    "second": 44.4,
     "third": 0.0,
     "ev": 678,
     "rs": 0,
@@ -506,13 +506,13 @@
    "injured": [],
    "odds": {
     "r1": 100.0,
-    "final": 99.9,
+    "final": 100.0,
     "champ": 44.4,
-    "second": 55.5,
+    "second": 55.6,
     "third": 0.0,
-    "ev": 641,
+    "ev": 642,
     "rs": 0,
-    "ev_total": 641
+    "ev_total": 642
    }
   }
  },
@@ -1849,7 +1849,7 @@
  "w16": {
   "week": 16,
   "round": "Round 2",
-  "as_of": "Mon Dec 28, 11:03 PM ET",
+  "as_of": "Mon Dec 28, 11:10 PM ET",
   "teams": [
    "Whole",
    "Easy",
@@ -1873,8 +1873,8 @@
     "ev_total": 243
    },
    "Easy": {
-    "final": 0.1,
-    "champ": 0.1,
+    "final": 0.0,
+    "champ": 0.0,
     "second": 0.0,
     "third": 52.7,
     "ev": 87,
@@ -1883,21 +1883,21 @@
    },
    "EBris": {
     "final": 100.0,
-    "champ": 55.5,
-    "second": 44.5,
+    "champ": 55.6,
+    "second": 44.4,
     "third": 0.0,
     "ev": 678,
     "rs": 0,
     "ev_total": 678
    },
    "Coolers": {
-    "final": 99.9,
+    "final": 100.0,
     "champ": 44.4,
-    "second": 55.5,
+    "second": 55.6,
     "third": 0.0,
-    "ev": 641,
+    "ev": 642,
     "rs": 0,
-    "ev_total": 641
+    "ev_total": 642
    }
   },
   "odds_note": "200,000-run sim from each team's current starters, projections, injury status and points already scored. Advance = chance of a top-2 Week 16 score among the final four (sums to 200%).",
@@ -2065,7 +2065,7 @@
   },
   "tracker": {
    "week": 16,
-   "as_of": "Mon Dec 28, 11:03 PM ET",
+   "as_of": "Mon Dec 28, 11:10 PM ET",
    "teams": {
     "Whole": {
      "pts": 168.0,
@@ -2196,8 +2196,8 @@
        "when": "Mon 8:15 PM",
        "state": "live",
        "pts": 29.0,
-       "stat": "24 rush, 93 yds, 1 TD \u00b7 4 rec, 6 tgt, 10 yds, 1 TD \u00b7 1 fumble lost",
-       "clock": "3:10 - 4th"
+       "stat": "24 rush, 94 yds, 1 TD \u00b7 4 rec, 6 tgt, 10 yds, 1 TD \u00b7 1 fumble lost",
+       "clock": "1:44 - 4th"
       },
       {
        "slot": "RB",
@@ -2238,7 +2238,7 @@
        "state": "live",
        "pts": 9.0,
        "stat": "1 rush, 2 yds \u00b7 3 rec, 7 tgt, 34 yds",
-       "clock": "3:10 - 4th"
+       "clock": "1:44 - 4th"
       },
       {
        "slot": "RB-WR-TE",
@@ -2392,8 +2392,8 @@
        "when": "Mon 8:15 PM",
        "state": "live",
        "pts": 23.0,
-       "stat": "24/31, 276 pass yds \u00b7 1 pass TD \u00b7 1 fumble lost",
-       "clock": "3:10 - 4th"
+       "stat": "24/31, 275 pass yds \u00b7 1 pass TD \u00b7 1 fumble lost",
+       "clock": "1:44 - 4th"
       },
       {
        "slot": "RB",
@@ -2485,9 +2485,9 @@
   "problems": [],
   "remaining_share": {
    "Whole": 0.0,
-   "Easy": 0.017,
+   "Easy": 0.01,
    "Coolers": 0.0,
-   "EBris": 0.008
+   "EBris": 0.004
   },
   "odds_model": "v2"
  }
