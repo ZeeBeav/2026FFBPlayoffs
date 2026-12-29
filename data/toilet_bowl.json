@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 8:50 PM ET",
+ "as_of": "Mon Dec 28, 8:57 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -258,15 +258,15 @@
      "grp": "RB",
      "nfl": "NYG",
      "state": "live",
-     "pts": 2.0,
+     "pts": 3.0,
      "proj": 11.1,
      "roster_section": "starter",
      "opp": "@ DET",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
-     "stat": "3 rush, 9 yds · 1 rec, 1 tgt, 2 yds",
-     "clock": "14:46 - 2nd"
+     "stat": "4 rush, 12 yds · 1 rec, 1 tgt, 2 yds",
+     "clock": "14:00 - 2nd"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -283,7 +283,7 @@
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
      "stat": "1 rec, 2 tgt, 10 yds",
-     "clock": "14:46 - 2nd"
+     "clock": "14:00 - 2nd"
     },
     {
      "name": "Josh Cameron",
@@ -838,8 +838,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
-     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 43 yds allowed",
-     "clock": "14:46 - 2nd",
+     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 46 yds allowed",
+     "clock": "14:00 - 2nd",
      "slot": "DEF"
     }
    ],
@@ -1126,7 +1126,7 @@
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
      "stat": "FG 0/1 · XP 0/0",
-     "clock": "14:46 - 2nd",
+     "clock": "14:00 - 2nd",
      "slot": "K"
     },
     {
@@ -1227,7 +1227,7 @@
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
      "stat": "1 rec, 1 tgt, 9 yds",
-     "clock": "14:46 - 2nd"
+     "clock": "14:00 - 2nd"
     },
     {
      "name": "Malachi Fields",
@@ -1244,7 +1244,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
      "stat": "0 rec, 1 tgt, 0 yds",
-     "clock": "14:46 - 2nd"
+     "clock": "14:00 - 2nd"
     },
     {
      "name": "Tre' Harris",
@@ -2505,7 +2505,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
      "stat": "3 rush, 8 yds · 2 rec, 2 tgt, 14 yds",
-     "clock": "14:46 - 2nd"
+     "clock": "14:00 - 2nd"
     },
     {
      "name": "Emmett Johnson",
@@ -2602,7 +2602,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
      "stat": "no stats recorded",
-     "clock": "14:46 - 2nd"
+     "clock": "14:00 - 2nd"
     }
    ],
    "optimal_counts": {
