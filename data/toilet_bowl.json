@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 8:22 PM ET",
+ "as_of": "Mon Dec 28, 8:29 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -265,8 +265,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
-     "stat": "1 rush, 1 yds · 1 rec, 1 tgt, 5 yds",
-     "clock": "12:38 - 1st"
+     "stat": "1 rush, 1 yds · 1 rec, 1 tgt, 9 yds",
+     "clock": "8:57 - 1st"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -282,8 +282,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
-     "stat": "no stats recorded",
-     "clock": "12:38 - 1st"
+     "stat": "0 rec, 1 tgt, 0 yds",
+     "clock": "8:57 - 1st"
     },
     {
      "name": "Josh Cameron",
@@ -838,8 +838,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
-     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 14 yds allowed",
-     "clock": "12:38 - 1st",
+     "stat": "0 sacks · 0 INT · 1 FF · 0 PA · 18 yds allowed",
+     "clock": "8:57 - 1st",
      "slot": "DEF"
     }
    ],
@@ -1126,7 +1126,7 @@
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
      "stat": "FG 0/0 · XP 0/0",
-     "clock": "12:38 - 1st",
+     "clock": "8:57 - 1st",
      "slot": "K"
     },
     {
@@ -1227,7 +1227,7 @@
      "window": "MNF",
      "matchup": "DET 0 vs NYG 0",
      "stat": "1 rec, 1 tgt, 9 yds",
-     "clock": "12:38 - 1st"
+     "clock": "8:57 - 1st"
     },
     {
      "name": "Malachi Fields",
@@ -1244,7 +1244,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
      "stat": "no stats recorded",
-     "clock": "12:38 - 1st"
+     "clock": "8:57 - 1st"
     },
     {
      "name": "Tre' Harris",
@@ -2521,7 +2521,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
      "stat": "1 rush, 8 yds",
-     "clock": "12:38 - 1st"
+     "clock": "8:57 - 1st"
     },
     {
      "name": "Zay Flowers",
@@ -2602,7 +2602,7 @@
      "window": "MNF",
      "matchup": "NYG 0 @ DET 0",
      "stat": "no stats recorded",
-     "clock": "12:38 - 1st"
+     "clock": "8:57 - 1st"
     }
    ],
    "optimal_counts": {
