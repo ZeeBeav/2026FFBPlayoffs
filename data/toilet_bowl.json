@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Mon Dec 28, 11:03 PM ET",
+ "as_of": "Mon Dec 28, 11:10 PM ET",
  "week": 16,
  "phase": "Week 16 in progress",
  "rules": {
@@ -129,8 +129,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "DET 17 vs NYG 10",
-     "stat": "5 rec, 8 tgt, 105 yds",
-     "clock": "3:10 - 4th",
+     "stat": "5 rec, 8 tgt, 104 yds",
+     "clock": "1:44 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -267,7 +267,7 @@
      "window": "MNF",
      "matchup": "NYG 10 @ DET 17",
      "stat": "5 rush, 16 yds · 2 rec, 2 tgt, 7 yds",
-     "clock": "3:10 - 4th"
+     "clock": "1:44 - 4th"
     },
     {
      "name": "Xavier Restrepo",
@@ -683,10 +683,10 @@
    "w15_playoff_pts": null,
    "weeks": {
     "15": 180.0,
-    "16": 134.0,
+    "16": 136.0,
     "17": null
    },
-   "total": 314.0,
+   "total": 316.0,
    "optimal": [
     {
      "name": "Patrick Mahomes",
@@ -831,15 +831,15 @@
      "grp": "DEF",
      "nfl": "DET",
      "state": "live",
-     "pts": 21.0,
+     "pts": 23.0,
      "proj": 15.1,
      "roster_section": "starter",
      "opp": "vs NYG",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "DET 17 vs NYG 10",
-     "stat": "0 sacks · 0 INT · 2 FF · 10 PA · 233 yds allowed",
-     "clock": "3:10 - 4th",
+     "stat": "1 sacks · 0 INT · 2 FF · 10 PA · 224 yds allowed",
+     "clock": "1:44 - 4th",
      "slot": "DEF"
     }
    ],
@@ -1092,7 +1092,7 @@
      "window": "MNF",
      "matchup": "DET 17 vs NYG 10",
      "stat": "1 rush, 6 yds · 6 rec, 6 tgt, 94 yds",
-     "clock": "3:10 - 4th",
+     "clock": "1:44 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1127,7 +1127,7 @@
      "window": "MNF",
      "matchup": "DET 17 vs NYG 10",
      "stat": "FG 1/2 · (37 yd) · XP 2/2",
-     "clock": "3:10 - 4th",
+     "clock": "1:44 - 4th",
      "slot": "K"
     },
     {
@@ -1244,7 +1244,7 @@
      "window": "MNF",
      "matchup": "NYG 10 @ DET 17",
      "stat": "1 rec, 4 tgt, 9 yds",
-     "clock": "3:10 - 4th"
+     "clock": "1:44 - 4th"
     },
     {
      "name": "Tre' Harris",
@@ -2434,8 +2434,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 10 @ DET 17",
-     "stat": "4 rec, 7 tgt, 62 yds, 1 TD",
-     "clock": "3:10 - 4th",
+     "stat": "4 rec, 8 tgt, 62 yds, 1 TD",
+     "clock": "1:44 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -2505,8 +2505,8 @@
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
      "matchup": "NYG 10 @ DET 17",
-     "stat": "9 rush, 32 yds · 2 rec, 2 tgt, 14 yds",
-     "clock": "3:10 - 4th"
+     "stat": "10 rush, 34 yds · 2 rec, 2 tgt, 14 yds",
+     "clock": "1:44 - 4th"
     },
     {
      "name": "Emmett Johnson",
