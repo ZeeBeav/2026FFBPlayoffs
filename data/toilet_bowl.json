@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 8:56 PM ET",
+ "as_of": "Thu Dec 31, 9:03 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -60,9 +60,9 @@
    "weeks": {
     "15": 209.0,
     "16": 201.0,
-    "17": 12.0
+    "17": 11.0
    },
-   "total": 422.0,
+   "total": 421.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 12.0,
+     "pts": 11.0,
      "proj": 39.6,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 7 vs BAL 6",
-     "stat": "8/11, 69 pass yds · 1 pass TD",
-     "clock": "14:57 - 2nd",
+     "matchup": "CIN 7 vs BAL 7",
+     "stat": "8/12, 69 pass yds · 1 pass TD",
+     "clock": "13:19 - 2nd",
      "slot": "QB"
     },
     {
@@ -651,9 +651,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 7 vs BAL 6",
-     "stat": "2 rush, 6 yds · 2 rec, 2 tgt, 7 yds",
-     "clock": "14:57 - 2nd",
+     "matchup": "CIN 7 vs BAL 7",
+     "stat": "2 rush, 6 yds · 2 rec, 3 tgt, 7 yds",
+     "clock": "13:19 - 2nd",
      "slot": "RB"
     },
     {
@@ -684,9 +684,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 6 @ CIN 7",
+     "matchup": "BAL 7 @ CIN 7",
      "stat": "1 rec, 1 tgt, 8 yds",
-     "clock": "14:57 - 2nd",
+     "clock": "13:19 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1181,9 +1181,9 @@
    "weeks": {
     "15": 221.0,
     "16": 254.0,
-    "17": 0.0
+    "17": 1.0
    },
-   "total": 475.0,
+   "total": 476.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1201,6 +1201,24 @@
      "slot": "QB"
     },
     {
+     "name": "Samaje Perine",
+     "cbs_name": "Samaje Perine",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "CIN",
+     "state": "live",
+     "pts": 1,
+     "proj": 12.7,
+     "roster_section": "bench",
+     "opp": "vs BAL",
+     "when": "Thu 8:15 PM ET",
+     "window": "Thu",
+     "matchup": "CIN 7 vs BAL 7",
+     "stat": "4 rush, 15 yds",
+     "clock": "13:19 - 2nd",
+     "slot": "RB"
+    },
+    {
      "name": "Josh Jacobs",
      "cbs_name": "Josh Jacobs",
      "pos": "RB",
@@ -1213,21 +1231,6 @@
      "opp": "vs HOU",
      "when": "Mon 8:15 PM ET",
      "window": "MNF",
-     "slot": "RB"
-    },
-    {
-     "name": "Kyren Williams",
-     "cbs_name": "Kyren Williams",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "LAR",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 13.2,
-     "roster_section": "bench",
-     "opp": "@ TB",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
      "slot": "RB"
     },
     {
@@ -1276,16 +1279,16 @@
      "slot": "WR/TE"
     },
     {
-     "name": "Jordyn Tyson",
-     "cbs_name": "Jordyn Tyson",
-     "pos": "WR",
-     "grp": "WRTE",
-     "nfl": "NO",
+     "name": "Kyren Williams",
+     "cbs_name": "Kyren Williams",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "LAR",
      "state": "pre",
      "pts": 0.0,
-     "proj": 12.9,
+     "proj": 13.2,
      "roster_section": "bench",
-     "opp": "@ ATL",
+     "opp": "@ TB",
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "slot": "FLEX"
@@ -1337,23 +1340,6 @@
      "window": "Sat"
     },
     {
-     "name": "Samaje Perine",
-     "cbs_name": "Samaje Perine",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "CIN",
-     "state": "live",
-     "pts": 0,
-     "proj": 12.7,
-     "roster_section": "bench",
-     "opp": "vs BAL",
-     "when": "Thu 8:15 PM ET",
-     "window": "Thu",
-     "matchup": "CIN 7 vs BAL 6",
-     "stat": "2 rush, 8 yds",
-     "clock": "14:57 - 2nd"
-    },
-    {
      "name": "Braelon Allen",
      "cbs_name": "Braelon Allen",
      "pos": "RB",
@@ -1394,6 +1380,20 @@
      "opp": "@ GB",
      "when": "Mon 8:15 PM ET",
      "window": "MNF"
+    },
+    {
+     "name": "Jordyn Tyson",
+     "cbs_name": "Jordyn Tyson",
+     "pos": "WR",
+     "grp": "WRTE",
+     "nfl": "NO",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 12.9,
+     "roster_section": "bench",
+     "opp": "@ ATL",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
     },
     {
      "name": "Emeka Egbuka",
@@ -1455,8 +1455,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 0,
-    "live": 0,
-    "left": 9
+    "live": 1,
+    "left": 8
    },
    "roster_counts": {
     "total": 18,
@@ -1844,9 +1844,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 7 vs BAL 6",
+     "matchup": "CIN 7 vs BAL 7",
      "stat": "1 rec, 3 tgt, 13 yds, 1 TD",
-     "clock": "14:57 - 2nd",
+     "clock": "13:19 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1953,9 +1953,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 6 @ CIN 7",
+     "matchup": "BAL 7 @ CIN 7",
      "stat": "0/0, 0 pass yds",
-     "clock": "14:57 - 2nd"
+     "clock": "13:19 - 2nd"
     },
     {
      "name": "Deshaun Watson",
@@ -2163,9 +2163,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 6 @ CIN 7",
+     "matchup": "BAL 7 @ CIN 7",
      "stat": "2 rec, 3 tgt, 30 yds",
-     "clock": "14:57 - 2nd",
+     "clock": "13:19 - 2nd",
      "slot": "WR/TE"
     },
     {
