@@ -2493,7 +2493,7 @@
   "week": 17,
   "round": "Championship",
   "status": "Live",
-  "as_of": "Thu Dec 31, 9:10 PM ET",
+  "as_of": "Thu Dec 31, 9:17 PM ET",
   "finalists": [
    "EBris",
    "Coolers"
@@ -2508,12 +2508,12 @@
   ],
   "odds": {
    "EBris": {
-    "champ": 27.1,
-    "second": 72.9
+    "champ": 27.9,
+    "second": 72.1
    },
    "Coolers": {
-    "champ": 72.9,
-    "second": 27.1
+    "champ": 72.1,
+    "second": 27.9
    }
   },
   "odds_model": "v2",
@@ -2675,7 +2675,7 @@
   },
   "tracker": {
    "week": 17,
-   "as_of": "Thu Dec 31, 9:10 PM ET",
+   "as_of": "Thu Dec 31, 9:17 PM ET",
    "teams": {
     "EBris": {
      "pts": 0.0,
@@ -2796,9 +2796,9 @@
        "matchup": "CIN 7 vs BAL 10",
        "when": "Thu 8:15 PM",
        "state": "live",
-       "pts": 9.0,
-       "stat": "3 rec, 4 tgt, 29 yds",
-       "clock": "7:56 - 2nd"
+       "pts": 16.0,
+       "stat": "4 rec, 5 tgt, 51 yds",
+       "clock": "5:40 - 2nd"
       },
       {
        "slot": "DST",
@@ -2807,9 +2807,9 @@
        "matchup": "BAL 10 @ CIN 7",
        "when": "Thu 8:15 PM",
        "state": "live",
-       "pts": 35.0,
-       "stat": "1 sacks \u00b7 0 INT \u00b7 7 PA \u00b7 78 yds allowed",
-       "clock": "7:56 - 2nd"
+       "pts": 28.0,
+       "stat": "1 sacks \u00b7 0 INT \u00b7 7 PA \u00b7 117 yds allowed",
+       "clock": "5:40 - 2nd"
       }
      ],
      "left_rows": [
@@ -2912,7 +2912,7 @@
       "state": "live",
       "pts": 4.0,
       "stat": "7 rush, 18 yds \u00b7 1 rec, 1 tgt, -1 yds",
-      "clock": "7:56 - 2nd"
+      "clock": "5:40 - 2nd"
      }
     ],
     "left_rows": [
@@ -3012,7 +3012,7 @@
       "state": "live",
       "pts": 7,
       "stat": "8/11, 108 pass yds",
-      "clock": "7:56 - 2nd"
+      "clock": "5:40 - 2nd"
      },
      {
       "slot": "K",
@@ -3023,7 +3023,7 @@
       "state": "live",
       "pts": 1.0,
       "stat": "FG 0/0 \u00b7 XP 1/1",
-      "clock": "7:56 - 2nd"
+      "clock": "5:40 - 2nd"
      }
     ],
     "left_rows": [
