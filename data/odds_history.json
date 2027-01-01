@@ -15,8 +15,8 @@
   "score": "Week 17 points so far",
   "proj": "Projected Week 17 points"
  },
- "updated": "2027-01-01T10:45:58-05:00",
- "updated_et": "10:45 AM ET",
+ "updated": "2027-01-01T10:51:17-05:00",
+ "updated_et": "10:51 AM ET",
  "snapshots": [
   {
    "t": "2026-12-28T23:24:02-05:00",
@@ -501,6 +501,22 @@
   {
    "t": "2027-01-01T10:45:58-05:00",
    "et": "10:45 AM ET",
+   "teams": {
+    "EBrisingUP": {
+     "win_title": 40.7,
+     "score": 0.0,
+     "proj": 179.2
+    },
+    "Coleman Coolers": {
+     "win_title": 59.3,
+     "score": 30.0,
+     "proj": 190.5
+    }
+   }
+  },
+  {
+   "t": "2027-01-01T10:51:17-05:00",
+   "et": "10:51 AM ET",
    "teams": {
     "EBrisingUP": {
      "win_title": 40.7,
