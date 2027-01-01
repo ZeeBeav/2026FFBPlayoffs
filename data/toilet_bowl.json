@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 10:20 PM ET",
+ "as_of": "Thu Dec 31, 10:27 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -60,9 +60,9 @@
    "weeks": {
     "15": 209.0,
     "16": 201.0,
-    "17": 24.0
+    "17": 25.0
    },
-   "total": 434.0,
+   "total": 435.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 24.0,
+     "pts": 25.0,
      "proj": 39.6,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 20 vs BAL 24",
-     "stat": "20/32, 207 pass yds · 2 pass TD · 1 rush, 2 yds",
-     "clock": "5:13 - 3rd",
+     "matchup": "CIN 23 vs BAL 24",
+     "stat": "23/37, 243 pass yds · 2 pass TD · 1 rush, 2 yds",
+     "clock": "2:11 - 3rd",
      "slot": "QB"
     },
     {
@@ -619,9 +619,9 @@
    "weeks": {
     "15": 180.0,
     "16": 135.0,
-    "17": 12.0
+    "17": 14.0
    },
-   "total": 327.0,
+   "total": 329.0,
    "optimal": [
     {
      "name": "Patrick Mahomes",
@@ -645,15 +645,15 @@
      "grp": "RB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 7.0,
+     "pts": 9.0,
      "proj": 18.2,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 20 vs BAL 24",
-     "stat": "3 rush, 10 yds · 3 rec, 4 tgt, 13 yds",
-     "clock": "5:13 - 3rd",
+     "matchup": "CIN 23 vs BAL 24",
+     "stat": "3 rush, 10 yds · 4 rec, 5 tgt, 22 yds",
+     "clock": "2:11 - 3rd",
      "slot": "RB"
     },
     {
@@ -684,9 +684,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 24 @ CIN 20",
+     "matchup": "BAL 24 @ CIN 23",
      "stat": "2 rec, 3 tgt, 12 yds",
-     "clock": "5:13 - 3rd",
+     "clock": "2:11 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1213,9 +1213,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 20 vs BAL 24",
-     "stat": "6 rush, 20 yds · 2 rec, 3 tgt, 7 yds",
-     "clock": "5:13 - 3rd",
+     "matchup": "CIN 23 vs BAL 24",
+     "stat": "7 rush, 21 yds · 2 rec, 3 tgt, 7 yds",
+     "clock": "2:11 - 3rd",
      "slot": "RB"
     },
     {
@@ -1782,9 +1782,9 @@
    "weeks": {
     "15": 194.0,
     "16": 210.0,
-    "17": 28.0
+    "17": 30.0
    },
-   "total": 432.0,
+   "total": 434.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1838,15 +1838,15 @@
      "grp": "WRTE",
      "nfl": "CIN",
      "state": "live",
-     "pts": 28.0,
+     "pts": 30.0,
      "proj": 32.1,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 20 vs BAL 24",
-     "stat": "4 rec, 9 tgt, 51 yds, 2 TD",
-     "clock": "5:13 - 3rd",
+     "matchup": "CIN 23 vs BAL 24",
+     "stat": "5 rec, 12 tgt, 69 yds, 2 TD",
+     "clock": "2:11 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1953,9 +1953,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 24 @ CIN 20",
+     "matchup": "BAL 24 @ CIN 23",
      "stat": "0/0, 0 pass yds",
-     "clock": "5:13 - 3rd"
+     "clock": "2:11 - 3rd"
     },
     {
      "name": "Deshaun Watson",
@@ -2163,9 +2163,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 24 @ CIN 20",
+     "matchup": "BAL 24 @ CIN 23",
      "stat": "1 rush, 39 yds · 5 rec, 6 tgt, 90 yds",
-     "clock": "5:13 - 3rd",
+     "clock": "2:11 - 3rd",
      "slot": "WR/TE"
     },
     {
