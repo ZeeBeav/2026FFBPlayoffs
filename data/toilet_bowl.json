@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 8:28 PM ET",
+ "as_of": "Thu Dec 31, 8:35 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -60,9 +60,9 @@
    "weeks": {
     "15": 209.0,
     "16": 201.0,
-    "17": 0.0
+    "17": 6.0
    },
-   "total": 410.0,
+   "total": 416.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 0,
+     "pts": 6.0,
      "proj": 39.6,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 0 vs BAL 0",
-     "stat": "3/4, 20 pass yds",
-     "clock": "8:14 - 1st",
+     "matchup": "CIN 7 vs BAL 0",
+     "stat": "5/7, 45 pass yds · 1 pass TD",
+     "clock": "6:27 - 1st",
      "slot": "QB"
     },
     {
@@ -651,9 +651,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 0 vs BAL 0",
-     "stat": "no stats recorded",
-     "clock": "8:14 - 1st",
+     "matchup": "CIN 7 vs BAL 0",
+     "stat": "1 rush, 3 yds",
+     "clock": "6:27 - 1st",
      "slot": "RB"
     },
     {
@@ -684,9 +684,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 0 @ CIN 0",
+     "matchup": "BAL 0 @ CIN 7",
      "stat": "1 rec, 1 tgt, 8 yds",
-     "clock": "8:14 - 1st",
+     "clock": "6:27 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -1349,9 +1349,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 0 vs BAL 0",
+     "matchup": "CIN 7 vs BAL 0",
      "stat": "2 rush, 8 yds",
-     "clock": "8:14 - 1st"
+     "clock": "6:27 - 1st"
     },
     {
      "name": "Braelon Allen",
@@ -1782,9 +1782,9 @@
    "weeks": {
     "15": 194.0,
     "16": 210.0,
-    "17": 0.0
+    "17": 9.0
    },
-   "total": 404.0,
+   "total": 413.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1838,15 +1838,15 @@
      "grp": "WRTE",
      "nfl": "CIN",
      "state": "live",
-     "pts": 0,
+     "pts": 9.0,
      "proj": 32.1,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 0 vs BAL 0",
-     "stat": "no stats recorded",
-     "clock": "8:14 - 1st",
+     "matchup": "CIN 7 vs BAL 0",
+     "stat": "1 rec, 1 tgt, 13 yds, 1 TD",
+     "clock": "6:27 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -1953,9 +1953,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 0 @ CIN 0",
+     "matchup": "BAL 0 @ CIN 7",
      "stat": "0/0, 0 pass yds",
-     "clock": "8:14 - 1st"
+     "clock": "6:27 - 1st"
     },
     {
      "name": "Deshaun Watson",
@@ -2163,9 +2163,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 0 @ CIN 0",
+     "matchup": "BAL 0 @ CIN 7",
      "stat": "1 rec, 1 tgt, 9 yds",
-     "clock": "8:14 - 1st",
+     "clock": "6:27 - 1st",
      "slot": "WR/TE"
     },
     {
