@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 11:02 PM ET",
+ "as_of": "Thu Dec 31, 11:09 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -35,8 +35,8 @@
  },
  "order": [
   "Cajun",
-  "Achane",
   "Calmer",
+  "Achane",
   "Camp",
   "Kayvon",
   "Franco",
@@ -60,9 +60,9 @@
    "weeks": {
     "15": 209.0,
     "16": 201.0,
-    "17": 34.0
+    "17": 40.0
    },
-   "total": 444.0,
+   "total": 450.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 34.0,
+     "pts": 40.0,
      "proj": 39.6,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 23 vs BAL 30",
-     "stat": "26/43, 304 pass yds · 2 pass TD · 1 rush, 2 yds",
-     "clock": "4:36 - 4th",
+     "matchup": "CIN 30 vs BAL 30",
+     "stat": "28/45, 315 pass yds · 3 pass TD · 1 rush, 2 yds",
+     "clock": "2:00 - 4th",
      "slot": "QB"
     },
     {
@@ -330,7 +330,7 @@
     "left": 16
    },
    "w16_roster_players": 17,
-   "rank": 2
+   "rank": 3
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -651,9 +651,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 23 vs BAL 30",
+     "matchup": "CIN 30 vs BAL 30",
      "stat": "4 rush, 12 yds · 5 rec, 6 tgt, 30 yds",
-     "clock": "4:36 - 4th",
+     "clock": "2:00 - 4th",
      "slot": "RB"
     },
     {
@@ -684,9 +684,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 30 @ CIN 23",
+     "matchup": "BAL 30 @ CIN 30",
      "stat": "2 rec, 3 tgt, 12 yds",
-     "clock": "4:36 - 4th",
+     "clock": "2:00 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1213,9 +1213,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 23 vs BAL 30",
-     "stat": "7 rush, 21 yds · 3 rec, 4 tgt, 13 yds",
-     "clock": "4:36 - 4th",
+     "matchup": "CIN 30 vs BAL 30",
+     "stat": "8 rush, 22 yds · 3 rec, 4 tgt, 13 yds",
+     "clock": "2:00 - 4th",
      "slot": "RB"
     },
     {
@@ -1782,9 +1782,9 @@
    "weeks": {
     "15": 194.0,
     "16": 210.0,
-    "17": 40.0
+    "17": 55.0
    },
-   "total": 444.0,
+   "total": 459.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1838,15 +1838,15 @@
      "grp": "WRTE",
      "nfl": "CIN",
      "state": "live",
-     "pts": 40.0,
+     "pts": 55.0,
      "proj": 32.1,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 23 vs BAL 30",
-     "stat": "6 rec, 13 tgt, 116 yds, 2 TD",
-     "clock": "4:36 - 4th",
+     "matchup": "CIN 30 vs BAL 30",
+     "stat": "8 rec, 15 tgt, 127 yds, 3 TD",
+     "clock": "2:00 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1953,9 +1953,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 30 @ CIN 23",
+     "matchup": "BAL 30 @ CIN 30",
      "stat": "0/0, 0 pass yds",
-     "clock": "4:36 - 4th"
+     "clock": "2:00 - 4th"
     },
     {
      "name": "Deshaun Watson",
@@ -2083,7 +2083,7 @@
     "left": 17
    },
    "w16_roster_players": 19,
-   "rank": 3
+   "rank": 2
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
@@ -2101,9 +2101,9 @@
    "weeks": {
     "15": 162.0,
     "16": 215.0,
-    "17": 25.0
+    "17": 30.0
    },
-   "total": 402.0,
+   "total": 407.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2157,15 +2157,15 @@
      "grp": "WRTE",
      "nfl": "BAL",
      "state": "live",
-     "pts": 25.0,
+     "pts": 30.0,
      "proj": 26.5,
      "roster_section": "starter",
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 30 @ CIN 23",
-     "stat": "1 rush, 39 yds · 5 rec, 8 tgt, 90 yds",
-     "clock": "4:36 - 4th",
+     "matchup": "BAL 30 @ CIN 30",
+     "stat": "1 rush, 39 yds · 6 rec, 9 tgt, 103 yds",
+     "clock": "2:00 - 4th",
      "slot": "WR/TE"
     },
     {
