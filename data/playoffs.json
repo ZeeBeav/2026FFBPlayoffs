@@ -2493,7 +2493,7 @@
   "week": 17,
   "round": "Championship",
   "status": "Live",
-  "as_of": "Thu Dec 31, 11:09 PM ET",
+  "as_of": "Thu Dec 31, 11:16 PM ET",
   "finalists": [
    "EBris",
    "Coolers"
@@ -2508,12 +2508,12 @@
   ],
   "odds": {
    "EBris": {
-    "champ": 45.3,
-    "second": 54.7
+    "champ": 46.0,
+    "second": 54.0
    },
    "Coolers": {
-    "champ": 54.7,
-    "second": 45.3
+    "champ": 54.0,
+    "second": 46.0
    }
   },
   "odds_model": "v2",
@@ -2675,7 +2675,7 @@
   },
   "tracker": {
    "week": 17,
-   "as_of": "Thu Dec 31, 11:09 PM ET",
+   "as_of": "Thu Dec 31, 11:16 PM ET",
    "teams": {
     "EBris": {
      "pts": 0.0,
@@ -2798,7 +2798,7 @@
        "state": "live",
        "pts": 30.0,
        "stat": "7 rec, 12 tgt, 106 yds",
-       "clock": "2:00 - 4th"
+       "clock": "0:50 - 4th"
       },
       {
        "slot": "DST",
@@ -2809,7 +2809,7 @@
        "state": "live",
        "pts": 9.0,
        "stat": "2 sacks \u00b7 0 INT \u00b7 30 PA \u00b7 334 yds allowed",
-       "clock": "2:00 - 4th"
+       "clock": "0:50 - 4th"
       }
      ],
      "left_rows": [
@@ -2885,7 +2885,7 @@
   "problems": [],
   "third_place_points": {
    "Whole": 19.0,
-   "Easy": 56.0
+   "Easy": 60.0
   },
   "third_place_tracker": {
    "Whole": {
@@ -2912,7 +2912,7 @@
       "state": "live",
       "pts": 19.0,
       "stat": "10 rush, 37 yds \u00b7 6 rec, 6 tgt, 53 yds",
-      "clock": "2:00 - 4th"
+      "clock": "0:50 - 4th"
      }
     ],
     "left_rows": [
@@ -2991,7 +2991,7 @@
     ]
    },
    "Easy": {
-    "pts": 56.0,
+    "pts": 60.0,
     "proj": 183.4,
     "starters": 9,
     "played": 0,
@@ -3010,9 +3010,9 @@
       "matchup": "BAL 30 @ CIN 30",
       "when": "Thu 8:15 PM",
       "state": "live",
-      "pts": 24.0,
-      "stat": "21/28, 294 pass yds \u00b7 1 pass TD",
-      "clock": "2:00 - 4th"
+      "pts": 28.0,
+      "stat": "22/29, 311 pass yds \u00b7 1 pass TD \u00b7 1 rush, 0 yds \u00b7 1 fumble lost",
+      "clock": "0:50 - 4th"
      },
      {
       "slot": "K",
@@ -3023,7 +3023,7 @@
       "state": "live",
       "pts": 32.0,
       "stat": "FG 3/4 \u00b7 (53, 45, 54 yd) \u00b7 XP 3/3",
-      "clock": "2:00 - 4th"
+      "clock": "0:50 - 4th"
      }
     ],
     "left_rows": [
