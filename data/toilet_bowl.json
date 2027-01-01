@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 10:48 PM ET",
+ "as_of": "Thu Dec 31, 10:55 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -60,9 +60,9 @@
    "weeks": {
     "15": 209.0,
     "16": 201.0,
-    "17": 28.0
+    "17": 27.0
    },
-   "total": 438.0,
+   "total": 437.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 28.0,
+     "pts": 27.0,
      "proj": 39.6,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 23 vs BAL 27",
-     "stat": "25/40, 257 pass yds · 2 pass TD · 1 rush, 2 yds",
-     "clock": "9:23 - 4th",
+     "stat": "25/42, 257 pass yds · 2 pass TD · 1 rush, 2 yds",
+     "clock": "6:31 - 4th",
      "slot": "QB"
     },
     {
@@ -619,9 +619,9 @@
    "weeks": {
     "15": 180.0,
     "16": 135.0,
-    "17": 16.0
+    "17": 17.0
    },
-   "total": 331.0,
+   "total": 332.0,
    "optimal": [
     {
      "name": "Patrick Mahomes",
@@ -645,15 +645,15 @@
      "grp": "RB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 11.0,
+     "pts": 12.0,
      "proj": 18.2,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 23 vs BAL 27",
-     "stat": "3 rush, 10 yds · 5 rec, 6 tgt, 30 yds",
-     "clock": "9:23 - 4th",
+     "stat": "4 rush, 12 yds · 5 rec, 6 tgt, 30 yds",
+     "clock": "6:31 - 4th",
      "slot": "RB"
     },
     {
@@ -686,7 +686,7 @@
      "window": "Thu",
      "matchup": "BAL 27 @ CIN 23",
      "stat": "2 rec, 3 tgt, 12 yds",
-     "clock": "9:23 - 4th",
+     "clock": "6:31 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1215,7 +1215,7 @@
      "window": "Thu",
      "matchup": "CIN 23 vs BAL 27",
      "stat": "7 rush, 21 yds · 3 rec, 4 tgt, 13 yds",
-     "clock": "9:23 - 4th",
+     "clock": "6:31 - 4th",
      "slot": "RB"
     },
     {
@@ -1846,7 +1846,7 @@
      "window": "Thu",
      "matchup": "CIN 23 vs BAL 27",
      "stat": "5 rec, 12 tgt, 69 yds, 2 TD",
-     "clock": "9:23 - 4th",
+     "clock": "6:31 - 4th",
      "slot": "WR/TE"
     },
     {
@@ -1955,7 +1955,7 @@
      "window": "Thu",
      "matchup": "BAL 27 @ CIN 23",
      "stat": "0/0, 0 pass yds",
-     "clock": "9:23 - 4th"
+     "clock": "6:31 - 4th"
     },
     {
      "name": "Deshaun Watson",
@@ -2165,7 +2165,7 @@
      "window": "Thu",
      "matchup": "BAL 27 @ CIN 23",
      "stat": "1 rush, 39 yds · 5 rec, 8 tgt, 90 yds",
-     "clock": "9:23 - 4th",
+     "clock": "6:31 - 4th",
      "slot": "WR/TE"
     },
     {
