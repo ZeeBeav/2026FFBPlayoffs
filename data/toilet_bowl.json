@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 9:31 PM ET",
+ "as_of": "Thu Dec 31, 9:38 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -35,8 +35,8 @@
  },
  "order": [
   "Cajun",
-  "Camp",
   "Achane",
+  "Camp",
   "Calmer",
   "Kayvon",
   "Franco",
@@ -60,9 +60,9 @@
    "weeks": {
     "15": 209.0,
     "16": 201.0,
-    "17": 9.0
+    "17": 14.0
    },
-   "total": 419.0,
+   "total": 424.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 9.0,
+     "pts": 14.0,
      "proj": 39.6,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 10 vs BAL 17",
-     "stat": "10/18, 98 pass yds · 1 pass TD · 1 rush, 2 yds",
-     "clock": "1:48 - 2nd",
+     "matchup": "CIN 16 vs BAL 17",
+     "stat": "14/23, 156 pass yds · 1 pass TD · 1 rush, 2 yds",
+     "clock": "0:25 - 2nd",
      "slot": "QB"
     },
     {
@@ -330,7 +330,7 @@
     "left": 16
    },
    "w16_roster_players": 17,
-   "rank": 3
+   "rank": 2
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -619,9 +619,9 @@
    "weeks": {
     "15": 180.0,
     "16": 135.0,
-    "17": 6.0
+    "17": 9.0
    },
-   "total": 321.0,
+   "total": 324.0,
    "optimal": [
     {
      "name": "Patrick Mahomes",
@@ -645,15 +645,15 @@
      "grp": "RB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 4.0,
+     "pts": 7.0,
      "proj": 18.2,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 10 vs BAL 17",
-     "stat": "2 rush, 6 yds · 2 rec, 3 tgt, 7 yds",
-     "clock": "1:48 - 2nd",
+     "matchup": "CIN 16 vs BAL 17",
+     "stat": "2 rush, 6 yds · 3 rec, 4 tgt, 13 yds",
+     "clock": "0:25 - 2nd",
      "slot": "RB"
     },
     {
@@ -684,9 +684,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 17 @ CIN 10",
+     "matchup": "BAL 17 @ CIN 16",
      "stat": "1 rec, 1 tgt, 8 yds",
-     "clock": "1:48 - 2nd",
+     "clock": "0:25 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1163,7 +1163,7 @@
     "left": 17
    },
    "w16_roster_players": 17,
-   "rank": 2
+   "rank": 3
   },
   "Cajun": {
    "name": "Cajun Coons",
@@ -1181,9 +1181,9 @@
    "weeks": {
     "15": 221.0,
     "16": 254.0,
-    "17": 1.0
+    "17": 3.0
    },
-   "total": 476.0,
+   "total": 478.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1207,15 +1207,15 @@
      "grp": "RB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 1,
+     "pts": 3.0,
      "proj": 12.7,
      "roster_section": "bench",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 10 vs BAL 17",
-     "stat": "4 rush, 15 yds · 0 rec, 1 tgt, 0 yds",
-     "clock": "1:48 - 2nd",
+     "matchup": "CIN 16 vs BAL 17",
+     "stat": "4 rush, 15 yds · 1 rec, 2 tgt, 9 yds",
+     "clock": "0:25 - 2nd",
      "slot": "RB"
     },
     {
@@ -1844,9 +1844,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 10 vs BAL 17",
-     "stat": "2 rec, 6 tgt, 20 yds, 1 TD",
-     "clock": "1:48 - 2nd",
+     "matchup": "CIN 16 vs BAL 17",
+     "stat": "2 rec, 7 tgt, 20 yds, 1 TD",
+     "clock": "0:25 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1953,9 +1953,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 17 @ CIN 10",
+     "matchup": "BAL 17 @ CIN 16",
      "stat": "0/0, 0 pass yds",
-     "clock": "1:48 - 2nd"
+     "clock": "0:25 - 2nd"
     },
     {
      "name": "Deshaun Watson",
@@ -2163,9 +2163,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 17 @ CIN 10",
+     "matchup": "BAL 17 @ CIN 16",
      "stat": "1 rush, 39 yds · 3 rec, 4 tgt, 55 yds",
-     "clock": "1:48 - 2nd",
+     "clock": "0:25 - 2nd",
      "slot": "WR/TE"
     },
     {
