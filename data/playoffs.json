@@ -2493,7 +2493,7 @@
   "week": 17,
   "round": "Championship",
   "status": "Live",
-  "as_of": "Thu Dec 31, 8:21 PM ET",
+  "as_of": "Thu Dec 31, 8:28 PM ET",
   "finalists": [
    "EBris",
    "Coolers"
@@ -2508,12 +2508,12 @@
   ],
   "odds": {
    "EBris": {
-    "champ": 21.3,
-    "second": 78.7
+    "champ": 19.6,
+    "second": 80.4
    },
    "Coolers": {
-    "champ": 78.7,
-    "second": 21.3
+    "champ": 80.4,
+    "second": 19.6
    }
   },
   "odds_model": "v2",
@@ -2525,7 +2525,7 @@
   "proj_note": "Week 17 projection = current Sleeper projections scored with league scoring for the starters in the CBS lineups saved Mon Dec 28, 8:06 PM ET, refreshed Tue Dec 29. Week 17 lineups can still change.",
   "points": {
    "EBris": 0.0,
-   "Coolers": 43.0
+   "Coolers": 48.0
   },
   "kickoff": {
    "et": "Thu Dec 31, 8:15 PM ET",
@@ -2675,7 +2675,7 @@
   },
   "tracker": {
    "week": 17,
-   "as_of": "Thu Dec 31, 8:21 PM ET",
+   "as_of": "Thu Dec 31, 8:28 PM ET",
    "teams": {
     "EBris": {
      "pts": 0.0,
@@ -2777,7 +2777,7 @@
      ]
     },
     "Coolers": {
-     "pts": 43.0,
+     "pts": 48.0,
      "proj": 179.3,
      "starters": 9,
      "played": 0,
@@ -2796,9 +2796,9 @@
        "matchup": "CIN 0 vs BAL 0",
        "when": "Thu 8:15 PM",
        "state": "live",
-       "pts": 0,
-       "stat": "no stats recorded",
-       "clock": "11:34 - 1st"
+       "pts": 5.0,
+       "stat": "2 rec, 2 tgt, 12 yds",
+       "clock": "8:14 - 1st"
       },
       {
        "slot": "DST",
@@ -2808,8 +2808,8 @@
        "when": "Thu 8:15 PM",
        "state": "live",
        "pts": 43.0,
-       "stat": "0 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 0 yds allowed",
-       "clock": "11:34 - 1st"
+       "stat": "0 sacks \u00b7 0 INT \u00b7 0 PA \u00b7 28 yds allowed",
+       "clock": "8:14 - 1st"
       }
      ],
      "left_rows": [
@@ -2911,8 +2911,8 @@
       "when": "Thu 8:15 PM",
       "state": "live",
       "pts": 0,
-      "stat": "1 rush, 0 yds",
-      "clock": "11:34 - 1st"
+      "stat": "2 rush, 1 yds",
+      "clock": "8:14 - 1st"
      }
     ],
     "left_rows": [
@@ -3011,8 +3011,8 @@
       "when": "Thu 8:15 PM",
       "state": "live",
       "pts": 0,
-      "stat": "1/1, 9 pass yds",
-      "clock": "11:34 - 1st"
+      "stat": "2/2, 17 pass yds",
+      "clock": "8:14 - 1st"
      },
      {
       "slot": "K",
@@ -3023,7 +3023,7 @@
       "state": "live",
       "pts": 0,
       "stat": "FG 0/0 \u00b7 XP 0/0",
-      "clock": "11:34 - 1st"
+      "clock": "8:14 - 1st"
      }
     ],
     "left_rows": [
