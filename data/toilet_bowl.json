@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 9:59 PM ET",
+ "as_of": "Thu Dec 31, 10:06 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -35,8 +35,8 @@
  },
  "order": [
   "Cajun",
-  "Achane",
   "Calmer",
+  "Achane",
   "Camp",
   "Kayvon",
   "Franco",
@@ -60,9 +60,9 @@
    "weeks": {
     "15": 209.0,
     "16": 201.0,
-    "17": 20.0
+    "17": 21.0
    },
-   "total": 430.0,
+   "total": 431.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 20.0,
+     "pts": 21.0,
      "proj": 39.6,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 17 vs BAL 17",
-     "stat": "15/24, 163 pass yds · 2 pass TD · 1 rush, 2 yds",
-     "clock": "14:18 - 3rd",
+     "stat": "18/29, 199 pass yds · 2 pass TD · 1 rush, 2 yds",
+     "clock": "10:22 - 3rd",
      "slot": "QB"
     },
     {
@@ -330,7 +330,7 @@
     "left": 16
    },
    "w16_roster_players": 17,
-   "rank": 2
+   "rank": 3
   },
   "Franco": {
    "name": "Franco's Italian Army",
@@ -652,8 +652,8 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 17 vs BAL 17",
-     "stat": "2 rush, 6 yds · 3 rec, 4 tgt, 13 yds",
-     "clock": "14:18 - 3rd",
+     "stat": "3 rush, 10 yds · 3 rec, 4 tgt, 13 yds",
+     "clock": "10:22 - 3rd",
      "slot": "RB"
     },
     {
@@ -686,7 +686,7 @@
      "window": "Thu",
      "matchup": "BAL 17 @ CIN 17",
      "stat": "2 rec, 3 tgt, 12 yds",
-     "clock": "14:18 - 3rd",
+     "clock": "10:22 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1181,9 +1181,9 @@
    "weeks": {
     "15": 221.0,
     "16": 254.0,
-    "17": 3.0
+    "17": 4.0
    },
-   "total": 478.0,
+   "total": 479.0,
    "optimal": [
     {
      "name": "Caleb Williams",
@@ -1207,15 +1207,15 @@
      "grp": "RB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 3.0,
+     "pts": 4.0,
      "proj": 12.7,
      "roster_section": "bench",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 17 vs BAL 17",
-     "stat": "4 rush, 15 yds · 1 rec, 2 tgt, 9 yds",
-     "clock": "14:18 - 3rd",
+     "stat": "6 rush, 16 yds · 1 rec, 2 tgt, 9 yds",
+     "clock": "10:22 - 3rd",
      "slot": "RB"
     },
     {
@@ -1782,9 +1782,9 @@
    "weeks": {
     "15": 194.0,
     "16": 210.0,
-    "17": 21.0
+    "17": 28.0
    },
-   "total": 425.0,
+   "total": 432.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1838,15 +1838,15 @@
      "grp": "WRTE",
      "nfl": "CIN",
      "state": "live",
-     "pts": 21.0,
+     "pts": 28.0,
      "proj": 32.1,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 17 vs BAL 17",
-     "stat": "3 rec, 8 tgt, 27 yds, 2 TD",
-     "clock": "14:18 - 3rd",
+     "stat": "4 rec, 9 tgt, 51 yds, 2 TD",
+     "clock": "10:22 - 3rd",
      "slot": "WR/TE"
     },
     {
@@ -1955,7 +1955,7 @@
      "window": "Thu",
      "matchup": "BAL 17 @ CIN 17",
      "stat": "0/0, 0 pass yds",
-     "clock": "14:18 - 3rd"
+     "clock": "10:22 - 3rd"
     },
     {
      "name": "Deshaun Watson",
@@ -2083,7 +2083,7 @@
     "left": 17
    },
    "w16_roster_players": 19,
-   "rank": 3
+   "rank": 2
   },
   "Kayvon": {
    "name": "Kayvon the Barbarian",
@@ -2165,7 +2165,7 @@
      "window": "Thu",
      "matchup": "BAL 17 @ CIN 17",
      "stat": "1 rush, 39 yds · 3 rec, 4 tgt, 55 yds",
-     "clock": "14:18 - 3rd",
+     "clock": "10:22 - 3rd",
      "slot": "WR/TE"
     },
     {
