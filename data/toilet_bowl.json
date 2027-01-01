@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 11:16 PM ET",
+ "as_of": "Thu Dec 31, 11:23 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -78,8 +78,8 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 30 vs BAL 30",
-     "stat": "28/45, 315 pass yds · 3 pass TD · 1 rush, 2 yds",
-     "clock": "0:50 - 4th",
+     "stat": "31/51, 349 pass yds · 3 pass TD · 1 rush, 2 yds",
+     "clock": "End of 4th",
      "slot": "QB"
     },
     {
@@ -405,7 +405,7 @@
      "nfl": "PHI",
      "state": "pre",
      "pts": 0.0,
-     "proj": 19.0,
+     "proj": 18.9,
      "roster_section": "bench",
      "opp": "@ SF",
      "when": "Sun 4:25 PM ET",
@@ -653,7 +653,7 @@
      "window": "Thu",
      "matchup": "CIN 30 vs BAL 30",
      "stat": "4 rush, 12 yds · 5 rec, 6 tgt, 30 yds",
-     "clock": "0:50 - 4th",
+     "clock": "End of 4th",
      "slot": "RB"
     },
     {
@@ -686,7 +686,7 @@
      "window": "Thu",
      "matchup": "BAL 30 @ CIN 30",
      "stat": "2 rec, 3 tgt, 12 yds",
-     "clock": "0:50 - 4th",
+     "clock": "End of 4th",
      "slot": "WR/TE"
     },
     {
@@ -1215,7 +1215,7 @@
      "window": "Thu",
      "matchup": "CIN 30 vs BAL 30",
      "stat": "8 rush, 22 yds · 3 rec, 4 tgt, 13 yds",
-     "clock": "0:50 - 4th",
+     "clock": "End of 4th",
      "slot": "RB"
     },
     {
@@ -1782,9 +1782,9 @@
    "weeks": {
     "15": 194.0,
     "16": 210.0,
-    "17": 55.0
+    "17": 57.0
    },
-   "total": 459.0,
+   "total": 461.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1838,15 +1838,15 @@
      "grp": "WRTE",
      "nfl": "CIN",
      "state": "live",
-     "pts": 55.0,
+     "pts": 57.0,
      "proj": 32.1,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 30 vs BAL 30",
-     "stat": "8 rec, 15 tgt, 127 yds, 3 TD",
-     "clock": "0:50 - 4th",
+     "stat": "9 rec, 16 tgt, 139 yds, 3 TD",
+     "clock": "End of 4th",
      "slot": "WR/TE"
     },
     {
@@ -1955,7 +1955,7 @@
      "window": "Thu",
      "matchup": "BAL 30 @ CIN 30",
      "stat": "0/0, 0 pass yds",
-     "clock": "0:50 - 4th"
+     "clock": "End of 4th"
     },
     {
      "name": "Deshaun Watson",
@@ -2113,7 +2113,7 @@
      "nfl": "SF",
      "state": "pre",
      "pts": 0.0,
-     "proj": 32.1,
+     "proj": 31.9,
      "roster_section": "starter",
      "opp": "vs PHI",
      "when": "Sun 4:25 PM ET",
@@ -2165,7 +2165,7 @@
      "window": "Thu",
      "matchup": "BAL 30 @ CIN 30",
      "stat": "1 rush, 39 yds · 6 rec, 9 tgt, 103 yds",
-     "clock": "0:50 - 4th",
+     "clock": "End of 4th",
      "slot": "WR/TE"
     },
     {
