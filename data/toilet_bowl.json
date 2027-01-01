@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 11:37 PM ET",
+ "as_of": "Thu Dec 31, 11:44 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -70,7 +70,7 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "CIN",
-     "state": "live",
+     "state": "final",
      "pts": 56.0,
      "proj": 39.6,
      "roster_section": "starter",
@@ -79,7 +79,6 @@
      "window": "Thu",
      "matchup": "CIN 37 vs BAL 30",
      "stat": "36/59, 410 pass yds · 4 pass TD · 1 rush, 2 yds",
-     "clock": "5:40 - OT",
      "slot": "QB"
     },
     {
@@ -319,14 +318,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 8
    },
    "roster_counts": {
     "total": 17,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 16
    },
    "w16_roster_players": 17,
@@ -644,7 +643,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "CIN",
-     "state": "live",
+     "state": "final",
      "pts": 12.0,
      "proj": 18.2,
      "roster_section": "starter",
@@ -653,7 +652,6 @@
      "window": "Thu",
      "matchup": "CIN 37 vs BAL 30",
      "stat": "4 rush, 12 yds · 5 rec, 6 tgt, 30 yds",
-     "clock": "5:40 - OT",
      "slot": "RB"
     },
     {
@@ -677,7 +675,7 @@
      "pos": "TE",
      "grp": "WRTE",
      "nfl": "BAL",
-     "state": "live",
+     "state": "final",
      "pts": 5.0,
      "proj": 10.3,
      "roster_section": "bench",
@@ -686,7 +684,6 @@
      "window": "Thu",
      "matchup": "BAL 30 @ CIN 37",
      "stat": "2 rec, 3 tgt, 12 yds",
-     "clock": "5:40 - OT",
      "slot": "WR/TE"
     },
     {
@@ -867,14 +864,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 7
    },
    "roster_counts": {
     "total": 16,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 14
    },
    "w16_roster_players": 16,
@@ -1206,7 +1203,7 @@
      "pos": "RB",
      "grp": "RB",
      "nfl": "CIN",
-     "state": "live",
+     "state": "final",
      "pts": 9.0,
      "proj": 12.7,
      "roster_section": "bench",
@@ -1215,7 +1212,6 @@
      "window": "Thu",
      "matchup": "CIN 37 vs BAL 30",
      "stat": "8 rush, 22 yds · 3 rec, 4 tgt, 13 yds",
-     "clock": "5:40 - OT",
      "slot": "RB"
     },
     {
@@ -1454,14 +1450,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 8
    },
    "roster_counts": {
     "total": 18,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 17
    },
    "w16_roster_players": 18,
@@ -1837,7 +1833,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "CIN",
-     "state": "live",
+     "state": "final",
      "pts": 73.0,
      "proj": 32.1,
      "roster_section": "starter",
@@ -1846,7 +1842,6 @@
      "window": "Thu",
      "matchup": "CIN 37 vs BAL 30",
      "stat": "12 rec, 20 tgt, 185 yds, 3 TD",
-     "clock": "5:40 - OT",
      "slot": "WR/TE"
     },
     {
@@ -1946,7 +1941,7 @@
      "pos": "QB",
      "grp": "QB",
      "nfl": "BAL",
-     "state": "live",
+     "state": "final",
      "pts": 0,
      "proj": 0,
      "roster_section": "injured",
@@ -1954,8 +1949,7 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "BAL 30 @ CIN 37",
-     "stat": "0/0, 0 pass yds",
-     "clock": "5:40 - OT"
+     "stat": "0/0, 0 pass yds"
     },
     {
      "name": "Deshaun Watson",
@@ -2072,14 +2066,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 8
    },
    "roster_counts": {
     "total": 19,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 17
    },
    "w16_roster_players": 19,
@@ -2156,7 +2150,7 @@
      "pos": "WR",
      "grp": "WRTE",
      "nfl": "BAL",
-     "state": "live",
+     "state": "final",
      "pts": 32.0,
      "proj": 26.5,
      "roster_section": "starter",
@@ -2165,7 +2159,6 @@
      "window": "Thu",
      "matchup": "BAL 30 @ CIN 37",
      "stat": "1 rush, 39 yds · 7 rec, 11 tgt, 120 yds",
-     "clock": "5:40 - OT",
      "slot": "WR/TE"
     },
     {
@@ -2346,14 +2339,14 @@
    ],
    "optimal_counts": {
     "total": 9,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 8
    },
    "roster_counts": {
     "total": 16,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 15
    },
    "w16_roster_players": 16,
@@ -2365,8 +2358,8 @@
  "breakdown_label": "Wk 17 so far",
  "nfl_w17": {
   "total": 16,
-  "final": 0,
-  "live": 1,
+  "final": 1,
+  "live": 0,
   "left": 15
  }
 }
