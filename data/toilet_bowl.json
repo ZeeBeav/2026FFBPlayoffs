@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 8:21 PM ET",
+ "as_of": "Thu Dec 31, 8:28 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -78,8 +78,8 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 0 vs BAL 0",
-     "stat": "0/0, 0 pass yds",
-     "clock": "11:34 - 1st",
+     "stat": "3/4, 20 pass yds",
+     "clock": "8:14 - 1st",
      "slot": "QB"
     },
     {
@@ -619,9 +619,9 @@
    "weeks": {
     "15": 180.0,
     "16": 135.0,
-    "17": 0.0
+    "17": 2.0
    },
-   "total": 315.0,
+   "total": 317.0,
    "optimal": [
     {
      "name": "Patrick Mahomes",
@@ -653,7 +653,7 @@
      "window": "Thu",
      "matchup": "CIN 0 vs BAL 0",
      "stat": "no stats recorded",
-     "clock": "11:34 - 1st",
+     "clock": "8:14 - 1st",
      "slot": "RB"
     },
     {
@@ -670,6 +670,24 @@
      "when": "Sun 1:00 PM ET",
      "window": "Sun 1p",
      "slot": "RB"
+    },
+    {
+     "name": "Mark Andrews",
+     "cbs_name": "Mark Andrews",
+     "pos": "TE",
+     "grp": "WRTE",
+     "nfl": "BAL",
+     "state": "live",
+     "pts": 2.0,
+     "proj": 10.3,
+     "roster_section": "bench",
+     "opp": "@ CIN",
+     "when": "Thu 8:15 PM ET",
+     "window": "Thu",
+     "matchup": "BAL 0 @ CIN 0",
+     "stat": "1 rec, 1 tgt, 8 yds",
+     "clock": "8:14 - 1st",
+     "slot": "WR/TE"
     },
     {
      "name": "Rome Odunze",
@@ -714,21 +732,6 @@
      "opp": "@ JAX",
      "when": "Sat 4:30 PM ET",
      "window": "Sat",
-     "slot": "WR/TE"
-    },
-    {
-     "name": "Breece Hall",
-     "cbs_name": "Breece Hall",
-     "pos": "RB",
-     "grp": "RB",
-     "nfl": "NYJ",
-     "state": "pre",
-     "pts": 0.0,
-     "proj": 11.1,
-     "roster_section": "starter",
-     "opp": "vs MIN",
-     "when": "Sun 1:00 PM ET",
-     "window": "Sun 1p",
      "slot": "FLEX"
     },
     {
@@ -778,6 +781,20 @@
      "window": "Sun 1p"
     },
     {
+     "name": "Breece Hall",
+     "cbs_name": "Breece Hall",
+     "pos": "RB",
+     "grp": "RB",
+     "nfl": "NYJ",
+     "state": "pre",
+     "pts": 0.0,
+     "proj": 11.1,
+     "roster_section": "starter",
+     "opp": "vs MIN",
+     "when": "Sun 1:00 PM ET",
+     "window": "Sun 1p"
+    },
+    {
      "name": "Chris Rodriguez Jr.",
      "cbs_name": "Chris Rodriguez Jr.",
      "pos": "RB",
@@ -804,23 +821,6 @@
      "opp": "vs DEN",
      "when": "Sun 8:20 PM ET",
      "window": "SNF"
-    },
-    {
-     "name": "Mark Andrews",
-     "cbs_name": "Mark Andrews",
-     "pos": "TE",
-     "grp": "WRTE",
-     "nfl": "BAL",
-     "state": "live",
-     "pts": 0,
-     "proj": 10.3,
-     "roster_section": "bench",
-     "opp": "@ CIN",
-     "when": "Thu 8:15 PM ET",
-     "window": "Thu",
-     "matchup": "BAL 0 @ CIN 0",
-     "stat": "no stats recorded",
-     "clock": "11:34 - 1st"
     },
     {
      "name": "Cooper Kupp",
@@ -868,8 +868,8 @@
    "optimal_counts": {
     "total": 9,
     "played": 0,
-    "live": 1,
-    "left": 8
+    "live": 2,
+    "left": 7
    },
    "roster_counts": {
     "total": 16,
@@ -1350,8 +1350,8 @@
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 0 vs BAL 0",
-     "stat": "no stats recorded",
-     "clock": "11:34 - 1st"
+     "stat": "2 rush, 8 yds",
+     "clock": "8:14 - 1st"
     },
     {
      "name": "Braelon Allen",
@@ -1846,7 +1846,7 @@
      "window": "Thu",
      "matchup": "CIN 0 vs BAL 0",
      "stat": "no stats recorded",
-     "clock": "11:34 - 1st",
+     "clock": "8:14 - 1st",
      "slot": "WR/TE"
     },
     {
@@ -1955,7 +1955,7 @@
      "window": "Thu",
      "matchup": "BAL 0 @ CIN 0",
      "stat": "0/0, 0 pass yds",
-     "clock": "11:34 - 1st"
+     "clock": "8:14 - 1st"
     },
     {
      "name": "Deshaun Watson",
@@ -2165,7 +2165,7 @@
      "window": "Thu",
      "matchup": "BAL 0 @ CIN 0",
      "stat": "1 rec, 1 tgt, 9 yds",
-     "clock": "11:34 - 1st",
+     "clock": "8:14 - 1st",
      "slot": "WR/TE"
     },
     {
