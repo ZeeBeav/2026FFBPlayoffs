@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 11:23 PM ET",
+ "as_of": "Thu Dec 31, 11:30 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -60,9 +60,9 @@
    "weeks": {
     "15": 209.0,
     "16": 201.0,
-    "17": 40.0
+    "17": 44.0
    },
-   "total": 450.0,
+   "total": 454.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 40.0,
+     "pts": 44.0,
      "proj": 39.6,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 30 vs BAL 30",
-     "stat": "31/51, 349 pass yds · 3 pass TD · 1 rush, 2 yds",
-     "clock": "End of 4th",
+     "stat": "33/56, 369 pass yds · 3 pass TD · 1 rush, 2 yds",
+     "clock": "8:35 - OT",
      "slot": "QB"
     },
     {
@@ -653,7 +653,7 @@
      "window": "Thu",
      "matchup": "CIN 30 vs BAL 30",
      "stat": "4 rush, 12 yds · 5 rec, 6 tgt, 30 yds",
-     "clock": "End of 4th",
+     "clock": "8:35 - OT",
      "slot": "RB"
     },
     {
@@ -686,7 +686,7 @@
      "window": "Thu",
      "matchup": "BAL 30 @ CIN 30",
      "stat": "2 rec, 3 tgt, 12 yds",
-     "clock": "End of 4th",
+     "clock": "8:35 - OT",
      "slot": "WR/TE"
     },
     {
@@ -1215,7 +1215,7 @@
      "window": "Thu",
      "matchup": "CIN 30 vs BAL 30",
      "stat": "8 rush, 22 yds · 3 rec, 4 tgt, 13 yds",
-     "clock": "End of 4th",
+     "clock": "8:35 - OT",
      "slot": "RB"
     },
     {
@@ -1782,9 +1782,9 @@
    "weeks": {
     "15": 194.0,
     "16": 210.0,
-    "17": 57.0
+    "17": 64.0
    },
-   "total": 461.0,
+   "total": 468.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1838,15 +1838,15 @@
      "grp": "WRTE",
      "nfl": "CIN",
      "state": "live",
-     "pts": 57.0,
+     "pts": 64.0,
      "proj": 32.1,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 30 vs BAL 30",
-     "stat": "9 rec, 16 tgt, 139 yds, 3 TD",
-     "clock": "End of 4th",
+     "stat": "10 rec, 18 tgt, 152 yds, 3 TD",
+     "clock": "8:35 - OT",
      "slot": "WR/TE"
     },
     {
@@ -1955,7 +1955,7 @@
      "window": "Thu",
      "matchup": "BAL 30 @ CIN 30",
      "stat": "0/0, 0 pass yds",
-     "clock": "End of 4th"
+     "clock": "8:35 - OT"
     },
     {
      "name": "Deshaun Watson",
@@ -2165,7 +2165,7 @@
      "window": "Thu",
      "matchup": "BAL 30 @ CIN 30",
      "stat": "1 rush, 39 yds · 6 rec, 9 tgt, 103 yds",
-     "clock": "End of 4th",
+     "clock": "8:35 - OT",
      "slot": "WR/TE"
     },
     {
