@@ -2493,7 +2493,7 @@
   "week": 17,
   "round": "Championship",
   "status": "Live",
-  "as_of": "Thu Dec 31, 10:34 PM ET",
+  "as_of": "Thu Dec 31, 10:41 PM ET",
   "finalists": [
    "EBris",
    "Coolers"
@@ -2508,12 +2508,12 @@
   ],
   "odds": {
    "EBris": {
-    "champ": 35.9,
-    "second": 64.1
+    "champ": 37.2,
+    "second": 62.8
    },
    "Coolers": {
-    "champ": 64.1,
-    "second": 35.9
+    "champ": 62.8,
+    "second": 37.2
    }
   },
   "odds_model": "v2",
@@ -2558,7 +2558,7 @@
      "day": "Thu Dec 31",
      "window": "Thu",
      "state": "in",
-     "score": "BAL 24, CIN 23"
+     "score": "BAL 27, CIN 23"
     },
     {
      "game": "WSH @ JAX",
@@ -2675,7 +2675,7 @@
   },
   "tracker": {
    "week": 17,
-   "as_of": "Thu Dec 31, 10:34 PM ET",
+   "as_of": "Thu Dec 31, 10:41 PM ET",
    "teams": {
     "EBris": {
      "pts": 0.0,
@@ -2793,23 +2793,23 @@
        "slot": "WR-TE",
        "name": "Tee Higgins",
        "nfl": "CIN",
-       "matchup": "CIN 23 vs BAL 24",
+       "matchup": "CIN 23 vs BAL 27",
        "when": "Thu 8:15 PM",
        "state": "live",
        "pts": 30.0,
        "stat": "7 rec, 9 tgt, 106 yds",
-       "clock": "15:00 - 4th"
+       "clock": "11:45 - 4th"
       },
       {
        "slot": "DST",
        "name": "Ravens",
        "nfl": "BAL",
-       "matchup": "BAL 24 @ CIN 23",
+       "matchup": "BAL 27 @ CIN 23",
        "when": "Thu 8:15 PM",
        "state": "live",
        "pts": 14.0,
        "stat": "2 sacks \u00b7 0 INT \u00b7 23 PA \u00b7 259 yds allowed",
-       "clock": "15:00 - 4th"
+       "clock": "11:45 - 4th"
       }
      ],
      "left_rows": [
@@ -2884,12 +2884,12 @@
   },
   "problems": [],
   "third_place_points": {
-   "Whole": 11.0,
-   "Easy": 55.0
+   "Whole": 18.0,
+   "Easy": 58.0
   },
   "third_place_tracker": {
    "Whole": {
-    "pts": 11.0,
+    "pts": 18.0,
     "proj": 192.8,
     "starters": 9,
     "played": 0,
@@ -2907,12 +2907,12 @@
       "slot": "RB",
       "name": "Justice Hill",
       "nfl": "BAL",
-      "matchup": "BAL 24 @ CIN 23",
+      "matchup": "BAL 27 @ CIN 23",
       "when": "Thu 8:15 PM",
       "state": "live",
-      "pts": 11.0,
-      "stat": "7 rush, 18 yds \u00b7 3 rec, 3 tgt, 28 yds",
-      "clock": "15:00 - 4th"
+      "pts": 18.0,
+      "stat": "8 rush, 20 yds \u00b7 6 rec, 6 tgt, 53 yds",
+      "clock": "11:45 - 4th"
      }
     ],
     "left_rows": [
@@ -2991,7 +2991,7 @@
     ]
    },
    "Easy": {
-    "pts": 55.0,
+    "pts": 58.0,
     "proj": 183.4,
     "starters": 9,
     "played": 0,
@@ -3007,23 +3007,23 @@
       "slot": "QB",
       "name": "Jacoby Brissett",
       "nfl": "BAL",
-      "matchup": "BAL 24 @ CIN 23",
+      "matchup": "BAL 27 @ CIN 23",
       "when": "Thu 8:15 PM",
       "state": "live",
-      "pts": 21.0,
-      "stat": "16/21, 235 pass yds \u00b7 1 pass TD",
-      "clock": "15:00 - 4th"
+      "pts": 24.0,
+      "stat": "20/26, 281 pass yds \u00b7 1 pass TD",
+      "clock": "11:45 - 4th"
      },
      {
       "slot": "K",
       "name": "Evan McPherson",
       "nfl": "CIN",
-      "matchup": "CIN 23 vs BAL 24",
+      "matchup": "CIN 23 vs BAL 27",
       "when": "Thu 8:15 PM",
       "state": "live",
       "pts": 34.0,
       "stat": "FG 3/3 \u00b7 (53, 45, 54 yd) \u00b7 XP 2/2",
-      "clock": "15:00 - 4th"
+      "clock": "11:45 - 4th"
      }
     ],
     "left_rows": [
