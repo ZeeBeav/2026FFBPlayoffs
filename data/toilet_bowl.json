@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 9:10 PM ET",
+ "as_of": "Thu Dec 31, 9:17 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -60,9 +60,9 @@
    "weeks": {
     "15": 209.0,
     "16": 201.0,
-    "17": 11.0
+    "17": 10.0
    },
-   "total": 421.0,
+   "total": 420.0,
    "optimal": [
     {
      "name": "Joe Burrow",
@@ -71,15 +71,15 @@
      "grp": "QB",
      "nfl": "CIN",
      "state": "live",
-     "pts": 11.0,
+     "pts": 10.0,
      "proj": 39.6,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 7 vs BAL 10",
-     "stat": "8/12, 69 pass yds · 1 pass TD",
-     "clock": "7:56 - 2nd",
+     "stat": "10/16, 98 pass yds · 1 pass TD",
+     "clock": "5:40 - 2nd",
      "slot": "QB"
     },
     {
@@ -653,7 +653,7 @@
      "window": "Thu",
      "matchup": "CIN 7 vs BAL 10",
      "stat": "2 rush, 6 yds · 2 rec, 3 tgt, 7 yds",
-     "clock": "7:56 - 2nd",
+     "clock": "5:40 - 2nd",
      "slot": "RB"
     },
     {
@@ -686,7 +686,7 @@
      "window": "Thu",
      "matchup": "BAL 10 @ CIN 7",
      "stat": "1 rec, 1 tgt, 8 yds",
-     "clock": "7:56 - 2nd",
+     "clock": "5:40 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1215,7 +1215,7 @@
      "window": "Thu",
      "matchup": "CIN 7 vs BAL 10",
      "stat": "4 rush, 15 yds",
-     "clock": "7:56 - 2nd",
+     "clock": "5:40 - 2nd",
      "slot": "RB"
     },
     {
@@ -1782,9 +1782,9 @@
    "weeks": {
     "15": 194.0,
     "16": 210.0,
-    "17": 9.0
+    "17": 11.0
    },
-   "total": 413.0,
+   "total": 415.0,
    "optimal": [
     {
      "name": "C.J. Stroud",
@@ -1838,15 +1838,15 @@
      "grp": "WRTE",
      "nfl": "CIN",
      "state": "live",
-     "pts": 9.0,
+     "pts": 11.0,
      "proj": 32.1,
      "roster_section": "starter",
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
      "matchup": "CIN 7 vs BAL 10",
-     "stat": "1 rec, 3 tgt, 13 yds, 1 TD",
-     "clock": "7:56 - 2nd",
+     "stat": "2 rec, 5 tgt, 20 yds, 1 TD",
+     "clock": "5:40 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1955,7 +1955,7 @@
      "window": "Thu",
      "matchup": "BAL 10 @ CIN 7",
      "stat": "0/0, 0 pass yds",
-     "clock": "7:56 - 2nd"
+     "clock": "5:40 - 2nd"
     },
     {
      "name": "Deshaun Watson",
@@ -2165,7 +2165,7 @@
      "window": "Thu",
      "matchup": "BAL 10 @ CIN 7",
      "stat": "1 rush, 39 yds · 2 rec, 3 tgt, 30 yds",
-     "clock": "7:56 - 2nd",
+     "clock": "5:40 - 2nd",
      "slot": "WR/TE"
     },
     {
