@@ -2493,7 +2493,7 @@
   "week": 17,
   "round": "Championship",
   "status": "Live",
-  "as_of": "Thu Dec 31, 11:44 PM ET",
+  "as_of": "Fri Jan 01, 10:45 AM ET",
   "finalists": [
    "EBris",
    "Coolers"
@@ -2508,12 +2508,12 @@
   ],
   "odds": {
    "EBris": {
-    "champ": 49.2,
-    "second": 50.8
+    "champ": 40.7,
+    "second": 59.3
    },
    "Coolers": {
-    "champ": 50.8,
-    "second": 49.2
+    "champ": 59.3,
+    "second": 40.7
    }
   },
   "odds_model": "v2",
@@ -2522,10 +2522,10 @@
    "EBris": 178.6,
    "Coolers": 176.5
   },
-  "proj_note": "Week 17 projection = current Sleeper projections scored with league scoring for the starters in the CBS lineups saved Mon Dec 28, 8:06 PM ET, refreshed Tue Dec 29. Week 17 lineups can still change.",
+  "proj_note": "Week 17 projection = Sleeper projections scored with league scoring for the starters in the saved CBS Week 17 lineups.",
   "points": {
    "EBris": 0.0,
-   "Coolers": 36.0
+   "Coolers": 30.0
   },
   "kickoff": {
    "et": "Thu Dec 31, 8:15 PM ET",
@@ -2669,27 +2669,27 @@
   },
   "starters": {
    "total": 18,
-   "played": 2,
+   "played": 1,
    "live": 0,
-   "left": 16
+   "left": 17
   },
   "tracker": {
    "week": 17,
-   "as_of": "Thu Dec 31, 11:44 PM ET",
+   "as_of": "Fri Jan 01, 10:45 AM ET",
    "teams": {
     "EBris": {
      "pts": 0.0,
-     "proj": 177.5,
+     "proj": 179.2,
      "starters": 9,
      "played": 0,
      "live": 0,
      "left": 9,
      "left_by_window": {
       "Sun 4p": 2,
-      "Sun 1p": 3,
-      "MNF": 2,
+      "Sun 1p": 2,
       "SNF": 1,
-      "Sat": 1
+      "MNF": 2,
+      "Sat": 2
      },
      "played_rows": [],
      "left_rows": [
@@ -2701,6 +2701,15 @@
        "window": "Sat",
        "when": "Sat 4:30 PM ET",
        "proj": 16.3
+      },
+      {
+       "slot": "DST",
+       "name": "Chiefs",
+       "nfl": "KC",
+       "opp": "@ LAC",
+       "window": "Sat",
+       "when": "Sat 8:00 PM ET",
+       "proj": 18.6
       },
       {
        "slot": "RB",
@@ -2721,15 +2730,6 @@
        "proj": 20.5
       },
       {
-       "slot": "DST",
-       "name": "Seahawks",
-       "nfl": "SEA",
-       "opp": "@ CAR",
-       "window": "Sun 1p",
-       "when": "Sun 1:00 PM ET",
-       "proj": 17.4
-      },
-      {
        "slot": "QB",
        "name": "Jared Goff",
        "nfl": "DET",
@@ -2745,10 +2745,10 @@
        "opp": "vs DET",
        "window": "Sun 4p",
        "when": "Sun 4:25 PM ET",
-       "proj": 19.1
+       "proj": 19.2
       },
       {
-       "slot": "RB-WR-TE",
+       "slot": "WR-TE",
        "name": "Pat Bryant",
        "nfl": "DEN",
        "opp": "@ NE",
@@ -2758,35 +2758,36 @@
       },
       {
        "slot": "WR-TE",
-       "name": "Nico Collins",
-       "nfl": "HOU",
-       "opp": "@ GB",
-       "window": "MNF",
-       "when": "Mon 8:15 PM ET",
-       "proj": 19.7
-      },
-      {
-       "slot": "WR-TE",
        "name": "Christian Watson",
        "nfl": "GB",
        "opp": "vs HOU",
        "window": "MNF",
        "when": "Mon 8:15 PM ET",
-       "proj": 24.3
+       "proj": 24.6
+      },
+      {
+       "slot": "RB-WR-TE",
+       "name": "Nico Collins",
+       "nfl": "HOU",
+       "opp": "@ GB",
+       "window": "MNF",
+       "when": "Mon 8:15 PM ET",
+       "proj": 20.0
       }
      ]
     },
     "Coolers": {
-     "pts": 36.0,
-     "proj": 179.3,
+     "pts": 30.0,
+     "proj": 190.5,
      "starters": 9,
-     "played": 2,
+     "played": 1,
      "live": 0,
-     "left": 7,
+     "left": 8,
      "left_by_window": {
       "Sun 4p": 1,
       "Sun 1p": 5,
-      "Sat": 1
+      "Sat": 1,
+      "MNF": 1
      },
      "played_rows": [
       {
@@ -2798,16 +2799,6 @@
        "state": "final",
        "pts": 30.0,
        "stat": "7 rec, 13 tgt, 106 yds"
-      },
-      {
-       "slot": "DST",
-       "name": "Ravens",
-       "nfl": "BAL",
-       "matchup": "BAL 30 @ CIN 37",
-       "when": "Thu 8:15 PM",
-       "state": "final",
-       "pts": 6.0,
-       "stat": "2 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 37 PA \u00b7 429 yds allowed"
       }
      ],
      "left_rows": [
@@ -2873,32 +2864,40 @@
        "window": "Sun 4p",
        "when": "Sun 4:05 PM ET",
        "proj": 28.1
+      },
+      {
+       "slot": "DST",
+       "name": "Packers",
+       "nfl": "GB",
+       "opp": "vs HOU",
+       "window": "MNF",
+       "when": "Mon 8:15 PM ET",
+       "proj": 17.7
       }
      ]
     }
    },
-   "lineups": "Projected starters from the CBS Week 16 lineups saved Mon Dec 28, 8:05 PM ET (Week 17 lineups can still change before kickoff).",
+   "lineups": "Starters from the CBS Week 17 lineups saved Fri Jan 01, 10:44 AM ET (lineups can still change before each kickoff).",
    "scoring": "Proj = league-scored Sleeper projection. Kickoff times ET."
   },
   "problems": [],
   "third_place_points": {
    "Whole": 19.0,
-   "Easy": 60.0
+   "Easy": 33.0
   },
   "third_place_tracker": {
    "Whole": {
     "pts": 19.0,
-    "proj": 192.8,
+    "proj": 198.1,
     "starters": 9,
     "played": 1,
     "live": 0,
     "left": 8,
     "left_by_window": {
      "Sat": 1,
-     "SNF": 1,
+     "Sun 1p": 4,
      "Sun 4p": 2,
-     "MNF": 1,
-     "Sun 1p": 3
+     "MNF": 1
     },
     "played_rows": [
      {
@@ -2921,6 +2920,15 @@
       "window": "Sat",
       "when": "Sat 4:30 PM ET",
       "proj": 24.3
+     },
+     {
+      "slot": "RB",
+      "name": "Zach Charbonnet",
+      "nfl": "SEA",
+      "opp": "@ CAR",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 20.0
      },
      {
       "slot": "WR-TE",
@@ -2968,48 +2976,29 @@
       "proj": 18.8
      },
      {
-      "slot": "RB",
-      "name": "Jonah Coleman",
-      "nfl": "DEN",
-      "opp": "@ NE",
-      "window": "SNF",
-      "when": "Sun 8:20 PM ET",
-      "proj": 15.0
-     },
-     {
       "slot": "WR-TE",
       "name": "Matthew Golden",
       "nfl": "GB",
       "opp": "vs HOU",
       "window": "MNF",
       "when": "Mon 8:15 PM ET",
-      "proj": 24.5
+      "proj": 24.8
      }
     ]
    },
    "Easy": {
-    "pts": 60.0,
-    "proj": 183.3,
+    "pts": 33.0,
+    "proj": 186.6,
     "starters": 9,
-    "played": 2,
+    "played": 1,
     "live": 0,
-    "left": 7,
+    "left": 8,
     "left_by_window": {
+     "Sun 1p": 4,
      "Sun 4p": 2,
-     "Sun 1p": 3,
      "SNF": 2
     },
     "played_rows": [
-     {
-      "slot": "QB",
-      "name": "Jacoby Brissett",
-      "nfl": "BAL",
-      "matchup": "BAL 30 @ CIN 37",
-      "when": "Thu 8:15 PM",
-      "state": "final",
-      "pts": 27.0,
-      "stat": "23/31, 328 pass yds \u00b7 1 pass TD \u00b7 1 rush, 0 yds \u00b7 1 fumble lost"
-     },
      {
       "slot": "K",
       "name": "Evan McPherson",
@@ -3022,6 +3011,15 @@
      }
     ],
     "left_rows": [
+     {
+      "slot": "QB",
+      "name": "Shedeur Sanders",
+      "nfl": "CLE",
+      "opp": "vs IND",
+      "window": "Sun 1p",
+      "when": "Sun 1:00 PM ET",
+      "proj": 22.2
+     },
      {
       "slot": "RB",
       "name": "Tony Pollard",
@@ -3088,7 +3086,7 @@
     ]
    }
   },
-  "lineup_source_week": 16
+  "lineup_source_week": 17
  },
  "w16_final": {
   "week": 16,
