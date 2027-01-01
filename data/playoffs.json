@@ -2493,7 +2493,7 @@
   "week": 17,
   "round": "Championship",
   "status": "Live",
-  "as_of": "Thu Dec 31, 10:27 PM ET",
+  "as_of": "Thu Dec 31, 10:34 PM ET",
   "finalists": [
    "EBris",
    "Coolers"
@@ -2508,12 +2508,12 @@
   ],
   "odds": {
    "EBris": {
-    "champ": 35.0,
-    "second": 65.0
+    "champ": 35.9,
+    "second": 64.1
    },
    "Coolers": {
-    "champ": 65.0,
-    "second": 35.0
+    "champ": 64.1,
+    "second": 35.9
    }
   },
   "odds_model": "v2",
@@ -2675,7 +2675,7 @@
   },
   "tracker": {
    "week": 17,
-   "as_of": "Thu Dec 31, 10:27 PM ET",
+   "as_of": "Thu Dec 31, 10:34 PM ET",
    "teams": {
     "EBris": {
      "pts": 0.0,
@@ -2798,7 +2798,7 @@
        "state": "live",
        "pts": 30.0,
        "stat": "7 rec, 9 tgt, 106 yds",
-       "clock": "2:11 - 3rd"
+       "clock": "15:00 - 4th"
       },
       {
        "slot": "DST",
@@ -2809,7 +2809,7 @@
        "state": "live",
        "pts": 14.0,
        "stat": "2 sacks \u00b7 0 INT \u00b7 23 PA \u00b7 259 yds allowed",
-       "clock": "2:11 - 3rd"
+       "clock": "15:00 - 4th"
       }
      ],
      "left_rows": [
@@ -2912,7 +2912,7 @@
       "state": "live",
       "pts": 11.0,
       "stat": "7 rush, 18 yds \u00b7 3 rec, 3 tgt, 28 yds",
-      "clock": "2:11 - 3rd"
+      "clock": "15:00 - 4th"
      }
     ],
     "left_rows": [
@@ -3011,8 +3011,8 @@
       "when": "Thu 8:15 PM",
       "state": "live",
       "pts": 21.0,
-      "stat": "16/20, 235 pass yds \u00b7 1 pass TD",
-      "clock": "2:11 - 3rd"
+      "stat": "16/21, 235 pass yds \u00b7 1 pass TD",
+      "clock": "15:00 - 4th"
      },
      {
       "slot": "K",
@@ -3023,7 +3023,7 @@
       "state": "live",
       "pts": 34.0,
       "stat": "FG 3/3 \u00b7 (53, 45, 54 yd) \u00b7 XP 2/2",
-      "clock": "2:11 - 3rd"
+      "clock": "15:00 - 4th"
      }
     ],
     "left_rows": [
