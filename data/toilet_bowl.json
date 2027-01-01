@@ -1,6 +1,6 @@
 {
  "title": "Toilet Bowl",
- "as_of": "Thu Dec 31, 8:49 PM ET",
+ "as_of": "Thu Dec 31, 8:56 PM ET",
  "week": 17,
  "phase": "Week 17 in progress",
  "rules": {
@@ -77,9 +77,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 7 vs BAL 0",
+     "matchup": "CIN 7 vs BAL 6",
      "stat": "8/11, 69 pass yds · 1 pass TD",
-     "clock": "1:30 - 1st",
+     "clock": "14:57 - 2nd",
      "slot": "QB"
     },
     {
@@ -651,9 +651,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 7 vs BAL 0",
+     "matchup": "CIN 7 vs BAL 6",
      "stat": "2 rush, 6 yds · 2 rec, 2 tgt, 7 yds",
-     "clock": "1:30 - 1st",
+     "clock": "14:57 - 2nd",
      "slot": "RB"
     },
     {
@@ -684,9 +684,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 0 @ CIN 7",
+     "matchup": "BAL 6 @ CIN 7",
      "stat": "1 rec, 1 tgt, 8 yds",
-     "clock": "1:30 - 1st",
+     "clock": "14:57 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1349,9 +1349,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 7 vs BAL 0",
+     "matchup": "CIN 7 vs BAL 6",
      "stat": "2 rush, 8 yds",
-     "clock": "1:30 - 1st"
+     "clock": "14:57 - 2nd"
     },
     {
      "name": "Braelon Allen",
@@ -1844,9 +1844,9 @@
      "opp": "vs BAL",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "CIN 7 vs BAL 0",
+     "matchup": "CIN 7 vs BAL 6",
      "stat": "1 rec, 3 tgt, 13 yds, 1 TD",
-     "clock": "1:30 - 1st",
+     "clock": "14:57 - 2nd",
      "slot": "WR/TE"
     },
     {
@@ -1953,9 +1953,9 @@
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 0 @ CIN 7",
+     "matchup": "BAL 6 @ CIN 7",
      "stat": "0/0, 0 pass yds",
-     "clock": "1:30 - 1st"
+     "clock": "14:57 - 2nd"
     },
     {
      "name": "Deshaun Watson",
@@ -2101,9 +2101,9 @@
    "weeks": {
     "15": 162.0,
     "16": 215.0,
-    "17": 2.0
+    "17": 5.0
    },
-   "total": 379.0,
+   "total": 382.0,
    "optimal": [
     {
      "name": "Brock Purdy",
@@ -2157,15 +2157,15 @@
      "grp": "WRTE",
      "nfl": "BAL",
      "state": "live",
-     "pts": 2.0,
+     "pts": 5.0,
      "proj": 26.5,
      "roster_section": "starter",
      "opp": "@ CIN",
      "when": "Thu 8:15 PM ET",
      "window": "Thu",
-     "matchup": "BAL 0 @ CIN 7",
-     "stat": "1 rec, 2 tgt, 9 yds",
-     "clock": "1:30 - 1st",
+     "matchup": "BAL 6 @ CIN 7",
+     "stat": "2 rec, 3 tgt, 30 yds",
+     "clock": "14:57 - 2nd",
      "slot": "WR/TE"
     },
     {
