@@ -2493,7 +2493,7 @@
   "week": 17,
   "round": "Championship",
   "status": "Live",
-  "as_of": "Thu Dec 31, 11:37 PM ET",
+  "as_of": "Thu Dec 31, 11:44 PM ET",
   "finalists": [
    "EBris",
    "Coolers"
@@ -2508,12 +2508,12 @@
   ],
   "odds": {
    "EBris": {
-    "champ": 47.7,
-    "second": 52.3
+    "champ": 49.2,
+    "second": 50.8
    },
    "Coolers": {
-    "champ": 52.3,
-    "second": 47.7
+    "champ": 50.8,
+    "second": 49.2
    }
   },
   "odds_model": "v2",
@@ -2533,8 +2533,8 @@
   },
   "slate": {
    "total": 16,
-   "final": 0,
-   "live": 1,
+   "final": 1,
+   "live": 0,
    "left": 15,
    "by_window": {
     "Sat": 2,
@@ -2557,7 +2557,7 @@
      "when": "Thu 8:15 PM ET",
      "day": "Thu Dec 31",
      "window": "Thu",
-     "state": "in",
+     "state": "post",
      "score": "BAL 30, CIN 37"
     },
     {
@@ -2669,13 +2669,13 @@
   },
   "starters": {
    "total": 18,
-   "played": 0,
-   "live": 2,
+   "played": 2,
+   "live": 0,
    "left": 16
   },
   "tracker": {
    "week": 17,
-   "as_of": "Thu Dec 31, 11:37 PM ET",
+   "as_of": "Thu Dec 31, 11:44 PM ET",
    "teams": {
     "EBris": {
      "pts": 0.0,
@@ -2780,8 +2780,8 @@
      "pts": 36.0,
      "proj": 179.3,
      "starters": 9,
-     "played": 0,
-     "live": 2,
+     "played": 2,
+     "live": 0,
      "left": 7,
      "left_by_window": {
       "Sun 4p": 1,
@@ -2795,10 +2795,9 @@
        "nfl": "CIN",
        "matchup": "CIN 37 vs BAL 30",
        "when": "Thu 8:15 PM",
-       "state": "live",
+       "state": "final",
        "pts": 30.0,
-       "stat": "7 rec, 13 tgt, 106 yds",
-       "clock": "5:40 - OT"
+       "stat": "7 rec, 13 tgt, 106 yds"
       },
       {
        "slot": "DST",
@@ -2806,10 +2805,9 @@
        "nfl": "BAL",
        "matchup": "BAL 30 @ CIN 37",
        "when": "Thu 8:15 PM",
-       "state": "live",
+       "state": "final",
        "pts": 6.0,
-       "stat": "2 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 37 PA \u00b7 429 yds allowed",
-       "clock": "5:40 - OT"
+       "stat": "2 sacks \u00b7 0 INT \u00b7 1 FF \u00b7 37 PA \u00b7 429 yds allowed"
       }
      ],
      "left_rows": [
@@ -2892,8 +2890,8 @@
     "pts": 19.0,
     "proj": 192.8,
     "starters": 9,
-    "played": 0,
-    "live": 1,
+    "played": 1,
+    "live": 0,
     "left": 8,
     "left_by_window": {
      "Sat": 1,
@@ -2909,10 +2907,9 @@
       "nfl": "BAL",
       "matchup": "BAL 30 @ CIN 37",
       "when": "Thu 8:15 PM",
-      "state": "live",
+      "state": "final",
       "pts": 19.0,
-      "stat": "10 rush, 37 yds \u00b7 6 rec, 6 tgt, 53 yds",
-      "clock": "5:40 - OT"
+      "stat": "10 rush, 37 yds \u00b7 6 rec, 6 tgt, 53 yds"
      }
     ],
     "left_rows": [
@@ -2994,8 +2991,8 @@
     "pts": 60.0,
     "proj": 183.3,
     "starters": 9,
-    "played": 0,
-    "live": 2,
+    "played": 2,
+    "live": 0,
     "left": 7,
     "left_by_window": {
      "Sun 4p": 2,
@@ -3009,10 +3006,9 @@
       "nfl": "BAL",
       "matchup": "BAL 30 @ CIN 37",
       "when": "Thu 8:15 PM",
-      "state": "live",
+      "state": "final",
       "pts": 27.0,
-      "stat": "23/31, 328 pass yds \u00b7 1 pass TD \u00b7 1 rush, 0 yds \u00b7 1 fumble lost",
-      "clock": "5:40 - OT"
+      "stat": "23/31, 328 pass yds \u00b7 1 pass TD \u00b7 1 rush, 0 yds \u00b7 1 fumble lost"
      },
      {
       "slot": "K",
@@ -3020,10 +3016,9 @@
       "nfl": "CIN",
       "matchup": "CIN 37 vs BAL 30",
       "when": "Thu 8:15 PM",
-      "state": "live",
+      "state": "final",
       "pts": 33.0,
-      "stat": "FG 3/4 \u00b7 (53, 45, 54 yd) \u00b7 XP 4/4",
-      "clock": "5:40 - OT"
+      "stat": "FG 3/4 \u00b7 (53, 45, 54 yd) \u00b7 XP 4/4"
      }
     ],
     "left_rows": [
